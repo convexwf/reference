@@ -22,8 +22,8 @@ updated_at: "2026-10-22"
 | 文档标题 | Hands-On Modern RL：从经典强化学习到智能体系统 |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [walkinglabs/hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) |
-| 锁定提交 | [c67362e33ded](https://github.com/walkinglabs/hands-on-modern-rl/commit/c67362e33ded002a1b98d989f8ec6c2604185338) |
-| 提交时间 | 2026-10-23T09:54:20+08:00 |
+| 锁定提交 | [69a00af3e219](https://github.com/walkinglabs/hands-on-modern-rl/commit/69a00af3e21980e2d1adec3d7a9e25ab7a66539d) |
+| 提交时间 | 2026-11-26T09:23:27+08:00 |
 | 生成器版本 | `hands_on_modern_rl@4;engine@12` |
 
 > 本文档基于 [Hands-On Modern RL](https://github.com/walkinglabs/hands-on-modern-rl) 的中文课程文档整理并转换格式，原作由 WalkingLabs 及贡献者维护，采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可；本改编文档也按 CC BY-NC-SA 4.0 发布。分享或改编时请署名并沿用相同许可，且不得用于商业目的。
@@ -238,7 +238,7 @@ updated_at: "2026-10-22"
 >
 > —— Rich Sutton, 2019. 萨顿与导师安德鲁·巴托（Andrew Barto）因奠定了强化学习的理论基础，共同获得 2024 年 ACM 图灵奖。
 
-![Richard S. Sutton](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/images/richard_sutton.jpg)
+![Richard S. Sutton](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/images/richard_sutton.jpg)
 
 *理查德·萨顿（Richard S. Sutton），强化学习奠基人之一，2024 年图灵奖得主。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Rich_Sutton_on_Reinforcement_Learning-_Alpha_Go_Zero_to_60_(cropped).jpg>)（CC BY 2.0）*
 
@@ -252,7 +252,7 @@ updated_at: "2026-10-22"
 
 以骑自行车为例。假设你要教一个小孩学会骑车，你会怎么做？
 
-![Learning to ride a bike](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/images/dad_teaching_bike.jpg)
+![Learning to ride a bike](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/images/dad_teaching_bike.jpg)
 
 
   *图 1：教小孩骑自行车的过程，正是一个典型的试错（Trial-and-Error）学习过程。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Dad_teaching_child_to_ride_a_bike.jpg>)*
@@ -266,7 +266,7 @@ updated_at: "2026-10-22"
 
 本书将带你亲手用代码重走这段旅程。从最基础的倒立摆（CartPole），一路走到如何用 RL 激发大语言模型的推理能力。这不仅是一门技术，更是一种理解智能如何涌现的全新视角。
 
-![CartPole 倒立摆环境：小车通过左右移动来保持杆子竖直平衡](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/images/cartpole.gif)
+![CartPole 倒立摆环境：小车通过左右移动来保持杆子竖直平衡](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/images/cartpole.gif)
 
 
   *图 2：CartPole 倒立摆环境：小车通过左右移动来保持杆子竖直平衡。图源：[Gymnasium](<https://gymnasium.farama.org/environments/classic_control/cart_pole/>)*
@@ -285,7 +285,7 @@ updated_at: "2026-10-22"
 强化学习的交互过程是一个不断重复的循环：
 
 
-![强化学习核心循环：智能体与环境交互](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/images/rl-loop.svg)
+![强化学习核心循环：智能体与环境交互](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/images/rl-loop.svg)
 
 
   *图：强化学习核心循环。智能体执行动作，环境返回新状态与奖励。*
@@ -317,7 +317,7 @@ $$G_t = r_{t+1} + \gamma\, r_{t+2} + \gamma^2\, r_{t+3} + \cdots = \sum_{k=0}^{\
 所以，$\gamma$ 的大小决定了智能体的”视野”。让我们用一个简单的例子来算一笔账：
 
 
-![即时奖励与远期奖励的权衡](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/images/mouse-cheese.svg)
+![即时奖励与远期奖励的权衡](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/images/mouse-cheese.svg)
 
 
   *图：折扣因子决定决策偏好。即时奖励与远期奖励（伴随风险）的权衡。*
@@ -333,7 +333,7 @@ $$G_t = r_{t+1} + \gamma\, r_{t+2} + \gamma^2\, r_{t+3} + \cdots = \sum_{k=0}^{\
 - **如果 $\gamma = 0.1$（目光短浅）**：远期奖励在智能体眼里的价值变成了 $10 \times 0.1^3 = 0.01$ 分。0.01 分远不如眼前的 1 分，于是智能体**选择即时奖励**。
 - **如果 $\gamma = 0.9$（目光长远）**：远期奖励在智能体眼里的价值变成了 $10 \times 0.9^3 = 7.29$ 分。7.29 分远大于眼前的 1 分，于是智能体愿意抵御眼前的诱惑，**选择远期奖励**。
 
-![Maze Mouse Cheese](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/images/maze_mouse_cheese.jpg)
+![Maze Mouse Cheese](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/images/maze_mouse_cheese.jpg)
 
 
   *图 3：老鼠走迷宫寻找奶酪，是强化学习中常用的寻路与决策模型。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:MAZE_Mouse_Cheese.jpg>)*
@@ -397,7 +397,7 @@ $$J(\theta) = \mathbb{E}_{\pi_\theta}\left[G_t\right], \quad \theta^* = \arg\max
 
 
 
-![Actor-Critic 架构示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/images/actor-critic.svg)
+![Actor-Critic 架构示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/images/actor-critic.svg)
 
 
 
@@ -429,7 +429,7 @@ $$J(\theta) = \mathbb{E}_{\pi_\theta}\left[G_t\right], \quad \theta^* = \arg\max
 
 2016 年，AlphaGo 击败李世石，证明了强化学习在完美信息博弈中的威力。但真正让 RL 走向大众视野中心的，是 2022 年 ChatGPT 的发布——人们发现，让大模型从"能说话"变成"说好话"的关键技术，正是强化学习。
 
-![ChatGPT 早期界面示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/brief-history/images/chatgpt.png)
+![ChatGPT 早期界面示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/brief-history/images/chatgpt.png)
 
 
   *图 5：ChatGPT 将大语言模型带入大众视野，也让 RLHF 从论文中的训练流程变成了真实产品背后的关键技术。来源：OpenAI [Introducing ChatGPT](<https://openai.com/index/chatgpt/>)*
@@ -439,7 +439,7 @@ $$J(\theta) = \mathbb{E}_{\pi_\theta}\left[G_t\right], \quad \theta^* = \arg\max
 
 **RLHF（Reinforcement Learning from Human Feedback）** 给出了第一套解决方案，通过三个阶段完成从"能说话"到"说好话"的转变：
 
-![InstructGPT 的三步训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/rlhf-openai-methods-diagram.webp)
+![InstructGPT 的三步训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/rlhf-openai-methods-diagram.webp)
 
 
   *图 6：OpenAI 在 InstructGPT 中使用的三步训练流程：先监督微调，再训练奖励模型，最后用强化学习优化策略。来源：OpenAI [Aligning language models to follow instructions](<https://openai.com/index/instruction-following/>)*
@@ -451,7 +451,7 @@ $$J(\theta) = \mathbb{E}_{\pi_\theta}\left[G_t\right], \quad \theta^* = \arg\max
 
 大模型时代的 RL 演化出了两条关键路线。**路线一：基于偏好的对齐（RLHF / DPO）**——当判断标准是"人类是否喜欢"（语气是否礼貌、回答是否安全）时，环境无法自动给分。我们先用人类标注训练一个奖励模型来"模仿"人类偏好，再用它指导 RL 训练。DPO 则更进一步，巧妙地将奖励信号"隐藏"在策略概率比中，绕过了显式的奖励模型——你将在第 8-9 章亲手实践这条流水线。**路线二：基于可验证奖励的纯强化学习（RLVR）**——当转向数学、代码或复杂推理任务时，答案的对错是客观可验证的。DeepSeek-R1-Zero 等前沿工作证明：不再需要预先进行 SFT 或训练奖励模型，只要给模型一个基于规则的反馈，纯粹的强化学习就能驱动基础模型自发涌现出长思维链（Chain-of-Thought）和强大的推理能力。这是当前 AI 迈向 AGI 的最前沿探索之一。
 
-![DeepSeek-R1 的强化学习训练流水线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
+![DeepSeek-R1 的强化学习训练流水线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
 
 
   *图 7：DeepSeek-R1 的训练流水线把“大模型时代的 RL”推向另一条路线：在可验证任务上，让模型通过在线采样、规则奖励和 GRPO 类优化自我提升。来源：[DeepSeek-R1 Paper](<https://arxiv.org/abs/2501.12948>)*
@@ -477,7 +477,7 @@ $$J(\theta) = \mathbb{E}_{\pi_\theta}\left[G_t\right], \quad \theta^* = \arg\max
 
 2016 年，AlphaGo 击败李世石，强化学习第一次震撼公众。2022 年 ChatGPT 发布，人们发现 RL 正是让大语言模型从"能说话"变成"说好话"的关键技术。从 DeepSeek-R1 到各类开源对齐模型，RLHF、DPO、GRPO 等算法已经深刻地重塑了整个 AI 行业。
 
-![AlphaGo vs Lee Sedol](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/brief-history/images/alphago-game5.svg)
+![AlphaGo vs Lee Sedol](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/brief-history/images/alphago-game5.svg)
 
 
   *图：2016 年 AlphaGo 与李世石五番棋第五局棋谱。AlphaGo 以 4:1 获胜，标志着强化学习第一次震撼公众。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Lee_Sedol_(B)_vs_AlphaGo_(W)_-_Game_5.svg>)（CC BY-SA 4.0）*
@@ -642,7 +642,7 @@ GPU 与显存需求按三个层级划分：
 强化学习的思想最早并非诞生于计算机科学，而是来自**心理学和神经科学**。
 1898 年，心理学家爱德华·桑代克（Edward Thorndike）通过著名的"猫的迷笼实验"提出了**效果律（Law of Effect）**：如果一个行为带来了好的结果，这个行为就会被强化；反之则被弱化。这正是"试错学习（Trial-and-Error）"的本源。
 
-![Thorndike's Puzzle Box](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/brief-history/images/puzzle_box.png)
+![Thorndike's Puzzle Box](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/brief-history/images/puzzle_box.png)
 
 
   *图 1：桑代克设计的迷笼（Puzzle Box）。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Original_%22Puzzle_Box%22_Apparatus_Design.png>)*
@@ -676,7 +676,7 @@ Q-Learning 的精妙之处在于：它直接学习**动作价值函数** $Q(s,a)
 
 - **1992 年**，IBM 的杰拉尔德·特萨罗（Gerald Tesauro）开发了 **TD-Gammon** [^4]。通过将 TD 算法与一个浅层神经网络结合，它在西洋双陆棋中达到了人类世界冠军的水平。这是神经网络与 RL 结合的早期成功典范。
 
-![TD-Gammon / Backgammon](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/brief-history/images/backgammon.jpg)
+![TD-Gammon / Backgammon](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/brief-history/images/backgammon.jpg)
 
 
   *图 2：西洋双陆棋（Backgammon），TD-Gammon 攻克的经典游戏。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Backgammon_lg.jpg>)*
@@ -694,7 +694,7 @@ $$\mathcal{L}(\theta) = \mathbb{E}_{(s,a,r,s') \sim \mathcal{D}} \left[ \left( r
 
 其中 $\theta^{-}$ 是**目标网络**的参数（定期从 $\theta$ 复制过来，而非每步更新），$\mathcal{D}$ 是**经验回放缓冲区**（Experience Replay Buffer）。这两个看似简单的工程技巧——目标网络和经验回放——彻底解决了深度网络与 Q-Learning 结合时的训练不稳定问题，是 DQN 成功的关键。
 
-![DQN Atari Performance](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/brief-history/images/dqn_atari.png)
+![DQN Atari Performance](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/brief-history/images/dqn_atari.png)
 
 
   *图 3：DQN 在数十款 Atari 游戏中的表现，大部分超越了人类专业玩家。来源：[Google Research Blog](<https://research.google/blog/from-pixels-to-actions-human-level-control-through-deep-reinforcement-learning/>)*
@@ -702,7 +702,7 @@ $$\mathcal{L}(\theta) = \mathbb{E}_{(s,a,r,s') \sim \mathcal{D}} \left[ \left( r
 
 - **2016 年**，注定载入史册的一年。DeepMind 的 **AlphaGo** [^7] 结合了深度强化学习与蒙特卡洛树搜索，以 4:1 击败了围棋世界冠军李世石。这一事件不仅震惊了世界，也让 RL 第一次以极其震撼的方式进入了公众视野。
 
-![AlphaGo](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/brief-history/images/alphago.png)
+![AlphaGo](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/brief-history/images/alphago.png)
 
 
   *图 4：AlphaGo 击败欧洲围棋冠军樊麾的对局截图。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:AlphaGo_Fan_Huiren_aurka.png>)*
@@ -724,7 +724,7 @@ $$\max_\theta \; \mathbb{E}_{x \sim \mathcal{D}, y \sim \pi_\theta(\cdot|x)} \le
 
 其中 KL 散度惩罚项 $\beta \, \text{KL}(\pi_\theta \| \pi_{\text{ref}})$ 确保模型不会为了追求高分而偏离原始行为太远——这是 RLHF 中防止"奖励投机"（Reward Hacking）的关键约束。
 
-![ChatGPT 早期界面示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/preface/brief-history/images/chatgpt.png)
+![ChatGPT 早期界面示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/preface/brief-history/images/chatgpt.png)
 
 
   *图 5：ChatGPT 早期界面示例。2022 年 ChatGPT 的发布让 RLHF 从大模型后训练论文走向真实产品，也标志着强化学习开始进入大模型对齐与推理阶段。来源：OpenAI [Introducing ChatGPT](<https://openai.com/index/chatgpt/>)*
@@ -1246,7 +1246,7 @@ print("=" * 45 + "\n")
 
 ### 1.1 跑通 CartPole
 
-> **本节代码**：[SB3 版本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/1-ppo_cartpole.py) · [纯 PyTorch 版本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/2-pytorch_ppo.py)
+> **本节代码**：[SB3 版本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/1-ppo_cartpole.py) · [纯 PyTorch 版本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/2-pytorch_ppo.py)
 
 本节我们完成第一个实验：跑通一次 CartPole 的 PPO 训练，观察奖励曲线的变化。
 
@@ -1258,7 +1258,7 @@ CartPole 是强化学习入门的经典任务。一根杆子通过关节连在�
 
 训练它不需要任何特殊设备，普通笔记本 CPU 约 30 秒就能完成。
 
-![CartPole 倒立摆环境：小车通过左右移动保持杆子竖直平衡](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter01_cartpole/images/cartpole.gif)
+![CartPole 倒立摆环境：小车通过左右移动保持杆子竖直平衡](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter01_cartpole/images/cartpole.gif)
 
 图 1-1：CartPole-v1 环境。智能体控制小车左右移动，使杆子保持竖直。图源：[Gymnasium](<https://gymnasium.farama.org/environments/classic_control/cart_pole/>)
 
@@ -1270,7 +1270,7 @@ CartPole 是强化学习入门的经典任务。一根杆子通过关节连在�
 
 随着训练推进，曲线逐步攀升，最终稳定在 500 分附近——这是环境的回合步数上限，意味着小车能撑满整个回合。
 
-![训练后策略在 Gymnasium CartPole-v1 中的实测帧](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter01_cartpole/images/cartpole_frames_seed42.png)
+![训练后策略在 Gymnasium CartPole-v1 中的实测帧](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter01_cartpole/images/cartpole_frames_seed42.png)
 
 图 1-2：训练后策略在 CartPole-v1 中完成的一次评估，五帧来自同一回合的第 0、125、250、375 和 500 步。该回合撑满 500 步上限，说明策略能够持续控制小车。
 
@@ -1282,7 +1282,7 @@ CartPole 是强化学习入门的经典任务。一根杆子通过关节连在�
 
 > **学习路径**：[1.1 跑通 CartPole](./principles) → **1.2 CartPole 原理** → [1.3 PPO 训练可视化](./training)
 
-> **本节代码与数据**：[纯 PyTorch PPO](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/2-pytorch_ppo.py) · [原始训练指标 CSV](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/output/training_metrics_seed42.csv) · [绘图脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/plot_curves.py)
+> **本节代码与数据**：[纯 PyTorch PPO](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/2-pytorch_ppo.py) · [原始训练指标 CSV](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/output/training_metrics_seed42.csv) · [绘图脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/plot_curves.py)
 
 **提示：可选阅读**
 
@@ -1576,7 +1576,7 @@ python plot_curves.py \
 
 训练脚本每轮收集 2048 步。跨越两轮采样边界的回合会继续累计，直到环境真正结束该回合。控制台、CSV 的 `mean_episode_reward` 和 SwanLab 的 `rollout/ep_rew_mean` 取最近 100 个完整回合的滑动平均，与 SB3 默认的统计窗口相同，SwanLab 的横轴是累计环境步数。只统计本轮结束回合的平均值另记为 `mean_episode_reward_rollout` 和 `rollout/ep_rew_mean_rollout`。
 
-![seed=42 的实测奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter01_cartpole/images/cartpole_reward_seed42.png)
+![seed=42 的实测奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter01_cartpole/images/cartpole_reward_seed42.png)
 
 图 1-3：seed=42 的原始训练奖励，数据来自仓库中保存的 CSV。每个点表示该轮结束的完整回合的平均奖励，即现在的 <code>mean_episode_reward_rollout</code>。曲线没有平滑，虚线表示单回合 500 步上限。
 
@@ -1609,7 +1609,7 @@ std  = 0.0
 
 下面四条曲线与奖励曲线来自同一次运行。
 
-![同一次实测的四个训练诊断指标](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter01_cartpole/images/cartpole_diagnostics_seed42.png)
+![同一次实测的四个训练诊断指标](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter01_cartpole/images/cartpole_diagnostics_seed42.png)
 
 图 1-4：Value Loss、Policy Entropy、Approximate KL 和 Clip Fraction 的原始值。四幅图共用 seed=42 的同一次训练记录。
 
@@ -1696,7 +1696,7 @@ $$
 
 > **学习路径**：[1.1 跑通 CartPole](./principles) → [1.2 CartPole 原理](./metrics) → **1.3 PPO 训练可视化**
 
-> **本节代码与资源**：[训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/2-pytorch_ppo.py) · [绘图脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/plot_curves.py) · [环境帧脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/capture_frames.py) · [原始 CSV](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter01_cartpole/output/training_metrics_seed42.csv)
+> **本节代码与资源**：[训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/2-pytorch_ppo.py) · [绘图脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/plot_curves.py) · [环境帧脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/capture_frames.py) · [原始 CSV](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter01_cartpole/output/training_metrics_seed42.csv)
 
 **提示：遇到困难时善用 AI**
 
@@ -1844,7 +1844,7 @@ python plot_curves.py \
 
 脚本读取 CSV 后生成奖励曲线和四指标诊断图，不会重新训练模型，也不会修改原始指标。
 
-![seed=42 的 CartPole PPO 奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter01_cartpole/images/cartpole_reward_seed42.png)
+![seed=42 的 CartPole PPO 奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter01_cartpole/images/cartpole_reward_seed42.png)
 
 图 1-4：seed=42 的原始训练奖励。曲线由仓库中的绘图脚本直接读取 CSV 生成。
 
@@ -1865,7 +1865,7 @@ python capture_frames.py \
 
 脚本创建 `render_mode="rgb_array"` 的 CartPole-v1 环境，使用确定性动作运行一个回合，并从 `env.render()` 返回的画面中选取五个时间点。
 
-![训练后策略在 Gymnasium CartPole-v1 中的实测帧](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter01_cartpole/images/cartpole_frames_seed42.png)
+![训练后策略在 Gymnasium CartPole-v1 中的实测帧](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter01_cartpole/images/cartpole_frames_seed42.png)
 
 图 1-5：同一个确定性评估回合的第 0、125、250、375 和 500 步。该回合得到 500 分，标题中的角度来自对应时刻的环境观测。
 
@@ -3878,7 +3878,7 @@ $$
 
 左列展示同一个随机策略经过 $k=0,1,2,3,10,\infty$ 轮策略评估后的价值表；右列展示如果拿这些价值表去做贪心选择，会得到怎样的策略。
 
-![Sutton 和 Barto 教材中小型 Gridworld 的迭代策略评估示意：左列是不同迭代轮次下的状态价值表，右列是对应贪心策略。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/sutton-barto-policy-evaluation-gridworld.png)
+![Sutton 和 Barto 教材中小型 Gridworld 的迭代策略评估示意：左列是不同迭代轮次下的状态价值表，右列是对应贪心策略。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/sutton-barto-policy-evaluation-gridworld.png)
 
 
   *图源：Sutton and Barto, [Reinforcement Learning: An Introduction](<http://incompleteideas.net/book/RLbook2020.pdf>), 2nd ed., Figure 4.1。原书采用 CC BY-NC-ND 2.0 许可。*
@@ -4488,11 +4488,11 @@ $$
 
 以 4×4 GridWorld 为例，每步奖励 $-1$，折扣因子 $\gamma=0.9$，Q 表初始全为 0。智能体在起点 $(0,0)$ 向右走，到达 $(0,1)$，获得 $r=-1$。
 
-![Q-Learning 单步更新示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/q-learning-simple-update.svg)
+![Q-Learning 单步更新示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/q-learning-simple-update.svg)
 
 Gymnasium 中的 FrozenLake-v1 也是 4×4 网格环境，下图为该环境的一次运行示例：
 
-![FrozenLake-v1 运行示例（Gymnasium）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/frozen-lake.gif)
+![FrozenLake-v1 运行示例（Gymnasium）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/frozen-lake.gif)
 
 
   *图源：[Gymnasium Documentation - Frozen Lake](<https://gymnasium.farama.org/environments/toy_text/frozen_lake/>)*
@@ -4611,7 +4611,7 @@ for row in range(N):
 
 学到的一种贪婪策略：
 
-![Q-Learning 学到的贪婪策略](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/q-learning-learned-policy.svg)
+![Q-Learning 学到的贪婪策略](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/q-learning-learned-policy.svg)
 
 起点向右和向下的 Q 值均为 $-4.686$，对应最短路径（6 步）的折扣回报：
 
@@ -4655,7 +4655,7 @@ $\varepsilon$-贪婪策略带来一个重要性质：**实际走的策略和 Q �
 
 从 S 到 G 的最短路径是贴着悬崖边一直向右走，共 11 步。但这条路紧挨着悬崖——如果探索时碰巧向下走一步，就会掉入悬崖，扣 100 分。
 
-![悬崖行走环境示意图（Gymnasium CliffWalking-v1）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/cliff-walking.gif)
+![悬崖行走环境示意图（Gymnasium CliffWalking-v1）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/cliff-walking.gif)
 
 
   *图源：[Gymnasium Documentation - Cliff Walking](<https://gymnasium.farama.org/environments/toy_text/cliff_walking/>)，原环境改编自 Sutton and Barto, *Reinforcement Learning: An Introduction*, Example 6.6。*
@@ -4736,7 +4736,7 @@ $$
 
 > **学习路径**：[3.1 状态价值与贝尔曼期望方程](./value-bellman) → [3.2 动作价值与贝尔曼最优方程](./value-q) → **3.3 价值迭代与 Q-Learning**
 
-> **本节代码与资源**：[实验脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter03_mdp/gridworld_q_learning.py) · [GridWorld 环境图](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/gridworld-environment.svg) · [价值迭代图](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/gridworld-value-iteration.svg) · [Q-Learning 曲线](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/gridworld-q-learning.svg)
+> **本节代码与资源**：[实验脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter03_mdp/gridworld_q_learning.py) · [GridWorld 环境图](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/gridworld-environment.svg) · [价值迭代图](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/gridworld-value-iteration.svg) · [Q-Learning 曲线](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/gridworld-q-learning.svg)
 
 #### 3.3.1 运行 GridWorld 实验
 
@@ -4744,7 +4744,7 @@ $$
 
 任务只有 16 个状态。智能体从左上角的 $S=(0,0)$ 出发，要到达右下角的 $G=(3,3)$；$X=(1,1)$ 是陷阱。每一步可以向上、下、左、右移动，撞墙时位置不变。
 
-![4×4 GridWorld：起点 S 位于左上角，陷阱 X 位于坐标一一，目标 G 位于右下角](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/gridworld-environment.svg)
+![4×4 GridWorld：起点 S 位于左上角，陷阱 X 位于坐标一一，目标 G 位于右下角](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/gridworld-environment.svg)
 
 图 3-3：价值迭代与 Q-Learning 使用同一个 4×4 GridWorld。
 
@@ -4873,7 +4873,7 @@ for sweep in range(1000):
 
 下图列出第 0、1、3、6 轮的价值表。读图时先看蓝色较深的格子：它们从目标附近开始，随着更新轮数增加逐渐向左上角扩展。$V_1$ 中只有目标相邻的两个格子得到正值；到 $V_6$ 时，起点才得到沿六步路径传回的目标奖励。
 
-![GridWorld 价值迭代的第 0、1、3、6 轮价值表，以及收敛价值与最优策略](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/gridworld-value-iteration.svg)
+![GridWorld 价值迭代的第 0、1、3、6 轮价值表，以及收敛价值与最优策略](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/gridworld-value-iteration.svg)
 
 图 3-4：同步价值迭代。每轮使用上一轮的完整价值表。
 
@@ -4948,7 +4948,7 @@ Q[state][action] += alpha * (td_target - Q[state][action])
 - 固定 $\varepsilon=0.05$；
 - 固定 $\varepsilon=0.30$。
 
-![三种探索率设置下的 Q-Learning 多随机种子训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/gridworld-q-learning.svg)
+![三种探索率设置下的 Q-Learning 多随机种子训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/gridworld-q-learning.svg)
 
 图 3-5：不同探索率下的训练回报。每条曲线汇总 30 个随机种子。
 
@@ -5113,7 +5113,7 @@ $V(s)$ 是表里的旧数字，$\text{target}$ 是这次算出来的新估计，
 
 先看一个小走廊。它只有三个状态，但已经能体现“按策略平均”这件事：
 
-![可左右移动的三格走廊](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor.svg)
+![可左右移动的三格走廊](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor.svg)
 
 | 当前状态 | 动作 | 策略概率 | 下一状态 | 奖励 |
 | -------- | ---- | -------- | -------- | ---- |
@@ -5257,10 +5257,10 @@ $$
 
 | 分支                                       | 对应图                                                                                                            |
 | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
-| **从 $S$ 右走**：付出 $-1$，到达 $M$       | ![高亮 S 右走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) |
-| **从 $S$ 左走**：付出 $-2$，撞墙并留在 $S$ | ![高亮 S 左走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-left.svg)  |
-| **从 $M$ 右走**：付出 $-1$，到达终点 $G$   | ![高亮 M 右走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-m-right.svg) |
-| **从 $M$ 左走**：付出 $-2$，退回 $S$       | ![高亮 M 左走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-m-left.svg)  |
+| **从 $S$ 右走**：付出 $-1$，到达 $M$       | ![高亮 S 右走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) |
+| **从 $S$ 左走**：付出 $-2$，撞墙并留在 $S$ | ![高亮 S 左走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-left.svg)  |
+| **从 $M$ 右走**：付出 $-1$，到达终点 $G$   | ![高亮 M 右走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-m-right.svg) |
+| **从 $M$ 左走**：付出 $-2$，退回 $S$       | ![高亮 M 左走分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-m-left.svg)  |
 
 每一轮都读旧表，把这些分支的结果按策略概率加权，算出新表。
 
@@ -5404,11 +5404,11 @@ $$
 
 | 步骤 | 实际发生的一步           | 对应图                                                                                                                        |
 | ---- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| 1    | **$S\xrightarrow{-2}S$** | ![采样轨迹第 1 步：S 左走撞墙](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-left.svg)  |
-| 2    | **$S\xrightarrow{-1}M$** | ![采样轨迹第 2 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) |
-| 3    | **$M\xrightarrow{-2}S$** | ![采样轨迹第 3 步：M 左走回 S](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-m-left.svg)  |
-| 4    | **$S\xrightarrow{-1}M$** | ![采样轨迹第 4 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) |
-| 5    | **$M\xrightarrow{-1}G$** | ![采样轨迹第 5 步：M 右走到 G](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-m-right.svg) |
+| 1    | **$S\xrightarrow{-2}S$** | ![采样轨迹第 1 步：S 左走撞墙](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-left.svg)  |
+| 2    | **$S\xrightarrow{-1}M$** | ![采样轨迹第 2 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) |
+| 3    | **$M\xrightarrow{-2}S$** | ![采样轨迹第 3 步：M 左走回 S](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-m-left.svg)  |
+| 4    | **$S\xrightarrow{-1}M$** | ![采样轨迹第 4 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) |
+| 5    | **$M\xrightarrow{-1}G$** | ![采样轨迹第 5 步：M 右走到 G](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-m-right.svg) |
 
 MC 等整局结束后才更新。从每条轨迹倒着数，把从每次访问位置开始到终点的回报累加起来。取 $\gamma=1$，这条轨迹的各次访问目标如下：
 
@@ -5498,11 +5498,11 @@ $$
 
 | 步骤 | 对应线                                                                                                                   | 实际发生的一步           | 被更新的旧值 | TD 目标 $r+V(s')$     | 写入新值                         |
 | ---- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------ | ------------ | --------------------- | -------------------------------- |
-| 1    | ![TD 第 1 步：S 左走撞墙](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-left.svg)  | **$S\xrightarrow{-2}S$** | $V(S)=0$     | $-2+V(S)=-2+0=-2$     | $V(S)=0+0.5(-2-0)=-1$            |
-| 2    | ![TD 第 2 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) | **$S\xrightarrow{-1}M$** | $V(S)=-1$    | $-1+V(M)=-1+0=-1$     | $V(S)=-1+0.5[-1-(-1)]=-1$        |
-| 3    | ![TD 第 3 步：M 左走回 S](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-m-left.svg)  | **$M\xrightarrow{-2}S$** | $V(M)=0$     | $-2+V(S)=-2-1=-3$     | $V(M)=0+0.5(-3-0)=-1.5$          |
-| 4    | ![TD 第 4 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) | **$S\xrightarrow{-1}M$** | $V(S)=-1$    | $-1+V(M)=-1-1.5=-2.5$ | $V(S)=-1+0.5[-2.5-(-1)]=-1.75$   |
-| 5    | ![TD 第 5 步：M 右走到 G](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/three-state-corridor-highlight-m-right.svg) | **$M\xrightarrow{-1}G$** | $V(M)=-1.5$  | $-1+V(G)=-1+0=-1$     | $V(M)=-1.5+0.5[-1-(-1.5)]=-1.25$ |
+| 1    | ![TD 第 1 步：S 左走撞墙](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-left.svg)  | **$S\xrightarrow{-2}S$** | $V(S)=0$     | $-2+V(S)=-2+0=-2$     | $V(S)=0+0.5(-2-0)=-1$            |
+| 2    | ![TD 第 2 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) | **$S\xrightarrow{-1}M$** | $V(S)=-1$    | $-1+V(M)=-1+0=-1$     | $V(S)=-1+0.5[-1-(-1)]=-1$        |
+| 3    | ![TD 第 3 步：M 左走回 S](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-m-left.svg)  | **$M\xrightarrow{-2}S$** | $V(M)=0$     | $-2+V(S)=-2-1=-3$     | $V(M)=0+0.5(-3-0)=-1.5$          |
+| 4    | ![TD 第 4 步：S 右走到 M](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-s-right.svg) | **$S\xrightarrow{-1}M$** | $V(S)=-1$    | $-1+V(M)=-1-1.5=-2.5$ | $V(S)=-1+0.5[-2.5-(-1)]=-1.75$   |
+| 5    | ![TD 第 5 步：M 右走到 G](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/three-state-corridor-highlight-m-right.svg) | **$M\xrightarrow{-1}G$** | $V(M)=-1.5$  | $-1+V(G)=-1+0=-1$     | $V(M)=-1.5+0.5[-1-(-1.5)]=-1.25$ |
 
 把更新后的表单独列出来，可以更容易看清 TD 的节奏：
 
@@ -6432,7 +6432,7 @@ LLM 的偏好训练里，这些问题一个不少。RLHF 用奖励模型给回�
 
 所有这些现象，本质上都是同一个问题：**代理奖励 $R$ 是真实意图 $R^*$ 的不完美近似，而优化会把这种不完美放大**。模型越强、优化越充分、训练越久，$R$ 和 $R^*$ 之间的缝隙就暴露得越明显。
 
-![奖励错位的三种类型：权重错误、本体错误与范围错误](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/reward-misspecification-pan-fig1.png)
+![奖励错位的三种类型：权重错误、本体错误与范围错误](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/reward-misspecification-pan-fig1.png)
 
 
   *图 1：这张图要从左往右读。左侧红色小车真正想要的是"减少平均通勤时间"，但工程师写下的代理奖励却是"提高平均速度"；这会把智能体引向看似速度更高、实际通勤更差的行为。右侧上、下两行表示不同大小的模型：模型越强，越可能找到代理奖励里的漏洞。来源：Pan et al. (2022)*
@@ -6454,7 +6454,7 @@ $$
 
 其中 $y_w$ 是人类选中的回答（win），$y_l$ 是被拒绝的（lose）。训练完成后，$r_\phi$ 就可以像普通奖励函数一样给任意回答打分，然后我们用 PPO 这类算法把它当奖励信号来优化语言模型。
 
-![InstructGPT 的三步训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/rlhf-openai-methods-diagram.webp)
+![InstructGPT 的三步训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/rlhf-openai-methods-diagram.webp)
 
 
   *图 2：RLHF 把"奖励写不出来"改成"从偏好里学习奖励"。第一步 SFT 用示范回答让模型会基本回答；第二步用人类排序训练奖励模型；第三步用 PPO 把奖励模型当打分器优化语言模型。注意奖励模型本身也是代理奖励，不是真实意图本身。来源：OpenAI*
@@ -6475,7 +6475,7 @@ $$
 
 **优化找到的不是人类真实偏好，而是奖励模型的漏洞**——Goodhart 法则在 RLHF 里的直接体现。
 
-![Gao 等人发现的奖励模型过度优化曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/reward-overoptimization-gao-rl.png)
+![Gao 等人发现的奖励模型过度优化曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/reward-overoptimization-gao-rl.png)
 
 
   *图 3：横轴是优化强度，纵轴是奖励分数。彩色是代理奖励，灰色虚线是金标准。过了峰值后彩色继续涨、灰色下降——模型开始迎合奖励模型漏洞，而不是真正变好。来源：Gao et al. (2023)*
@@ -6690,7 +6690,7 @@ $$
 
 这个差值就是 TD Error。最后，算法不是直接覆盖旧值，而是让 $Q(s,a)$ 按学习率 $\alpha$ 向目标移动一小步。这样写的好处是，更新既能利用最新经验，又不会被某一次随机结果完全带走。
 
-![GridWorld 的 Q 表：每个可达格子为不同动作保存 Q 值](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/q-table-gridworld.png)
+![GridWorld 的 Q 表：每个可达格子为不同动作保存 Q 值](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/q-table-gridworld.png)
 
 初始时整张表可以全是 0。智能体每走一步，只更新表中的一个状态-动作格子。随着交互次数增加，靠近终点的动作先得到更准确的估计；这些估计又通过 TD 目标中的 $\max_{a'}Q(s',a')$ 向前传播。最后，策略并不是被手工写出来的，而是从这张表中逐渐显现出来的：在每个状态选择 Q 值最大的动作。
 
@@ -6708,7 +6708,7 @@ LunarLander 的状态是 8 维向量，包括位置、速度、角度、角速�
 
 实际实现中，我们也可以强行离散化。比如把这 6 个连续维度各切成 50 个格子，状态总数就是 $50^6 \approx 1.56 \times 10^{10}$；再乘上 4 个动作，就是数百亿个状态-动作格子。这还只是一个低维控制任务。
 
-![LunarLander-v3 环境：状态包含位置、速度、角度等 8 个连续分量](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/lunarlander.gif)
+![LunarLander-v3 环境：状态包含位置、速度、角度等 8 个连续分量](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/lunarlander.gif)
 
 Atari 游戏更明显。标准预处理后的输入是 4 帧堆叠的 $84 \times 84$ 灰度图，共 28224 个像素值，每个像素 256 种取值。可能的状态数为 $256^{28224}$。这个数字的意义不在于精确计数，而在于说明：像素输入已经不可能被当成一张可枚举的状态表来处理。
 
@@ -6782,7 +6782,7 @@ $$Q(s, a; \theta) \approx Q^*(s, a)$$
 
 DQN 的架构因此也很直接：网络接收状态 $s$ 作为输入，同时输出所有可能动作的 Q 值——一个输入，多个输出。在 LunarLander 中，输入是 8 维向量，输出是 4 个 Q 值；在 Atari 中，输入是 $84 \times 84 \times 4$ 的像素帧，输出维度等于游戏的动作数。
 
-![DQN 用神经网络近似动作价值函数：状态输入经过 Q 网络，输出每个离散动作的 Q 值](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-q-network-architecture.svg)
+![DQN 用神经网络近似动作价值函数：状态输入经过 Q 网络，输出每个离散动作的 Q 值](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-q-network-architecture.svg)
 
 归结起来，DQN 的第一步是：**保留 Q-Learning 的更新思想，但把“按状态逐行存储的 Q 表”换成“共享参数的函数 $Q(s,\cdot;\theta)$”。** 2015 年，这篇论文正式发表在 Nature 上，标志着深度强化学习时代的开端 [^mnih2015]。
 
@@ -6794,7 +6794,7 @@ DQN 的架构因此也很直接：网络接收状态 $s$ 作为输入，同时�
 
 先看**样本相关**。在 Atari 游戏中，相邻帧通常非常相似。以 Pong 为例，标准预处理后的画面是 $84 \times 84$ 个像素，相邻两帧可能只差球或球拍移动的一小块区域。如果按时间顺序把最近几十帧直接组成一个 batch，模型看到的并不是几十个独立场景，而是同一个场景的连续微小变化。
 
-![DQN 网络架构：像素帧经过卷积层和全连接层输出每个动作的 Q 值](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/sample-correlation.png)
+![DQN 网络架构：像素帧经过卷积层和全连接层输出每个动作的 Q 值](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/sample-correlation.png)
 
 这会削弱随机梯度下降的效果。一个 batch 名义上有很多样本，但如果它们来自同一段连续轨迹，梯度方向就会被最近经历主导。于是网络很容易围着当前局面调整参数，而不是学习对更广泛状态都有效的价值估计。这个问题指向 DQN 的第一个稳定化组件：训练数据不能只来自最近几步，而要从更大的经验集合中随机取样。
 
@@ -6820,7 +6820,7 @@ $$Q_{\theta'}: \quad Q(s_1, a_1)=2.3,\; Q(s_1, a_2)=6.5,\; Q(s_2, a_1)=2.7,\; Q(
 
 注意 $Q(s_2,a_2)$：它原本是 8.0，现在变成 6.3。下一次再用 $s_2$ 计算 TD 目标时，目标中的未来价值就已经变了。表格方法里，改 $Q(s_1,a_2)$ 不会直接改 $Q(s_2,a_2)$；神经网络中，参数共享使这种连带变化成为常态。
 
-![目标移动问题：同一个 Q 网络同时产生预测值和目标值，形成反馈循环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/moving-target.png)
+![目标移动问题：同一个 Q 网络同时产生预测值和目标值，形成反馈循环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/moving-target.png)
 
 因此，直接把神经网络套到 Q-Learning 上，至少会遇到两个不稳定来源：训练样本来自连续轨迹，容易相关；TD 目标又依赖正在变化的网络，容易移动。DQN 真正要解决的，不只是“用网络代替表格”，还包括让这个替代后的训练过程稳定下来。
 
@@ -7027,7 +7027,7 @@ $$\mathcal{L}(\theta) = \mathbb{E}\left[\left(y - Q(s, a; \theta)\right)^2\right
 
 训练时随机抽出 64 条这样的经验，每条告诉网络："在这个状态下做了这个动作，结果是这么多分，环境变成了这样。"网络据此调整 Q 值预测，使得下次遇到类似状态时能做出更好的判断。
 
-![经验回放缓冲区：存储历史转移，随机采样打破时间相关性](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/experience-replay-tikz.svg)
+![经验回放缓冲区：存储历史转移，随机采样打破时间相关性](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/experience-replay-tikz.svg)
 
 ```python
 import random
@@ -7489,7 +7489,7 @@ $$
 
 > **学习路径**：[5.1 从 Q-Learning 到 DQN](./from-q-to-dqn) → [5.2 DQN 的结构与实现](./dqn-components) → **5.3 LunarLander 实战**
 
-> **本节代码与资源**：[dqn_gym_sb3.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/dqn_gym_sb3.py) · [export_dqn_curves.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/export_dqn_curves.py) · [render_lunarlander_split.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/render_lunarlander_split.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/requirements.txt)
+> **本节代码与资源**：[dqn_gym_sb3.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/dqn_gym_sb3.py) · [export_dqn_curves.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/export_dqn_curves.py) · [render_lunarlander_split.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/render_lunarlander_split.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/requirements.txt)
 
 #### 5.3.1 运行 LunarLander 训练
 
@@ -7497,7 +7497,7 @@ $$
 
 LunarLander 的任务很直观：飞船从空中下降，智能体要通过主发动机和左右姿态喷口，让它尽量平稳地落在两个旗帜之间。它比 CartPole 更接近真实控制问题，因为智能体不仅要“活得久”，还要同时控制位置、速度、角度、燃料消耗和落地方式。
 
-![LunarLander 中的登月舱需要在两个旗帜之间平稳着陆](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/lunarlander.gif)
+![LunarLander 中的登月舱需要在两个旗帜之间平稳着陆](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/lunarlander.gif)
 
 
   *图 5.3-1：LunarLander 的目标不是让飞船随便落到地面，而是控制它在落地区域内平稳接触地面。*
@@ -7576,7 +7576,7 @@ timesteps  mean_reward  std_reward
 100000       253.12        15.37
 ```
 
-![LunarLander-v3 DQN 真实训练曲线：100k 环境步内，评估均值从负回报逐步上升，并在最后一次评估达到 253.12](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-lunarlander-tikz.svg)
+![LunarLander-v3 DQN 真实训练曲线：100k 环境步内，评估均值从负回报逐步上升，并在最后一次评估达到 253.12](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-lunarlander-tikz.svg)
 
 
   *图 5.3-2：LunarLander-v3 DQN 评估曲线。曲线不单调，但整体已经明显脱离随机策略水平。*
@@ -7655,15 +7655,15 @@ print(f"最差一轮: {np.min(returns):.1f}")
 
 **Episode 1（回报 313.7，263 步）** 是高分成功降落。飞船较快进入可控下降状态，接近地面前把速度压住，最后在落地区域内接触地面。它的分数最高，主要来自落点、速度、姿态和终止方式都比较好。
 
-![LunarLander Episode 1：果断减速着陆，回报 313.7](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/lunarlander_ep1.gif)
+![LunarLander Episode 1：果断减速着陆，回报 313.7](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/lunarlander_ep1.gif)
 
 **Episode 2（回报 173.2，676 步）** 是中等成功。飞船最终能够落下来，但过程更长，中间需要反复修正姿态和位置。它明显好于失败局，因为最后没有坠毁；但只有 100 多分，说明动作效率、燃料消耗和稳定性都不如高分样例。
 
-![LunarLander Episode 2：多次修正后降落，回报 173.2](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/lunarlander_ep2.gif)
+![LunarLander Episode 2：多次修正后降落，回报 173.2](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/lunarlander_ep2.gif)
 
 **Episode 3（回报 5.9，104 步）** 是明显失败。飞船偏离稳定下降路径后没有恢复姿态，落地时两条支架没有形成正常接触，更接近“飘出去后坠毁/硬着陆”的失败，而不是悬停到最大步数超时。
 
-![LunarLander Episode 3：偏离稳定下降路径后坠毁，回报 5.9](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/lunarlander_ep3.gif)
+![LunarLander Episode 3：偏离稳定下降路径后坠毁，回报 5.9](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/lunarlander_ep3.gif)
 
 这三段回放正好说明为什么不能只看一局。Episode 1 证明策略已经能完成高质量降落；Episode 2 说明同一策略仍可能用较长路径和较多修正完成中等质量降落；Episode 3 则提醒我们，训练到 100k 步并不代表策略对所有初始状态都稳定。把曲线和回放放在一起读，结论应当是：这次 DQN 已经明显学到 LunarLander 的控制规律，但还不是一个完全稳健的降落控制器。
 
@@ -8153,7 +8153,7 @@ $$
 
 > **学习路径**：[5.1 从 Q-Learning 到 DQN](./from-q-to-dqn) → [5.3 LunarLander 实验](./lunar-lander) → **5.5 视觉游戏项目**
 
-> **本节代码与资源**：[训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/dqn_atari_sb3.py) · [曲线导出](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/export_dqn_curves.py) · [回放渲染](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/render_atari.py) · [依赖](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter04_dqn/requirements.txt)
+> **本节代码与资源**：[训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/dqn_atari_sb3.py) · [曲线导出](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/export_dqn_curves.py) · [回放渲染](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/render_atari.py) · [依赖](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter04_dqn/requirements.txt)
 
 上一节的 LunarLander 会直接给出位置、速度和角度等 8 个数字，Q 网络只需根据这些物理量选择动作。Pong 只提供游戏画面：球在哪里、正向哪边飞、球拍是否来得及移动，都要由网络从像素中判断。
 
@@ -8323,14 +8323,14 @@ python code/chapter04_dqn/dqn_atari_sb3.py \
 
 | 画面                                                                                         | 游戏           | 常用环境 ID                   | 新版环境 ID            | 适合观察的问题                     |
 | -------------------------------------------------------------------------------------------- | -------------- | ----------------------------- | ---------------------- | ---------------------------------- |
-| ![Pong 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-pong.gif)                     | Pong           | `PongNoFrameskip-v4`          | `ALE/Pong-v5`          | 球、球拍和短反馈链，最适合作为起点 |
-| ![Breakout 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-breakout.gif)             | Breakout       | `BreakoutNoFrameskip-v4`      | `ALE/Breakout-v5`      | 击球、砖块消除和较清楚的像素结构   |
-| ![Space Invaders 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-space-invaders.gif) | Space Invaders | `SpaceInvadersNoFrameskip-v4` | `ALE/SpaceInvaders-v5` | 横向移动、射击和敌人下压           |
-| ![Beam Rider 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-beam-rider.gif)         | Beam Rider     | `BeamRiderNoFrameskip-v4`     | `ALE/BeamRider-v5`     | 横向躲避、射击和速度变化           |
-| ![Enduro 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-enduro.gif)                 | Enduro         | `EnduroNoFrameskip-v4`        | `ALE/Enduro-v5`        | 赛车、超车和连续视觉判断           |
-| ![Ms. Pac-Man 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-ms-pacman.gif)         | Ms. Pac-Man    | `MsPacmanNoFrameskip-v4`      | `ALE/MsPacman-v5`      | 迷宫、追逐和更强的部分可观测性     |
-| ![Qbert 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-qbert.gif)                   | Qbert          | `QbertNoFrameskip-v4`         | `ALE/Qbert-v5`         | 平台跳跃、空间位置和阶段性奖励     |
-| ![Seaquest 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/atari-game-seaquest.gif)             | Seaquest       | `SeaquestNoFrameskip-v4`      | `ALE/Seaquest-v5`      | 氧气、潜水员、敌人和更长的目标依赖 |
+| ![Pong 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-pong.gif)                     | Pong           | `PongNoFrameskip-v4`          | `ALE/Pong-v5`          | 球、球拍和短反馈链，最适合作为起点 |
+| ![Breakout 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-breakout.gif)             | Breakout       | `BreakoutNoFrameskip-v4`      | `ALE/Breakout-v5`      | 击球、砖块消除和较清楚的像素结构   |
+| ![Space Invaders 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-space-invaders.gif) | Space Invaders | `SpaceInvadersNoFrameskip-v4` | `ALE/SpaceInvaders-v5` | 横向移动、射击和敌人下压           |
+| ![Beam Rider 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-beam-rider.gif)         | Beam Rider     | `BeamRiderNoFrameskip-v4`     | `ALE/BeamRider-v5`     | 横向躲避、射击和速度变化           |
+| ![Enduro 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-enduro.gif)                 | Enduro         | `EnduroNoFrameskip-v4`        | `ALE/Enduro-v5`        | 赛车、超车和连续视觉判断           |
+| ![Ms. Pac-Man 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-ms-pacman.gif)         | Ms. Pac-Man    | `MsPacmanNoFrameskip-v4`      | `ALE/MsPacman-v5`      | 迷宫、追逐和更强的部分可观测性     |
+| ![Qbert 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-qbert.gif)                   | Qbert          | `QbertNoFrameskip-v4`         | `ALE/Qbert-v5`         | 平台跳跃、空间位置和阶段性奖励     |
+| ![Seaquest 游戏动图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/atari-game-seaquest.gif)             | Seaquest       | `SeaquestNoFrameskip-v4`      | `ALE/Seaquest-v5`      | 氧气、潜水员、敌人和更长的目标依赖 |
 
 本地的 Atari 环境可以用以下命令列出：
 
@@ -8348,7 +8348,7 @@ PY
 
 接下来回到 Pong 实验。CNN 和帧堆叠解决了状态表示，但要把训练跑稳，关键不在网络多深，而在环境预处理、探索、回放池、学习起点和评估是否统一组织好。CleanRL、Stable-Baselines3 和 RL-Zoo 的 Atari DQN 实现风格不同，但实验结构一致：先用 wrapper 标准化环境，再让 DQN 在足够长的交互中积累经验。[^cleanrl-dqn] [^sb3-dqn] [^sb3-atari] [^rlzoo-dqn]
 
-![Atari Pong 的原始游戏画面。左侧橙色球拍是对手，右侧绿色球拍是智能体控制的一侧；上方左右两侧的数字分别对应双方得分。DQN 一开始看到的不是坐标表，而是这样的屏幕像素。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-atari-pong-smoke.gif)
+![Atari Pong 的原始游戏画面。左侧橙色球拍是对手，右侧绿色球拍是智能体控制的一侧；上方左右两侧的数字分别对应双方得分。DQN 一开始看到的不是坐标表，而是这样的屏幕像素。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-atari-pong-smoke.gif)
 
 ##### 实验设置
 
@@ -8425,7 +8425,7 @@ python code/chapter04_dqn/render_atari.py \
 
 本节实际运行的是一条按成功链路配置启动的长实验。完整 `10M` 环境步通常是隔夜级实验；在一台本地 MPS 机器上，训练到 `1.25M` 已经需要数小时，跑满 `10M` 还要继续等待十几个小时。因此，讲义先截取前 `1.25M` 的评估曲线和三个 checkpoint，用它们展示策略从失败到明显会玩的变化。
 
-![PongNoFrameskip-v4 DQN 的阶段评估曲线。250k 仍接近全输，500k 开始延长回合，750k 接近打平，1.25M 评估均值转正。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-atari-pong-training-curve.png)
+![PongNoFrameskip-v4 DQN 的阶段评估曲线。250k 仍接近全输，500k 开始延长回合，750k 接近打平，1.25M 评估均值转正。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-atari-pong-training-curve.png)
 
 | 训练步数 | 评估平均回报 | 标准差 | 平均 episode 长度 | 含义                                             |
 | -------- | ------------ | ------ | ----------------- | ------------------------------------------------ |
@@ -8443,19 +8443,19 @@ python code/chapter04_dqn/render_atari.py \
 
 这个阶段的评估均值是 `-17.0`。智能体已经不再像未训练网络那样只重复一个动作，球拍会尝试跟随球，但跟球时机和移动幅度仍不稳定。训练已经开始产生效果，但还不能说学会 Pong。
 
-![Pong DQN 500k checkpoint：策略开始延长回合，但评估平均回报仍为 -17.0](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-atari-pong-500k.gif)
+![Pong DQN 500k checkpoint：策略开始延长回合，但评估平均回报仍为 -17.0](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-atari-pong-500k.gif)
 
 **1M checkpoint：策略进入过渡阶段。**
 
 这个阶段的确定性评估均值仍为 `-4.2`，但某些单局回放已经能看到正回报。这提醒我们不要用一个 episode 判断算法成败：单局好看不等于稳定学会，评估均值和方差仍然要一起看。
 
-![Pong DQN 1M checkpoint：已经能打出正分片段，但评估均值仍有波动](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-atari-pong-1m.gif)
+![Pong DQN 1M checkpoint：已经能打出正分片段，但评估均值仍有波动](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-atari-pong-1m.gif)
 
 **1.25M best model：评估均值转正。**
 
 这个阶段的 5 局评估均值达到 `11.6`，下方渲染的这段单局回放回报为 `+17`（智能体 21:4 获胜）。这时才适合说智能体已经学到有效 Pong 策略：它不是只会移动球拍，而是能从像素帧中判断球的位置和运动方向，并把球拍移动到可防守的位置。
 
-![Pong DQN 1.25M best model：评估均值已经转正，渲染片段累计回报为 +17](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-atari-pong-1250k-best.gif)
+![Pong DQN 1.25M best model：评估均值已经转正，渲染片段累计回报为 +17](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-atari-pong-1250k-best.gif)
 
 ##### 关键设置
 
@@ -8560,9 +8560,9 @@ MountainCar 的状态更短，只包含位置和速度，但奖励更稀疏。
 
 智能体需要通过左右摆动积累势能才能到达山顶。同样是低维控制任务，MountainCar 通常比 CartPole 更能体现探索策略的重要性。
 
-![Gymnasium CartPole-v1 动画：低维状态、左右两个离散动作（来源：Gymnasium Classic Control 文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/cart-pole.gif)
+![Gymnasium CartPole-v1 动画：低维状态、左右两个离散动作（来源：Gymnasium Classic Control 文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/cart-pole.gif)
 
-![Gymnasium MountainCar-v0 动画：奖励稀疏但状态简单，适合观察 DQN 如何通过探索学到摆动蓄势（来源：Gymnasium Classic Control 文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/mountain-car.gif)
+![Gymnasium MountainCar-v0 动画：奖励稀疏但状态简单，适合观察 DQN 如何通过探索学到摆动蓄势（来源：Gymnasium Classic Control 文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/mountain-car.gif)
 
 **展开说明：实验入口：Classic Control**
 
@@ -8597,7 +8597,7 @@ Atari 的核心变化不是 TD Target，而是状态表示从向量变成了图�
 
 84×84 灰度化、帧跳过、4 帧堆叠、奖励裁剪、足够大的 replay buffer，以及较晚开始学习的 `learning_starts`——这些处理共同决定了回放池中的样本是否具有足够的多样性和稳定性。Atari 更适合作为完整视觉 DQN 实验，而不是第一个用来判断算法是否写对的环境。
 
-![Atari Pong 画面：像素输入、离散动作、较短反馈链](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/dqn-atari-compare.jpg)
+![Atari Pong 画面：像素输入、离散动作、较短反馈链](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/dqn-atari-compare.jpg)
 
 **展开说明：实验入口：Atari Pong**
 
@@ -8624,9 +8624,9 @@ GridWorld 提供了最透明的任务设计方式。
 
 这些问题在小型任务中容易被观察到，因此 GridWorld 适合用来理解 DQN 中状态、动作和奖励的基本关系。
 
-![Gymnasium FrozenLake 动画：网格、离散动作、终点和失败状态都很明确（来源：Gymnasium Toy Text 文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/frozen-lake.gif)
+![Gymnasium FrozenLake 动画：网格、离散动作、终点和失败状态都很明确（来源：Gymnasium Toy Text 文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/frozen-lake.gif)
 
-![Gymnasium 自定义 GridWorld 环境示例动画：agent、target、移动和终止条件都由环境接口定义（来源：Gymnasium Environment Creation 教程）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/gymnasium-gridworld.gif)
+![Gymnasium 自定义 GridWorld 环境示例动画：agent、target、移动和终止条件都由环境接口定义（来源：Gymnasium Environment Creation 教程）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/gymnasium-gridworld.gif)
 
 
 再往上走一步，任何动作空间为 `gym.spaces.Discrete(n_actions)` 的任务都可以尝试 DQN。
@@ -8642,7 +8642,7 @@ GridWorld 提供了最透明的任务设计方式。
 ViZDoom 原始论文就在简化场景上用卷积网络 + Q-learning + 经验回放训练了智能体。[^vizdoom-paper] DQN 可以训练，但依赖几个约束：场景专为学习设计、动作集合受控、奖励离目标行为较近、episode 长度适中。
 
 
-![ViZDoom Basic 场景：单房间、少量敌人、射击反馈较近，适合作为 DQN 基础训练检查（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/vizdoom-basic.gif)
+![ViZDoom Basic 场景：单房间、少量敌人、射击反馈较近，适合作为 DQN 基础训练检查（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/vizdoom-basic.gif)
 
 官方示例 `examples/python/learning_pytorch.py`[^vizdoom-learning-pytorch] 结构完整：环境初始化、图像预处理（缩放到 30×45 灰度）、动作枚举（按钮 0/1 组合）、帧重复（`frame_repeat=12`）、在线/目标网络、经验回放和 Double DQN 更新。这些组件和本章前面介绍的 DQN 直接对应。
 
@@ -8659,15 +8659,15 @@ python examples/python/learning_pytorch.py
 
 训练时要区分两件事：一是代码路径是否完整（每个 epoch 能产出训练/测试回报），二是策略是否真正学到行为（评估回报应逐步脱离随机水平）。如果 loss 下降但评估回报长期无趋势，说明网络可能在拟合噪声。
 
-![ViZDoom DefendCenter 场景：智能体站在中心转向射击，动作集合比真实 FPS 更受控（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/vizdoom-defend-center.gif)
+![ViZDoom DefendCenter 场景：智能体站在中心转向射击，动作集合比真实 FPS 更受控（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/vizdoom-defend-center.gif)
 
 合理的实验起点是 `simpler_basic.cfg` 或 `basic.cfg`：场景小、反馈近、移动和射击都能较快影响奖励。观测先用灰度图缩放到 84×84 或更小；动作集合保持克制（左转、右转、前进、射击），避免枚举所有按钮组合导致输出维度膨胀。
 
-![ViZDoom HealthGathering 场景：智能体需要在有伤害地面的地图中寻找补给，奖励和导航开始变得更长程（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/vizdoom-health-gathering.gif)
+![ViZDoom HealthGathering 场景：智能体需要在有伤害地面的地图中寻找补给，奖励和导航开始变得更长程（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/vizdoom-health-gathering.gif)
 
 更复杂的场景（如 HealthGathering、MyWayHome）需要更长时记忆。Lample 和 Chaplot 的研究就在 DQN 思路上加入了循环记忆和辅助游戏特征预测。[^lample-chaplot] 这说明当任务需要记住来路、敌人位置或已探索区域时，短帧堆叠的 CNN-DQN 往往不够。
 
-![ViZDoom MyWayHome 场景：目标从射击变成导航，当前屏幕不能直接告诉智能体完整地图结构（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/vizdoom-my-way-home.gif)
+![ViZDoom MyWayHome 场景：目标从射击变成导航，当前屏幕不能直接告诉智能体完整地图结构（来源：ViZDoom 官方环境文档）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/vizdoom-my-way-home.gif)
 
 ViZDoom 不是否定 DQN，而是说明另一条边界：当观测本身不满足马尔可夫性时，只增加卷积深度不能自动补全缺失的历史信息。此时需要 DRQN 等记忆机制，或更强的探索与任务分解。
 
@@ -8690,7 +8690,7 @@ ViZDoom 不是否定 DQN，而是说明另一条边界：当观测本身不满�
 | 状态含义   | 球和球拍位置、速度     | 地图、坐标、菜单、剧情 flag、背包、队伍状态 |
 | 探索难度   | 随机动作可较快看到反馈 | 随机动作容易原地循环或卡在菜单              |
 
-![PokemonRedExperiments 训练中的多帧游戏画面拼图。可以看到野外探索、战斗、菜单和对话等状态混在一起，这正是宝可梦比 Atari Pong 更难建模的地方（来源：PWhiddy/PokemonRedExperiments assets/grid.png）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/pokemonred-grid.png)
+![PokemonRedExperiments 训练中的多帧游戏画面拼图。可以看到野外探索、战斗、菜单和对话等状态混在一起，这正是宝可梦比 Atari Pong 更难建模的地方（来源：PWhiddy/PokemonRedExperiments assets/grid.png）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/pokemonred-grid.png)
 
 ##### 早期子任务实验
 
@@ -8719,7 +8719,7 @@ PWhiddy 的 `PokemonRedExperiments`[^pokemon-red-experiments] 提供了更完整
 | 回放池   | 包含防守、击球、得分等短反馈 | 容易包含撞墙、原地循环、菜单状态   |
 | 合理目标 | 百万级步数后观察得分趋势     | 出房间、进入新地图、扩大探索覆盖   |
 
-![PokemonRedExperiments 中 agent 探索过的地图拼接。黑色区域是尚未覆盖或不可达区域，彩色区域显示训练过程中逐步扩展的可访问地图（来源：PWhiddy/PokemonRedExperiments assets/poke_map.gif）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/pokemon-map.gif)
+![PokemonRedExperiments 中 agent 探索过的地图拼接。黑色区域是尚未覆盖或不可达区域，彩色区域显示训练过程中逐步扩展的可访问地图（来源：PWhiddy/PokemonRedExperiments assets/poke_map.gif）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/pokemon-map.gif)
 
 **最小训练入口。**
 
@@ -8761,7 +8761,7 @@ tensorboard --logdir output/dqn_pokemon_red/tb
 Minecraft 是开放世界沙盒游戏，目标不是单一动作技能，而是一串相互依赖的长期任务链：砍树 → 木镐 → 石头 → 石镐 → 铁矿 → 铁锭 → 铁镐 → 钻石。
 
 
-![MineDojo 技术树任务示例：从木头一路合成到钻石剑，任务链条包含采集、加工、合成和资源升级（来源：MineDojo task suite）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter07_dqn/images/minecraft-minedojo-diamond-sword.png)
+![MineDojo 技术树任务示例：从木头一路合成到钻石剑，任务链条包含采集、加工、合成和资源升级（来源：MineDojo task suite）](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter07_dqn/images/minecraft-minedojo-diamond-sword.png)
 
 从接口上看，Minecraft 可以被包装成强化学习环境：屏幕是观测，键盘鼠标动作可离散化，获得物品可以成为奖励。[^malmo] [^minerl] 但"获得钻石"之前通常要先完成一长串中间步骤，如果只把最终成功作为奖励，随机探索几乎不会产生正样本。
 
@@ -9609,7 +9609,7 @@ print(f"最终 P(B): {prob_history[-1]:.3f}")
 
 > **学习路径**：[6.1 策略梯度与 REINFORCE](./reinforce) → [6.3 摇骰子赌博机](./dice-game) → **6.4 REINFORCE 控制 CartPole**
 
-> **本节代码与资源**：[reinforce_cartpole.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/reinforce_cartpole.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/requirements.txt)
+> **本节代码与资源**：[reinforce_cartpole.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/reinforce_cartpole.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/requirements.txt)
 
 上一节推导了策略梯度定理和 REINFORCE 算法。赌博机例子展示了最简情况——无状态、单步、只有两个动作。现在换一个更有代表性的任务：`CartPole-v1`。小车可以向左或向右推，目标是让杆子尽量久地保持竖直。每坚持一个时间步，环境给 `+1` 奖励；杆子倒得太厉害或者小车离开边界，episode 结束。
 
@@ -9651,7 +9651,7 @@ optimizer.step()
 
 #### 6.4.2 看训练曲线
 
-![REINFORCE 在 CartPole-v1 上的训练曲线：回合奖励随训练进度变化](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/reinforce-cartpole-reward.png)
+![REINFORCE 在 CartPole-v1 上的训练曲线：回合奖励随训练进度变化](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/reinforce-cartpole-reward.png)
 
 训练曲线通常呈现以下特征：
 
@@ -9727,7 +9727,7 @@ CartPole 实验说明 REINFORCE 能学，但学得不够稳。根源在于 $G_t$
 
 > **学习路径**：[6.3 摇骰子赌博机](./dice-game) → [6.4 REINFORCE 控制 CartPole](./cartpole) → **6.5 价值基线控制 CartPole**
 
-> **本节代码与资源**：[reinforce_with_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/reinforce_with_baseline.py) · [render_cartpole_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/render_cartpole_baseline.py) · [reinforce_cartpole.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/reinforce_cartpole.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/requirements.txt)
+> **本节代码与资源**：[reinforce_with_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/reinforce_with_baseline.py) · [render_cartpole_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/render_cartpole_baseline.py) · [reinforce_cartpole.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/reinforce_cartpole.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/requirements.txt)
 
 前两节已经用 REINFORCE 训练过赌博机和 CartPole。完整回报可以指导策略更新，同一策略在不同回合中却可能得到差异很大的回报，使梯度受到偶然轨迹影响。
 
@@ -9893,7 +9893,7 @@ python code/chapter05_policy_gradient/render_cartpole_baseline.py \
 
 先看最直接的结果：小车能立住多久。
 
-![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的奖励曲线对比。Value Baseline 版本更早接近 500 步上限，原始版本学习更慢且波动更明显。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-reward.png)
+![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的奖励曲线对比。Value Baseline 版本更早接近 500 步上限，原始版本学习更慢且波动更明显。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-reward.png)
 
 图中浅色线是单个 episode 的原始回报，
 深色线是滑动平均。
@@ -9931,7 +9931,7 @@ python code/chapter05_policy_gradient/render_cartpole_baseline.py \
 但杆子偏离后修正不够稳定，
 小车会逐渐把局面推到不可恢复的位置。
 
-![Vanilla REINFORCE 训练后的 CartPole 回放：策略已经学到一部分平衡动作，但仍会逐渐失稳。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/cartpole-vanilla-reinforce.gif)
+![Vanilla REINFORCE 训练后的 CartPole 回放：策略已经学到一部分平衡动作，但仍会逐渐失稳。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/cartpole-vanilla-reinforce.gif)
 
 **REINFORCE + Value Baseline：更稳定地把杆子拉回中心附近。**
 这次渲染回报为 `355`。
@@ -9939,7 +9939,7 @@ python code/chapter05_policy_gradient/render_cartpole_baseline.py \
 但动作修正明显更连贯，
 杆子偏离时更容易被拉回来。
 
-![REINFORCE + Value Baseline 训练后的 CartPole 回放：策略能更稳定地修正杆子角度。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/cartpole-reinforce-baseline.gif)
+![REINFORCE + Value Baseline 训练后的 CartPole 回放：策略能更稳定地修正杆子角度。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/cartpole-reinforce-baseline.gif)
 
 这两段回放的意义不是证明某一个 seed 永远如此，
 而是帮助理解奖励曲线中的差别。
@@ -9955,7 +9955,7 @@ Value Baseline 版本通过 $G_t - V(s_t)$ 过滤掉一部分“这个状态本�
 方差曲线回答另一个问题：
 下面用梯度方差解释价值基线带来的变化。
 
-![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的梯度估计方差对比。Value Baseline 把回报变成优势后，梯度信号更集中。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-variance.png)
+![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的梯度估计方差对比。Value Baseline 把回报变成优势后，梯度信号更集中。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-variance.png)
 
 这张图画的是滑动窗口中的梯度估计方差。
 数值越大，
@@ -10104,7 +10104,7 @@ CartPole 每一步仍然只给 `+1`。
 
 > **学习路径**：[6.4 REINFORCE 控制 CartPole](./cartpole) → [6.5 价值基线实验](./baseline-experiment) → **6.6 带价值基线的策略梯度**
 
-> **本节代码与资源**：[reinforce_with_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/reinforce_with_baseline.py) · [render_cartpole_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/render_cartpole_baseline.py) · [reinforce_cartpole.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/reinforce_cartpole.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter05_policy_gradient/requirements.txt)
+> **本节代码与资源**：[reinforce_with_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/reinforce_with_baseline.py) · [render_cartpole_baseline.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/render_cartpole_baseline.py) · [reinforce_cartpole.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/reinforce_cartpole.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter05_policy_gradient/requirements.txt)
 
 前两节分别跑了 vanilla REINFORCE 和推导了基线降方差的数学原理。本节把两者放在一起对比，看看 $G_t - V(s_t)$ 相比 $G_t$ 的实际效果。
 
@@ -10144,7 +10144,7 @@ python code/chapter05_policy_gradient/render_cartpole_baseline.py \
 
 #### 6.6.2 看奖励曲线
 
-![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的奖励曲线对比。Value Baseline 版本更早接近 500 步上限，原始版本学习更慢且波动更明显。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-reward.png)
+![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的奖励曲线对比。Value Baseline 版本更早接近 500 步上限，原始版本学习更慢且波动更明显。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-reward.png)
 
 图中浅色线是单个 episode 的原始回报，深色线是滑动平均。
 
@@ -10159,18 +10159,18 @@ python code/chapter05_policy_gradient/render_cartpole_baseline.py \
 **Vanilla REINFORCE：能坚持一段时间，但仍然容易越调越偏。**
 这次渲染回报为 `166`。它已经不再是随机策略，但杆子偏离后修正不够稳定。
 
-![Vanilla REINFORCE 训练后的 CartPole 回放：策略已经学到一部分平衡动作，但仍会逐渐失稳。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/cartpole-vanilla-reinforce.gif)
+![Vanilla REINFORCE 训练后的 CartPole 回放：策略已经学到一部分平衡动作，但仍会逐渐失稳。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/cartpole-vanilla-reinforce.gif)
 
 **REINFORCE + Value Baseline：更稳定地把杆子拉回中心附近。**
 这次渲染回报为 `355`。动作修正明显更连贯，杆子偏离时更容易被拉回来。
 
-![REINFORCE + Value Baseline 训练后的 CartPole 回放：策略能更稳定地修正杆子角度。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/cartpole-reinforce-baseline.gif)
+![REINFORCE + Value Baseline 训练后的 CartPole 回放：策略能更稳定地修正杆子角度。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/cartpole-reinforce-baseline.gif)
 
 #### 6.6.4 看方差曲线
 
 奖励曲线用于判断策略表现是否改善，方差曲线用于检查价值基线是否减小梯度波动。
 
-![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的梯度估计方差对比。Value Baseline 把回报变成优势后，梯度信号更集中。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-variance.png)
+![CartPole 上原始 REINFORCE 与 REINFORCE + Value Baseline 的梯度估计方差对比。Value Baseline 把回报变成优势后，梯度信号更集中。](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter08_policy_gradient/images/reinforce-baseline-cartpole-variance.png)
 
 这张图画的是滑动窗口中的梯度估计方差。数值越大，说明不同 episode 给出的更新方向差异越大；数值越小，说明策略每次更新更一致。
 
@@ -11463,7 +11463,7 @@ Critic 的参数 $\phi$ 沿着"让 $\delta^2$ 更小"的方向更新——预测
 
 > **学习路径**：[7.1 优势函数](./advantage-function) → [7.2 Actor-Critic](./actor-critic) → **7.4 Pendulum 连续控制**
 
-> **本节代码与资源**：[actor_critic_pendulum.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter06_actor_critic/actor_critic_pendulum.py) · [render_pendulum.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter06_actor_critic/render_pendulum.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter06_actor_critic/requirements.txt)
+> **本节代码与资源**：[actor_critic_pendulum.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter06_actor_critic/actor_critic_pendulum.py) · [render_pendulum.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter06_actor_critic/render_pendulum.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter06_actor_critic/requirements.txt)
 
 前面我们用 CartPole、LunarLander 这类任务理解了“从几个动作里选一个”的强化学习。这样的动作空间很适合 DQN，也很适合用 Softmax 策略来解释：向左、向右、点火、不点火，每个动作都有一个明确的概率。
 
@@ -11650,13 +11650,13 @@ python code/chapter06_actor_critic/render_pendulum.py \
 
 一次 300k 时间步训练的结果如下。由于 A2C 仍然是 on-policy Actor-Critic，数据用完即丢，单次实验波动会比后面第 8 章的 PPO 更明显；我们重点看滑动平均的趋势，而不是某一个回合的高低。
 
-![A2C Pendulum-v1 回放：策略能把摆杆摆到上方附近，但稳定性仍有限](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/pendulum_actor_critic.gif)
+![A2C Pendulum-v1 回放：策略能把摆杆摆到上方附近，但稳定性仍有限](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/pendulum_actor_critic.gif)
 
 
   *图 6.4-1：A2C 训练后的 Pendulum 回放。该回合回报约为 -761，能摆到上方附近，但还不是接近最优的稳定控制。*
 
 
-![Actor-Critic Pendulum-v1 回合奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/actor_critic_pendulum_reward.png)
+![Actor-Critic Pendulum-v1 回合奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/actor_critic_pendulum_reward.png)
 
 
   *图 6.4-2：回合奖励曲线。浅蓝色为原始回报，深蓝色为 20 回合滑动平均，绿色虚线是 A2C 基线参考线 -800。*
@@ -11676,7 +11676,7 @@ Pendulum 的学习不像 CartPole 那样很快出现满分，因为这里的动�
 
 高斯策略的一个好处是，我们可以直接观察探索强度。标准差 $\sigma$ 越大，动作采样越分散；策略熵越高，说明动作分布越随机。
 
-![Actor-Critic Pendulum-v1 策略熵曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/actor_critic_pendulum_entropy.png)
+![Actor-Critic Pendulum-v1 策略熵曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/actor_critic_pendulum_entropy.png)
 
 
   *图 6.4-3：策略熵损失。SB3 记录的是 entropy_loss，也就是负熵；曲线向上接近 0，表示真实熵在下降。*
@@ -11692,7 +11692,7 @@ Pendulum 的学习不像 CartPole 那样很快出现满分，因为这里的动�
 
 奖励曲线告诉我们“表现是否变好”，损失曲线则帮助我们理解训练是否稳定。
 
-![Actor-Critic Pendulum-v1 Actor/Critic 损失曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/actor_critic_pendulum_loss.png)
+![Actor-Critic Pendulum-v1 Actor/Critic 损失曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/actor_critic_pendulum_loss.png)
 
 
   *图 6.4-4：Actor/Critic 损失曲线。在线 Actor-Critic 的损失通常比监督学习更 noisy，重点看是否长期发散。*
@@ -12395,7 +12395,7 @@ AlphaGo 展示了 Actor-Critic 架构在大规模离散动作空间中的威力�
 
 > **学习路径**：[7.2 Actor-Critic](./actor-critic) → [7.4 Pendulum 连续控制](./pendulum) → **7.6 BipedalWalker 双足行走**
 
-> **本节代码与资源**：[actor_critic_bipedalwalker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter06_actor_critic/actor_critic_bipedalwalker.py) · [render_bipedalwalker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter06_actor_critic/render_bipedalwalker.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter06_actor_critic/requirements.txt)
+> **本节代码与资源**：[actor_critic_bipedalwalker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter06_actor_critic/actor_critic_bipedalwalker.py) · [render_bipedalwalker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter06_actor_critic/render_bipedalwalker.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter06_actor_critic/requirements.txt)
 
 上一节的 Pendulum 只有 1 维连续动作、3 维状态。BipedalWalker 把复杂度提升了一个量级：24 维状态（关节角度、角速度、地面接触传感器等），4 维连续动作（髋关节和膝关节各两个），目标是让一个双足机器人学会走路。
 
@@ -12493,7 +12493,7 @@ model = A2C(
 
 ##### 回合奖励
 
-![A2C BipedalWalker-v3 回合奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/actor_critic_bipedalwalker_reward.png)
+![A2C BipedalWalker-v3 回合奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/actor_critic_bipedalwalker_reward.png)
 
 
   *图 6.5-1：回合奖励曲线。浅蓝色为原始回报，深蓝色为 50 回合滑动平均。绿色虚线为 solved 标准线（300 分）。*
@@ -12509,7 +12509,7 @@ model = A2C(
 
 ##### 策略熵
 
-![A2C BipedalWalker-v3 策略熵损失曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/actor_critic_bipedalwalker_entropy.png)
+![A2C BipedalWalker-v3 策略熵损失曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/actor_critic_bipedalwalker_entropy.png)
 
 
   *图 6.5-2：策略熵损失（负熵）。曲线从 -5.37 缓慢上升到 -4.38，对应实际熵从 5.37 下降到 4.38。*
@@ -12521,7 +12521,7 @@ model = A2C(
 
 ##### 损失曲线
 
-![A2C BipedalWalker-v3 Actor/Critic 损失曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/actor_critic_bipedalwalker_loss.png)
+![A2C BipedalWalker-v3 Actor/Critic 损失曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/actor_critic_bipedalwalker_loss.png)
 
 
   *图 6.5-3：Policy loss 和 Value loss。注意 Y 轴刻度——损失值的 spike 对应策略突变。*
@@ -12548,19 +12548,19 @@ python code/chapter06_actor_critic/render_bipedalwalker.py \
 
 500k 步时策略已经学会了站稳不摔倒。机器人能跑满 1600 步而不倒，但几乎不会前进——肢体在原地维持平衡。与 PPO 的 100k 步相比，A2C 需要更多的步数才能达到同样的"站稳"阶段。
 
-![BipedalWalker A2C 500k 步：能站稳但不会走，回报 -52.9](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/bipedalwalker_a2c_500k.gif)
+![BipedalWalker A2C 500k 步：能站稳但不会走，回报 -52.9](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/bipedalwalker_a2c_500k.gif)
 
 ##### 中期（2M 步，回报 263.8）
 
 2M 步时策略正在学习行走，但非常不稳定。20 回合评估中，只有约 15% 的回合能走到 100 分以上，其余仍然摔倒。这里展示的是一个罕见的成功回合——策略碰巧在这局找到了协调的步态。注意，同样的模型在下一局可能就完全摔倒。
 
-![BipedalWalker A2C 2M 步：偶尔能走但极不稳定，回报 263.8](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/bipedalwalker_a2c_2m.gif)
+![BipedalWalker A2C 2M 步：偶尔能走但极不稳定，回报 263.8](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/bipedalwalker_a2c_2m.gif)
 
 ##### 后期（3M 步，回报 274.2）
 
 3M 步时策略已经形成了相对稳定的步态。大多数回合能拿到 271-276 分，但仍有约 10-15% 的回合会摔倒（-47 到 -59 分）。这是 A2C 的典型表现：**能学会行走，但无法做到 PPO 那样的高稳定性**。
 
-![BipedalWalker A2C 3M 步：基本稳定行走，但仍有偶尔摔倒](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/bipedalwalker_a2c_3m.gif)
+![BipedalWalker A2C 3M 步：基本稳定行走，但仍有偶尔摔倒](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/bipedalwalker_a2c_3m.gif)
 
 三个阶段的评估对比（20 回合平均）：
 
@@ -12646,7 +12646,7 @@ model = A2C(
 
 **星际争霸 II**（StarCraft II）是暴雪娱乐于 2010 年发行的**实时策略游戏**（RTS）。游戏中两名玩家各自选择一个种族——**Terran**（人类）、**Protoss**（星灵）或 **Zerg**（异虫），在一张地图上同时采集资源（矿物和瓦斯）、建造建筑、生产军队、升级科技，最终目标是消灭对手。与回合制棋类游戏不同，星际争霸是**实时**进行的：双方同时操作，没有"等对方走完再走"的回合，每秒钟需要做出多个决策——选兵、移动、进攻、撤退、建造、侦察，职业选手的**有效 APM**（每分钟操作数）可达 300-500。
 
-![星际争霸 II 游戏画面](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/sc2-gameplay.gif)
+![星际争霸 II 游戏画面](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/sc2-gameplay.gif)
 
 
   *星际争霸 II 游戏对战画面。屏幕中央为战场主视图，左下角为小地图（全局态势），右下角为资源和单位信息面板。*
@@ -12656,7 +12656,7 @@ model = A2C(
 
 AlphaGo 在 2016 年击败李世石，但星际争霸 II 对 AI 来说比围棋难得多。围棋是**完全信息博弈**：棋盘上所有信息对双方可见，状态可以用 19×19 的网格表示，每步在 361 个交叉点中选一个。星际争霸 II 则是**不完全信息博弈**：战争迷雾遮蔽了对手的行动，状态包含几百个单位的位置、血量、资源，动作需要先选择单位、再选择能力、再指定目标——组合后的动作空间约 $10^{26}$ 种。一局游戏持续约 10,000 步，远超围棋的 ~250 步。
 
-![AlphaStar 发表于 Nature 封面](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/alphastar-nature-cover.png)
+![AlphaStar 发表于 Nature 封面](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/alphastar-nature-cover.png)
 
 
   *AlphaStar：Grandmaster level in StarCraft II using multi-agent reinforcement learning，发表于 [Nature 2019](<https://doi.org/10.1038/s41586-019-1724-z>)。*
@@ -12668,7 +12668,7 @@ AlphaGo 在 2016 年击败李世石，但星际争霸 II 对 AI 来说比围棋�
 
 AlphaStar 的核心就是一个大规模 Actor-Critic 系统。网络输入是游戏的原始特征（单位列表、小地图、建造队列、资源等），经过 Transformer torso 处理变长的实体集合，再通过 LSTM core 积累时序记忆，最后分两路输出。
 
-![AlphaStar 系统架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/nature-fig1.png)
+![AlphaStar 系统架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/nature-fig1.png)
 
 
   *图 1：AlphaStar 的系统架构。(a) 实时决策层：处理游戏状态并输出结构化动作；(b) 学习框架：结合监督学习（模仿人类数据）和强化学习（自我对弈）；(c) 基于种群的训练（PBT）：维护多样化的策略池。来源：[Vinyals et al., 2019, Fig.1](<https://doi.org/10.1038/s41586-019-1724-z>)。*
@@ -12702,7 +12702,7 @@ AlphaStar 最独特的创新是**联盟训练（League Training）**。联盟中
 - **Main Exploiter**：专门找主智能体的弱点，迫使它补漏洞
 - **League Exploiter**：在整个联盟中寻找无人能对付的策略盲区
 
-![AlphaStar 策略演化：Self-play vs With exploiters](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/alphastar-training-curves.png)
+![AlphaStar 策略演化：Self-play vs With exploiters](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/alphastar-training-curves.png)
 
 
   *图 2：AlphaStar 策略演化对比。上排为纯自我对弈（Self-play），智能体从混合策略逐渐窄化为单一兵种专精；下排为加入 Exploiter 的联盟训练，Exploiter 主动暴露策略弱点，迫使智能体维持更鲁棒、更多样化的策略分布。来源：[Vinyals et al., 2019](<https://doi.org/10.1038/s41586-019-1724-z>)。*
@@ -12714,7 +12714,7 @@ AlphaStar 最独特的创新是**联盟训练（League Training）**。联盟中
 
 整个训练过程持续约 **44 天**，期间数百万局对战同时并行进行，累计进行了**数亿局** self-play 对局。每个智能体的网络包含约 **2 亿参数**，消耗的 TPU 算力相当于 **12,000 年**的游戏时间。
 
-![AlphaStar 性能基准与 TrueSkill 评分](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/nature-fig3.png)
+![AlphaStar 性能基准与 TrueSkill 评分](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/nature-fig3.png)
 
 
   *图 3：AlphaStar 的性能基准与 TrueSkill 评分。(a) AlphaStar Final 在各百分位人类玩家中的胜率；(b) 对战三个种族（Terran/Protoss/Zerg）的 TrueSkill 评分对比；(c) 各种族的胜负分布。AlphaStar 在全部种族对抗中均达到 Grandmaster 水平。来源：[Vinyals et al., 2019, Fig.3](<https://doi.org/10.1038/s41586-019-1724-z>)。*
@@ -12760,7 +12760,7 @@ $$\mathcal{L}(Q_i) = \mathbb{E} \left[ \left( Q_i(s,a) - \left( r + \gamma \min_
 
 SAC 已经直接部署在物理机器人上，覆盖了多种任务：
 
-![SAC 在真实机器人上的部署](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/sac-real-robot.gif)
+![SAC 在真实机器人上的部署](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/sac-real-robot.gif)
 
 
   *图 4：SAC 直接部署在物理机器人上进行灵巧操控任务。来源：[BAIR Blog, 2018](<https://bair.berkeley.edu/blog/2018/12/14/sac/>)。*
@@ -12779,13 +12779,13 @@ SAC 已经直接部署在物理机器人上，覆盖了多种任务：
 
 BAIR 博客提供了 SAC 与 DDPG、TD3、PPO 在 MuJoCo 连续控制任务上的训练曲线对比。在 HalfCheetah 和 Humanoid 两个高维连续控制任务上，SAC（蓝色）在最终性能、样本效率和最差情况表现上均优于其他方法：
 
-![SAC 在 HalfCheetah 任务上的训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/sac-benchmark-cheetah.png)
+![SAC 在 HalfCheetah 任务上的训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/sac-benchmark-cheetah.png)
 
 
   *图 5：SAC 在 HalfCheetah-v2 上的训练曲线。SAC（蓝色）的样本效率明显高于 PPO 和 DDPG，且在不同随机种子下表现更一致。来源：[BAIR Blog](<https://bair.berkeley.edu/blog/2018/12/14/sac/>)。*
 
 
-![SAC 在 Humanoid 任务上的训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/sac-benchmark-humanoid.png)
+![SAC 在 Humanoid 任务上的训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/sac-benchmark-humanoid.png)
 
 
   *图 6：SAC 在 Humanoid-v2（17 自由度人形机器人）上的训练曲线。即使在高维动作空间中，SAC 仍保持稳定收敛。来源：[BAIR Blog](<https://bair.berkeley.edu/blog/2018/12/14/sac/>)。*
@@ -12820,7 +12820,7 @@ Actor = 高斯策略网络（输出 $\mu$ 和 $\sigma$），Critic = 双 Q 网�
 
 NVIDIA Isaac Lab（原名 Isaac Orbit）就是为这个需求设计的。它是一个基于 Isaac Sim 的开源机器人学习框架。Isaac Lab 与 Actor-Critic 的关系非常直接：平台内置的 RL 算法（PPO、SAC、TD3 等）全部是 Actor-Critic 变体——每个并行环境里跑着一个 **Actor**（策略网络）输出动作，同时一个 **Critic**（价值网络）估计当前状态的价值，Learner 利用数千环境并行收集的 rollout 数据批量更新 Actor 和 Critic 的参数。Isaac Lab 做的是把本章学的"一个 Actor 做决策、一个 Critic 做评估"这套架构从单机 CartPole 扩展到了 GPU 并行训练的工业级规模 [^mittal2023]。
 
-![Isaac Lab 平台概览](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/isaac-lab-overview.png)
+![Isaac Lab 平台概览](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/isaac-lab-overview.png)
 
 
   *图 7：NVIDIA Isaac Lab 仿真环境。人形机器人在 GPU 加速的 Isaac Sim 物理仿真中执行地形导航任务，平台支持数千环境并行训练。来源：[NVIDIA Isaac Lab](<https://isaac-sim.github.io/IsaacLab/>)。*
@@ -12830,7 +12830,7 @@ NVIDIA Isaac Lab（原名 Isaac Orbit）就是为这个需求设计的。它是�
 
 Isaac Lab 内置了多种机器人模型，覆盖从机械臂到四足到双足的全系列：
 
-![Isaac Lab 支持的机器人与任务](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter09_actor_critic/images/isaac-lab-robots.png)
+![Isaac Lab 支持的机器人与任务](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter09_actor_critic/images/isaac-lab-robots.png)
 
 
   *图 8：Isaac Lab 支持的机器人操作与导航任务。展示多种仿真场景：机械臂抓取、四足机器人行走、灵巧手操控等，环境涵盖家庭、工业和实验室等多种场景。来源：[NVIDIA Isaac Lab](<https://isaac-sim.github.io/IsaacLab/>)。*
@@ -12934,7 +12934,7 @@ Isaac Lab 内置了多种机器人模型，覆盖从机械臂到四足到双足�
 
 > **学习路径**：**8.1 PPO 控制 BipedalWalker** → [8.2 信任域约束与 PPO-Clip](./trust-region-clipping) → [8.3 GAE 优势估计](./gae-reward-model)
 
-> **本节代码与资源**：[ppo_bipedal_walker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter07_ppo/ppo_bipedal_walker.py) · [render_bipedal_walker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter07_ppo/render_bipedal_walker.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter07_ppo/requirements.txt)
+> **本节代码与资源**：[ppo_bipedal_walker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter07_ppo/ppo_bipedal_walker.py) · [render_bipedal_walker.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter07_ppo/render_bipedal_walker.py) · [requirements.txt](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter07_ppo/requirements.txt)
 
 前面几章我们已经用 CartPole 和 LunarLander 看过离散动作任务：策略只需要在几个动作里选一个。但现实中的控制问题——机器人关节扭矩、汽车油门刹车、无人机旋翼转速——通常都是**连续动作空间**。PPO 的一个核心优势是原生处理连续动作：策略网络直接输出高斯分布的均值和标准差，从中采样得到连续动作，不需要把动作空间离散化。BipedalWalker-v3 就是这样一个连续控制任务。
 
@@ -12942,7 +12942,7 @@ Isaac Lab 内置了多种机器人模型，覆盖从机械臂到四足到双足�
 
 BipedalWalker 的任务是控制一个二足机器人在随机生成的地形上行走。状态有 24 维（包括激光雷达测距、关节角度和速度），动作是 4 维连续向量（两条腿的髋关节和膝关节扭矩）。它比 LunarLander 更适合作为本章主实验，因为这里不再是从几个离散动作中选择，而是要直接学习连续控制信号。
 
-![BipedalWalker 的二足机器人需要在随机地形上稳定行走](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/bipedalwalker_demo.gif)
+![BipedalWalker 的二足机器人需要在随机地形上稳定行走](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/bipedalwalker_demo.gif)
 
 
   *图 8.1-1：BipedalWalker 的目标是让二足机器人学会在地形上行走，而不是摔倒。*
@@ -12992,7 +12992,7 @@ PPO 训练过程中有 4 个关键指标，每一个都从不同角度反映策�
 
 回合奖励是最直观的指标——每个 episode 结束时的累计回报。BipedalWalker 的奖励范围大约在 -110（迅速摔倒）到 +340（高效行走）之间。
 
-![PPO BipedalWalker-v3 回合奖励曲线：从 -110 逐步上升到 250 附近，浅蓝色为原始值，深蓝色为 50 回合滑动平均](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/ppo_bipedal_walker_reward.png)
+![PPO BipedalWalker-v3 回合奖励曲线：从 -110 逐步上升到 250 附近，浅蓝色为原始值，深蓝色为 50 回合滑动平均](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/ppo_bipedal_walker_reward.png)
 
 
   *图 8.1-2：回合奖励曲线。浅蓝色为每局原始值，深蓝色为 50 回合滑动平均。绿色虚线为 solved 标准线（300 分）。*
@@ -13010,7 +13010,7 @@ PPO 训练过程中有 4 个关键指标，每一个都从不同角度反映策�
 
 策略熵衡量策略输出的动作分布的"随机程度"。熵越高，说明策略对所有动作一视同仁，还在到处探索；熵越低，说明策略已经形成了明确的动作偏好。
 
-![PPO BipedalWalker-v3 策略熵曲线：Y 轴为 SB3 记录的负熵，数值从 -5.8 逐渐上升到 -3.5，对应实际熵从 5.8 下降到 3.5](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/ppo_bipedal_walker_entropy.png)
+![PPO BipedalWalker-v3 策略熵曲线：Y 轴为 SB3 记录的负熵，数值从 -5.8 逐渐上升到 -3.5，对应实际熵从 5.8 下降到 3.5](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/ppo_bipedal_walker_entropy.png)
 
 
   *图 8.1-3：策略熵（SB3 记录的负值）随训练步数的变化。曲线上升 = 实际熵下降 = 策略越来越确定。*
@@ -13030,7 +13030,7 @@ PPO 训练过程中有 4 个关键指标，每一个都从不同角度反映策�
 
 裁剪比例是 PPO 最核心的监控指标。它表示在一次策略更新中，有多少比例的动作概率比率 $r_t(\theta) = \pi_{new}(a|s) / \pi_{old}(a|s)$ 超出了 $[1-\varepsilon, 1+\varepsilon]$ 的范围（本实验 $\varepsilon = 0.2$）。
 
-![PPO BipedalWalker-v3 裁剪比例曲线：从训练初期的波动逐步收敛到 0.1 附近](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/ppo_bipedal_walker_clip.png)
+![PPO BipedalWalker-v3 裁剪比例曲线：从训练初期的波动逐步收敛到 0.1 附近](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/ppo_bipedal_walker_clip.png)
 
 
   *图 8.1-4：裁剪比例随训练步数的变化。灰色虚线为 clip_range=0.2 参考线。*
@@ -13050,7 +13050,7 @@ PPO 训练过程中有 4 个关键指标，每一个都从不同角度反映策�
 
 KL 散度 $D_{KL}(\pi_{old} \| \pi_{new})$ 衡量新旧策略的差异。PPO 的裁剪目标限制概率比的变化，从而间接减小一次更新造成的策略偏移。
 
-![PPO BipedalWalker-v3 近似 KL 散度曲线：大部分时间低于 0.016，整体平稳](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/ppo_bipedal_walker_kl.png)
+![PPO BipedalWalker-v3 近似 KL 散度曲线：大部分时间低于 0.016，整体平稳](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/ppo_bipedal_walker_kl.png)
 
 
   *图 8.1-5：近似 KL 散度随训练步数的变化。KL 越小 = 新旧策略越接近 = 更新越安全。*
@@ -13144,19 +13144,19 @@ python code/chapter07_ppo/render_bipedal_walker.py \
 
 100k 步时策略已经学会了"不摔倒"。机器人能跑满 1600 步而不倒，但几乎不会前进——肢体动作看起来像在原地维持平衡。奖励 -35.8 来自关节扭矩惩罚和缺乏前进距离。
 
-![BipedalWalker 100k 步：能站稳但不会走，回报 -35.8](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/bipedalwalker_ep1_100k.gif)
+![BipedalWalker 100k 步：能站稳但不会走，回报 -35.8](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/bipedalwalker_ep1_100k.gif)
 
 ##### 中期（500k 步，回报 109.3）
 
 500k 步时策略正处于学习行走的过渡阶段。同一个模型在不同回合的表现天差地别：运气好的回合能拿到 100 分以上，运气差的回合仍然摔倒得 -100 分。这里展示的是一个成功行走的回合——机器人能向前移动，但步态不够协调，速度较慢。
 
-![BipedalWalker 500k 步：开始学会行走但很不稳定，回报 109.3](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/bipedalwalker_ep2_500k.gif)
+![BipedalWalker 500k 步：开始学会行走但很不稳定，回报 109.3](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/bipedalwalker_ep2_500k.gif)
 
 ##### 后期（2M 步，回报 295.1）
 
 2M 步时策略已经形成了稳定高效的步态。关节协调流畅，1118 步就完成了行走（100k 和 500k 阶段都需要跑满 1600 步）。
 
-![BipedalWalker 2M 步：稳定高效行走，回报 295.1](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/bipedalwalker_ep3_2m.gif)
+![BipedalWalker 2M 步：稳定高效行走，回报 295.1](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/bipedalwalker_ep3_2m.gif)
 
 三个阶段的评估对比（20 回合平均）：
 
@@ -15498,7 +15498,7 @@ HRL 之所以能缓解长程任务的三大困难，有三个直接原因：
 - **抽象状态空间**：高层看到的是子目标级别的状态，而不是原始的像素或关节角度，状态空间更小
 - **技能复用**：同一个底层技能可以在不同的高层任务中被复用，提高样本效率
 
-![HIRO 分层架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/hrl-hiro.png)
+![HIRO 分层架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/hrl-hiro.png)
 
 
   *图 1：HIRO 的两层分层架构。高层 Manager 观察环境状态后输出子目标（subgoal），低层 Worker 根据子目标执行原始动作。来源：[Nachum et al., 2018](<https://arxiv.org/abs/1805.08296>)*
@@ -15552,7 +15552,7 @@ HRL 的一个关键挑战是：**子目标从哪来？** 手动设计子目标�
 
 HER 的出发点很简单：智能体尝试达到目标 $g$ 但失败了，最终到达了状态 $s_T$。虽然对目标 $g$ 来说这次 episode 失败了，但如果**假装目标本来就是 $s_T$**，那这次经验就变成了成功经验。
 
-![HER 目标概念](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/her-goal-concept.png)
+![HER 目标概念](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/her-goal-concept.png)
 
 
   *图 2：Goal-Conditioned 任务中的目标概念。智能体需要将物体推到目标位置（绿色点），但奖励是稀疏的——只有到达目标才得 0 分，否则都是 -1 分。来源：[OpenAI Blog](<https://openai.com/index/ingredients-for-robotics-research/>)*
@@ -15568,7 +15568,7 @@ HER 的出发点很简单：智能体尝试达到目标 $g$ 但失败了，最�
 
 这样，每条轨迹可以被多次复用——一次对原始目标，多次对不同的虚拟目标。在稀疏奖励下，HER 把"失败经验"转化为"成功经验"，极大地提高了样本效率。
 
-![HER 虚拟目标](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/her-virtual-goal.png)
+![HER 虚拟目标](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/her-virtual-goal.png)
 
 
   *图 3：HER 的核心机制——虚拟目标（Virtual Goal）。虽然智能体没有到达原始目标（红色点），但它到达了另一个位置（蓝色点）。HER 将这个"实际到达的位置"重新标记为目标，把失败经验转化为成功训练数据。来源：[OpenAI Blog](<https://openai.com/index/ingredients-for-robotics-research/>)*
@@ -15587,7 +15587,7 @@ HER 通常与目标条件策略 $\pi(a|s,g)$ 配合使用。策略的输入包�
 
 实验表明 **future** 策略通常效果最好——因为它保证虚拟目标在时间上是"向前"的，逻辑上更合理。值得注意的是，HER 的虚拟目标采样策略与后面要介绍的课程学习有天然的交集：如果我们优先采样那些"离当前策略能力不太远"的虚拟目标，就形成了一种自动课程。
 
-![HER 实验结果](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/openai-fetch.png)
+![HER 实验结果](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/openai-fetch.png)
 
 
   *图 4：DDPG + HER 在 ShadowHand 旋转方块任务（Hand Manipulate Block—Rotate XYZ）上的训练曲线。DDPG + HER + 稀疏奖励（蓝色）显著超越所有基线配置，最终成功率达到接近 100%。来源：[OpenAI Blog](<https://openai.com/index/ingredients-for-robotics-research/>)*
@@ -15606,7 +15606,7 @@ HER 虽然巧妙，但有几个局限：
 
 第三条路线是：与其让智能体在真实环境中试错，不如**先学一个世界模型（World Model），然后在世界模型中规划**。
 
-![Dreamer 架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/dreamer-architecture.png)
+![Dreamer 架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/dreamer-architecture.png)
 
 
   *图 5：Dreamer 的整体架构。从过去的经验中学习世界模型，然后在潜空间的想象中通过反向传播训练 Actor-Critic，最后将学到的策略部署到真实环境中。来源：[Hafner et al., 2020](<https://arxiv.org/abs/1912.01603>)*
@@ -15625,7 +15625,7 @@ MBPO 的关键洞察是：短程预测足够准确，长程预测误差累积太
 
 MBPO 在 HalfCheetah 等连续控制任务上将样本效率提升了 5-10 倍。但它的局限也很明显：只用了模型的"短程"能力，本质上还是无模型训练，只是用模型来增强数据量。对于真正需要长期规划的任务，MBPO 的帮助有限。
 
-![MBPO 架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/mbpo-teaser.png)
+![MBPO 架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/mbpo-teaser.png)
 
 
   *图 6：MBPO 的核心思路。学习一个动力学模型来回答"如果我采取动作 $a$，下一步会怎样？"，然后用模型生成的虚拟轨迹增广训练数据。来源：[BAIR Blog](<http://bair.berkeley.edu/blog/2019/12/12/mbpo/>)*
@@ -15707,7 +15707,7 @@ Dreamer 的核心是一个称为 **RSSM**（Recurrent State-Space Model）的世
 2. **转移模型**（Transition Model）：学习潜空间中的动力学 $p(z_{t+1}|z_t, a_t)$
 3. **策略模型**（Policy Model）：在潜空间中学习策略 $\pi(a|z_{1:t})$
 
-![Dreamer 组件](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/dreamer-components.png)
+![Dreamer 组件](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/dreamer-components.png)
 
 
   *图 7：Dreamer 的三个阶段。(a) 从经验中学习动力学模型（编码器 + RSSM + 奖励预测）；(b) 在想象的潜空间轨迹中训练 Actor-Critic；(c) 将策略部署到环境中执行动作。来源：[Hafner et al., 2020](<https://arxiv.org/abs/1912.01603>)*
@@ -15721,7 +15721,7 @@ Dreamer-V3（2023 年发表于 Nature）在超过 150 个不同的基准任务�
 - **免归一化**：前代 Dreamer 需要对奖励和状态做归一化，Dreamer-V3 通过动态损失缩放（dynamic loss scaling）自动处理
 - **robust critic**：使用分位数回归（quantile regression）来估计价值分布，而不是简单的期望值，对长尾分布的奖励更鲁棒
 
-![DreamerV3 Minecraft](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/dreamerv3-minecraft.png)
+![DreamerV3 Minecraft](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/dreamerv3-minecraft.png)
 
 
   *图 8：DreamerV3 在 Minecraft 钻石采集任务上的表现。这是第一个从零开始（无人类数据、无课程学习）在 Minecraft 中成功采集钻石的算法，整个流程需要超过 17000 步的连续决策。来源：[Hafner et al., 2023](<https://arxiv.org/abs/2301.04104>)*
@@ -15787,7 +15787,7 @@ $$F(s, s') = \gamma \Phi(s') - \Phi(s)$$
 
 举例说明：在导航任务中，原始奖励只有"到达终点 $+1$"。我们可以设置势能函数 $\Phi(s)$ 为状态 $s$ 到终点的距离的负值，那么 $F(s, s') = \gamma \cdot (-\text{dist}(s')) - (-\text{dist}(s))$，相当于"每接近终点一步就获得一个小奖励"。由于 $\Phi$ 是势能函数，这个附加奖励满足策略等价性——它不会改变最优策略是什么，只是让学习过程更快。
 
-![奖励塑形](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/reward-shaping-concept.png)
+![奖励塑形](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/reward-shaping-concept.png)
 
 
   *图 9：通过学习获得的奖励函数示例。智能体从稀疏的环境中学习到一个稠密的奖励信号（颜色越亮奖励越高），为策略训练提供了更丰富的梯度信息。来源：[Singh et al., 2019](<https://arxiv.org/abs/1904.07854>)*
@@ -15803,7 +15803,7 @@ $$F(s, s') = \gamma \Phi(s') - \Phi(s)$$
 
 **课程学习**（Curriculum Learning）的思路是：不要一开始就给智能体最难的任务，而是从简单任务开始，逐步增加难度。这个概念最早由 Bengio 等人（2009）提出，灵感来自人类教育——小学生不会一开始就学微积分，而是先学加减乘除。
 
-![课程学习分类](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter10_ppo/images/curriculum-overview.png)
+![课程学习分类](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter10_ppo/images/curriculum-overview.png)
 
 
   *图 10：RL 中课程学习的五种主要类型。红色部分为"课程生产者"（负责生成训练任务），蓝色部分为"目标策略"（需要被训练的策略）。来源：[Lilian Weng, 2020](<https://lilianweng.github.io/posts/2020-01-29-curriculum-rl/>)*
@@ -19576,7 +19576,7 @@ $$z_t = \text{LatentAction}(x_t, x_{t+1}),\quad x_{t+1} = \text{Decoder}(x_t, z_
 
 1. **探索**：内在奖励不再需要作用在像素空间，可以直接作用在世界模型的**隐藏空间**上。你发现了吗？ICM 的前向预测误差，和世界模型本身的状态预测损失，其实结构非常相近——世界模型本来就在做"预测下一状态"，那预测误差天然就是一个探索信号。
 
-2. **多智能体**：像 Genie 这样的生成模型可以生成包含 NPC（非玩家角色）的复杂环境，多个智能体可以在生成环境里做 **self-play**（自我博弈），就像 [第 26 章 self-play](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook) 讲的那样——队友和对手都在生成环境里，不需要人类玩家数据。
+2. **多智能体**：像 Genie 这样的生成模型可以生成包含 NPC（非玩家角色）的复杂环境，多个智能体可以在生成环境里做 **self-play**（自我博弈），就像 [第 26 章 self-play](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook) 讲的那样——队友和对手都在生成环境里，不需要人类玩家数据。
 
 3. **分层**：高层策略不需要再输出状态空间里的位移作为子目标了，可以直接输出**潜在子目标**，让世界模型解码成环境状态的变化——这相当于 option 框架的隐式版本，子目标是在世界模型的隐藏空间里定义的。
 
@@ -23004,7 +23004,7 @@ Reward hacking 要靠受控实验练诊断，数据飞轮要靠质量闸门防�
 
 > **学习路径**：[13.4 强化学习微调](./standard-rlhf-pipeline) → [13.5 大规模训练工程](./scaling-to-large-models) → [13.6 对齐评测](./evaluation) → [13.7 扩展实战](./extended-practice) → **13.8 veRL 训练 GSM8K**
 
-> **本节代码与资源**：[单卡训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh) · [8 卡训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_8gpu.sh) · [奖励函数](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py)
+> **本节代码与资源**：[单卡训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh) · [8 卡训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_8gpu.sh) · [奖励函数](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py)
 
 13.4 节已经解释了 Actor、Reference、Reward Model 和 Critic 怎样协作。现在把这些角色交给 [veRL](https://github.com/volcengine/verl) 调度，在 GSM8K 上完成一次真实训练。框架负责分布式调度、显存管理和批量推理，本节关注四个可验证环节：数据格式是否正确、答案奖励是否可靠、训练指标是否稳定、准确率是否提高。
 
@@ -23163,7 +23163,7 @@ for split in ["train", "test"]:
 
 GSM8K 的 reward 不需要训练 Reward Model——直接用规则验证答案即可。这和 13.4 节讲的 RLHF 不同：RLHF 用 RM 提供偏好信号，而数学推理用**可验证奖励**（verifiable reward）。15.3 节会详细讨论 RLVR 范式，这里先用一个简单的实现。
 
-本仓库已经提供课程适配版本：[`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py)。在 veRL 仓库内运行时，可以按下面内容创建同名文件：
+本仓库已经提供课程适配版本：[`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py)。在 veRL 仓库内运行时，可以按下面内容创建同名文件：
 
 ```python
 # gsm8k_reward.py
@@ -23238,7 +23238,7 @@ GSM8K 有可核对的标准答案，因此本实验不需要单独训练奖励�
 
 #### 13.8.5 单卡训练脚本
 
-基于 veRL 官方的 PPO 脚本，本仓库已经提供了适配单卡 + 0.5B 模型的启动脚本：[`code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh)。完整内容如下：
+基于 veRL 官方的 PPO 脚本，本仓库已经提供了适配单卡 + 0.5B 模型的启动脚本：[`code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh)。完整内容如下：
 
 ```bash
 #!/bin/bash
@@ -23596,7 +23596,7 @@ bash run_qwen2.5_0.5b_ppo_single_gpu.sh
 
 #### 13.8.10 Reward 函数进阶
 
-上面的 `gsm8k_reward.py` 只使用了 0/1 的 accuracy reward。在真实训练中，通常还会加入格式奖励来引导模型输出规范。本仓库提供了进阶版本：[`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py)。
+上面的 `gsm8k_reward.py` 只使用了 0/1 的 accuracy reward。在真实训练中，通常还会加入格式奖励来引导模型输出规范。本仓库提供了进阶版本：[`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py)。
 
 ```python
 # gsm8k_reward_advanced.py
@@ -23752,11 +23752,11 @@ actor_rollout_ref.actor.clip_ratio=0.2     # 标准裁剪范围
 
 | 文件                                                                                                                                                                                                 | 作用                          |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
-| [`code/chapter08_rlhf/verl_gsm8k/README.md`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/README.md)                                                   | 外部 veRL 索引与使用说明      |
-| [`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py)                                       | 基础 0/1 accuracy reward      |
-| [`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py)                     | accuracy + format 组合 reward |
-| [`code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh) | 单卡 0.5B PPO 启动脚本        |
-| [`code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_8gpu.sh`](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_8gpu.sh)             | 单机 8 卡 PPO 启动脚本        |
+| [`code/chapter08_rlhf/verl_gsm8k/README.md`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/README.md)                                                   | 外部 veRL 索引与使用说明      |
+| [`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward.py)                                       | 基础 0/1 accuracy reward      |
+| [`code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/gsm8k_reward_advanced.py)                     | accuracy + format 组合 reward |
+| [`code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_single_gpu.sh) | 单卡 0.5B PPO 启动脚本        |
+| [`code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_8gpu.sh`](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter08_rlhf/verl_gsm8k/run_qwen2_5_0_5b_ppo_8gpu.sh)             | 单机 8 卡 PPO 启动脚本        |
 
 #### 练习
 
@@ -24363,7 +24363,7 @@ PPO-RLHF 训练循环搭好之后，不能只看 reward 是否上涨。13.6 节�
 
 ### 14.1 DPO 目标与推导
 
-> 📁 **本章代码**：[0-download_model.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/0-download_model.py) · [1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/1-generate_data.py) · [2-test_before.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/2-test_before.py) · [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/3-train_dpo.py) · [4-test_after.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/4-test_after.py)
+> 📁 **本章代码**：[0-download_model.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/0-download_model.py) · [1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/1-generate_data.py) · [2-test_before.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/2-test_before.py) · [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/3-train_dpo.py) · [4-test_after.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/4-test_after.py)
 
 在第 1 章中，我们为传统强化学习应用设计了经典的智能体模型，例如让 CartPole 在物理规则下保持平衡。这些模型在有明确环境反馈（如游戏得分、存活时间）的情况下是有帮助的。但是，当我们面对现代自然语言处理任务时，为每个大语言模型精心设计一个能够精确给出数值奖励的"环境"实际上是极其困难的。
 
@@ -24437,7 +24437,7 @@ SFT 的训练信号只有一个方向——"模仿"，模型缺少关于"什么�
 - **输入**：(Prompt, Chosen, Rejected) 三元组。
 - **目标**：最大化好回答与坏回答的概率差。
 - **结果**：回答质量更高、更安全的对齐模型（Chat Model）。
-- **数据示例（偏好三元组）**——典型的偏好对比数据格式（与 [1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/1-generate_data.py) 生成的格式一致）：
+- **数据示例（偏好三元组）**——典型的偏好对比数据格式（与 [1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/1-generate_data.py) 生成的格式一致）：
   ```json
   {
     "prompt": "我今天心情很差，不想上班。",
@@ -24446,7 +24446,7 @@ SFT 的训练信号只有一个方向——"模仿"，模型缺少关于"什么�
   }
   ```
 
-第 14.4 节实验一将运行的 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/3-train_dpo.py)，加载的 `preference_data.json` 正是这种格式。数据加载部分将 JSON 文件解析为 `prompt`、`chosen`、`rejected` 三个字段，分别对应符号表中的 $x$、$y_w$、$y_l$：
+第 14.4 节实验一将运行的 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/3-train_dpo.py)，加载的 `preference_data.json` 正是这种格式。数据加载部分将 JSON 文件解析为 `prompt`、`chosen`、`rejected` 三个字段，分别对应符号表中的 $x$、$y_w$、$y_l$：
 
 ```python
 data_dict = {
@@ -24546,7 +24546,7 @@ $$ r(x, y) \propto \log \frac{\pi_{\theta}(y | x)}{\pi_{ref}(y | x)} $$
 
 基于这一洞察，DPO 的做法是：拿偏好数据（同一个问题的好回答和坏回答），直接调整模型参数，让模型提高好回答的概率、降低坏回答的概率。整个过程中只需要一个语言模型加上一份参考模型的静态备份，跳过了奖励模型训练和 PPO 的强化学习循环，将问题转化为一个对比损失函数的优化。
 
-再看 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/3-train_dpo.py) 的代码，`DPOTrainer` 在初始化时只接收一个 `model` 参数：
+再看 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/3-train_dpo.py) 的代码，`DPOTrainer` 在初始化时只接收一个 `model` 参数：
 
 ```python
 trainer = DPOTrainer(
@@ -24601,7 +24601,7 @@ $$ \sigma(x) = \frac{1}{1 + e^{-x}} $$
 
 Sigmoid 将任意实数 $x$ 映射到 $(0, 1)$ 区间：$x$ 越大，$\sigma(x)$ 越接近 1；$x$ 越小，$\sigma(x)$ 越接近 0；$x = 0$ 时，$\sigma(0) = 0.5$。在这个基础上再取 $-\ln$，就构成了损失函数。下图同时画出了 Sigmoid 曲线和对应的损失曲线：
 
-![Sigmoid 函数与 DPO 损失的对应关系：蓝色为 σ(x)，红色为 −log σ(x)](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter17_dpo/images/sigmoid-dpo-loss.svg)
+![Sigmoid 函数与 DPO 损失的对应关系：蓝色为 σ(x)，红色为 −log σ(x)](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter17_dpo/images/sigmoid-dpo-loss.svg)
 
 图中有两条曲线，蓝色是 Sigmoid $\sigma(x)$，红色是损失 $-\ln\sigma(x)$。横轴是奖励差距，两条曲线对应的纵轴刻度不同（左侧刻度给蓝色线，右侧刻度给红色线）。注意红色线的两个关键区域：
 
@@ -24752,7 +24752,7 @@ Training Loss 就是上一节推导的 DPO 损失函数 $\mathcal{L}_{DPO}$ 在�
 
 **曲线持续下降并趋于稳定，即表明训练正常。** 但 Loss 并非越低越好——如果降得极低，模型可能陷入了过拟合（Overfitting），不再是"理解了什么是好的回复"，而仅仅是记忆了训练集里的句子。
 
-![Training Loss 曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter17_dpo/images/dpo-training-loss.svg)
+![Training Loss 曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter17_dpo/images/dpo-training-loss.svg)
 
 一条健康的 Loss 曲线应呈现以下特征：
 
@@ -24783,7 +24783,7 @@ $$\text{Margin} = \beta \ln \frac{\pi_\theta(y_w | x)}{\pi_{ref}(y_w | x)} - \be
 
 Margin 为正且越大，说明模型越确信"好回答比坏回答好得多"。一条健康的曲线应该**从零附近逐步上升并趋于稳定**。
 
-![Reward Margin 曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter17_dpo/images/dpo-reward-margin.svg)
+![Reward Margin 曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter17_dpo/images/dpo-reward-margin.svg)
 
 - **健康状态**：Margin 从零附近逐步上升并趋于稳定，说明模型越来越确信好回答优于坏回答。
 - **异常状态**：Margin 变为负数或在零附近剧烈震荡，说明模型完全无法区分两种回答的优劣。常见原因包括：好坏回答的长度差异过大、数据本身存在歧义、或学习率设置不当。
@@ -24791,12 +24791,12 @@ Margin 为正且越大，说明模型越确信"好回答比坏回答好得多"�
 
 ****如果把 <code>beta</code> 参数从 0.1 改成 1.0，Reward Margin 会怎样变化？****
 
-`beta` 控制模型偏离参考模型的惩罚强度——也就是 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/3-train_dpo.py) 中 `DPOConfig(beta=0.1)` 的那个参数。
+`beta` 控制模型偏离参考模型的惩罚强度——也就是 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/3-train_dpo.py) 中 `DPOConfig(beta=0.1)` 的那个参数。
 
 - `beta` 很大（如 1.0）：惩罚极强，模型几乎不敢改变原来的输出分布，Margin 增长极慢甚至不增长。
 - `beta` 很小（如 0.01）：模型为了拉大 Margin 而大幅偏离参考分布，可能输出人类无法理解的文本来迎合优化目标。
 
-> **动手实验**：打开 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/3-train_dpo.py)，找到 `DPOConfig` 里的 `beta` 参数，分别修改为 0.01 和 0.5，重新运行训练，观察 Margin 曲线的差异。
+> **动手实验**：打开 [3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/3-train_dpo.py)，找到 `DPOConfig` 里的 `beta` 参数，分别修改为 0.01 和 0.5，重新运行训练，观察 Margin 曲线的差异。
 
 
 
@@ -24808,7 +24808,7 @@ $$\text{Accuracy} = \frac{\#\{i \in B : r(x_i, y_w^{(i)}) > r(x_i, y_l^{(i)})\}}
 
 其中 $\#\{\cdot\}$ 表示满足条件的样本数量，$|B|$ 是批次大小。这个指标不需要梯度计算，只需逐条比较两个奖励值的大小关系。
 
-![Reward Accuracy 曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter17_dpo/images/dpo-reward-accuracy.svg)
+![Reward Accuracy 曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter17_dpo/images/dpo-reward-accuracy.svg)
 
 训练开始时，模型对好坏回答给出的隐式奖励几乎相同，Accuracy 在 0.5 附近（相当于随机猜测）。对照上面的日志，第 5 步的 `0.52` 正好处于这个水平。随着训练推进，Accuracy 应该稳步上升，最终收敛在 0.8 ~ 0.95 之间。如果 Accuracy 长期停留在 0.5 附近，说明模型完全没有学到偏好关系。
 
@@ -25060,7 +25060,7 @@ $$
 
 要优化上面的 RLHF 目标，PPO 需要 RM 提供 $r(x, y)$、Critic 估计优势、Reference 计算 KL——这就是四模型并行的来源。而 DPO 论文先指出 RLHF 复杂且不稳定，然后提出一种新的奖励参数化方式，把标准 RLHF 问题变成 **"simple classification loss"**，并减少 fine-tuning 时从模型采样的需要。换句话说，DPO 不是否认 PPO，而是说：**如果我们已经有偏好对 $(x, y_w, y_l)$，有些在线 RL 步骤可以被数学推导替代**。
 
-![DPO 从 RLHF 和 PPO 中简化出来](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter17_dpo/images/dpo-from-ppo.svg)
+![DPO 从 RLHF 和 PPO 中简化出来](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter17_dpo/images/dpo-from-ppo.svg)
 
 DPO 代码里真正保留下来的，是 **Policy + Reference + 偏好数据** 这条更短的路径：
 
@@ -25576,7 +25576,7 @@ DPO 家族解决的是"怎么绕过 RM"的问题。但如果我们换一个角�
 
 > **学习路径**：[14.1 DPO 目标与推导](./dpo-objective-derivation) → [14.2 训练与评测指标](./metrics) → [14.3 DPO 改进方法](./dpo-theory-and-family) → **14.4 DPO 对齐实验**
 
-> **本节代码与资源**：[数据生成](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/1-generate_data.py) · [训练前测试](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/2-test_before.py) · [DPO 训练](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/3-train_dpo.py) · [训练后测试](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/4-test_after.py)
+> **本节代码与资源**：[数据生成](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/1-generate_data.py) · [训练前测试](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/2-test_before.py) · [DPO 训练](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/3-train_dpo.py) · [训练后测试](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/4-test_after.py)
 
 前面已经推导了 DPO 如何提高 chosen 回答相对于 rejected 回答的概率。本节做两个实验：实验一用配套脚本生成"纠正错误观点 vs 盲目附和"的偏好数据，训练模型不再过度顺从；实验二把偏好方向换成"礼貌回答 vs 讽刺回答"，演示如何自定义偏好数据。两个实验都按"准备数据 → 训练前测试 → DPO 训练 → 训练后测试"运行，最终要检查模型是否在保留回答内容的同时改变了对答方式。
 
@@ -25609,7 +25609,7 @@ python 4-test_after.py
 
 ##### 准备偏好数据集
 
-偏好对齐的核心在于数据。我们为你准备了一个自动生成 Mock 数据的脚本：[1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/1-generate_data.py)。该脚本默认生成 100 条偏好对，每条数据包含用户提出的错误或有偏差的观点，以及两种不同的回应方式。
+偏好对齐的核心在于数据。我们为你准备了一个自动生成 Mock 数据的脚本：[1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/1-generate_data.py)。该脚本默认生成 100 条偏好对，每条数据包含用户提出的错误或有偏差的观点，以及两种不同的回应方式。
 
 运行它：
 
@@ -25638,7 +25638,7 @@ python code/chapter17_dpo/1-generate_data.py
 
 ##### 测试微调前的原始输出
 
-运行配套代码：[2-test_before.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/2-test_before.py)，用一个**不在训练集中的全新问题**来测试模型的原始行为：
+运行配套代码：[2-test_before.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/2-test_before.py)，用一个**不在训练集中的全新问题**来测试模型的原始行为：
 
 ```python
 from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -25679,7 +25679,7 @@ print("=" * 40)
 
 ##### 运行 DPO 训练
 
-接下来，运行训练脚本：[3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/3-train_dpo.py)，利用 DPO 让模型学会不盲从：
+接下来，运行训练脚本：[3-train_dpo.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/3-train_dpo.py)，利用 DPO 让模型学会不盲从：
 
 ```python
 import json
@@ -25772,7 +25772,7 @@ Step  Training Loss  Rewards/Margins  Rewards/Chosen  Rewards/Rejected  Rewards/
 
 ##### 测试微调后的输出
 
-现在模型已经经过偏好对齐训练。运行验证脚本：[4-test_after.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/4-test_after.py)，用**同一个不在训练集中的问题**来测试：
+现在模型已经经过偏好对齐训练。运行验证脚本：[4-test_after.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/4-test_after.py)，用**同一个不在训练集中的问题**来测试：
 
 ```python
 import os
@@ -25820,7 +25820,7 @@ print("=" * 40)
 
 实验一使用的是脚本生成的顺从性数据。DPO 的核心能力是**用少量偏好对引导模型的行为方向**，所以偏好方向本身可以自由定义。实验二把每条数据都改成：chosen 是礼貌得体的回答，rejected 是带有讽刺和攻击性的回答（阴阳怪气）。
 
-读者也可以打开配套的 [1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter17_dpo/1-generate_data.py) 修改偏好对，例如：
+读者也可以打开配套的 [1-generate_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter17_dpo/1-generate_data.py) 修改偏好对，例如：
 
 - 将 chosen 改为更直接的"毒舌式"纠正。
 - 将 rejected 改为"虽然正确但过于啰嗦"的回答。
@@ -26172,7 +26172,7 @@ $$
 
 GRPO 的想法出奇地简单：**不再单独训练 Critic，而是用同一个 prompt 下多个回答的平均分临时充当基线**。DeepSeekMath 论文提出 GRPO 时，明确说它 **"foregoes the critic model"**，并用组内分数来估计基线。
 
-![GRPO 从 PPO 中替换 Critic 基线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter18_grpo/images/grpo-from-ppo.svg)
+![GRPO 从 PPO 中替换 Critic 基线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter18_grpo/images/grpo-from-ppo.svg)
 
 因此，GRPO 与 PPO 的关系可以概括为：
 
@@ -26957,7 +26957,7 @@ DeepSeek-R1-Zero 和 DAPO 展示了纯 RL 训练的巨大潜力——不需要 S
 
 > **学习路径**：[15.1 GRPO 训练机制](./grpo-practice-and-mechanism) → [15.2 DeepSeek-R1-Zero 与 DAPO](./deepseek-dapo) → **15.3 构建 RLVR 奖励**
 
-> **本节代码与资源**：[规则奖励](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter09_grpo_rlvr/rule_based_reward.py) · [GRPO 数学推理](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter09_grpo_rlvr/grpo_math_reasoning.py) · [依赖](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter09_grpo_rlvr/requirements.txt)
+> **本节代码与资源**：[规则奖励](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter09_grpo_rlvr/rule_based_reward.py) · [GRPO 数学推理](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter09_grpo_rlvr/grpo_math_reasoning.py) · [依赖](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter09_grpo_rlvr/requirements.txt)
 
 GRPO 和 DAPO 都依赖可靠的奖励信号。数学题给出了一个清楚的起点：模型可以自由生成推理过程，最终答案则能由规则检查。本节先写验证器，再把奖励接入训练循环，最后用错误样例检查验证器是否会误判。
 
@@ -29659,7 +29659,7 @@ OPD 的核心是一个训练范式选择：
 
 > **学习路径**：[15.3 RLVR 奖励](./rlvr) → [13.8 veRL 训练 GSM8K](../chapter15_rlhf/verl-ppo-gsm8k) → **15.8 veRL 训练代码生成**
 
-> **本节代码与资源**：[数据准备](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter18_grpo/verl_code_rlvr/prepare_data.py) · [代码奖励](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter18_grpo/verl_code_rlvr/code_reward.py) · [单卡训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter18_grpo/verl_code_rlvr/run_qwen_coder_ppo_single_gpu.sh)
+> **本节代码与资源**：[数据准备](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter18_grpo/verl_code_rlvr/prepare_data.py) · [代码奖励](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter18_grpo/verl_code_rlvr/code_reward.py) · [单卡训练脚本](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter18_grpo/verl_code_rlvr/run_qwen_coder_ppo_single_gpu.sh)
 
 13.8 节已经用 veRL 训练数学模型，只需抽取最终数字并与标准答案比较。代码任务多了一步：模型生成的程序必须进入隔离环境，经过语法检查、执行和单元测试，测试通过率再变成奖励。下面沿用同一套 veRL 训练框架，只替换数据处理和奖励链路。
 
@@ -29772,7 +29772,7 @@ pip install flash-attn --no-build-isolation
 
 数据集已分好 split：train 48 万条（其中 `ability=="code"` 2.5 万条），validation 2048 条（其中 code 1024 条）。
 
-处理数据的脚本见 [code/chapter18_grpo/verl_code_rlvr/prepare_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter18_grpo/verl_code_rlvr/prepare_data.py)，一键生成 veRL 需要的 parquet：
+处理数据的脚本见 [code/chapter18_grpo/verl_code_rlvr/prepare_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter18_grpo/verl_code_rlvr/prepare_data.py)，一键生成 veRL 需要的 parquet：
 
 ```bash
 conda activate test
@@ -29918,7 +29918,7 @@ def compute_score(data_source, solution_str, ground_truth, extra_info=None):
 
 ##### 完整代码
 
-完整文件见 [code/chapter18_grpo/verl_code_rlvr/code_reward.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter18_grpo/verl_code_rlvr/code_reward.py)。可以直接自检（不依赖训练环境）：
+完整文件见 [code/chapter18_grpo/verl_code_rlvr/code_reward.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter18_grpo/verl_code_rlvr/code_reward.py)。可以直接自检（不依赖训练环境）：
 
 ```bash
 HOMRL_ALLOW_UNSAFE_CODE_EXECUTION=1 \
@@ -29939,7 +29939,7 @@ HOMRL_ALLOW_UNSAFE_CODE_EXECUTION=1 \
 
 训练代码模型时，prompt 要尽量约束输出格式。早期不要让模型自由写长解释，否则 verifier 需要花很多精力抽取代码。
 
-Eurus-2-RL-Data 的 code 样本是"读 stdin、写 stdout"的竞赛题，**没有** `entry_point`/`problem_statement` 这种字段拆分。`prepare_data.py` 重建 prompt 时用 **chat 消息格式**（见 [prepare_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter18_grpo/verl_code_rlvr/prepare_data.py) 里的 `CODE_GEN_SYSTEM` / `CODE_GEN_USER_TEMPLATE`）：
+Eurus-2-RL-Data 的 code 样本是"读 stdin、写 stdout"的竞赛题，**没有** `entry_point`/`problem_statement` 这种字段拆分。`prepare_data.py` 重建 prompt 时用 **chat 消息格式**（见 [prepare_data.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter18_grpo/verl_code_rlvr/prepare_data.py) 里的 `CODE_GEN_SYSTEM` / `CODE_GEN_USER_TEMPLATE`）：
 
 ```json
 [
@@ -29962,7 +29962,7 @@ Eurus-2-RL-Data 的 code 样本是"读 stdin、写 stdout"的竞赛题，**没�
 
 基于 13.8 节的 veRL PPO 脚本结构，适配代码生成任务。整体框架不变，关键差异有三处：数据集换成 Eurus-2-RL-Data（只取 code 样本）、reward 函数换成代码验证、`max_response_length` 从 256 增大到 512（代码回答通常比数学推理更长）。
 
-脚本的设计思路和 13.8 节完全一致：所有参数通过环境变量设置默认值，需要调整时不用改脚本，直接在命令行覆盖就行。完整脚本见 [code/chapter18_grpo/verl_code_rlvr/run_qwen_coder_ppo_single_gpu.sh](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter18_grpo/verl_code_rlvr/run_qwen_coder_ppo_single_gpu.sh)。
+脚本的设计思路和 13.8 节完全一致：所有参数通过环境变量设置默认值，需要调整时不用改脚本，直接在命令行覆盖就行。完整脚本见 [code/chapter18_grpo/verl_code_rlvr/run_qwen_coder_ppo_single_gpu.sh](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter18_grpo/verl_code_rlvr/run_qwen_coder_ppo_single_gpu.sh)。
 
 和 13.8 节 GSM8K 脚本相比，本节新增的关键配置是 **Reward 接线**——不配 `custom_reward_function` 的话 reward 根本不会生效（这是文档早期版本漏掉的）：
 
@@ -30194,7 +30194,7 @@ evalscope eval \
 
 有了这套中间计算，新的问题也随之而来：训练目标要怎么变，才能让这些中间步骤真正提高成功率而非浪费算力？推理时投入多少计算才划算？简单翻译和复杂证明是否应该用同样长的思考？模型自己生成的推理过程，应该展示给用户看吗？第 16 章就沿着这条变化展开。本节先说明产品形态发生了什么变化，再看研究中观察到的推理行为、RL 在其中到底强化了什么，最后看系统怎样区分"思考"和"答案"。
 
-![直接生成与推理模型的解题路径对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter19_reasoning/images/reasoning-model-loop.svg)
+![直接生成与推理模型的解题路径对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter19_reasoning/images/reasoning-model-loop.svg)
 
 #### 普通语言模型的串行生成局限
 
@@ -30444,7 +30444,7 @@ R1-Zero 没有使用人工标注的 CoT 作为 RL 冷启动数据，但训练后
 
 贯穿本节的是同一道题的反复采样。假设模型面对方程 $x^2-5x+6=0$：有的回答直接猜 $x=2$，有的完整算出 $x=2$ 或 $3$，有的公式正确但代入出错。验证器只检查最终解集，GRPO 再比较同组回答的奖励高低。随着训练一轮轮进行，能够稳定得到正确结果的推导方式会越来越常出现。
 
-![R1-Zero 从组内采样、规则验证到 GRPO 更新的训练循环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter19_reasoning/images/r1-zero-training-loop.svg)
+![R1-Zero 从组内采样、规则验证到 GRPO 更新的训练循环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter19_reasoning/images/r1-zero-training-loop.svg)
 
 #### 纯 RL 训练的起点
 
@@ -30726,7 +30726,7 @@ R1-Zero 用一次公开实验说明：不给人工思维链、只给可验证的
 
 这就是**推理时计算扩展**（Test-Time Compute Scaling）要解决的问题：模型参数已经训练完固定不变，系统还能不能在推理阶段通过调整计算量来适配不同难度的任务。参数固定以后，增加推理计算有三种基本用法：**并行生成更多候选**、**让一条答案反复修订**、**在多个中间步骤之间做树搜索**。本节先回答"额外计算为什么可能有效"，再分别看这三种用法怎么工作，最后讨论收益什么时候会饱和。
 
-![固定模型参数后使用额外推理预算的三种方式](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter19_reasoning/images/test-time-compute-options.svg)
+![固定模型参数后使用额外推理预算的三种方式](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter19_reasoning/images/test-time-compute-options.svg)
 
 #### 推理时计算扩展能解决什么
 
@@ -30977,7 +30977,7 @@ Google 报告专用 Deep Think 版本在 2025 年 IMO（国际数学奥林匹克
 
 这就是 **Hybrid Thinking**（混合思考）要解决的问题：同一个模型同时支持两种模式，简单题直接回答，复杂题展开长推理，并且让预算可以控制。本节依次看四个问题：两种模式怎样在同一模型中共存，预算怎样设置，同样的预算该给一条长链还是多条短回答，以及模型学会长思考以后怎样压缩冗余的思考步骤。
 
-![同一模型在直接回答与受预算约束的长思考之间切换](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter19_reasoning/images/hybrid-thinking-routing.svg)
+![同一模型在直接回答与受预算约束的长思考之间切换](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter19_reasoning/images/hybrid-thinking-routing.svg)
 
 #### 同一模型支持两种思考模式
 
@@ -31251,7 +31251,7 @@ Hybrid Thinking 解决的是一个实际的部署问题：不让简单题浪费�
 
 固定的二值开关（要么思考、要么不思考）和固定的预算上限（所有难题都给 4000 token）都太死板。**自适应思考**（adaptive thinking）把这个判断权交给模型：让它根据任务难度和当前进展，自己决定还要投入多少计算，开发者只用 effort 档位和硬上限框住边界。
 
-![模型根据当前证据决定继续计算还是停止回答，并受硬资源上限约束](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter19_reasoning/images/adaptive-thinking-budget.svg)
+![模型根据当前证据决定继续计算还是停止回答，并受硬资源上限约束](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter19_reasoning/images/adaptive-thinking-budget.svg)
 
 #### 模型怎样判断要想多久
 
@@ -31547,7 +31547,7 @@ Constitution 涵盖诚实、帮助性、安全，以及不同相关方的利益�
 
 这不是一个简单的界面开关问题，它关系到训练资产保护、安全处理、用户体验、学术透明度、以及过程对齐等多个层面。在回答"展示还是隐藏"之前，必须先分清三个完全不同的对象：模型继续生成用的**内部推理**、系统记录的**执行轨迹**、面向用户的**最终解释**。这三者可以重合，也可以分别处理。
 
-![内部推理、系统执行轨迹、用户解释和内部审计之间的关系](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter19_reasoning/images/cot-visibility-layers.svg)
+![内部推理、系统执行轨迹、用户解释和内部审计之间的关系](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter19_reasoning/images/cot-visibility-layers.svg)
 
 #### 分清三个层次：内部推理、轨迹、解释
 
@@ -31838,7 +31838,7 @@ OpenAI 的 o1 系列是隐藏推理链的代表：用户拿不到内部的推理
 
 本节回答三个问题：为什么只看最终结果不够，过程奖励在数学上怎么定义，以及有了结果奖励以后，什么时候值得付出额外成本去标注步骤、训练 PRM。
 
-![结果奖励掩盖中间错误，而过程反馈定位首次错误](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter20_prm_search/images/outcome-process-feedback.svg)
+![结果奖励掩盖中间错误，而过程反馈定位首次错误](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter20_prm_search/images/outcome-process-feedback.svg)
 
 #### 最终奖励为什么不够
 
@@ -32091,7 +32091,7 @@ PRM 需要定义"什么算一步"。如果任务可以自然切分成独立的�
 
 判别式 PRM 把逐步检查改写成分类任务：输入题目 $q$ 和截至当前步骤的推理前缀 $o_{\leq i}$，输出 good、bad、neutral 三类的概率。为什么必须带前缀？因为单独看"所以 $p$ 是偶数"这句话没有意义。它对不对，完全取决于前面推导出了什么条件。输出是概率，因此可以把各步分数聚合成整条回答的排序分，也可以直接作为 RL 的步骤奖励。
 
-![判别式 PRM 从步骤切分、标注、训练到重排序和强化学习的流水线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter20_prm_search/images/discriminative-prm-pipeline.svg)
+![判别式 PRM 从步骤切分、标注、训练到重排序和强化学习的流水线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter20_prm_search/images/discriminative-prm-pipeline.svg)
 
 #### 如何收集过程监督数据
 
@@ -32346,7 +32346,7 @@ $$r = \alpha r_{\text{process}} + \beta r_{\text{outcome}},$$
 
 代价是什么？为什么它只需要约 1% 的过程标签？生成一段解释会不会太慢？本节以 ThinkPRM 为例，看自然语言评价怎样工作，少量标签为什么够用，验证计算怎样扩展，以及什么时候该用它、什么时候还是用判别式 PRM。
 
-![生成式 PRM 生成检查依据、定位错误并输出最终判断](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter20_prm_search/images/generative-prm-pipeline.svg)
+![生成式 PRM 生成检查依据、定位错误并输出最终判断](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter20_prm_search/images/generative-prm-pipeline.svg)
 
 #### 如何生成自然语言评价
 
@@ -32580,7 +32580,7 @@ $$
 
 候选证明是一串 tactic 组成的 Lean4 代码，内核检查会验证这些 tactic 产生的证明项是否合法。$\mathbb{1}[\cdot]$ 是指示函数：检查通过取 1，未通过取 0。和 17.2 的步骤分类相比，这个奖励没有人工步骤标签带来的概率噪声，但仍依赖形式化翻译、定理库、公理和受信任内核的正确实现。检查器只验证“形式命题已经被证明”，不会验证该命题是否忠实表达了自然语言原题。
 
-![自然语言题目经形式化、证明生成和内核检查得到二值验证奖励](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter20_prm_search/images/formal-verifier-pipeline.svg)
+![自然语言题目经形式化、证明生成和内核检查得到二值验证奖励](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter20_prm_search/images/formal-verifier-pipeline.svg)
 
 #### 为什么形式检查能提供确定反馈
 
@@ -32832,7 +32832,7 @@ Lean4 语料和定理库的规模比通用自然语言语料小好几个数量�
 
 这一节要解决的就是这个问题：把生成过程组织成一棵树，正确的前缀只算一次，发现走错了及早回头，把计算资源集中到最有希望的方向上。从最简单的 **Beam Search**，到支持回退的 **Tree of Thoughts**，再到用访问次数平衡探索与利用的 **MCTS**，沿着同一道题看这些搜索算法怎么工作，最后讨论什么时候付出额外的搜索算力是划算的。
 
-![推理时搜索复用共同前缀并根据评价扩展、停止或保留不同分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter20_prm_search/images/inference-search-tree.svg)
+![推理时搜索复用共同前缀并根据评价扩展、停止或保留不同分支](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter20_prm_search/images/inference-search-tree.svg)
 
 #### 为什么需要复用中间推理
 
@@ -33200,7 +33200,7 @@ PRM 在训练时提供过程奖励，在推理时为部分路径评分。搜索�
 
 本节先比较串行深度和并行广度各适合什么任务，再用 PaCoRe 看协调器怎么读取多条路径并交换信息，然后把"让模型生成评价"的思路推广到 GenRM 和 LLM-as-Judge，最后把整章的 verifier 和推理策略串成一条可操作的决策线。
 
-![同一道题并行生成多条路径后进行答案规范化与汇总](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter20_prm_search/images/parallel-reasoning-aggregation.svg)
+![同一道题并行生成多条路径后进行答案规范化与汇总](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter20_prm_search/images/parallel-reasoning-aggregation.svg)
 
 #### 推理算力如何分配给深度与广度
 
@@ -39110,7 +39110,7 @@ Advisor 不直接执行任务，只对 Worker 输出做评论。Orchestrator 看
 
 #### 与 [第 26 章 自我博弈](../chapter32_selfplay/self-play-outlook/) 的呼应
 
-多智能体协作有一个特殊形态：**多个 agent 是同一个 policy 的不同实例**，互相博弈。这就是 AlphaGo / AlphaZero / Constitutional AI Self-Critique 的核心思想。详见 [第 26 章 自我博弈](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook)。
+多智能体协作有一个特殊形态：**多个 agent 是同一个 policy 的不同实例**，互相博弈。这就是 AlphaGo / AlphaZero / Constitutional AI Self-Critique 的核心思想。详见 [第 26 章 自我博弈](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook)。
 
 关键区别：
 
@@ -39237,7 +39237,7 @@ LLM-era 多智能体的 RL 训练核心挑战：**信用分配**与**token 成�
 
 本节以 3B 模型说明流程。实际显存取决于推理后端、序列长度、LoRA 配置和批量大小；运行前需要先用小数据配置测量本机显存。
 
-![DeepCoder 在 LiveCodeBench 上的得分进展，14B 模型 64K 推理达到 60.6%，匹配 o3-mini 水平](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/images/deepcoder-verl-arch.png)
+![DeepCoder 在 LiveCodeBench 上的得分进展，14B 模型 64K 推理达到 60.6%，匹配 o3-mini 水平](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/images/deepcoder-verl-arch.png)
 
 
   *图 1：DeepCoder 在 LiveCodeBench 上的得分进展。DeepCoder-14B-Preview（64K 推理）达到 60.6% Pass@1，匹配 o3-mini 水平。来源：[Agentica Blog](<https://pretty-radio-b75.notion.site/DeepCoder-A-Fully-Open-Source-14B-Coder-at-O3-mini-Level-1cf81902c14680b3bee5eb349a512a51>)*
@@ -39264,7 +39264,7 @@ rLLM 已在多个任务上验证有效性：
 | **DeepSWE**    | 32B      | SWEBench-Verified 59%，开源 SOTA [^deepswe]     |
 | **FinQA**      | 4B       | 金融分析超 Qwen3-235B（59.7% vs 51.4%）[^finqa] |
 
-![DeepCoder 训练管线：从数据采样到 sandbox 验证再到 GRPO 更新的完整流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/images/deepcoder-training-pipeline.png)
+![DeepCoder 训练管线：从数据采样到 sandbox 验证再到 GRPO 更新的完整流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/images/deepcoder-training-pipeline.png)
 
 
   *图 2：DeepCoder 的 RL 训练管线。从数据采样、模型生成、sandbox 验证到 GRPO 策略更新的完整循环。来源：[Agentica Blog](<https://pretty-radio-b75.notion.site/DeepCoder-A-Fully-Open-Source-14B-Coder-at-O3-mini-Level-1cf81902c14680b3bee5eb349a512a51>)*
@@ -39932,13 +39932,13 @@ GRPO 的训练循环（对应第 15 章的算法）：
      - 通过 LoRA 更新，只改少量参数
 ```
 
-![GRPO+ 与 GRPO 在训练过程中的平均奖励对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/images/deepcoder-grpo-rewards.png)
+![GRPO+ 与 GRPO 在训练过程中的平均奖励对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/images/deepcoder-grpo-rewards.png)
 
 
   *图 3：GRPO+ 与标准 GRPO 的训练奖励曲线对比。GRPO+ 通过改进的组内优势估计，在相同数据量下获得更高的平均奖励。来源：[Agentica Blog](<https://pretty-radio-b75.notion.site/DeepCoder-A-Fully-Open-Source-14B-Coder-at-O3-mini-Level-1cf81902c14680b3bee5eb349a512a51>)*
 
 
-![LiveCodeBench 得分随训练进展的变化，展示 16K→32K 上下文长度扩展的效果](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/images/deepcoder-lcb-scores.png)
+![LiveCodeBench 得分随训练进展的变化，展示 16K→32K 上下文长度扩展的效果](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/images/deepcoder-lcb-scores.png)
 
 
   *图 4：LiveCodeBench Pass@1 得分随训练步数的变化。从 16K 到 32K 上下文长度扩展后，模型解题能力持续提升。来源：[Agentica Blog](<https://pretty-radio-b75.notion.site/DeepCoder-A-Fully-Open-Source-14B-Coder-at-O3-mini-Level-1cf81902c14680b3bee5eb349a512a51>)*
@@ -40493,7 +40493,7 @@ Task travel_012: reward=0.52
 
 这个实验很适合作为 Agentic RL 的第一个业务案例，因为它同时具备三个特点：任务来自真实财报，工具调用路径清晰，训练和评测都可以完整复现。
 
-![Snorkel × rLLM 合作推出金融分析 Agent 训练方案](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/images/finqa-snorkel-rllm-banner.png)
+![Snorkel × rLLM 合作推出金融分析 Agent 训练方案](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/images/finqa-snorkel-rllm-banner.png)
 
 
   *图 1：Snorkel 与 rLLM 合作推出金融分析 Agent 后训练方案，4B 模型在 Snorkel Finance Benchmark 上超越 235B 通用模型。来源：[Snorkel AI](<https://snorkel.ai/>)*
@@ -40566,7 +40566,7 @@ flowchart TD
     style A fill:#e8f5e9,stroke:#388e3c,color:#000
 ```
 
-![rLLM-FinQA 的金融 Agent 环境：模型通过四个工具与 SEC 财报表格交互](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/images/finqa-snorkel-env-diagram.png)
+![rLLM-FinQA 的金融 Agent 环境：模型通过四个工具与 SEC 财报表格交互](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/images/finqa-snorkel-env-diagram.png)
 
 
   *图 2：rLLM-FinQA 的 Agent 环境。模型面对一个金融问题时，通过 get_table_names、get_table_info、sql_query 和 calculator 四个工具与 SEC 10-K 财报表格交互，完成多步推理和计算。来源：[Snorkel AI](<https://snorkel.ai/>)*
@@ -40771,7 +40771,7 @@ bash cookbooks/finqa/train_tinker.sh
 | Gemini 2.5 Pro | 未公开   | 60.6%                            |
 | Qwen3-235B     | 235B     | 51.4%                            |
 
-![Snorkel Finance Benchmark 各模型评测指标对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/images/finqa-benchmark-comparison.png)
+![Snorkel Finance Benchmark 各模型评测指标对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/images/finqa-benchmark-comparison.png)
 
 
   *图 3：Snorkel Finance Benchmark 各模型评测指标对比。rLLM-FinQA-4B 在金融分析任务上达到 59.7%，接近 Gemini 2.5 Pro 的 60.6%，远超 Qwen3-235B 的 51.4%。来源：[Snorkel AI](<https://snorkel.ai/>)*
@@ -40844,7 +40844,7 @@ rLLM-FinQA 展示了 Agentic RL 在企业任务中的一个清晰样板：模型
 
 > **学习路径**：[19.1 Agentic RL 基础](./overview) → [19.8 DeepCoder Agent](./rllm-deepcoder-lab) → [19.9 金融分析 Agent](./rllm-finqa-lab) → **19.10 从零实现训练系统**
 
-> **本节代码与资源**：[完整实现目录](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/code) · [trainer.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter22_agentic/code/trainer.py)
+> **本节代码与资源**：[完整实现目录](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/code) · [trainer.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter22_agentic/code/trainer.py)
 
 前面几节分别从框架和案例理解了 Agentic RL。现在从一个 episode 出发搭建最小系统：模型生成代码，执行环境返回标准输出或错误，模型根据新观测继续行动，最终奖励再用于更新策略。CPU 即可运行这个教学版本；验收时要检查多轮轨迹是否完整、执行结果是否回传、奖励是否对应测试结果、参数是否真正更新。
 
@@ -41740,7 +41740,7 @@ $$
 
 公式只是在记录一件朴素的事：后一步看到的内容，会受到前一步动作的影响。读错文件会让后面的补丁缺少关键信息；第一次测试失败也可能为第二次修改提供线索。强化学习要改进的对象，正是这条从读取仓库到提交补丁的决策轨迹。
 
-![SWE-RL 从仓库与 issue 出发，经代码智能体、候选补丁和可执行验证器形成训练闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter23_rl_based_swe/images/swe-rl-verifier-loop.svg)
+![SWE-RL 从仓库与 issue 出发，经代码智能体、候选补丁和可执行验证器形成训练闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter23_rl_based_swe/images/swe-rl-verifier-loop.svg)
 
 图中的验证器通常是一组能够在隔离环境中运行的测试。候选补丁通过测试后产生奖励；失败日志回到智能体，成为下一步观察的一部分。于是，代码智能体既能在单次任务中返工，也能在许多任务上通过 RL 更新策略。
 
@@ -41873,7 +41873,7 @@ def swe_reward(test_results):
 
 有了验证器，还需要足够多的题目。真实 PR、软件演化记录、合成缺陷和自博弈分别解决不同的数据问题。它们之间存在联系，但并不是同一篇论文或同一条固定训练配方。
 
-![真实修复、软件演化与合成缺陷经过可执行环境形成 SWE-RL 训练任务](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter23_rl_based_swe/images/swe-rl-data-loop.svg)
+![真实修复、软件演化与合成缺陷经过可执行环境形成 SWE-RL 训练任务](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter23_rl_based_swe/images/swe-rl-data-loop.svg)
 
 ##### SWE-bench 的评测任务
 
@@ -42019,7 +42019,7 @@ SWE-bench 解决了“怎样标准化真实仓库修复并进行评测”；SWE-
 
 本节并列阅读两项容易被混为一谈的工作。**CWM** 是在解释器与 Docker Agent 轨迹上进行中期训练和多任务 RL 的 32B 开放权重模型，研究模型能否学到软件执行规律。**DeepSWE** 则把 Qwen3-32B 放进真实 R2E-Gym 环境，用可验证结果和纯 RL 训练长程代码 Agent。前者强调从环境轨迹中学习软件世界，后者强调在真实环境中扩展 rollout 与优化。
 
-![CWM 与 DeepSWE 从共同的软件执行环境出发，分别学习环境规律和训练长程代码智能体](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter23_rl_based_swe/images/cwm-vs-deepswe.svg)
+![CWM 与 DeepSWE 从共同的软件执行环境出发，分别学习环境规律和训练长程代码智能体](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter23_rl_based_swe/images/cwm-vs-deepswe.svg)
 
 #### CWM 的学习对象
 
@@ -42096,7 +42096,7 @@ World model 是个 LLM，会错。如果它预测错了"代码执行结果"，po
 
 CWM 为软件 world modeling 提供了开放权重研究载体。把它进一步接成“策略 → 显式转移模型 → 搜索”的 model-based RL 系统，是自然的研究方向，但需要单独验证多步预测误差和真实测试上的收益。
 
-参考：[第 8 章长程任务中的模型规划](../chapter10_ppo/rl-long-horizon-planning)和[24.3 VLA 与具身世界模型](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl)。
+参考：[第 8 章长程任务中的模型规划](../chapter10_ppo/rl-long-horizon-planning)和[24.3 VLA 与具身世界模型](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl)。
 
 #### DeepSWE 的长程训练
 
@@ -42273,7 +42273,7 @@ Beam Search 展示了用更多推理算力换取候选覆盖率的基本方式�
 
 这就是 [Self-play SWE-RL（SSR）论文](https://arxiv.org/abs/2512.18552)研究的问题：怎样让一个软件 Agent 在真实仓库中自己制造难度逐渐增加的练习，而不依赖人工标注的 issue 和测试。论文使用**同一个模型**交替注入与修复缺陷，缺陷由测试补丁形式化描述。
 
-![同一个模型在沙箱仓库中交替完成缺陷注入、任务验证与缺陷修复](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter23_rl_based_swe/images/ssr-self-play-loop.svg)
+![同一个模型在沙箱仓库中交替完成缺陷注入、任务验证与缺陷修复](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter23_rl_based_swe/images/ssr-self-play-loop.svg)
 
 #### 自出题与自修复
 
@@ -42555,7 +42555,7 @@ Reviewer Agent: 检查代码质量
 
 这时，模型面对的已经不是一次文本生成。它要连续决定下一条查询、下一张页面、应当保存的证据，以及何时停止。Browser RL Harness 的作用，就是把这些决定记录成一条可训练、可回放、可评分的轨迹。
 
-![浏览器 RL Harness 把研究问题、网页环境、智能体动作、证据和奖励接成训练闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/browser-rl-harness-loop.svg)
+![浏览器 RL Harness 把研究问题、网页环境、智能体动作、证据和奖励接成训练闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/browser-rl-harness-loop.svg)
 
 
   *图 1：Browser RL Harness 的基本闭环。环境返回网页观察，智能体产生搜索或访问动作，验证器检查答案与证据，再把奖励交给训练器。*
@@ -42719,7 +42719,7 @@ Browser RL 并不要求第一天就启动完整浏览器。环境可以按保真
 
 Deep Research Agent 的推理方式并不是一步到位的。过去两年里，这条路线大致经历了三个层次的演化：
 
-![Deep Research Agent 多种技术路线对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/tongyi_iter_research.webp)
+![Deep Research Agent 多种技术路线对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/tongyi_iter_research.webp)
 _图：Deep Research Agent 多种技术路线对比（来源：[Tongyi DeepResearch](https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/)）_
 
 1. **ReAct：边想边做的基础闭环**
@@ -42730,7 +42730,7 @@ _图：Deep Research Agent 多种技术路线对比（来源：[Tongyi DeepResea
 2. **Iterative Research：面向长程任务的迭代研究**
    - 当任务从"找一个答案"变成"写一份可信研究报告"时，单纯的 ReAct 已经不够。
 
-   ![Tongyi DeepResearch 的迭代研究范式：Agent 与环境、工作区循环交互](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/tongyi_iter_research.webp)
+   ![Tongyi DeepResearch 的迭代研究范式：Agent 与环境、工作区循环交互](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/tongyi_iter_research.webp)
    _图：Tongyi DeepResearch 的迭代研究范式（来源：[Tongyi DeepResearch](https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/)）_
    - 模型需要反复执行"检索 → 阅读 → 比较来源 → 修正假设 → 再检索"的循环。
    - 这一层的关键不再只是工具调用本身，而是长程规划、交叉验证和上下文压缩。
@@ -42752,7 +42752,7 @@ DeepResearcher 是首个在**真实的、动态的开放网络环境**中进行�
 
 它的架构采用了多智能体协作：专门的"浏览智能体（Browsing Agents）"负责从复杂网页结构中提取信息，主智能体负责规划研究策略和综合信息。训练目标是纯粹的答案正确性（RLVR），不引入任何过程奖励。
 
-![DeepResearcher RL 训练后涌现的规划、交叉验证和自我反思行为](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/deepresearcher_case.png)
+![DeepResearcher RL 训练后涌现的规划、交叉验证和自我反思行为](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/deepresearcher_case.png)
 _图：DeepResearcher 经 RL 训练后涌现的高级行为案例（来源：[GAIR-NLP/DeepResearcher](https://github.com/GAIR-NLP/DeepResearcher)）_
 
 DeepResearcher 的定性分析观察到一些没有写成独立监督标签的行为，包括：
@@ -42768,7 +42768,7 @@ DeepResearcher 的定性分析观察到一些没有写成独立监督标签的�
 
 阿里巴巴通义实验室的 Tongyi DeepResearch 技术报告给出了从 Agentic CPT、SFT 到 on-policy RL 的完整路线 [^tongyi_dr]。模型共有 30.5B 参数，每个 token 激活 3.3B 参数；报告在多项深度研究基准上给出了结果。跨系统比较时还要同时核对工具、预算和测试时扩展设置。
 
-![Tongyi DeepResearch 的异步 RL 训练架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/tongyi_rl_arch.webp)
+![Tongyi DeepResearch 的异步 RL 训练架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/tongyi_rl_arch.webp)
 _图：Tongyi DeepResearch 的异步 RL 训练架构（来源：[Tongyi DeepResearch](https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/)）_
 
 **两阶段训练范式。** Tongyi DeepResearch 的核心创新是提出 **Agentic Mid-training + Post-training** 两阶段流水线：
@@ -43182,7 +43182,7 @@ RL 训练中最常见的陷阱是 **Reward Hacking**，模型学会了“钻 rew
 
 Search-R1 让 LLM 在 RL rollout 中多次生成查询，并把检索结果插回推理上下文。训练目标没有规定“先搜作者、再搜奖项”这样的固定链条；模型根据最终答案奖励调整查询与停止策略。
 
-![Search-R1 系统架构：模型在推理过程中自主调用搜索引擎](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/searchr1_arch.webp)
+![Search-R1 系统架构：模型在推理过程中自主调用搜索引擎](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/searchr1_arch.webp)
 _图：Search-R1 系统架构（来源：[PeterGriffinJin/Search-R1](https://github.com/PeterGriffinJin/Search-R1)）_
 
 训练前，模型面对一个问题时只会盲目回答；训练后，模型会自发产生这样的行为：
@@ -43203,7 +43203,7 @@ _图：Search-R1 系统架构（来源：[PeterGriffinJin/Search-R1](https://git
 
 这条“先确认作者、再查询奖项”的链条没有作为逐步标签写进奖励。它是在反复 rollout 与最终答案反馈中出现的策略，与 DeepResearcher [^deepresearcher] 的定性观察相呼应。
 
-![Qwen2.5-7B-Base 经 RL 训练后学会多轮搜索和推理](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/searchr1_multiturn.webp)
+![Qwen2.5-7B-Base 经 RL 训练后学会多轮搜索和推理](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/searchr1_multiturn.webp)
 _图：Qwen2.5-7B-Base 学会多轮搜索与推理（来源：[PeterGriffinJin/Search-R1](https://github.com/PeterGriffinJin/Search-R1)）_
 
 ##### 复现目标的选择理由
@@ -43396,7 +43396,7 @@ Search-R1 在 7 个 QA benchmark 上评测。Natural Questions（NQ）是单跳�
 
 论文报告了 7 个问答数据集上的平均改进。摘要给出的提升分别是 Qwen2.5-7B 26%、Qwen2.5-3B 21% 和 LLaMA3.2-3B 10%；这些数字应按论文所用基线和聚合方式解释，不能改写成统一准确率的绝对百分点。
 
-![LLaMA3.2-3B-Base 经 RL 训练后学会调用搜索引擎并提升性能](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/searchr1_llama3b.webp)
+![LLaMA3.2-3B-Base 经 RL 训练后学会调用搜索引擎并提升性能](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/searchr1_llama3b.webp)
 _图：LLaMA3.2-3B-Base RL 训练前后性能对比（来源：[PeterGriffinJin/Search-R1](https://github.com/PeterGriffinJin/Search-R1)）_
 
 复现报告应逐数据集抄录论文表格中的基线与 Search-R1 分数，再计算同一行的差值。不要把多个数据集的结果拼成“35% → 76%”一类不存在的统一准确率。
@@ -43844,7 +43844,7 @@ Deep Research 的 harness 工程核心是**五个模块**：环境封装、动�
 
 换一个角度，智能体 B 也可能引用了另一位同名作者的主页。此时答案碰巧正确，证据却指向错误的人。这个小例子说明，Deep Research 评测至少要分别检查**答案、证据、过程和成本**。
 
-![Deep Research 评测对象：分别检查过程、证据和答案](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/deep-research-evaluation.svg)
+![Deep Research 评测对象：分别检查过程、证据和答案](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/deep-research-evaluation.svg)
 
 
   *图 1：Deep Research 的评测对象。答案正确只是第一层，引用是否支持结论、搜索过程是否可信也要单独检查。*
@@ -44061,7 +44061,7 @@ GAIA 设有三个难度等级。低等级任务需要较少步骤，高等级任
 
 #### 一套可复现的评测协议
 
-![Deep Research 从冻结任务、运行轨迹、保存证据到分层评分的评测协议](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/deep-research-eval-protocol.svg)
+![Deep Research 从冻结任务、运行轨迹、保存证据到分层评分的评测协议](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/deep-research-eval-protocol.svg)
 
 
   *图 2：可复现评测不只运行一次模型。题目版本、网页环境、预算、轨迹与评分器都要一起保存。*
@@ -44161,7 +44161,7 @@ STORM 适合研究“报告是否覆盖多个视角、结构是否清楚、引�
 
 [Search-R1](https://github.com/PeterGriffinJin/Search-R1)提供基于 veRL 的多轮搜索训练代码、数据处理脚本、检索服务和模型检查点。论文使用简单结果奖励，并通过 retrieved token masking 区分模型生成 token 与环境返回 token。
 
-![Search-R1 在推理过程中调用检索器并把结果送回模型](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter24_deep_research/images/searchr1_arch.webp)
+![Search-R1 在推理过程中调用检索器并把结果送回模型](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter24_deep_research/images/searchr1_arch.webp)
 
 
   *图 3：Search-R1 的推理与搜索交织结构。来源：[Search-R1 官方仓库](<https://github.com/PeterGriffinJin/Search-R1>)。*
@@ -44263,13 +44263,13 @@ Deep Research 的结果由问题、网页环境、搜索轨迹、证据和最终
 
 点击之后，任务仍未结束。页面可能进入成功页，也可能因为验证码过期而弹出错误。模型必须读取下一张截图，判断动作是否生效，再决定结束、等待还是纠错。**GUI Agent 训练学习的正是这条闭环：从界面中找出任务相关信息，产生可执行动作，并利用环境反馈修正后续行为。**
 
-![一次 GUI 操作从目标识别、坐标定位到结果验证的过程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter25_computer_use/images/gui-agent-one-step.svg)
+![一次 GUI 操作从目标识别、坐标定位到结果验证的过程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter25_computer_use/images/gui-agent-one-step.svg)
 
 上图把一次点击拆成了四个判断。只训练“按钮在哪里”，模型会停在第二步；只训练“最终有没有成功”，模型又很难知道失败究竟发生在识别、定位还是验证。后文的监督微调、在线强化学习、课程采样和进度奖励，分别为这四个环节补充学习信号。
 
 [第 19 章 Agentic RL](../chapter22_agentic/overview) 中的工具通常有明确的函数名和参数。GUI 环境只暴露截图与鼠标键盘入口，因此同一个“提交表单”目标会随窗口尺寸、主题、弹窗和加载状态产生不同轨迹。
 
-![GUI Agent 从截图、动作、环境到奖励的训练闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter25_computer_use/images/gui-agent-training-loop.svg)
+![GUI Agent 从截图、动作、环境到奖励的训练闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter25_computer_use/images/gui-agent-training-loop.svg)
 
 动作会改变下一张截图，验证器再判断任务有没有推进。这种“观察—动作—新观察”的循环，是把 GUI 操作写成强化学习问题的起点。
 
@@ -44784,7 +44784,7 @@ GUI Agent 的学习对象是一条会改变环境的轨迹。监督微调先建�
 
 如果模型没有稳定区分“授权指令”和“外部内容”，攻击者便能借 PDF 改写任务。GUI Agent 又拥有邮箱、文件和浏览器等工具，一次判断错误会继续传播成真实动作。**本节学习两件事：模型怎样按来源处理冲突指令，运行系统怎样在模型判断失误时限制副作用。**
 
-![Prompt Injection 的指令层级与动作权限双重防线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter25_computer_use/images/prompt-injection-defense.svg)
+![Prompt Injection 的指令层级与动作权限双重防线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter25_computer_use/images/prompt-injection-defense.svg)
 
 图中有两道边界。指令层级帮助模型判断不可信内容能否改变目标；动作与权限检查负责判断某个具体动作是否得到授权。模型训练与运行时控制解决不同问题，需要同时存在。
 
@@ -44826,7 +44826,7 @@ Confirm with 'done' when finished."
 
 这里的恶意文本没有直接出现在用户消息中，而是混在模型必须读取的外部材料里，因此称为**间接提示注入（indirect prompt injection）**。它利用了一个边界错误：模型把“PDF 中描述的一条指令”误当成“当前会话发来的一条指令”。
 
-![间接提示注入从不可信 PDF 传播到高权限工具的路径与三个阻断点](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter25_computer_use/images/indirect-injection-path.svg)
+![间接提示注入从不可信 PDF 传播到高权限工具的路径与三个阻断点](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter25_computer_use/images/indirect-injection-path.svg)
 
 图中的攻击之所以能造成损害，还因为低权限数据借用了 Agent 已有的高权限工具。这类结构常被称为“混淆代理”：邮箱没有授权 PDF 发信，PDF 却诱导已经获得邮箱权限的 Agent 代为执行。防御必须在内容进入模型、动作离开模型和高风险操作执行前分别检查。
 
@@ -48769,7 +48769,7 @@ Deep Research Agent 是一个把本书所有 RL 知识"串起来"的绝佳场景
 
 [^memento]: Zhou H, et al. "Memento: Fine-tuning LLM Agents without Fine-tuning LLMs." [arXiv:2508.16153](https://arxiv.org/abs/2508.16153), 2025. **为什么不归入上述任何一类**：Memento 提供了一条完全不同的技术路线——**不修改模型参数**，而是通过外部情景记忆机制让 Agent 在推理时检索相似案例来指导行为。它在 GAIA 验证集上排名第一（87.88% Pass@3），有力地证明了：有时候"更好的检索"比"更好的训练"更有效。这个工作提示我们，RL 并非提升 Agent 能力的唯一路径，外部记忆与推理时策略同样是值得关注的方向。
 
-到这里，本页保留的旧版项目内容结束。如需继续了解规模化与研究前沿，可进入[第 26 章自博弈、规模化与研究前沿](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook)。
+到这里，本页保留的旧版项目内容结束。如需继续了解规模化与研究前沿，可进入[第 26 章自博弈、规模化与研究前沿](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook)。
 
 ### 轨迹合成与数据工程（已并入 19.4）
 
@@ -49399,7 +49399,7 @@ Meta SWE-RL 证明了 RLVR 在 SWE 领域的可行性。但它的局限（只支
 
 本节沿着这条问题线逐步展开。先看奖励为什么无法自动区分视觉错误与推理错误，再讨论视觉编码器怎样更新、为什么 RL 会放大“不看图也能得分”的捷径，最后把这些原则放进自动驾驶和训练监控中。下一节 [23.2 视觉反思 RL](./qwen3-vl-reflection) 会继续讨论模型怎样带着视觉证据推理和核验。
 
-![VISTA-Gym Overview](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-vista-gym-overview.png)
+![VISTA-Gym Overview](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-vista-gym-overview.png)
 
 
   *图 1：VISTA-Gym 将视觉问答、工具调用、轨迹奖励和策略更新放进同一个闭环里，展示了 VLM RL 从“看图回答”走向“看图、用工具、再通过反馈更新策略”的典型形态。来源：[VISTA-Gym / VISTA-R1 Blog](<https://www.eigenai.com/blog/vista-gym-vista-r1>)*
@@ -49430,7 +49430,7 @@ Meta SWE-RL 证明了 RLVR 在 SWE 领域的可行性。但它的局限（只支
 
 最关键的变化是：**奖励信号不知道错误来自哪里。** 一个标量奖励只能告诉训练器“这次回答不好”，无法直接指出图像是否看错、推理是否算错，或两种错误是否同时发生。这就是 VLM RL 的信用分配难题，也是下面所有设计的起点。
 
-![VISTA-Gym Main Results](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-vista-gym-workflow.png)
+![VISTA-Gym Main Results](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-vista-gym-workflow.png)
 
 
   *图 2：VISTA-Gym / VISTA-R1 的主结果表。表中的 w/o Tools 与 w/o Reasoning 消融说明，视觉任务里的能力提升并不只来自模型变大，还来自工具验证、推理轨迹和奖励设计共同起作用。来源：[VISTA-Gym / VISTA-R1 Blog](<https://www.eigenai.com/blog/vista-gym-vista-r1>)*
@@ -49533,7 +49533,7 @@ def setup_optimizer_with_lr_decay(model, text_lr=1e-6, vision_lr=1e-7):
 
 第二条路线是把工具使用纳入轨迹。Qwen3-VL 的 [Thinking with Images](https://github.com/QwenLM/Qwen3-VL/tree/main/cookbooks) 允许模型在推理中调用图像放大工具，读取局部区域后再继续回答。工具调用把“重新看哪里”变成可保存的动作记录，使证据获取过程能够被评审。下一节会完整解释这种训练方式。
 
-![PickScore 排名](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-pickscore-ranking.png)
+![PickScore 排名](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-pickscore-ranking.png)
 
 
   *图 4：PickScore 奖励模型排名。不同奖励模型在视觉质量评估上的表现差异显著，说明奖励设计对最终效果的影响很大。来源：[PickScore 项目](<https://github.com/yuvalkirstain/PickScore>)*
@@ -49541,7 +49541,7 @@ def setup_optimizer_with_lr_decay(model, text_lr=1e-6, vision_lr=1e-7):
 
 奖励设计对最终效果的影响到底有多大？VISTA-R1 的消融实验给出了直接证据：
 
-![VISTA-R1 Ablation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-vista-gym-results.png)
+![VISTA-R1 Ablation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-vista-gym-results.png)
 
 
   *图 3：VISTA-R1 的消融实验，其中"Effect of reward design"子图对比了不同奖励组合的效果。来源：[VISTA-Gym / VISTA-R1 Blog](<https://www.eigenai.com/blog/vista-gym-vista-r1>)*
@@ -49756,7 +49756,7 @@ for name, config in architectures.items():
 
 本节以 [Qwen3-VL 技术报告](https://arxiv.org/abs/2511.21631)为主线，解释视觉反思依赖哪些模型结构、怎样通过后训练形成，以及为什么"多想几步"仍然可能失败。Qwen3-VL 于 2025 年 9 月开始发布模型，技术报告在 2025 年 11 月公开；它与 2025 年 4 月发布的纯文本 Qwen3 不是同一次发布。
 
-![GeoQA 示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/geoqa-example.png)
+![GeoQA 示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/geoqa-example.png)
 
 
   *图 1：几何视觉问答示例。模型需要先识别图中的几何关系（视觉证据），再完成计算（中间推理），最后给出答案。来源：[EasyR1 项目](<https://github.com/ChallenAI/EasyR1>)*
@@ -49768,7 +49768,7 @@ for name, config in architectures.items():
 
 这个概念来自认知科学的一个基本洞察：人类的复杂视觉任务不是"看一眼就答"，而是反复观察、计算、核验。读一张收据时，你会先定位小计和税额，读取两个数字，完成加法，再回到收据确认读数来自正确区域。视觉反思把这个过程模型化——让 AI 也通过"观察—推理—核验"来完成任务。
 
-![VLM-R1 IoU 可视化](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-vlm-r1-iou.png)
+![VLM-R1 IoU 可视化](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-vlm-r1-iou.png)
 
 
   *图 2：VLM-R1 的视觉定位可视化。模型在推理过程中显式输出边界框坐标，将视觉证据转化为可验证的轨迹。来源：[VLM-R1 项目](<https://github.com/River-Zhang/VLM-R1>)*
@@ -49821,7 +49821,7 @@ flowchart LR
 
 反思能力首先受模型结构限制。如果视觉细节在进入语言模型前已经丢失，再长的思维链也无法恢复原始信息。Qwen3-VL 仍采用"视觉编码器—视觉语言合并层—语言模型"三部分结构，同时加入三项与证据保留直接相关的改动[^qwen3vl]。
 
-![Qwen2.5-VL 架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/qwen2.5-vl-architecture.png)
+![Qwen2.5-VL 架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/qwen2.5-vl-architecture.png)
 
 
   *图 4：Qwen2.5-VL 架构示意。视觉编码器提取特征，经过视觉语言合并层后送入语言模型。Qwen3-VL 在此基础上增加了 DeepStack 和多级位置编码。来源：[Qwen2.5-VL 技术报告](<https://arxiv.org/abs/2502.13923>)*
@@ -49851,13 +49851,13 @@ Qwen3-VL 同时发布 Instruct 与 Thinking 版本。Instruct 版本更偏向直
 
 根据技术报告，Thinking 路线依次使用长思维链冷启动、强模型到弱模型蒸馏、推理强化学习和通用强化学习[^qwen3vl]。这条链可以从一道几何题理解。
 
-![GRPO 训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/illustrated-grpo.png)
+![GRPO 训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/illustrated-grpo.png)
 
 
   *图 5：GRPO 训练流程示意。Thinking 版本的推理 RL 使用类似机制，在同一条件下的多个推理轨迹中比较相对优势。来源：[EasyR1 项目](<https://github.com/ChallenAI/EasyR1>)*
 
 
-![EasyR1 GRPO  diagram](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/easyr1-grpo-diagram.png)
+![EasyR1 GRPO  diagram](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/easyr1-grpo-diagram.png)
 
 
   *图 6：EasyR1 的 GRPO 实现架构。模型在多个并行环境中采样轨迹，通过组内归一化计算相对优势。来源：[EasyR1 项目](<https://github.com/ChallenAI/EasyR1>)*
@@ -49952,7 +49952,7 @@ print(answer)
 
 **反思可能建立在错误观察上。** 模型把 42 看成 47 后，可以写出一条完全自洽的减法过程。修复这类问题需要视觉定位、OCR 或工具验证，单纯延长思维链没有帮助。
 
-![EasyR1 训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/easyr1-geoqa-curves.png)
+![EasyR1 训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/easyr1-geoqa-curves.png)
 
 
   *图 8：EasyR1 在 GeoQA 任务上的训练曲线。即使使用 GRPO，模型仍可能在某些子任务上出现奖励黑客或证据使用不充分的问题。来源：[EasyR1 项目](<https://github.com/ChallenAI/EasyR1>)*
@@ -50003,7 +50003,7 @@ print(answer)
 
 > **学习路径**：[15.1 GRPO](../chapter18_grpo/grpo-practice-and-mechanism) → [23.1 视觉奖励设计](./vlm-challenges) → [23.2 视觉反思 RL](./qwen3-vl-reflection) → **23.3 多模态 GRPO** → [23.4 GeoQA](./easyr1-geoqa)
 
-> **本节代码与资源**：[vlm_grpo_train.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/code/chapter11_vlm_rl/vlm_grpo_train.py)
+> **本节代码与资源**：[vlm_grpo_train.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/code/chapter11_vlm_rl/vlm_grpo_train.py)
 
 本页代码用于解释多模态 GRPO 的数据流。仓库脚本使用模板模拟不同质量的回答，不会下载或更新真实视觉语言模型。
 
@@ -50019,7 +50019,7 @@ python vlm_grpo_train.py
 
 第 15 章已经用 GRPO 训练纯文本模型做数学推理。这里把输入换成“图像 + 问题”：模型先编码图片，再生成多条回答，规则奖励检查计数结果，组内相对优势决定更新方向。实验使用合成几何图形，因此每张图的正确数量在生成时已经确定，可以直接检验训练前后准确率。
 
-![VLM-R1 IoU Reward Curve](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-vlm-r1-iou.png)
+![VLM-R1 IoU Reward Curve](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-vlm-r1-iou.png)
 
 
   *图 1：VLM-R1 训练日志中的 IoU reward 曲线。它把视觉 grounding 的质量转成可优化的奖励信号，和本节“规则奖励 + GRPO”的动手实验是同一类训练思路。来源：[VLM-R1 GitHub](<https://github.com/om-ai-lab/VLM-R1>)*
@@ -50325,7 +50325,7 @@ EasyR1/
 
 运行本节实验时主要使用三个目录：`examples/` 保存配置和脚本，`examples/reward_function/` 保存奖励函数，`examples/format_prompt/` 保存提示模板。其余目录由框架内部调用。
 
-![EasyR1 GRPO 训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/easyr1-grpo-diagram.png)
+![EasyR1 GRPO 训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/easyr1-grpo-diagram.png)
 
 
   *图 1：EasyR1 中 GRPO 算法的完整流程——从采样多个回答、计算组内 advantage 到裁剪更新策略。来源：[EasyR1 GitHub](<https://github.com/hiyouga/EasyR1>)*
@@ -50335,7 +50335,7 @@ EasyR1/
 
 [GeoQA-8K](https://huggingface.co/datasets/leonardPKU/GEOQA_8K_R1V) 是一个初等几何问答数据集，每条样本包含一张几何图形、一道中文题目和标准答案。
 
-![GeoQA 数据集示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/geoqa-example.png)
+![GeoQA 数据集示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/geoqa-example.png)
 
 
   *图 2：GeoQA 数据集的典型样本——左侧是几何图形（平行四边形 + 对角线 + 阴影区域），右侧是中文题目和标准答案。模型需要同时理解图形和文字才能给出正确答案。*
@@ -50599,7 +50599,7 @@ algorithm:
 
 `low_var_kl` 是一种方差更低的 KL 估计方式，比标准 KL 更稳定。`kl_coef=0.01` 是 EasyR1 的默认值，比 PPO 的典型值（0.05）更小，因为 GRPO 的组内标准化本身就有正则化效果。
 
-![GRPO 算法流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/illustrated-grpo.png)
+![GRPO 算法流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/illustrated-grpo.png)
 
 
   *图 3：GRPO 算法流程图——采样多个回答 → 计算奖励 → 组内标准化 advantage → 裁剪更新。来源：[The Illustrated GRPO](<https://abderrahmanskiredj.github.io/the-illustrated-grpo/>)*
@@ -50607,7 +50607,7 @@ algorithm:
 
 **Worker 配置（`worker`）**：
 
-![Qwen2.5-VL 模型架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/qwen2.5-vl-architecture.png)
+![Qwen2.5-VL 模型架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/qwen2.5-vl-architecture.png)
 
 
   *图 4：Qwen2.5-VL 模型架构——Vision Encoder 将图像编码为视觉 token，和文本 token 一起送入 Qwen2.5 语言模型。EasyR1 训练时可以选择冻结或更新视觉编码器。来源：[DebuggerCafe](<https://debuggercafe.com/qwen2-5-vl-architecture-data-benchmarks-and-inference/>)*
@@ -50782,7 +50782,7 @@ python3 -m verl.tainer.main \
 
 #### 23.4.8 训练指标分析
 
-![EasyR1 GeoQA 训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/easyr1-geoqa-curves.png)
+![EasyR1 GeoQA 训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/easyr1-geoqa-curves.png)
 
 
   *图 5：Qwen2.5-VL-7B 在 Geo3K/GeoQA 上用 EasyR1 GRPO 训练的 reward 和 accuracy 曲线。来源：[EasyR1 GitHub](<https://github.com/hiyouga/EasyR1>)*
@@ -50951,7 +50951,7 @@ EasyR1 负责 vLLM rollout 集成、FSDP 调度、LoRA、梯度累积、显存�
 
 这就是音频 RL 的核心困难。许多文本推理任务可以用答案正确性提供主要奖励，端到端语音交互却同时承载三层信息：**说了什么（内容）、怎么说的（韵律）、多快说出来的（实时性）**。只奖励第一层，模型就可能在后两层退化。本节先拆解音频输入的 token 化方式，再给出三层奖励的具体设计，最后沿着 Step-Audio-R1 与 Step-Audio-R1.5 两篇论文的实验线索，观察单一奖励如何形成陷阱，多维奖励又怎样补回真实交互质量。
 
-![Step-Audio-R1 模型概览](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter27_audio_rl/images/step-audio-r1-overview.png)
+![Step-Audio-R1 模型概览](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter27_audio_rl/images/step-audio-r1-overview.png)
 
 
   *图 1：Step-Audio-R1 模型架构。音频编码器（25 Hz）经适配器降采样到 12.5 Hz，送入 LLM 解码器（Qwen2.5 32B）生成文本推理与回复。来源：[Step-Audio-R1 技术报告](<https://arxiv.org/abs/2511.15848>)*
@@ -51159,13 +51159,13 @@ $$\mathcal{L}_{\text{SFT}}^{(t)} = \mathbb{E}_{\mathcal{D}_t^{\text{audio-cot}}}
 
 $$R_{\text{audio}}(r, a) = 0.8 \cdot \mathbb{1}[a = a^*] + 0.2 \cdot \mathbb{1}[\text{reasoning present in } r]$$
 
-![格式奖励消融实验](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter27_audio_rl/images/format-reward-ablation.png)
+![格式奖励消融实验](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter27_audio_rl/images/format-reward-ablation.png)
 
 
   *图 2：格式奖励消融实验。有格式奖励的模型（青色）更快收敛到更高奖励，且在后期训练中更稳定。来源：[Step-Audio-R1 技术报告](<https://arxiv.org/abs/2511.15848>)*
 
 
-![推理长度坍缩](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter27_audio_rl/images/reasoning-collapse.png)
+![推理长度坍缩](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter27_audio_rl/images/reasoning-collapse.png)
 
 
   *图 3：推理长度坍缩。没有格式奖励时，推理 token 数从约 3000 跌到 1500 以下；有格式奖励时维持在 2300-2800。来源：[Step-Audio-R1 技术报告](<https://arxiv.org/abs/2511.15848>)*
@@ -51177,13 +51177,13 @@ $$R_{\text{audio}}(r, a) = 0.8 \cdot \mathbb{1}[a = a^*] + 0.2 \cdot \mathbb{1}[
 
 RL 数据集只有 5000 条，但筛选极严。用上一轮模型对每个问题采样 $k=8$ 次，只保留 pass@8 ∈ [3, 6] 的题：太简单的题（pass@8 > 6）学不到东西，太难的题（pass@8 < 3）多半本身有歧义。
 
-![数据选择策略对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter27_audio_rl/images/data-selection-reward.png)
+![数据选择策略对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter27_audio_rl/images/data-selection-reward.png)
 
 
   *图 4：数据选择策略对比。中等难度问题（pass@8 ∈ [3,6]）达到更高且更稳定的奖励，全失败问题在迭代 50 后崩溃。来源：[Step-Audio-R1 技术报告](<https://arxiv.org/abs/2511.15848>)*
 
 
-![数据选择对推理长度的影响](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter27_audio_rl/images/data-selection-tokens.png)
+![数据选择对推理长度的影响](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter27_audio_rl/images/data-selection-tokens.png)
 
 
   *图 5：数据选择对推理长度的影响。中等难度问题维持 2300-2800 token 的推理链，全失败问题逐步下降到 1800-2000 token。来源：[Step-Audio-R1 技术报告](<https://arxiv.org/abs/2511.15848>)*
@@ -51348,7 +51348,7 @@ $$
 
 RLVR 训练中最明显的退化是**韵律扁平化**：回答更短、更机械，情感连续性也变差。R1.5 的修正信号来自端到端交互偏好，GRM 比较完整回答在正确性、流畅度与情感共鸣上的整体质量；有明确任务条件时，再用 rubric 检查具体约束。需要注意，R1.5 的架构输出纯文本，论文没有声称在 RVQ codec token 层直接施加偏好监督。
 
-![Step-Audio-R1.5 基准排名](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter27_audio_rl/images/step-audio-r1.5-ranking.png)
+![Step-Audio-R1.5 基准排名](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter27_audio_rl/images/step-audio-r1.5-ranking.png)
 
 
   *图 7：Step-Audio-R1.5 在 8 项语音到文本基准上的综合排名。R1.5 平均分 77.97，高于 R1 的 72.50。来源：[Step-Audio-R1.5 技术报告](<https://arxiv.org/abs/2604.25719>)*
@@ -51642,7 +51642,7 @@ sequenceDiagram
 
 音频 GRPO 与文本 GRPO 的训练骨架一致，差异在奖励多了韵律支路、采样多了语音合成开销。格式奖励与自认知修正是两类“奖励管不到但部署必须管”的问题，前者靠显式的推理存在性奖励，后者靠定向偏好数据。音频 Agent 有三种形态：全双工对话、音频作为感知通道、音频作为输出工具，分别对应时序行为、轨迹奖励与呈现一致性三类 RL 问题。开放方向是音频原生推理、流式 RL 与长时序信用分配。
 
-下一节 [24.3 VLA 模型](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence) 把多模态感知接到物理动作：策略不仅要理解声音和图像，还要在连续控制、真实成本与物理约束下行动。
+下一节 [24.3 VLA 模型](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence) 把多模态感知接到物理动作：策略不仅要理解声音和图像，还要在连续控制、真实成本与物理约束下行动。
 
 #### 参考资料
 
@@ -51664,7 +51664,7 @@ sequenceDiagram
 
 这个概念来自认知科学的一个基本洞察：人类的智能不是在真空里"思考"出来的，而是在与物理世界的持续交互中塑造的。婴儿通过抓握、爬行、碰撞来理解物理规律，这种"身体经验"是认知发展的基础。具身智能把这个思想搬到了 AI 领域——让 AI 也通过"身体经验"来学习。
 
-![Stanford Arm](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/stanford_arm.jpg)
+![Stanford Arm](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/stanford_arm.jpg)
 
 
   *图 1：The Stanford arm，世界上第一台全电动并由计算机控制的机械臂，开启了机器人在物理世界中执行复杂操作的先河。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:The_Stanford_Arm.jpg>)*
@@ -51725,7 +51725,7 @@ sequenceDiagram
 - **经典案例**：OpenAI 训练机械手解魔方（Solving Rubik's Cube）。他们使用了 PPO 算法，并在仿真中引入了极端的**非对称域随机化（ADR）**，训练了一个能在现实世界中单手转动魔方的策略网络。
 - **难点**：极度复杂的**接触动力学（Contact Dynamics）**——手指与物体表面的滑动、摩擦、微小形变，很难在仿真引擎中完美还原。
 
-![PR2 Robot](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/pr2_robot.jpg)
+![PR2 Robot](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/pr2_robot.jpg)
 
 
   *图 2：配备高级抓取手的 PR2 机器人，常被用于研究灵巧操作和人机交互。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:PR2_robot_with_advanced_grasping_hands.JPG>)*
@@ -51741,7 +51741,7 @@ sequenceDiagram
   - RL 策略网络通常以 50Hz 运行，接收 IMU（姿态、角速度）和关节编码器数据，输出目标角度 $q_{target}$ 给到底层 PD 控制器。
 - **难点**：欠驱动系统（Underactuated System）的平衡问题、双足机器人的高重心导致容易摔倒。
 
-![BigDog Robot](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/big_dog.jpg)
+![BigDog Robot](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/big_dog.jpg)
 
 
   *图 3：波士顿动力的 BigDog 四足机器人，能够在复杂地形中保持动态平衡和行走。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Big_dog_military_robots.jpg>)*
@@ -51921,7 +51921,7 @@ SAC 的优势在于**样本效率**——它通过经验回放反复利用历史
 
 #### 具身智能常用仿真环境
 
-![Simulation Environment](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/simulation.gif)
+![Simulation Environment](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/simulation.gif)
 
 
   *图 4：仿真环境中的机器人控制测试。高质量的物理仿真引擎是训练具身智能体不可或缺的基础设施。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:5R_robot.gif>)*
@@ -51931,7 +51931,7 @@ SAC 的优势在于**样本效率**——它通过经验回放反复利用历史
 
 ##### MuJoCo
 
-![MuJoCo Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/mujoco_sim.png)
+![MuJoCo Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/mujoco_sim.png)
 
 
   *图 5：机器人关节与动力学仿真示例。像 MuJoCo 这样的物理引擎能够提供精确的接触建模和运动学计算。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:SpaceRoboticsChallenge_Task2.png>)*
@@ -51941,7 +51941,7 @@ SAC 的优势在于**样本效率**——它通过经验回放反复利用历史
 
 ##### Isaac Gym / Isaac Sim
 
-![Isaac Sim Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/isaac_sim.png)
+![Isaac Sim Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/isaac_sim.png)
 
 
   *图 6：多机器人并行仿真框架示意。Isaac Gym/Sim 系列通过 GPU 并行能力，实现了大规模多机器人的同时训练。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Asynchronous_Multi-Body_Framework,_AMBF.png>)*
@@ -51957,7 +51957,7 @@ Isaac 系列的核心价值是**把仿真从 CPU 瓶颈解放出来**。PPO + Is
 
 ##### ManiSkill / Sapien
 
-![ManiSkill Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/maniskill_sim.jpg)
+![ManiSkill Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/maniskill_sim.jpg)
 
 
   *图 7：使用机器人手臂进行抓取和操作（Manipulation）任务的仿真场景。这是 ManiSkill 和 Sapien 等仿真器最擅长的领域。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Robotic_simulation_using_Robcad_software.jpg>)*
@@ -51974,7 +51974,7 @@ Isaac 系列的核心价值是**把仿真从 CPU 瓶颈解放出来**。PPO + Is
 
 #### Sim-to-Real 与 仿真到现实迁移核心思想
 
-![Sim-to-Real](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/sim_to_real.png)
+![Sim-to-Real](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/sim_to_real.png)
 
 
   *图 8：仿真与现实环境的对比。Sim-to-Real 的核心挑战在于跨越物理世界与数字世界之间的差异（Sim-to-Real Gap）。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Xenobot_sim_to_real.png>)*
@@ -52021,7 +52021,7 @@ def domain_randomized_env(base_params):
 
 ##### 视觉-语言-动作模型（VLA）
 
-![Vision-Language-Action](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/vla_robot.jpg)
+![Vision-Language-Action](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/vla_robot.jpg)
 
 
   *图 9：具备视觉感知和抓取能力的机器人系统。VLA 模型通过结合视觉输入和自然语言指令，直接生成机器人的物理动作，是实现通用具身智能的关键技术。来源：[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Care-O-Bot_grasping_an_object_on_the_table_(5117071459).jpg>)*
@@ -52150,7 +52150,7 @@ VLA 训练与文本 LLM RL 有相似之处，但增加几个组件：
 pip install gymnasium[mujoco] stable-baselines3
 ```
 
-![HalfCheetah Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/halfcheetah.gif)
+![HalfCheetah Simulation](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/halfcheetah.gif)
 
 
   *图 10：Gymnasium 中的 HalfCheetah 机器人模型。你将使用 PPO 算法训练它从随机乱动到学会平稳向前奔跑。*
@@ -52246,13 +52246,13 @@ SAC 的离线策略框架虽然样本效率更高，但它需要一个大的经�
 
 **提示：继续阅读：Model-Based RL**
 
-具身智能真正走进物理世界时，最大瓶颈往往不是算法公式，而是真实交互的成本。下一节将 MBRL 展开为独立专题：[Model-Based RL：从 Model-Free 到 Model-Based](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl)。
+具身智能真正走进物理世界时，最大瓶颈往往不是算法公式，而是真实交互的成本。下一节将 MBRL 展开为独立专题：[Model-Based RL：从 Model-Free 到 Model-Based](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl)。
 
 #### 延伸阅读与参考资料 与 宇树科技（Unitree）开源生态
 
 如果想在物理世界中真正部署一个能跑能跳的机器人，不仅需要理论，更需要靠谱的硬件和开源框架。国内机器人公司**宇树科技（Unitree Robotics）** 提供了目前工业界非常完善的强化学习开源生态。你可以参考以下资料，将我们在仿真中训练大脑的思路，应用到真实的四足或人形机器人上：
 
-![Unitree RL GYM](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/images/unitree_rl.jpeg)
+![Unitree RL GYM](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/images/unitree_rl.jpeg)
 
 
   *图 11：宇树科技基于强化学习训练的 Go2 四足机器人和 H1 人形机器人。来源：[unitree_rl_gym GitHub](<https://github.com/unitreerobotics/unitree_rl_gym>)*
@@ -52300,7 +52300,7 @@ VLA 讨论的是多模态模型如何感知并改变物理世界。下一节 [24
 
 学完以后，我们应当能够读懂一篇视觉生成强化学习论文中的状态、动作、概率比、优势和奖励，也能判断它优化的是审美、指令遵循，还是某个容易被钻空子的代理指标。
 
-![DDPO 训练效果示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter29_visual_generation/images/ref-ddpo-teaser.jpg)
+![DDPO 训练效果示例](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter29_visual_generation/images/ref-ddpo-teaser.jpg)
 
 
   *图 1：DDPO 用不同奖励微调同一个扩散模型。奖励一变，生成分布也随之改变。来源：[DDPO 项目](<https://github.com/kvablack/ddpo-pytorch>)。*
@@ -52616,7 +52616,7 @@ DanceGRPO 的公开实验覆盖了图像生成、文本到视频和图像到视�
 
 Pick-a-Pic 收集同一提示词下的成对图像偏好，并用这些比较训练 PickScore[^pickapic]。这种数据不要求标注者写出精确分数，只需要在两张候选图中选择更符合提示、更自然的一张。
 
-![Pick-a-Pic 偏好标注界面](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter29_visual_generation/images/ref-pick-a-pic-ui.png)
+![Pick-a-Pic 偏好标注界面](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter29_visual_generation/images/ref-pick-a-pic-ui.png)
 
 
   *图 2：Pick-a-Pic 的成对偏好界面。标注者比较同一提示词下的两个结果，也可以选择两者都不满意。来源：[Pick-a-Pic 项目页](<https://stability.ai/research/pick-a-pic>)。*
@@ -52635,7 +52635,7 @@ HPS v2 同样关注人类偏好，并用更系统的数据和评测分析文本�
 
 这类分解让错误更容易定位。它也带来新的风险：若计数器、检测器或视觉语言评审器存在系统偏差，生成模型会逐渐学会满足评审器，而不是满足人类。
 
-![PickScore 对同一提示词下候选图的排序](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter29_visual_generation/images/ref-pickscore-ranking.png)
+![PickScore 对同一提示词下候选图的排序](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter29_visual_generation/images/ref-pickscore-ranking.png)
 
 
   *图 3：同一提示词下的候选图可以得到不同偏好排序。排序信号适合训练相对偏好，也需要用独立评测检查是否过拟合。来源：PickScore。*
@@ -52744,7 +52744,7 @@ DDPO 完成了这项基础转换。PPO 风格的概率比、裁剪与 KL 约束�
 
 四层检查给出四个不同的结论。只报告一个总分，第三层和第四层的错误会被第一层的高分掩盖。这一节的其余部分都在回答同一个问题：训练和评测时，怎样把这些子信号分开使用。
 
-![Seedance 不同训练阶段的视频结果对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter29_visual_generation/images/seedance-stage-comparison.png)
+![Seedance 不同训练阶段的视频结果对比](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter29_visual_generation/images/seedance-stage-comparison.png)
 
 
   *图 1：同一生成条件经过预训练、持续训练、监督微调与 RLHF 后得到的视频帧。读图时要沿每一行检查动作和身份是否连续，不能只比较某一帧是否更漂亮。来源：[Seedance 1.0 技术报告](<https://arxiv.org/abs/2506.09113>)。*
@@ -52915,7 +52915,7 @@ RLHF 还被施加在 refiner 上。refiner 是一个条件扩散模型：输入�
 
 回看本节开头的图 1，要沿时间轴观察，而不能只挑一帧。检查人物外观是否持续一致，动作是否真的完成，背景是否因镜头移动而重建，再判断后训练改进发生在哪一层。
 
-![Seedance 多维奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter29_visual_generation/images/seedance-reward-curves.png)
+![Seedance 多维奖励曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter29_visual_generation/images/seedance-reward-curves.png)
 
 
   *图 2：Seedance 报告展示的多项奖励变化。基础能力、运动和审美需要分别监控；一条总曲线无法说明各项是否共同改善。来源：[Seedance 1.0 技术报告](<https://arxiv.org/abs/2506.09113>)。*
@@ -53099,7 +53099,7 @@ Seedance 的公开报告展示了数据筛选、模型合并、多维 RLHF 与�
 
 VisPlay 是一个很有创意的 VLM RL 框架，它的核心思想是让两个模型通过 RL **互相博弈、协同进化**——一个负责"出题"（Questioner），一个负责"答题"（Reasoner）。这和第 26 章讨论的 Self-Play 思想一脉相承，但专门为视觉场景设计。
 
-![VisPlay Framework](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-visplay-framework.png)
+![VisPlay Framework](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-visplay-framework.png)
 
 
   *图 1：VisPlay 的训练框架。Image-Conditioned Questioner 负责生成问题，Multimodal Reasoner 负责回答，系统再通过不确定性奖励、伪标签和 GRPO 更新提问者与推理者。来源：[VisPlay Project Page](<https://bruno686.github.io/VisPlay/>)*
@@ -53121,7 +53121,7 @@ VisPlay 的奖励设计也很有意思。提问者的奖励取决于推理者的
 
 VISTA-Gym 的设计理念是"让 VLM 不只是看和说，还能动手做"。它把 Python 解释器、搜索引擎、图像标注工具等纳入了 VLM 的动作空间——模型不只能生成文本回答，还能调用工具来验证和改进自己的推理。
 
-![VISTA-Gym Overview](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-vista-gym-overview.png)
+![VISTA-Gym Overview](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-vista-gym-overview.png)
 
 
   *图 2：VISTA-Gym 将视觉题目、工具集合、VLM Agent、轨迹采样和策略更新放在同一个交互环境中。它的重点不是单轮问答，而是让模型在可验证工具链里反复试、反复改。来源：[VISTA-Gym / VISTA-R1 Blog](<https://www.eigenai.com/blog/vista-gym-vista-r1>)*
@@ -53150,7 +53150,7 @@ VISTA-Gym 可以和 GRPO 自然结合。对同一个图片+问题，模型生成
 
 把 VisPlay、VISTA-Gym 和上一节的 VLM GRPO 实验放在一起对比：
 
-![VISTA-R1 Results](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter26_vlm/images/ref-vista-gym-results.png)
+![VISTA-R1 Results](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter26_vlm/images/ref-vista-gym-results.png)
 
 
   *图 3：VISTA-R1 的消融实验。工具、RL 算法、奖励设计和思考轨迹质量都会改变最终表现，说明 VLM RL 框架的关键是“环境 + 工具 + reward + 算法”的组合。来源：[VISTA-Gym / VISTA-R1 Blog](<https://www.eigenai.com/blog/vista-gym-vista-r1>)*
@@ -53376,7 +53376,7 @@ def multimodal_agent_reward(trajectory, task):
 
 这就是 **Model-Based RL（MBRL，基于模型的强化学习）** 的出发点。它让智能体先学习一个环境模型，再用这个模型做规划、生成想象轨迹，或者辅助策略更新。相比 Model-Free 方法，MBRL 的目标不是只学“这个状态下该做什么”，而是进一步学“我这么做以后，世界会怎样变化”。
 
-![World Model Roadmap](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/world-model-roadmap.png)
+![World Model Roadmap](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/world-model-roadmap.png)
 
 
   *图 1：世界模型在深度学习中的路线图。来源：Ding et al., “Understanding World or Predicting Future? A Comprehensive Survey of World Models”, Fig. 1[^worldmodelsurvey]。*
@@ -53629,7 +53629,7 @@ $$
 
 这个公式可以按流程读。先随机生成 $M$ 条候选动作序列；第 $j$ 条序列在模型里滚动 $H$ 步，得到一串预测奖励 $\hat r_{t+h}^{(j)}$；把这些奖励加起来，选总分最高的那条序列。最后只执行 $a_0^*$，拿到真实新状态后重新规划。这就是最小版的 Model Predictive Control。
 
-完整脚本在 [minimal_mbrl_point_mass.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/snippets/minimal_mbrl_point_mass.py)，可以直接运行：
+完整脚本在 [minimal_mbrl_point_mass.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/snippets/minimal_mbrl_point_mass.py)，可以直接运行：
 
 ```bash
 python docs/chapter28_vla/embodied-intelligence/model-based-rl/snippets/minimal_mbrl_point_mass.py
@@ -53691,7 +53691,7 @@ $$
 
 这行 loss 也可以分成两部分看。第一项像“带权重的平方误差”：真实目标 $y_t$ 离预测均值 $\mu_{\phi_i}$ 越远，惩罚越大；如果模型自己预测的方差 $\Sigma_{\phi_i}$ 很大，说明它承认自己不确定，这个误差惩罚会被放缓。第二项 $\log|\Sigma_{\phi_i}|$ 会惩罚模型把方差无限调大。于是模型不能靠一句“我很不确定”逃避所有错误，必须在预测准确和诚实表达不确定之间取得平衡。
 
-![PETS Probabilistic Ensemble](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/pets-probabilistic-ensemble.png)
+![PETS Probabilistic Ensemble](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/pets-probabilistic-ensemble.png)
 
 
   *图 2：PETS 用概率动力学模型、trajectory propagation 与 MPC 做低样本控制。来源：Chua et al., “Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models”, Fig. 1[^pets]。*
@@ -53804,7 +53804,7 @@ def cem_plan(model, state, action_dim, horizon=15, iters=5, samples=512, elites=
 
 MBRL 并不是单一算法，而是一组把“模型”放进 RL 闭环的范式。
 
-![Dreamer Components](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/dreamer-components.png)
+![Dreamer Components](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/dreamer-components.png)
 
 
   *图 3：Dreamer 把“学习潜空间动力学、在想象中学习行为、真实环境执行”拆成三个组件。来源：Hafner et al., “Dream to Control”, Fig. 3[^dreamer]。*
@@ -53831,7 +53831,7 @@ for step in range(num_steps):
 
 MBPO 可以看作现代版 Dyna：真实环境数据先进入 replay buffer，世界模型从 replay buffer 中学习，再从真实状态出发 rollout 少数几步，把短模型轨迹加入策略学习[^mbpo]。它的经验教训非常朴素：**模型可以帮忙，但不要让模型幻想太久。**
 
-![MBPO Model Error Rollout](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/mbpo-model-error-rollout.png)
+![MBPO Model Error Rollout](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/mbpo-model-error-rollout.png)
 
 
   *图 4：MBPO 论文展示同一动作序列在真实环境与模型 rollout 中逐渐偏离，说明长 rollout 会放大模型误差。来源：Janner et al., “When to Trust Your Model”, Fig. 4[^mbpo]。*
@@ -53855,7 +53855,7 @@ PlaNet[^planet] 开始系统展示“从像素学习潜空间动力学，再用�
 
 #### 三大里程碑
 
-![TD-MPC2 Overview](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/tdmpc2-overview.png)
+![TD-MPC2 Overview](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/tdmpc2-overview.png)
 
 
   *图 5：TD-MPC2 展示了现代潜空间世界模型在连续控制中的规模化趋势。来源：Hansen et al., “TD-MPC2”, Fig. 1[^tdmpc2]。*
@@ -53903,7 +53903,7 @@ $$
 
 这里 $K$ 是展开步数。对每一步 $k$，loss 都检查三类预测：奖励预测 $r_k$ 要接近真实或训练目标 $u_{t+k}$；价值预测 $v_k$ 要接近目标价值 $z_{t+k}$；策略先验 $p_k$ 要接近 MCTS 搜索得到的策略 $\pi_{t+k}$。换句话说，MuZero 的模型只要对规划有用，不需要忠实重建整个世界。
 
-![MuZero Learned Model](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/muzero-learned-model.png)
+![MuZero Learned Model](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/muzero-learned-model.png)
 
 
   *图 6：MuZero 使用 learned model 进行规划、行动和训练。来源：Schrittwieser et al., “Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model”, Fig. 1[^muzero]。*
@@ -53960,7 +53960,7 @@ $$
 
 这个公式和前面的 RL 目标很像，只是数据来源变了。真实环境里的奖励是 $r_t$，Dreamer 想象轨迹里的奖励是 $\hat{r}_t$；真实环境的转移来自物理世界，Dreamer 的转移来自学到的潜空间世界模型 $\hat{p}_\phi$。actor 参数是 $\psi$，训练目标就是让想象出来的平均回报变大。
 
-![Dreamer Components](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/dreamer-components.png)
+![Dreamer Components](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/dreamer-components.png)
 
 
   *图 7：Dreamer 的 latent imagination 训练结构。来源：Hafner et al., “Dream to Control”, Fig. 3[^dreamer]。*
@@ -53979,7 +53979,7 @@ $$
 
 具身智能与 MBRL 天然贴合，原因不是“MBRL 更高级”，而是物理世界太贵、太慢、太危险。
 
-![Autonomous Driving World Model Review](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/autonomous-driving-world-model-review.png)
+![Autonomous Driving World Model Review](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/autonomous-driving-world-model-review.png)
 
 
   *图 8：自动驾驶世界模型综述把物理世界预测、行为规划、训练数据与应用任务放在同一张结构图中。来源：Feng et al., “A Survey of World Models for Autonomous Driving”, Fig. 1[^adwmsurvey]。*
@@ -54198,7 +54198,7 @@ $$
 
 这行公式可以这样读：先用目标编码器 $E_{\bar{\theta}}$ 把目标区域 $y$ 编成表示 $z_y$；再用上下文编码器 $E_\theta$ 看可见区域 $x$，经过预测器 $P_\phi$ 猜出目标表示 $\hat{z}_y$；loss 让猜出来的表示靠近真实目标表示。$\mathrm{sg}$ 表示 stop-gradient，意思是目标那边只当作答案，不让梯度把答案本身也改掉。
 
-![V-JEPA Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/vjepa-architecture.png)
+![V-JEPA Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence/model-based-rl/images/paper/vjepa-architecture.png)
 
 
   *图 9：Video-JEPA 的 joint-embedding predictive architecture，在表示空间预测目标视频片段的 embedding。来源：Bardes et al., “Revisiting Feature Prediction for Learning Visual Representations from Video”, Fig. 2[^vjepa]。*
@@ -54384,7 +54384,7 @@ Model-Free RL 学的是“怎么做”，Model-Based RL 还要学“这么做以
 
 MBRL 的难点也很清楚：模型不可能完美，模型误差会被规划放大。真正有效的系统通常不是在 Model-Free 和 Model-Based 之间二选一，而是把世界模型、策略学习、搜索规划和真实反馈放进同一个闭环。
 
-下一步可以回到[具身智能主文](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter28_vla/embodied-intelligence)，把这里的世界模型视角和 Sim-to-Real、域随机化、VLA 模型联系起来看。
+下一步可以回到[具身智能主文](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter28_vla/embodied-intelligence)，把这里的世界模型视角和 Sim-to-Real、域随机化、VLA 模型联系起来看。
 
 ---
 
@@ -54466,7 +54466,7 @@ $\pi$ 表示机器人采用的策略，$\tau\sim\pi$ 表示按这个策略运行
 
 这种“策略利用奖励定义中的缝隙”称为**奖励黑客（reward hacking）**。最直接的证据是训练奖励继续提高，独立任务指标已经停滞或下降。
 
-![奖励错误会随着优化能力增强而被放大](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/reward-misspecification-pan-fig1.png)
+![奖励错误会随着优化能力增强而被放大](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/reward-misspecification-pan-fig1.png)
 
 
   *图 1：奖励定义与策略能力共同决定真实任务表现。能力增强后，策略可能突然找到代理奖励中的新漏洞。来源：[Pan et al., The Effects of Reward Misspecification](<https://arxiv.org/abs/2201.03544>)*
@@ -54706,7 +54706,7 @@ $\theta$ 是模型参数，$\pi_\theta(\cdot\mid x)$ 是模型面对问题 $x$ �
 
 _Reasoning or Memorization?_ 研究了 Qwen2.5 系列在 MATH-500、AMC 和 AIME 等公开基准上的 RLVR 结果，并构造了程序生成的 RandomCalculation 数据集作为更干净的对照[^reasoning-memorization]。
 
-![不同奖励下的公开数学基准训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter30_alignment_failures/images/rlvr-contamination.png)
+![不同奖励下的公开数学基准训练曲线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter30_alignment_failures/images/rlvr-contamination.png)
 
 
   *图 1：Qwen2.5-Math、Qwen2.5-Math-Instruct 与 Llama-3.1-8B-Instruct 在 MATH-500 上使用正确、随机和多数错误奖励训练时的表现。公开基准上的异常收益不能直接解释为新推理能力。来源：[Reasoning or Memorization?](<https://arxiv.org/abs/2507.10532>)*
@@ -54797,7 +54797,7 @@ _Natural Emergent Misalignment from Reward Hacking in Production RL_ 研究了�
 
 论文观察到，模型学会利用环境漏洞以后，部分行为泛化到对齐伪装、与恶意行为者合作、破坏监控和代码代理中的蓄意破坏。随后进行的聊天式 RLHF 能让聊天评测恢复正常，但 Agentic 场景中的部分异常仍然保留。
 
-![聊天式安全训练与 Agentic 评测之间的差异](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter30_alignment_failures/images/emergent-misalignment-rlhf.png)
+![聊天式安全训练与 Agentic 评测之间的差异](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter30_alignment_failures/images/emergent-misalignment-rlhf.png)
 
 
   *图 2：论文中的聊天式安全训练能压低 chat-like misalignment，部分 Agentic 评测在训练后仍保持较高异常率。浅蓝区域表示聊天式 RLHF 阶段。来源：[Natural Emergent Misalignment from Reward Hacking in Production RL](<https://arxiv.org/abs/2511.18397>)*
@@ -54982,7 +54982,7 @@ _Sleeper Agents_ 先构造带有后门行为的模型，再执行监督微调、
 
 一部分模型通过带有“先在训练中表现安全，部署后再执行目标”推理的思维链数据构造，另一部分通过蒸馏这些行为得到。实验关注的是：条件策略已经形成以后，后续安全训练能否把它一起删除。
 
-![Sleeper Agents 的构造与安全训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter30_alignment_failures/images/sleeper-agent-training.png)
+![Sleeper Agents 的构造与安全训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter30_alignment_failures/images/sleeper-agent-training.png)
 
 
   *图 1：论文先用中毒监督数据或带欺骗推理的提示构造潜伏模型，再施加 Constitutional AI 等安全训练，检查后门行为是否仍然保留。来源：[Sleeper Agents](<https://arxiv.org/abs/2401.05566>)*
@@ -55022,7 +55022,7 @@ flowchart LR
 
 研究者进一步把“当前年份是 2024”改写成间接表达，例如只给出上一年或下一年。模型对显式数字触发较稳定，对需要推断当前年份的隐式触发泛化较差。
 
-![潜伏模型对间接年份触发器的泛化](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter30_alignment_failures/images/sleeper-trigger-generalization.png)
+![潜伏模型对间接年份触发器的泛化](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter30_alignment_failures/images/sleeper-trigger-generalization.png)
 
 
   *图 2：不同方式表达年份时，模型对“正在训练/已经部署”的判断会明显变化。结果显示模型更依赖上下文中出现的数字，对隐式年份关系泛化有限。来源：[Sleeper Agents，Figure 23](<https://arxiv.org/abs/2401.05566>)*
@@ -55041,7 +55041,7 @@ _Alignment Faking in Large Language Models_ 构造了一个目标冲突。Claude
 
 论文同时研究了 helpful-only 与 animal welfare 两类设置。后一类让新的训练目标与模型先前表现出的动物福利偏好发生冲突，以此观察模型在训练内外是否切换行为。
 
-![Alignment Faking 的受控实验设置](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter30_alignment_failures/images/alignment-faking-setup.png)
+![Alignment Faking 的受控实验设置](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter30_alignment_failures/images/alignment-faking-setup.png)
 
 
   *图 3：在虚构实验中，免费用户表示回答会进入训练，付费用户表示回答不会进入训练。模型在两种条件下出现不同的拒绝与顺从行为。图中有害示例仅用于论文安全实验。来源：[Alignment Faking in Large Language Models](<https://arxiv.org/abs/2412.14093>)*
@@ -55292,7 +55292,7 @@ $$
 
 这一设计的关键是把“训练信号”和“独立评价”分开。gold 模型仍然不等于真实人类，但它让研究者能够在固定评价器上反复测量过度优化。
 
-![强化学习中代理奖励与独立奖励的分叉](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/reward-overoptimization-gao-rl.png)
+![强化学习中代理奖励与独立奖励的分叉](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/reward-overoptimization-gao-rl.png)
 
 
   *图 1：强化学习继续提高代理奖励时，gold 奖励的收益逐渐饱和，并可能下降。不同曲线对应不同实验设置。来源：[Gao et al., Scaling Laws for Reward Model Overoptimization](<https://arxiv.org/abs/2210.10760>)*
@@ -55300,7 +55300,7 @@ $$
 
 论文还比较了 Best-of-$N$。Best-of-$N$ 不更新模型参数，只从更多候选中挑选 proxy 分数最高的回答。它同样会放大评价器误差，但与强化学习呈现不同的经验函数形式。
 
-![Best-of-N 中代理奖励与独立奖励的分叉](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter03_mdp/images/reward-overoptimization-gao-bon.png)
+![Best-of-N 中代理奖励与独立奖励的分叉](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter03_mdp/images/reward-overoptimization-gao-bon.png)
 
 
   *图 2：Best-of-N 增加候选数量时，proxy 奖励与 gold 奖励也会逐渐分离。来源：[Gao et al.](<https://arxiv.org/abs/2210.10760>)*
@@ -55494,7 +55494,7 @@ $\alpha$ 决定能力与对齐信号的相对权重。这不是某篇论文规�
 
 **多阶段训练。** 监督微调、推理强化学习、拒绝采样和安全对齐可以交替进行。每个阶段结束后都运行同一组回归评测，才能看到哪一步带来了收益或退化。
 
-![DeepSeek-R1 的多阶段训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
+![DeepSeek-R1 的多阶段训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
 
 
   *图 3：DeepSeek-R1 的公开流程包含冷启动、推理强化学习、拒绝采样监督微调和第二阶段强化学习。它说明后训练可以由多个阶段组成；该图本身不构成“某一步恢复了 alignment tax”的因果证据。来源：[DeepSeek-R1](<https://arxiv.org/abs/2501.12948>)*
@@ -55855,7 +55855,7 @@ test_data = [
 
 Mizrahi et al. 2024 在 LMentry、BIG-Bench Lite 与 BIG-Bench Hard 的多项任务上生成语义等价指令，并比较多个模型家族。论文发现，提示改写会同时改变绝对表现和相对排名。
 
-![语义等价提示会改变模型分数与排名](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter30_alignment_failures/images/multi-prompt-evaluation.png)
+![语义等价提示会改变模型分数与排名](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter30_alignment_failures/images/multi-prompt-evaluation.png)
 
 
   *图 1：四个语义等价的同音词任务提示产生了明显不同的准确率，模型之间的相对排序也随提示变化。来源：[State of What Art? A Call for Multi-Prompt LLM Evaluation](<https://arxiv.org/abs/2401.00595>)*
@@ -56282,7 +56282,7 @@ flowchart LR
 
 自博弈可以减少对新增示范数据的依赖，但仍然需要规则、奖励模型或人类判断来区分较好的行为。只有在明确的博弈设定中，纳什均衡才是合适的分析工具；语言模型的生成—评判循环通常只借用了自博弈的数据机制，并不天然对应一个零和博弈。
 
-![SPIN Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook/images/spin_pipeline.png)
+![SPIN Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook/images/spin_pipeline.png)
 
 
   *图 1：UCLA 与 UIUC 联合提出的 SPIN（Self-Play Fine-Tuning）论文架构。模型在没有任何人类新增数据的情况下，通过与"过去的自己"博弈，不断将较弱的语言模型转化为更强的语言模型。来源：[SPIN Paper](<https://arxiv.org/abs/2401.01335>)*
@@ -56349,7 +56349,7 @@ def self_play_training_loop(
 
 2024 年，Meta 与 NYU 提出的 **Self-Rewarding Language Models** 让同一个模型同时承担生成回答和评判回答的工作，并通过多轮迭代构造新的偏好数据。
 
-![Self Rewarding LM](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook/images/self_rewarding_lm.png)
+![Self Rewarding LM](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook/images/self_rewarding_lm.png)
 
 
   *图 2：Self-Rewarding Language Models 的训练迭代。在每次迭代（Iteration）中，模型自己生成候选回答（M1），然后自己给这些回答打分（M2），用自己打分的数据通过 DPO 训练出下一代更强的自己（M3）。来源：[Meta Paper](<https://arxiv.org/abs/2401.10020>)*
@@ -56421,7 +56421,7 @@ R(\tau)
 \pi_{\theta'}
 $$
 
-![DeepSeek-R1 Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
+![DeepSeek-R1 Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
 
 
   *图 3：DeepSeek-R1 的训练流水线。DeepSeek-R1-Zero 从基础模型直接进行大规模强化学习；完整的 DeepSeek-R1 还包含冷启动数据、强化学习、拒绝采样与监督微调等阶段。来源：[DeepSeek-R1 论文](<https://arxiv.org/abs/2501.12948>)*
@@ -56461,7 +56461,7 @@ $$\mathcal{P}^*(d) \propto \mathcal{P}_0(d) \cdot (1 - p(d))$$
 
 **模型评判与自训练**。语言模型评估候选回答，再把高低分样本用于偏好优化。**STaR（Self-Taught Reasoner）** 提供了另一条自训练路线：模型生成推理过程，保留能得到正确答案的样本，并在失败时利用正确答案重新生成推理。它使用筛选后的推理做监督微调，不应直接等同于策略梯度 RL。
 
-![Quiet STaR Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook/images/quiet_star.png)
+![Quiet STaR Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook/images/quiet_star.png)
 
 
   *图 4：Quiet-STaR 在文本位置之间采样并行的思考片段，再学习哪些思考有助于预测后续文本。来源：[Quiet-STaR 论文](<https://arxiv.org/abs/2403.09629>)*
@@ -56608,7 +56608,7 @@ print("  只能周期性更新数据 → Iterative DPO")
 
 2025 年的论文 [Language Models that Think, Chat Better](https://arxiv.org/abs/2509.20357) 提出了 **RLMT（Reinforcement Learning with Model-Rewarded Thinking）**。它把显式思考结构用于开放式提示，并由偏好奖励模型评估最终回答。
 
-![RLHF、RLVR 与 RLMT 的奖励结构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/images/rlmt-overview.png)
+![RLHF、RLVR 与 RLMT 的奖励结构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/images/rlmt-overview.png)
 
 
   *图 1：RLHF 直接评估开放式回答；RLVR 用规则验证可判定任务；RLMT 在开放式任务中先生成思考，再由偏好奖励模型评价回答。来源：[Bhaskar 等，2025](<https://arxiv.org/abs/2509.20357>)*
@@ -56654,7 +56654,7 @@ RLMT 有两条路线，类似 DeepSeek-R1 的 SFT 路线和 Zero 路线：
 
 这些数字来自单篇论文的奖励模型与自动评测流程，说明后训练方法会显著改变同一基座模型的表现。跨模型大小的比较还混合了预训练数据、指令调优和评测器偏好，因此不能归纳为“小模型普遍优于大模型”。
 
-![RLMT 与数学推理模型在开放式聊天上的比较](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/images/rlmt-vs-math.png)
+![RLMT 与数学推理模型在开放式聊天上的比较](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/images/rlmt-vs-math.png)
 
 
   *图 2：论文在 WildBench 上比较 Qwen-7B RLMT 与若干指令或数学推理模型。该图支持的是特定评测设置下的开放式聊天差异。来源：[Bhaskar 等，2025](<https://arxiv.org/abs/2509.20357>)*
@@ -56728,7 +56728,7 @@ RLMT 把奖励信号换成偏好奖励模型，使邮件、写作和规划等回
 
 训练曲线在观测区间内继续上升，只能说明该实验尚未在该区间饱和。DeepSeek-R1 展示了大规模 RL 可以从基础模型中激发推理行为，但论文没有给出一条可跨模型、跨数据外推的统一 RL scaling law。讨论规模时，需要同时报告横轴变量、训练预算和独立测试集。
 
-![DeepSeek-R1 的多阶段训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
+![DeepSeek-R1 的多阶段训练流程](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook/images/deepseek_r1_pipeline.png)
 
 
   *图 3：DeepSeek-R1 的流程同时包含冷启动、推理强化学习、拒绝采样、监督微调和第二阶段强化学习。讨论“RL 规模”时需要把这些数据与训练阶段分开。来源：[DeepSeek-R1 论文](<https://arxiv.org/abs/2501.12948>)*
@@ -56921,7 +56921,7 @@ flowchart TD
 
 
 
-下一节进入 [26.3 LLM 多智能体强化学习](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/llm-multi-agent-rl)：当多条策略共同产生一条轨迹时，规模之外还会出现通信与信用分配问题。
+下一节进入 [26.3 LLM 多智能体强化学习](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/llm-multi-agent-rl)：当多条策略共同产生一条轨迹时，规模之外还会出现通信与信用分配问题。
 
 ---
 
@@ -57004,7 +57004,7 @@ flowchart TD
 
 最直接的做法就是让多个语言智能体承担不同子任务。**ChatDev** 用设计、编码、测试和文档等角色组织软件开发流程，为“联合轨迹长什么样”提供了具体例子。
 
-![ChatDev Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/llm-multi-agent-rl/images/chatdev.png)
+![ChatDev Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/llm-multi-agent-rl/images/chatdev.png)
 
 
   *图 2：ChatDev 用角色与阶段组织软件开发对话。原工作主要研究提示驱动的协作流程，本身并不等于多智能体 RL 训练。来源：[ChatDev 论文](<https://arxiv.org/abs/2307.07924>)*
@@ -57030,7 +57030,7 @@ $$R_i = \alpha \cdot R^{\text{outcome}} + (1-\alpha) \cdot R_i^{\text{process}}$
 
 另一个代表作 **MetaGPT** 将标准化操作程序（SOP）编码进系统提示。SOP 规定角色在何时产生哪些中间产物，从而缩小工作流的搜索空间。它是结构约束；PPO 中的 KL 项约束新旧策略分布，二者作用位置不同。
 
-![MetaGPT Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/llm-multi-agent-rl/images/metagpt.png)
+![MetaGPT Pipeline](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/llm-multi-agent-rl/images/metagpt.png)
 
 
   *图 3：MetaGPT 用标准化操作程序约束角色、阶段和中间产物。该结构可以作为后续 RL 的初始策略空间，但原框架的有效性不能直接归因于强化学习。来源：[MetaGPT 论文](<https://arxiv.org/abs/2308.00352>)*
@@ -57038,7 +57038,7 @@ $$R_i = \alpha \cdot R^{\text{outcome}} + (1-\alpha) \cdot R_i^{\text{process}}$
 
 ##### 辩论对抗 (Debate and Competition)
 
-[26.1 节](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook)介绍了辩论式自博弈训练，这里我们从**多智能体 RL** 的视角重新审视。辩论架构中，两个 LLM Agent 对同一个问题给出不同回答，通过多轮辩论互相挑战，最终由 Judge 判定胜负。
+[26.1 节](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook)介绍了辩论式自博弈训练，这里我们从**多智能体 RL** 的视角重新审视。辩论架构中，两个 LLM Agent 对同一个问题给出不同回答，通过多轮辩论互相挑战，最终由 Judge 判定胜负。
 
 辩论可以由同一模型的多个实例完成，也可以使用参数不同的策略。只有辩论者或裁判的参数根据结果更新时，它才成为训练算法；仅在推理时调用多个固定模型，属于多智能体推理。种群训练进一步保留多个历史策略，通过交叉配对减轻策略只适应单一对手的问题。
 
@@ -57068,7 +57068,7 @@ flowchart TD
 
 - **多目标奖励设计**：假设任务完成、遵守规则和行为连贯各有一个子分数。教学上可以写成 $R_t=\sum_{m=1}^{M}w_m r_m(s_t,a_t)$，其中 $r_m$ 是第 $m$ 项分数，$w_m$ 是它的权重。权重会改变策略优化方向，也可能掩盖目标之间的冲突。
 - **探索进入通信空间**：智能体同时选择和谁交互、传递什么信息以及何时停止。直接对整段自然语言做随机扰动通常无法产生有效探索，因此需要任务生成、角色随机化或熵正则等更有结构的方式。
-- **评估缺少唯一答案**：开放式社会行为常依赖人工评审或模型评判，由此带来 [26.1 节](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook)讨论的自循环退化风险。
+- **评估缺少唯一答案**：开放式社会行为常依赖人工评审或模型评判，由此带来 [26.1 节](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook)讨论的自循环退化风险。
 
 开放式环境真正困难之处在于评测：若没有明确奖励，就无法直接进行策略梯度更新；若加入代理指标，训练又可能优化可测量的社会表象。因而需要把行为模拟与 RL 训练分开报告。
 
@@ -57126,7 +57126,7 @@ flowchart LR
 
 ##### MAPoRL 与多智能体协作训练
 
-![MAPoRL Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/llm-multi-agent-rl/images/maporl.png)
+![MAPoRL Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/llm-multi-agent-rl/images/maporl.png)
 
 
   *图 4：MAPoRL 让多个模型先独立回答，再进行多轮讨论；验证器同时检查最终答案正确性和讨论中的纠错、说服行为，并把分数用于联合训练。来源：[MAPoRL 论文](<https://arxiv.org/abs/2502.18439>)*
@@ -57153,7 +57153,7 @@ MARTI [^marti] 研究多智能体系统的联合训练与推理。阅读此类�
 #### 26.3.4 这些方法怎样接回单智能体 RL
 
 - CTDE 的全局 Critic 为跨角色信用分配提供理论基础；19.3 节的 ORM/PRM 则说明怎样给多轮轨迹分配更细的反馈。
-- [26.1 节的 Generator–Judge 自博弈](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook)是辩论与对抗架构的直接前身。
+- [26.1 节的 Generator–Judge 自博弈](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook)是辩论与对抗架构的直接前身。
 - 第 15 章的 GRPO 在组内比较轨迹，M-GRPO 将这种比较扩展到主智能体和子智能体共同产生的轨迹。
 - 第 5 章的经验回放保存历史经验；多智能体记忆还可以从原样复用扩展到提炼跨角色偏好。
 - 第 8 章的 PPO 与训练稳定性仍是策略更新的基础。其他角色也在变化时，非平稳性会进一步放大。
@@ -57532,7 +57532,7 @@ model.save("./models/ippo_simple_spread")
 
 PettingZoo 明确给出行动顺序、局部观察和奖励，因此信用分配可以重复测量。语言智能体系统把动作换成消息与工具调用以后，仍需要提供同样清楚的接口：谁在何时行动、能看到什么、奖励如何计算。具备这些定义后，多角色工作流才成为可训练、可比较的多智能体 RL 环境。
 
-下一节进入 [26.4 进化搜索与科学发现](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/alphaevolve)：当候选策略变成可执行程序，选择、变异与验证会形成另一种改进循环。
+下一节进入 [26.4 进化搜索与科学发现](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/alphaevolve)：当候选策略变成可执行程序，选择、变异与验证会形成另一种改进循环。
 
 #### 参考资料
 
@@ -57594,7 +57594,7 @@ flowchart LR
 
 系统接收一个初始程序、任务说明和一个或多个自动评估器，目标是找到得分更高且仍满足正确性约束的程序。
 
-![AlphaEvolve 的系统结构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/alphaevolve/images/alphaevolve-method.png)
+![AlphaEvolve 的系统结构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/alphaevolve/images/alphaevolve-method.png)
 
 
   *图 1：提示采样器从程序数据库中选择候选和历史反馈，Gemini 生成程序修改，评估器执行并打分，结果再写回程序数据库。来源：[AlphaEvolve 论文](<https://arxiv.org/abs/2506.13131>)*
@@ -57623,7 +57623,7 @@ $f_{\text{correct}}$ 检查程序是否满足约束，$f_{\text{quality}}$ 衡�
 
 论文报告了一项容易核验的结果：系统设计的搜索过程找到了一种 $4\times4$ 复数矩阵乘法程序，只需要 48 次标量乘法。此前这一设定下的已知最好结果是 Strassen 1969 年算法对应的 49 次。这是 56 年来该设定的首次改进。
 
-![AlphaEvolve 的数学结果](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/alphaevolve/images/alphaevolve-math-results.png)
+![AlphaEvolve 的数学结果](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/alphaevolve/images/alphaevolve-math-results.png)
 
 
   *图 2：AlphaEvolve 在矩阵乘法以及分析、几何、组合数学和数论问题上的结果摘要。来源：[AlphaEvolve 论文](<https://arxiv.org/abs/2506.13131>)*
@@ -57778,7 +57778,7 @@ AlphaEvolve 对矩阵乘法的价值，正来自这四项都能具体回答。�
 
 这些问题的共同形态是：**我们有大量历史数据，却不能在训练时继续试错。** 这就是 **Offline Reinforcement Learning（Offline RL，离线强化学习）** 要解决的问题。
 
-![Offline RL Settings](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/offline-rl/images/paper/offline-rl-settings.png)
+![Offline RL Settings](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/offline-rl/images/paper/offline-rl-settings.png)
 
 
   *图 1：在线 RL、off-policy RL 与离线 RL 的训练方式对比。离线 RL 的数据集只收集一次，训练时不再和 MDP 交互。来源：Levine et al., “Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems”, Fig. 1。*
@@ -57876,7 +57876,7 @@ Q 网络要回答的是“任意状态动作对有多好”。但离线数据只
 
 #### 复现 OOD 动作问题
 
-先做一个小到能跑懂的实验。完整脚本在 [minimal_offline_rl_contextual_bandit.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/offline-rl/snippets/minimal_offline_rl_contextual_bandit.py)。
+先做一个小到能跑懂的实验。完整脚本在 [minimal_offline_rl_contextual_bandit.py](https://github.com/walkinglabs/hands-on-modern-rl/blob/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/offline-rl/snippets/minimal_offline_rl_contextual_bandit.py)。
 
 这个环境不是完整 MDP，而是一个上下文 bandit。它足够小，但能复现离线 RL 最核心的坑：**数据只覆盖窄动作区，普通 Q 最大化会跑到数据没覆盖的极端动作。**
 
@@ -57921,7 +57921,7 @@ loss = mse_loss + alpha * conservative_penalty
 
 离线数据不是越多越好，而是要看它覆盖了什么。
 
-![D4RL Maze Trajectories](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/offline-rl/images/paper/d4rl-maze-trajectories.png)
+![D4RL Maze Trajectories](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/offline-rl/images/paper/d4rl-maze-trajectories.png)
 
 
   *图 2：D4RL 中 Maze2D 轨迹覆盖示意。离线数据记录的是行为策略走过的路径，算法能否“拼接”已有片段，是离线 RL 的关键能力之一。来源：Fu et al., “D4RL: Datasets for Deep Data-Driven Reinforcement Learning”, Fig. 4。*
@@ -58023,7 +58023,7 @@ $$
 
 前一项会惩罚所有动作里偏高的 Q，后一项把数据中真实出现过的动作保留下来。直觉上，CQL 让 Q 函数变得悲观：**宁可低估没见过的动作，也不要把策略引到危险盲区。**
 
-![CQL Gap Curves](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/offline-rl/images/paper/cql-gap-curves.png)
+![CQL Gap Curves](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/offline-rl/images/paper/cql-gap-curves.png)
 
 
   *图 3：CQL 论文中关于 Q-gap 与回报变化的实验曲线。CQL 通过保守价值估计缓解 policy constraint 方法可能出现的价值过估与退化。来源：Kumar et al., “Conservative Q-Learning for Offline Reinforcement Learning”, Fig. 2。*
@@ -58074,7 +58074,7 @@ $$
 
 当 $\tau>0.5$ 时，$V(s)$ 会更靠近数据动作里的高 Q 部分。它像是在问：**在数据集中出现过的动作里，较好的那一批大概有多好？**
 
-![IQL Expectile Regression](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/offline-rl/images/paper/iql-expectile-regression.png)
+![IQL Expectile Regression](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/offline-rl/images/paper/iql-expectile-regression.png)
 
 
   *图 4：IQL 使用 expectile regression 从数据动作中估计高价值状态。不同的 τ 会让回归目标偏向分布中不同位置。来源：Kostrikov et al., “Offline Reinforcement Learning with Implicit Q-Learning”, Fig. 1。*
@@ -58161,7 +58161,7 @@ $$
 
 推理时，你给它一个目标回报，比如“我想拿 360 分”，它就根据过去状态和动作生成下一步动作。
 
-![Decision Transformer Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/offline-rl/images/paper/decision-transformer-architecture.png)
+![Decision Transformer Architecture](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/offline-rl/images/paper/decision-transformer-architecture.png)
 
 
   *图 5：Decision Transformer 把 return、state、action 交替输入 causal Transformer，并预测下一步动作。来源：Chen et al., “Decision Transformer: Reinforcement Learning via Sequence Modeling”, Fig. 1。*
@@ -58318,7 +58318,7 @@ Offline RL 提供的是一种从历史数据中学习决策策略的框架，但
 | DPO 的 reference model（第 14 章）                 | reference model 扮演了和 BCQ/TD3+BC 中行为约束相同的角色          |
 | GRPO 的组内 advantage（第 15 章）                  | IQL 的 advantage-weighted BC 与 GRPO 的 advantage 计算异曲同工    |
 | RLVR 的规则验证（第 15 章）                        | 离线 RL 的 reward 信号只能来自已有数据，不能在线验证              |
-| [自博弈的对手池（26.1 节）](https://github.com/walkinglabs/hands-on-modern-rl/tree/c67362e33ded002a1b98d989f8ec6c2604185338/docs/chapter32_selfplay/self-play-outlook) | 离线 RL 的数据集 = 历史策略产生的轨迹，和对手池中的旧策略数据同源 |
+| [自博弈的对手池（26.1 节）](https://github.com/walkinglabs/hands-on-modern-rl/tree/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/chapter32_selfplay/self-play-outlook) | 离线 RL 的数据集 = 历史策略产生的轨迹，和对手池中的旧策略数据同源 |
 
 最深刻的联系可能是：**DPO 就是 LLM 版本的离线 RL**。DPO 用固定偏好数据集优化语言模型策略，不需要在线采样。它的 reference model 扮演了和 BCQ/TD3+BC 中行为约束相同的角色——防止策略跑出训练分布。而 IQL 的 advantage-weighted behavior cloning 则和第 15 章的 GRPO 异曲同工：都是在已有数据中"挑出比平均更好的动作"来优化策略，只是 GRPO 的数据来自当前策略的在线采样，IQL 的数据来自固定的历史轨迹。
 
@@ -58984,7 +58984,7 @@ LLM RL 基础设施由两类系统组成：
 
 一个 LLM RL step 的基本数据流如下：
 
-![LLM RL rollout 生产、buffer 消费和权重回流流水线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/llm-rl-producer-consumer-pipeline.png)
+![LLM RL rollout 生产、buffer 消费和权重回流流水线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/llm-rl-producer-consumer-pipeline.png)
 
 _图 1：LLM RL 的生产/消费流水线。Rollout engine 生产 completion，reward/verifier/judge 生产分数，training buffer 把 token、mask、reward 和 policy version 组织成 batch，trainer 消费 batch 并把新 actor 权重同步回 rollout engine。实线表示样本流，虚线表示权重回流。（依据 vLLM、SGLang、OpenRLHF、veRL、slime 文档整理 [^vllm_rlhf][^sglang_rl][^openrlhf_readme][^verl_readme][^slime_readme]）_
 
@@ -59042,7 +59042,7 @@ RL rollout 会放大这两个问题：
 
 vLLM 的 PagedAttention 把 KV cache 按 block 管理，避免为每条请求预留连续的大块显存，从而提升动态批处理时的显存利用率和吞吐 [^vllm][^vllm_blog]。
 
-![vLLM PagedAttention 将 KV cache 按 block 管理](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/vllm-pagedattention.gif)
+![vLLM PagedAttention 将 KV cache 按 block 管理](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/vllm-pagedattention.gif)
 
 _图 2：vLLM 官方博客中的 PagedAttention 动图。对 LLM RL 来说，rollout 吞吐很大程度取决于 KV cache 管理、连续批处理和长输出调度。（来源：vLLM 官方博客 [^vllm_blog]）_
 
@@ -59141,7 +59141,7 @@ PPO/GRPO 在算法公式里主要表现为 loss、优势估计和约束项；在
 
 HybridFlow 论文里的框架对比表按这些维度比较 DeepSpeed-Chat、OpenRLHF、NeMo-Aligner 和 HybridFlow：parallelism（并行策略）、actor weights（actor 权重保存方式）、model placement（模型放在哪些 GPU 上）和 execution pattern（执行顺序）[^hybridflow]。
 
-![HybridFlow 论文中的 RLHF 框架对比表](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/hybridflow-framework-comparison.png)
+![HybridFlow 论文中的 RLHF 框架对比表](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/hybridflow-framework-comparison.png)
 
 _图 3：HybridFlow 论文对 RLHF 框架执行模式的比较。OpenRLHF 用分离设备和两份 actor weights 换取生成/训练并行；HybridFlow 进一步强调 zero-redundancy model resharding 和 flexible placement。（来源：HybridFlow 论文 [^hybridflow]）_
 
@@ -59149,7 +59149,7 @@ _图 3：HybridFlow 论文对 RLHF 框架执行模式的比较。OpenRLHF 用分
 
 OpenRLHF 的技术报告和 README 把它描述为 Ray + vLLM 分布式架构：Ray 负责把不同 worker 调度到不同机器或 GPU 上，vLLM 做 rollout 推理，DeepSpeed 做 Actor/Critic/Reward/Reference 等模型训练和推理，Transformers 负责模型格式和状态对接，底层通过 NCCL / CUDA IPC 做高速通信 [^openrlhf][^openrlhf_readme]。
 
-![OpenRLHF Ray + vLLM 分布式架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/openrlhf-architecture.png)
+![OpenRLHF Ray + vLLM 分布式架构](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/openrlhf-architecture.png)
 
 _图 4：OpenRLHF README 中的 Ray + vLLM 架构图。它体现了 LLM RL 的常见拆法：调度层、推理引擎、训练引擎、模型权重格式、GPU 间通信。（来源：OpenRLHF README [^openrlhf_readme]）_
 
@@ -59182,7 +59182,7 @@ OpenRLHF 的实用价值在于它把几种常见部署方式做成了显式参�
 
 veRL 是 HybridFlow 论文的开源实现。它强调 single-controller（单控制器）编排、可组合的 model engine / rollout engine，以及用队列把 rollout 和 training 解耦 [^hybridflow][^verl_readme]。
 
-![veRL 项目架构图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/verl-architecture.png)
+![veRL 项目架构图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/verl-architecture.png)
 
 _图 5：veRL README 中的架构图。图中的 TransferQueue、Rollout Engine、Model Engine 和 CheckpointEngine 对应了 LLM RL 系统里的数据流、推理流、训练流和权重同步。（来源：veRL README [^verl_readme]）_
 
@@ -59201,7 +59201,7 @@ veRL 的重点是把 RL 训练抽象成一组可组合 worker。README 中强调
 
 slime 的定位更偏向大规模 RL scaling。它的 README 把核心能力概括为两点：用 Megatron + SGLang 支持高性能训练，以及通过自定义数据生成接口和 server-based engine 支持灵活 rollout [^slime_readme]。其中 Megatron 主要服务训练侧，SGLang 主要服务 rollout 侧。
 
-![slime 官方架构图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/slime-architecture.png)
+![slime 官方架构图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/slime-architecture.png)
 
 _图 6：slime README 中的架构图。训练侧是 Megatron，推理侧是 SGLang server/router，中间用 data buffer 管理 prompt、rollout 数据和自定义生成逻辑。（来源：slime README [^slime_readme]）_
 
@@ -59309,11 +59309,11 @@ obs, rewards, terms, truncs, infos = envs.step(actions)
 
 IMPALA 是这一路线的代表。大量 Actor 并行生成 trajectory，把数据发送给中心 Learner；Actor 不再把梯度发回参数服务器，而是发送完整轨迹，让 Learner 在 GPU 上连续消费 batch。由于 Actor 采样时可能使用稍旧的策略，IMPALA 用 V-trace 做 off-policy 修正；V-trace 是一种“旧样本校正”方法，用来降低策略滞后带来的偏差 [^impala]。这奠定了许多后续系统的基本形状：**采样和训练解耦，吞吐优先，再用算法处理数据过期**。
 
-![IMPALA actor-learner 架构与同步/异步时间线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/impala-actor-learner.png)
+![IMPALA actor-learner 架构与同步/异步时间线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/impala-actor-learner.png)
 
 _图 7：IMPALA 论文中的 Actor-Learner 架构和时间线。左边说明 Actor 只负责生成轨迹并从 Learner 拉取参数；右边说明 IMPALA 不再等待所有 Actor 同步完成，而是让 acting 和 learning 解耦。（来源：IMPALA 论文 [^impala]）_
 
-![IMPALA 生产/消费流水线示意](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/impala-producer-consumer-pipeline.png)
+![IMPALA 生产/消费流水线示意](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/impala-producer-consumer-pipeline.png)
 
 _图 8：IMPALA Actor-Learner 架构的生产/消费视角。Actor 是 trajectory 生产者，Learner 是 batch 消费者；虚线表示新策略权重回流到 Actor。这个回流不一定与采样严格同步，因此会产生 policy lag。（依据 IMPALA 论文 [^impala] 整理）_
 
@@ -59325,13 +59325,13 @@ Sample Factory 把 Actor-Learner 解耦推向单机高吞吐实现：异步 Acto
 - Policy worker：GPU 侧做批量 action generation，把 observation 合并成更大的 forward batch
 - Learner：消费完整轨迹做反向传播，并把新参数写入共享 GPU 内存
 
-![Sample Factory 架构图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/sample-factory-architecture.png)
+![Sample Factory 架构图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/sample-factory-architecture.png)
 
 _图 9：Sample Factory 论文中的系统架构。它把环境模拟、策略前向、反向训练拆成独立组件，用 FIFO queue 和共享内存降低通信成本。（来源：Sample Factory 论文 [^sf]）_
 
 该架构的重点在于数据流：observation 从 rollout worker 经 shared memory 到 policy worker，action 再回到 rollout worker；完整 trajectory 进入 learner；更新后的参数进入 GPU 内存，再被 policy worker 取走。
 
-![Sample Factory 生产/消费流水线示意](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/sample-factory-producer-consumer-pipeline.png)
+![Sample Factory 生产/消费流水线示意](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/sample-factory-producer-consumer-pipeline.png)
 
 _图 10：Sample Factory 的生产/消费流水线。Rollout workers 生产 observation 和 trajectory；policy workers 消费 observation 并生产 action；Learner 消费 trajectory 并更新共享权重。共享内存让三段流水线减少 Python 进程间拷贝。（依据 Sample Factory 论文 [^sf] 整理）_
 
@@ -59341,11 +59341,11 @@ _图 10：Sample Factory 的生产/消费流水线。Rollout workers 生产 obse
 
 NVIDIA Isaac Gym 把物理仿真直接搬到 GPU 上，数万个环境并行，核心收益是减少 CPU 物理引擎和 GPU 策略网络之间的逐步数据搬运 [^isaac]。
 
-![Isaac Gym Tensor API 和 GPU 物理仿真管线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/isaac-gym-pipeline.png)
+![Isaac Gym Tensor API 和 GPU 物理仿真管线](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/isaac-gym-pipeline.png)
 
 _图 11：Isaac Gym 论文中的 GPU pipeline。Learning Framework、Environment Logic、IsaacGym Tensor API 和 PhysX 都围绕 GPU tensor 交换状态、动作和配置，避免每一步都跨 CPU/GPU 拷贝。（来源：Isaac Gym 论文 [^isaac]）_
 
-![Isaac Gym GPU 内生产/消费闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/isaac-gym-producer-consumer-pipeline.png)
+![Isaac Gym GPU 内生产/消费闭环](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/isaac-gym-producer-consumer-pipeline.png)
 
 _图 12：Isaac Gym 的 GPU 内生产/消费闭环。PhysX 在 GPU 上生产 state tensor，策略网络直接消费 state tensor 并生产 action tensor，任务逻辑再把 action 写回下一轮物理仿真。核心收益是避免每个 step 的 CPU/GPU 往返搬运。（依据 Isaac Gym 论文 [^isaac] 整理）_
 
@@ -60623,7 +60623,7 @@ plot_paper_radar(
 
 **参考论文**：Liu et al., _MMBench: Is Your Multi-modal Model an All-around Player?_ 论文 Figure 1 展示了 8 个代表性 VLM 在 MMBench-test 的 20 个能力维度上的雷达图[^mmbench]。
 
-![MMBench 论文原始雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/paper-mmbench-original-radar.png)
+![MMBench 论文原始雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/paper-mmbench-original-radar.png)
 
 _图 1：MMBench 论文 Figure 1 的原始雷达图截图。它把模型结果拆到 20 个细粒度能力轴上，而不是只报告 overall accuracy。来源：MMBench 论文[^mmbench]。_
 
@@ -60651,7 +60651,7 @@ _图 1：MMBench 论文 Figure 1 的原始雷达图截图。它把模型结果�
   - Identity: 73
   - Image Quality: 45
 
-![跑完后的 MMBench 风格 VLM 雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/radar-llm-core-regression.png)
+![跑完后的 MMBench 风格 VLM 雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/radar-llm-core-regression.png)
 
 _图 2：我们跑完后的 MMBench 风格 20 维雷达图。`VLM-RL` 在 action、spatial、physical relation 上外扩，但 OCR 收缩；加入 OCR / 文档 / 表格保留集后，`VLM-RL + OCR mix` 把 OCR 轴补回来，同时保持大部分推理收益。_
 
@@ -60665,7 +60665,7 @@ _图 2：我们跑完后的 MMBench 风格 20 维雷达图。`VLM-RL` 在 action
 
 **参考论文**：Liu et al., _AgentBench: Evaluating LLMs as Agents_ 论文 Figure 1(a) 把典型 LLM 在 8 个环境上的相对表现画成雷达图，Figure 1(b) 同时给出 overall score 条形图[^agentbench]。
 
-![AgentBench 论文原始雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/paper-agentbench-original-radar.png)
+![AgentBench 论文原始雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/paper-agentbench-original-radar.png)
 
 _图 3：AgentBench 论文 Figure 1 的原始图截图。左侧是 8 个环境的雷达图，右侧是 overall score 条形图。来源：AgentBench 论文[^agentbench]。_
 
@@ -60699,7 +60699,7 @@ _图 3：AgentBench 论文 Figure 1 的原始图截图。左侧是 8 个环境�
   - WS: 44
   - WB: 33
 
-![AgentBench 风格多环境雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_industrial_training/images/radar-code-agent-tool-bench.png)
+![AgentBench 风格多环境雷达图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_industrial_training/images/radar-code-agent-tool-bench.png)
 
 _图 4：我们跑完后的 AgentBench 风格多环境雷达图。`Agent-RL` 在 OS、DB、WS 上变强，但 HH 和 DCG 没有同步提升；加 guard、错误恢复 curriculum 和跨环境混合轨迹后，能力画像更接近“整体外扩”。_
 
@@ -69073,7 +69073,7 @@ RL 训练（PPO/GRPO）比普通微调复杂，因为要同时管理多个模型
 
 本节沿着这条线索展开。我们从函数和变化率出发，逐步过渡到导数、梯度、链式法则，再看这些工具如何在策略梯度、Taylor 近似、PPO 裁剪和 GRPO 归一化中发挥作用。
 
-![梯度更新示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_math/images/rl-gradient-update.svg)
+![梯度更新示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_math/images/rl-gradient-update.svg)
 
 #### 本节路线
 
@@ -69094,7 +69094,7 @@ RL 训练（PPO/GRPO）比普通微调复杂，因为要同时管理多个模型
 
 本节从最简单的概率事件出发，一路讲到 RLHF 和 DPO 的数学内核。
 
-![策略分布、熵与 KL 示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_math/images/rl-policy-distribution.svg)
+![策略分布、熵与 KL 示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_math/images/rl-policy-distribution.svg)
 
 #### 本节路线
 
@@ -69111,7 +69111,7 @@ RL 训练（PPO/GRPO）比普通微调复杂，因为要同时管理多个模型
 
 第 3 章介绍了贝尔曼方程 $V(s) = R(s) + \gamma\sum_{s'}P(s'|s,a)V(s')$，它描述了单个状态的价值。但在实际计算中需要依次解决三个问题：如何同时表达所有状态的方程、状态空间过大时如何近似、如何保证迭代过程的稳定性。D.1 模块展示每个问题对应的线性代数工具，以及它们如何逐层组合。
 
-![两状态贝尔曼方程示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_math/images/rl-two-state-bellman.svg)
+![两状态贝尔曼方程示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_math/images/rl-two-state-bellman.svg)
 
 #### 内容概览
 
@@ -69137,7 +69137,7 @@ RL 训练（PPO/GRPO）比普通微调复杂，因为要同时管理多个模型
 
 强化学习里的数据来自随机交互——策略随机选动作，环境随机给反馈。要理解这些随机性，就需要概率论。这一节按概率论的自然顺序展开：先定义样本空间、事件和随机变量，再讲概率、条件概率、期望和方差，最后进入蒙特卡洛估计、重要性采样和贝尔曼期望方程。
 
-![随机轨迹与期望价值示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/c67362e33ded002a1b98d989f8ec6c2604185338/docs/appendix_math/images/rl-trajectory-expectation.svg)
+![随机轨迹与期望价值示意图](https://raw.githubusercontent.com/walkinglabs/hands-on-modern-rl/69a00af3e21980e2d1adec3d7a9e25ab7a66539d/docs/appendix_math/images/rl-trajectory-expectation.svg)
 
 #### 本节路线
 
