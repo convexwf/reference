@@ -12,7 +12,7 @@ tags:
   - "hyperledger"
   - "fintech"
 published_at: "2016-06-08"
-updated_at: "2026-09-04"
+updated_at: "2026-11-28"
 ---
 
 # 区块链技术指南
@@ -24,15 +24,9 @@ updated_at: "2026-09-04"
 | 文档标题 | 区块链技术指南 |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [yeasy/blockchain_guide](https://github.com/yeasy/blockchain_guide) |
-| 锁定提交 | [a8c0c9191b7b](https://github.com/yeasy/blockchain_guide/commit/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867) |
-| 提交时间 | 2026-10-06T19:27:30-07:00 |
-| 生成器版本 | `generic@1;engine@9` |
-
-> 本文件由 reference 仓库自动生成。请修改上游源文件或本仓库的清单/适配器后重新生成，不要直接编辑此文件。
-
-## 阅读说明
-
-本文档按清单中的阅读顺序合并上游 Markdown。图片被改写为锁定提交的 GitHub Raw 链接，章节内有效的本地文档链接被改写为同一提交的 GitHub 源文件链接。
+| 锁定提交 | [5e5d259d22ce](https://github.com/yeasy/blockchain_guide/commit/5e5d259d22ce61ce61cf2172e2252f9addd508e3) |
+| 提交时间 | 2026-11-28T23:04:31-08:00 |
+| 生成器版本 | `generic@1;engine@12` |
 
 ## 目录
 
@@ -215,19 +209,13 @@ updated_at: "2026-09-04"
 
 ### 本书简介
 
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-[![GitHub stars](https://img.shields.io/github/stars/yeasy/blockchain_guide?style=social)](https://github.com/yeasy/blockchain_guide)
-[![Release](https://img.shields.io/github/release/yeasy/blockchain_guide.svg)](https://github.com/yeasy/blockchain_guide/releases)
-[![Online Reading](https://img.shields.io/badge/在线阅读-GitBook-brightgreen)](https://yeasy.gitbook.io/blockchain_guide)
-[![PDF](https://img.shields.io/badge/PDF-下载-orange)](https://github.com/yeasy/blockchain_guide/releases/latest)
+从分布式记账原理出发，理解比特币与以太坊，并动手部署 Fabric 网络、开发链码。
 
-> 从原理到实践，系统掌握区块链核心技术与企业级应用
+**[在 GitBook 阅读第一章 · 区块链的诞生](https://yeasy.gitbook.io/blockchain_guide/01_history)**
 
-![区块链技术指南封面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/cover.jpg)
+[全书目录（GitHub）](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/blockchain_guide/releases/latest)
 
-
-
----
+![区块链技术指南封面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/cover.jpg)
 
 #### 关于本书
 
@@ -237,23 +225,24 @@ updated_at: "2026-09-04"
 
 本书希望能客观探索区块链概念的来龙去脉，剖析关键技术和原理，同时以 Linux 基金会生态中的重要开源分布式账本项目——超级账本为例讲解具体应用。在开发超级账本项目，以及为企业设计方案过程中，笔者积累了一些实践经验，也通过本书分享出来，希望能有助于分布式账本科技的发展和应用。
 
-#### 目标读者
+本书面向对区块链和金融科技感兴趣的读者。没有技术背景的读者可以先读基础和应用场景。
 
-- **区块链入门者**：对区块链技术充满好奇，希望系统了解其原理和应用
-- **以太坊开发者**：希望掌握智能合约开发与 DeFi 生态
-- **企业级应用者**：需要设计和部署超级账本解决方案的技术人员
-- **架构师**：需要设计高可用、高性能区块链系统的资深工程师
+#### 从哪里开始
 
-#### 五分钟快速上手
+- **区块链基础** · 先读[区块链的诞生](https://yeasy.gitbook.io/blockchain_guide/01_history)、[核心技术概览](https://yeasy.gitbook.io/blockchain_guide/02_overview)和[典型应用场景](https://yeasy.gitbook.io/blockchain_guide/03_scenario)，再从[比特币](https://yeasy.gitbook.io/blockchain_guide/06_bitcoin)了解公链的工作原理。
+- **以太坊开发** · 先读[以太坊](https://yeasy.gitbook.io/blockchain_guide/07_ethereum)的核心概念，再做[智能合约开发实验](https://yeasy.gitbook.io/blockchain_guide/07_ethereum/smart_contract_labs)，最后选读 [Web3 与去中心化金融](https://yeasy.gitbook.io/blockchain_guide/12_web3)。
+- **企业级 Fabric 实践** · 从[安装与部署](https://yeasy.gitbook.io/blockchain_guide/09_fabric_deploy)开始，学习[管理 Fabric 网络](https://yeasy.gitbook.io/blockchain_guide/10_fabric_op)，再按[信息公证链码示例](https://yeasy.gitbook.io/blockchain_guide/11_app_dev/chaincode_example01)练习应用开发。
 
-“5 分钟理解区块链”——跟随以下步骤快速掌握核心概念：
+<details>
 
-1. **区块链基础**（第 1-2 章）：理解区块链的起源、定义、演化与关键挑战
-2. **应用场景**（第 3 章）：了解金融、溯源、政务等领域的落地形态与失败案例
-3. **核心机制**（第 4-5 章）：探索一致性、共识算法与密码学安全
-4. **比特币与以太坊**（第 6-7 章）：掌握主流公链的工作原理、设计与智能合约能力
-5. **企业级应用**（第 8-11 章）：了解超级账本 Fabric 的权限、通道、背书机制，并动手开发链码
-6. **架构与前沿**（第 12-15 章）：学习 Web3 与 DeFi、Fabric 架构设计、区块链服务平台与前沿趋势
+<summary>全书结构</summary>
+
+- **基础与应用（第 1–3 章）** · 介绍区块链的起源、定义和关键挑战，并从[典型应用场景](https://yeasy.gitbook.io/blockchain_guide/03_scenario)考察金融、溯源、政务和失败案例。
+- **核心机制（第 4–5 章）** · 学习[分布式系统核心技术](https://yeasy.gitbook.io/blockchain_guide/04_distributed_system)中的一致性和共识，再读[密码学与区块链安全](https://yeasy.gitbook.io/blockchain_guide/05_crypto)。
+- **公链与企业实践（第 6–12 章）** · 探索比特币、以太坊和 Web3，从[超级账本](https://yeasy.gitbook.io/blockchain_guide/08_hyperledger)了解 Fabric 的权限、通道和背书机制，并练习链码开发。
+- **架构与前沿（第 13–15 章）** · 读完基础和核心机制后，从 [Fabric 架构与设计](https://yeasy.gitbook.io/blockchain_guide/13_fabric_design)了解高可用、高性能账本的设计，再读[区块链服务平台](https://yeasy.gitbook.io/blockchain_guide/14_baas)和[前沿趋势](https://yeasy.gitbook.io/blockchain_guide/15_frontiers)。
+
+</details>
 
 #### 学习路线图
 
@@ -272,48 +261,40 @@ graph LR
     Role4 --> End4["系统设计与创新"]
 ```
 
-| 读者角色 | 学习重点 | 核心成果 |
-|---------|---------|---------|
-| **技术入门** | 第 1-3 章 → 第 6 章 | 理解区块链基础概念、应用场景与比特币实现 |
-| **以太坊开发者** | 第 1-2 章 → 第 7 章 → 第 12 章 | 掌握智能合约开发与 DeFi 生态 |
-| **企业级应用** | 第 1-2 章 → 第 8-11 章 → 第 13 章 | 设计与部署超级账本解决方案，并开发链码 |
-| **架构师** | 第 1-5 章 → 第 13-15 章 | 设计高可用、高性能的区块链系统 |
+<details>
 
-#### 阅读使用
+<summary>本地预览与 PDF 预览版</summary>
 
-本书适用于对区块链技术感兴趣，且具备一定金融科技基础的读者；无技术背景的读者也可以从中了解到区块链技术的现状。
-
-**在线阅读**：https://yeasy.gitbook.io/blockchain_guide/
-
-**本地阅读**（先安装 [mdPress](https://github.com/yeasy/mdpress)）：
+使用 [mdPress](https://github.com/yeasy/mdpress) 在仓库根目录启动本地预览，再打开 `http://localhost:9000`。
 
 ```bash
 brew tap yeasy/tap && brew install mdpress
 mdpress serve
 ```
 
-#### 下载离线版本
+[默认分支 PDF 预览版](https://github.com/yeasy/blockchain_guide/releases/download/preview-pdf/blockchain_guide.pdf)随主线更新，正式版本以发布页为准。
 
-本书提供 PDF 版本供离线阅读，可前往 [GitHub Releases](https://github.com/yeasy/blockchain_guide/releases/latest) 页面下载最新版本。
+</details>
 
-如需获取默认分支自动更新的预览版，可直接下载 [blockchain_guide.pdf](https://github.com/yeasy/blockchain_guide/releases/download/preview-pdf/blockchain_guide.pdf)。该文件会随主线更新覆盖，不代表正式发布版本。
+#### 延伸阅读
 
-#### 进阶学习
+<details>
 
+<summary>纸质书《区块链原理、设计与应用》与勘误</summary>
 
-![区块链原理、设计与应用 第二版](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/_images/blockchain_book2.png)
+《区块链原理、设计与应用（第 2 版）》围绕超级账本 Fabric 2.x 展开，详细介绍区块链和分布式账本的核心技术，以及企业分布式账本方案的设计、架构和应用。实践时可查阅 [Fabric 官方发布说明](https://github.com/hyperledger/fabric/releases)确认版本。该书已有多种语言版本，有意者欢迎与作者联系。
 
+![区块链原理、设计与应用第二版封面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/_images/blockchain_book2.png)
 
-《[区块链原理、设计与应用 第 2 版](https://item.jd.com/12159265.html)》 成书时围绕超级账本 Fabric 2.x 展开，详细介绍了区块链和分布式账本领域的核心技术，以及企业分布式账本方案的设计、架构和应用。截至 2026 年，Fabric 社区同时维护 2.5 LTS 和 3.x 发布线，读者实践时应结合官方文档确认当前版本。欢迎大家阅读并反馈建议。本书已被译为多国语言发行，有意者欢迎与作者联系。
+第 2 版 · [京东图书](https://item.jd.com/12935394.html) · [当当图书](https://product.dangdang.com/28996031.html) · [勘误表](https://github.com/yeasy/blockchain_guide/wiki/%E3%80%8A%E5%8C%BA%E5%9D%97%E9%93%BE%E5%8E%9F%E7%90%86%E3%80%81%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BA%94%E7%94%A8%E3%80%8B2%E7%89%88%E5%8B%98%E8%AF%AF%E8%A1%A8)
 
-* [京东图书](https://item.jd.com/12935394.html)
-* [当当图书](https://product.dangdang.com/28996031.html)
+[初版（京东）](https://item.jd.com/12159265.html)
 
-如果发现疏漏，欢迎提交到 [勘误表](https://github.com/yeasy/blockchain_guide/wiki/%E3%80%8A%E5%8C%BA%E5%9D%97%E9%93%BE%E5%8E%9F%E7%90%86%E3%80%81%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BA%94%E7%94%A8%E3%80%8B2%E7%89%88%E5%8B%98%E8%AF%AF%E8%A1%A8)。
+</details>
 
-#### 推荐阅读
+<details>
 
-本书是技术丛书的一部分。以下书籍与本书形成互补：
+<summary>系列图书</summary>
 
 | 书名 | 与本书的关系 |
 |------|------------|
@@ -322,39 +303,39 @@ mdpress serve
 | [《智能体 AI 权威指南》](https://yeasy.gitbook.io/agentic_ai_guide) | AI 智能体与区块链结合的前沿探索 |
 | [《零基础学 AI》](https://yeasy.gitbook.io/ai_beginner_guide) | AI 基础入门，理解 AI + Web3 融合趋势 |
 
-#### 参与贡献
+</details>
 
-欢迎 [参与维护项目](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/contribute.md)。
+#### 反馈与贡献
 
-* [修订记录](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/revision.md)
+欢迎 [参与维护项目](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/contribute.md)。
+
+* [修订记录](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/revision.md)
 * [贡献者名单](https://github.com/yeasy/blockchain_guide/graphs/contributors)
 
-#### 支持鼓励
+<details>
 
-欢迎鼓励一杯 coffee~
+<summary>读者交流与支持</summary>
 
-
-![coffee](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/_images/coffee.jpeg)
-
-
-#### 在线交流
-
-欢迎大家加入区块链技术讨论群：
+区块链技术讨论 QQ 群
 
 * QQ 群  IV：364824846（可加）
 * QQ 群 III：414919574（已满）
 * QQ 群  II：523889325（已满）
 * QQ 群   I：335626996（已满）
 
+感谢支持本书，欢迎请作者喝一杯咖啡。
+
+![请作者喝咖啡的二维码](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/_images/coffee.jpeg)
+
+[查看《区块链技术指南》的 Star History](https://star-history.com/#yeasy/blockchain_guide&Date)。
+
+</details>
+
 #### 许可证
 
 本书采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可证。
 
 您可以自由分享和演绎，但需署名、非商业使用、相同方式共享。
-
-#### Star History
-
-[查看《区块链技术指南》的 Star History](https://star-history.com/#yeasy/blockchain_guide&Date)。
 
 ## 区块链的诞生
 
@@ -392,7 +373,7 @@ mdpress serve
 
 科技创新往往不是孤立的。记账科技的发展也与众多科技和商业成果的出现息息相关，特别是商业贸易、计算技术、数据处理等，如下图所示。
 
-![记账科技的演化](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/ledger_history.png)
+![记账科技的演化](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/ledger_history.png)
 
 下面笔者将具体讲述不同阶段中记账科技的发展状况。
 
@@ -402,7 +383,7 @@ mdpress serve
 
 已知最早的账本是“库辛（Kushim）泥板”，于 1929 年发掘于幼发拉底河下游右岸的伊拉克境内。据鉴定，库辛泥板属于公元前 3500 ~ 前 3000 年的乌鲁克城（Uruk，美索不达米亚西南部苏美尔人的古城），其内容据破译为“37 个月收到了 29086 单位的大麦，并由库辛签核”。如下图所示。
 
-![乌鲁克城的库辛泥板](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/kushim.jpg)
+![乌鲁克城的库辛泥板](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/kushim.jpg)
 
 库辛泥板同时也是目前已知的最古老的人类文字记录。除了昙花一现的苏美尔文明，在古中国、古埃及、古希腊、古罗马等人类早期文明中，都不乏与记账相关的考古发现。
 
@@ -487,21 +468,21 @@ mdpress serve
 
 实际上，可以很容易设计出一个简单粗暴的分布式记账结构，如下图所示方案（一）。多方均允许对账本进行任意读写，一旦发生新的交易即追加到账本上。这种情况下，如果参与多方均诚实可靠，则该方案可以正常工作；但是一旦有参与方恶意篡改已发生过的记录，则无法确保账本记录的正确性。
 
-![方案（一）：简单分布式记账结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/dlt-01.png)
+![方案（一）：简单分布式记账结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/dlt-01.png)
 
 为了防止有参与者对交易记录进行篡改，需要引入一定的验证机制。很自然，可以借鉴信息安全领域的数字摘要（Digital Digest）技术，从而改进为方案（二）。每次当有新的交易记录被追加到账本上时，参与各方可以使用 Hash 算法对完整的交易历史计算数字摘要，获取当前交易历史的“指纹”。此后任意时刻，每个参与方都可以对交易历史重新计算数字摘要，一旦发现指纹不匹配，则说明交易记录被篡改过。同时，通过追踪指纹改变位置，可以定位到被篡改的交易记录。
 
-![方案（二）：带有数字摘要验证的分布式记账](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/dlt-02.png)
+![方案（二）：带有数字摘要验证的分布式记账](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/dlt-02.png)
 
 方案（二）可以解决账本记录防篡改的问题，然而在实际生产应用时，仍存在较大缺陷。由于每次追加新的交易记录时需要从头对所有的历史数据计算数字摘要，当已存在大量交易历史时，数字摘要计算成本将变得很高。而且，随着新交易的发生，计算耗费将越来越大，系统扩展性很差。
 
 为了解决可扩展性的问题，需要进一步改进为方案（三）。注意到每次摘要已经确保了从头开始到摘要位置的完整历史，当新的交易发生后，实际上需要进行额外验证的只是新的交易，即增量部分。因此，计算摘要的过程可以改进为对旧的摘要值再加上新的交易内容进行验证。这样就既解决了防篡改问题，又解决了可扩展性问题。
 
-![方案（三）：带有数字摘要验证的可扩展的分布式记账](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/dlt-03.png)
+![方案（三）：带有数字摘要验证的可扩展的分布式记账](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/dlt-03.png)
 
 实际上，读者可能已经注意到，方案（三）中的账本结构正是一个区块链结构（如下图所示）。可见，从分布式记账的基本问题出发，可以自然推导出区块链结构，这也说明了**对于分布式记账问题，区块链结构是一个简洁有效的天然答案**。
 
-![区块链结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/blockchain.png)
+![区块链结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/blockchain.png)
 
 *注：当然，区块链结构也并非解决分布式记账问题的唯一答案，实际上，除了简单的线性队列结构，也有人提出采用树或图结构。*
 
@@ -509,7 +490,7 @@ mdpress serve
 
 区块链结构的首次大规模应用是在比特币项目。从比特币项目诞生之日算起，区块链已在全球掀起了三次热潮。
 
-![区块链的三次热潮](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/3-hops.png)
+![区块链的三次热潮](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/3-hops.png)
 
 第一波热潮出现在 2013 年左右。比特币项目上线后，很长一段时间里并未获得太多关注。直到比特币价格发生增长，各种加密货币项目纷纷出现，隐藏在其后的区块链结构才首次引发大家的兴趣。2014 年起，区块链这个术语开始频繁出现，但更多集中在加密货币和相关技术领域。
 
@@ -559,19 +540,19 @@ mdpress serve
 
 加密货币前后经历了 30 多年的探索，比较典型的成果包括 [e-Cash](https://doi.org/10.1007/978-1-4757-0602-4_18)、[Hashcash](http://www.hashcash.org/)、[B-money](http://www.weidai.com/bmoney.txt) 和 Bit Gold 等。
 
-![David Chaum](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/David_Chaum.jpg)
+![David Chaum](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/David_Chaum.jpg)
 
 1983 年，时任加州大学圣塔芭芭拉分校教授的 [David Chaum](https://en.wikipedia.org/wiki/David_Chaum) 最早在论文《Blind Signatures for Untraceable Payments》中提出了 [e-Cash](https://doi.org/10.1007/978-1-4757-0602-4_18)，并于 1989 年创建了 [DigiCash](https://en.wikipedia.org/wiki/Digicash) 公司。ecash 系统是首个尝试实现不可追踪（untraceable）的匿名数字货币，基于 David Chaum 自己发明的盲签名技术，曾被应用于部分银行的小额支付系统中。ecash 虽然不可追踪，但仍依赖中心化机构（银行）的协助，同期也由于信用卡体系的快速崛起，DigiCash 公司最终于 1998 年宣告破产。鉴于 David Chaum 在数字货币研究领域发展早期的贡献，有人认为他是“数字货币之父”。值得一提的是，David Chaum 目前仍活跃在数字货币领域，期待他能做出更重要的贡献。
 
-![Adam Back](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/Adam_Back.jpg)
+![Adam Back](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/Adam_Back.jpg)
 
 1997 年，Adam Back 提出了 [Hashcash](http://www.hashcash.org/)，来解决邮件系统中“拒绝服务攻击（Denial of Service，DoS）”与垃圾邮件问题（该思路后来也被用于博客评论垃圾信息等场景）。Hashcash 应用工作量证明（Proof of Work，PoW）机制来获取额度，该机制后来被比特币所采用。类似思想最早曾在 1993 年的论文《Pricing via processing or combating junk mail》中提出。
 
-![Wei Dai](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/Wei_Dai.jpg)
+![Wei Dai](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/Wei_Dai.jpg)
 
 1998 年，刚大学毕业的华人[Wei Dai](http://www.weidai.com/) （戴维）提出了 [B-money](http://www.weidai.com/bmoney.txt) 的设计，这是首个不依赖中心化机构的匿名数字货币方案。B-money 引入工作量证明的思想来解决数字货币产生的问题，指出任何人都可以发行一定量的货币，只要他可以给出某个复杂计算问题（未说明是用 Hash 计算）的答案，货币的发行量将跟问题的计算代价成正比。并且，任何人（或部分参与者）都可以维护一套账本，构成一套初级的 P2P 网络，使用者在网络内通过对带签名的交易消息的广播来实现转账的确认。B-money 是去中心化数字货币领域里程碑式的成果，为后面比特币的出现奠定了基础。从设计上看，B-money 已经很好地解决了货币发行的问题，但是未能解决“双花”问题，也未能指出如何有效、安全地维护账本，最终未能实现。
 
-![Nick Szabo](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/Nick_Szabo.jpg)
+![Nick Szabo](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/Nick_Szabo.jpg)
 
 同年，[Nick Szabo](https://unenumerated.blogspot.com/) 也提出了名为 [Bit Gold](https://unenumerated.blogspot.com/2005/12/bit-gold.html) 的去中心化数字货币设计。系统中将解决密码学难题（challenge string）作为发行货币的前提，并且上一个难题的结果作为下一个难题生成的参数。对方案的确认需要系统中大多数参与者确认。该方案最终也并未实现。
 
@@ -615,7 +596,7 @@ mdpress serve
 
 这个交易记录系统要能准确、公正地记录发生过的每一笔交易，并且无法被恶意篡改。对比已有的银行系统，可以看出，现有的银行机制作为金融交易的第三方中介机构，有代价地提供了交易记录服务。如果参与交易的多方都完全相信银行的记录（数据库），就不存在信任问题。可是如果是更大范围（甚至跨多家银行）进行流通的货币呢？哪家银行的系统能提供完全可靠不中断的服务呢？唯一可能的方案是一套分布式账本。这个账本可以被所有用户自由访问，而且任何个体都无法对所记录的数据进行恶意篡改和控制。为了实现这样一个前所未有的账本系统，比特币网络巧妙地设计了区块链结构，提供了可靠、无法被篡改的数字货币账本功能。
 
-比特币网络中，货币的发行是通过比特币协议来规定的。货币总量受到控制，发行速度按协议规则阶梯式递减——每 21 万个区块（约四年）区块奖励减半一次，而非根据经济状况自动调节；自动调整的是挖矿难度（每 2016 个区块一次），用于稳定约十分钟的出块间隔。总量恒定意味着长期发行率趋近于零，但购买力和价格仍由市场供需决定，不能仅凭发行规则推出通胀或通缩（参见 [6.1 比特币简介](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/intro.md)）。
+比特币网络中，货币的发行是通过比特币协议来规定的。货币总量受到控制，发行速度按协议规则阶梯式递减——每 21 万个区块（约四年）区块奖励减半一次，而非根据经济状况自动调节；自动调整的是挖矿难度（每 2016 个区块一次），用于稳定约十分钟的出块间隔。总量恒定意味着长期发行率趋近于零，但购买力和价格仍由市场供需决定，不能仅凭发行规则推出通胀或通缩（参见 [6.1 比特币简介](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/intro.md)）。
 
 此外，也要看到，作为社会学实验，比特币已经获得了某种成功，特别是基于区块链技术，已经出现了许多颇有价值的商业场景和创新技术。但这绝不意味着比特币自身必然能够进入未来的商业体系中。比特币自身价值的波动十分剧烈；同时由于账目公开可查，通过分析仍有较大概率追踪到实际使用者；比特币系统在管理环节上仍然依赖中心化的机制。
 
@@ -674,7 +655,7 @@ mdpress serve
 
 实际上，区块链可以有效地实现大规模信息和个体的自主化连接。因此，所有与信息、价值（包括货币、证券、专利、版权、数字商品、实际物品等）、信用等相关的交换过程，都将可能从区块链技术中得到启发或直接受益。但这个过程绝不是一蹴而就的，需要长时间的探索和论证。
 
-![区块链影响的交换过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/01_history/_images/application_circle.png)
+![区块链影响的交换过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/01_history/_images/application_circle.png)
 
 本书将在后续章节中通过具体的案例来讲解区块链的多个典型商业应用场景。
 
@@ -745,7 +726,7 @@ mdpress serve
 
 区块链的目标是实现一个分布的数据记录账本，这个账本只允许添加、不允许删除。账本底层的基本结构是一个线性的链表。链表由一个个“区块”串联组成（如下图所示），后继区块中记录前导区块的哈希（Hash）值。某个区块（以及块里的交易）是否合法，可通过计算 Hash 值的方式进行快速检验。网络中节点可以提议添加一个新的区块，但必须经过共识机制来对区块达成确认。
 
-![区块链结构示例](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/02_overview/_images/blockchain_example.png)
+![区块链结构示例](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/02_overview/_images/blockchain_example.png)
 
 ##### 以比特币为例理解区块链工作过程
 
@@ -788,7 +769,7 @@ mdpress serve
 
 ##### 区块链与分布式记账
 
-![复式记账的账本](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/02_overview/_images/ledger.jpg)
+![复式记账的账本](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/02_overview/_images/ledger.jpg)
 
 [现代复式记账系统](https://zh.wikipedia.org/wiki/%E5%A4%8D%E5%BC%8F%E7%B0%BF%E8%AE%B0)最早出现在文艺复兴时期的意大利，直到今天仍是会计学科的核心方法。复式记账法对每一笔账目同时记录来源和去向，首次将对账验证功能嵌入记账过程，提升了记账过程的可靠性和可追查性。区块链则实现了完整交易历史的记录和保护。
 
@@ -818,7 +799,7 @@ mdpress serve
 
 对于信任度和中心化程度的关系，对于大部分场景都可以绘制如下所示的曲线。一般地，去中心化程度越高，信任度会越好。但两者的关系并非线性那么简单。随着独立控制方和关键资源分布更广，前期的信任度往往会增长较快；到了一定程度后，如果算力、权益、开发权或基础设施仍集中在少数主体手中，单纯增加节点数量并不会明显改善信任度。
 
-![信任度和去中心化程度](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/02_overview/_images/trust_curve.png)
+![信任度和去中心化程度](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/02_overview/_images/trust_curve.png)
 
 另外，根据使用目的和场景的不同，又可以分为以数字货币为目的的货币链，以记录产权为目的的产权链，以众筹为目的的众筹链等，也有不局限特定应用场景的所谓通用链。通用链因为要兼顾不同场景下的应用特点，在设计上需要考虑更加全面。
 
@@ -911,7 +892,7 @@ mdpress serve
 
 2014 年 3 月，Mt.Gox 交易所宣称其保存的 85 万枚比特币被盗，直接导致破产。
 
-2016 年 6 月 17 日，发生 [DAO 系统漏洞被利用](https://blog.ethereum.org/2016/06/17/critical-update-re-dao-vulnerability) 事件，直接导致价值 5000 万美元的数字货币被利用者获取。这一事件催生了智能合约安全审计行业的发展。尽管对于这件事情的反思还在进行中，但事实再次证明，目前基于区块链技术进行生产应用时，务必要细心谨慎地进行设计和验证。必要时，甚至要引入“形式化验证”和人工审核机制。（详见第三章“[失败案例分析](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/03_scenario/failure.md)”中的深入讨论。）
+2016 年 6 月 17 日，发生 [DAO 系统漏洞被利用](https://blog.ethereum.org/2016/06/17/critical-update-re-dao-vulnerability) 事件，直接导致价值 5000 万美元的数字货币被利用者获取。这一事件催生了智能合约安全审计行业的发展。尽管对于这件事情的反思还在进行中，但事实再次证明，目前基于区块链技术进行生产应用时，务必要细心谨慎地进行设计和验证。必要时，甚至要引入“形式化验证”和人工审核机制。（详见第三章“[失败案例分析](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/03_scenario/failure.md)”中的深入讨论。）
 
 2018 年 3 月，币安交易所被黑客攻击，造成用户持有比特币被大量卖出。虽然事后进行了追回，但仍在短期内对市场价格造成了巨大冲击。
 
@@ -946,7 +927,7 @@ LevelDB、RocksDB 等键值数据库，具备很高的随机写和顺序读、�
 
 关于区块链技术发展趋势的探讨和争论，自其诞生之日起就从未停息。或许，读者可以从现代计算技术的演变史中得到一些启发。
 
-![现代计算技术的演变史，笔者于某次技术交流会中提出](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/02_overview/_images/computing_history.png)
+![现代计算技术的演变史，笔者于某次技术交流会中提出](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/02_overview/_images/computing_history.png)
 
 以云计算为代表的现代计算技术，其发展历史上有若干重要的时间点和事件：
 
@@ -969,7 +950,7 @@ LevelDB、RocksDB 等键值数据库，具备很高的随机写和顺序读、�
 
 最后，**事物的发展往往是延续的、长期的。** 新生事物大多数不是凭空而生，往往是解决了先贤未能解决的问题，或是出现了之前未曾出现过的场景。区块链技术正在与 **AI（智能体经济）**、**DePIN（去中心化物理基础设施）** 和 **RWA（现实世界资产）** 深度融合，这正是技术延续和扩展的体现。
 
-![坚持还是放弃？](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/02_overview/_images/near_dream.jpg)
+![坚持还是放弃？](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/02_overview/_images/near_dream.jpg)
 
 目前，区块链在金融相关领域的应用相对成熟，其他方向尚处于初步实践阶段。2018 年 3 月，国际银行间金融电信协会（The Society for Worldwide Interbank Financial Telecommunication，SWIFT）公布了基于 Hyperledger Fabric 1.0 的 Nostro 账户对账 DLT 概念验证结果。该 PoC 有 34 家银行参与，证明相关方案可以满足自动化实时流动性监控和对账所需的部分业务功能与数据丰富度；但报告同时指出，要支撑大规模、任务关键型全球金融基础设施，还需要解决实时流动性报告、标准接口、通道规模和技术成熟度等前提条件。因此，它更适合作为企业级 DLT 的重要验证案例，而不是已经生产化落地的结论。
 
@@ -1082,7 +1063,7 @@ LevelDB、RocksDB 等键值数据库，具备很高的随机写和顺序读、�
 
 以区块链技术为基础的数字货币的出现，对货币的研究和实践都提出了新的启发，被认为有可能促使这一领域发生革命性变化。
 
-除了众所周知的比特币等数字货币实验之外，还有诸多金融机构进行了有意义的尝试，尤其是各国央行积极推进的法定数字货币（Central Bank Digital Currency，CBDC）研究与试点。中国人民银行自 2014 年起便开始研究数字货币，并推出了数字人民币（e-CNY）进行大规模试点；加拿大、英国、新加坡、欧盟等也纷纷启动了各自的 CBDC 探索项目。关于 CBDC 的技术架构、设计理念和全球进展，详见本章“[央行数字货币（CBDC）](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/03_scenario/cbdc.md)”一节。
+除了众所周知的比特币等数字货币实验之外，还有诸多金融机构进行了有意义的尝试，尤其是各国央行积极推进的法定数字货币（Central Bank Digital Currency，CBDC）研究与试点。中国人民银行自 2014 年起便开始研究数字货币，并推出了数字人民币（e-CNY）进行大规模试点；加拿大、英国、新加坡、欧盟等也纷纷启动了各自的 CBDC 探索项目。关于 CBDC 的技术架构、设计理念和全球进展，详见本章“[央行数字货币（CBDC）](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/03_scenario/cbdc.md)”一节。
 
 ##### 支付清结算业务
 
@@ -2193,31 +2174,29 @@ Paxos 保证的是安全性：一旦某个值被多数接受者选定，就不�
 
 一种情况是同一时间片段（如一个提案周期）内只有一个提案者，这时可以退化到单提案者的情形。需要设计一种机制来保障提案者的正确产生，例如按照时间、序列、或者大家猜拳（出一个参数来比较）之类。考虑到分布式系统要处理的工作量很大，这个过程要尽量高效，满足这一条件的机制非常难设计。
 
-另一种情况是允许同一时间片段内可以出现多个提案者。那同一个节点可能收到多份提案，怎么对它们进行区分呢？如果一个节点只接受它收到的首个提案，将导致不同节点可能接受不同的提案。很自然地，提案需要带上不同的序号。节点根据序号来判断接受哪个提案。通常采用递增序号，选择接受序号最大的提案。这是因为旧提案可能基于过期数据，导致失败概率更大。
+另一种情况是允许同一时间片段内可以出现多个提案者。那同一个节点可能收到多份提案，怎么对它们进行区分呢？如果一个节点只接受它收到的首个提案，将导致不同节点可能接受不同的提案。很自然地，提案需要带上不同的序号。节点根据序号来判断接受哪个提案。提案编号必须有全序且互不重复。接受者用编号落实对准备请求的承诺，提案者则根据准备阶段的回复选择提案值。
 
 如何为提案分配序号呢？一种可能方案是每个节点的提案数字区间彼此隔离开，互相不冲突。为了满足递增的需求可以配合用时间戳作为前缀字段。
 
-同时允许多个提案，意味着很可能单个提案人无法集齐足够多的投票；另一方面，提案者即便收到了多数接受者的投票，也不敢说就一定通过。因为在此过程中投票者无法获知其他投票人的结果，也无法确认提案人是否收到了自己的投票。因此，需要实现两个阶段的提交过程。
+多个提案可能并发。为了保证后来选定的提案与已选定的提案取值一致，Paxos 使用两个阶段。
 
 ###### 两阶段的提交
 
-提案者发出提案申请之后，会收到来自接受者的反馈。一种结果是提案被大多数接受者接受了，一种结果是没被接受。没被接受的话，可以过会再重试。即便收到来自大多数接受者的答复，也不能认为就最终确认了。因为这些接受者自己并不知道自己刚答复的提案可以构成大多数的一致意见。
+准备阶段的回复包含接受者对编号的承诺，以及它已接受的最高编号提案（如有）。提案者收到多数接受者的承诺后，依据这些回复选定要提交的值，并发送接受请求。
 
-很自然的，需要引入新的一个阶段，即提案者在第一阶段拿到所有的反馈后，需要再次判断这个提案是否得到大多数的支持，如果支持则需要对其进行最终确认。
-
-Paxos 里面对这两个阶段分别命名为准备（Prepare）和提交（Commit）。准备阶段通过承诺不再接受旧编号提案来解决对哪个提案内容进行确认的问题，提交阶段解决多数派确认最终值的问题。
+Paxos 里面对这两个阶段分别命名为准备（Prepare）和接受（Accept）。准备阶段通过承诺不再接受旧编号提案来解决对哪个提案内容进行确认的问题，接受阶段解决多数派确认最终值的问题。
 
 **准备阶段**：
 
 * 提案者向多个接受者发送计划提交的提案编号 n，试探是否可以锁定多数接受者的支持；
 * 接受者 i 收到提案编号 n，检查已经承诺过的最大准备编号 M_i。如果 n > M_i，则向提案者承诺不再接受编号小于 n 的提案，返回自己已经接受过的最高编号提案 P_i（如果还未接受过任何提案，则为空），并更新 M_i = n。这一步让提案者获知可能已经被选定的旧值。
 
-**提交阶段**：
+**接受阶段**：
 
-* 某个提案者如果收到大多数接受者的回复（表示大部分人收到了 n），则准备发出带有 n 的提交消息。如果收到的回复中带有提案 P_i（说明自己看到的信息过期），则替换选编号最大的 P_i 的值为提案值；否则指定一个新提案值。如果没收到大多数回复，则再次发出请求；
-* 接受者 i 收到序号为 n 的提交消息，如果自己尚未承诺过大于 n 的准备请求（即 n >= M_i），则接受该提案，并把已接受提案 P_i 更新为编号 n 的提案；否则拒绝或忽略该提交消息。
+* 提案者收到多数接受者对 n 的承诺后，即可发送带有 n 的接受请求（Accept）。如果收到的回复中带有提案 P_i，则采用其中编号最大的 P_i 的值；否则指定一个新提案值。如果没收到大多数回复，则再次发出请求；
+* 接受者 i 收到序号为 n 的接受请求，如果自己尚未承诺过大于 n 的准备请求（即 n >= M_i），则接受该提案，并把已接受提案 P_i 更新为编号 n 的提案；否则拒绝或忽略该提交消息。
 
-一旦多数接受者接受了共同的提案值，则形成决议，成为最终确认。之后可以开始新一轮的提交确认。
+同一编号的提案被多数接受者接受时，该提案及其值即被选定。
 
 需要注意，Paxos 并不一定能保证每一轮都能提交提案。
 
@@ -2323,7 +2302,7 @@ PBFT 算法和 Raft 算法都通过领导者简化正常路径，但故障模型
 
 比特币网络在设计时使用了 PoW（Proof of Work）的概率型算法思路，从如下两个角度解决大规模场景下的拜占庭容错问题。
 
-首先，限制一段时间内整个网络中出现提案的个数（通过工作量证明来增加提案成本）；其次是丢掉最终确认的约束，约定好始终沿着已知最长的链进行拓展。共识的最终确认是概率意义上的存在。这样，即便有人试图恶意破坏，也会付出相应的经济代价（超过整体系统一半的工作量）。后来的各种 PoX 系列算法，也都是沿着这个思路进行改进，采用经济博弈来制约攻击者。
+首先，工作量证明提高了提案成本，限制了区块的平均产生速率。其次，节点在已验证的有效链中选择累计工作量最大的链，提供概率性最终性。诚实算力占多数时，交易被重组撤回的概率会随确认数增加而下降。后续多种 PoX 算法也采用经济激励来约束参与者。
 
 ##### Tendermint BFT
 
@@ -2531,7 +2510,7 @@ Hash 算法并不是一种加密算法，不能用于对信息的保护。
 
 加解密的典型过程如下图所示。加密过程中，通过加密算法和加密密钥，对明文进行加密，获得密文；解密过程中，通过解密算法和解密密钥，对密文进行解密，获得明文。
 
-![加解密的基本过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/05_crypto/_images/basic_flow.png)
+![加解密的基本过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/05_crypto/_images/basic_flow.png)
 
 根据加解密过程中所使用的密钥是否相同，算法可以分为对称加密（Symmetric Cryptography，又称共有密钥加密，Common-key cryptography）和非对称加密（Asymmetric Cryptography，又称公钥加密，Public-key Cryptography）。两种模式适用于不同的需求，形成互补。某些场景下可以组合使用，形成混合加密机制。
 
@@ -2603,7 +2582,7 @@ SSL 协议是 HTTPS 初期采用的标准协议，最早由 Netscape 于 1994 �
 
 早期 TLS 版本中采用 RSA 密钥传输（TLS_RSA）的 HTTPS 握手可简化理解为如下步骤：
 
-![TLS 握手协商过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/05_crypto/_images/tls_handshake.png)
+![TLS 握手协商过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/05_crypto/_images/tls_handshake.png)
 
 1）客户端浏览器发送握手信息到服务器，包括随机数 R1、支持的加密算法套件（Cipher Suite）类型、协议版本、压缩算法等。注意该过程传输为明文。
 2）服务端返回信息，包括随机数 R2、选定加密算法套件、协议版本，以及服务器证书。注意该过程为明文。
@@ -2676,7 +2655,7 @@ DH 协议的基本交换过程如下，以 Alice 和 Bob 两人协商为例：
 
 *   **基于格的密码（Lattice-based Cryptography）**：这是目前最被看好的路线，NIST 选定的 **Kyber**（ML-KEM, 用于密钥封装）和 **Dilithium**（ML-DSA, 用于数字签名）均属于此类。其优势是计算速度快，公钥和密文尺寸适中，但也面临着参数选择复杂的挑战。
 *   **基于哈希的签名（Hash-based Signature）**：如 **SPHINCS+** (SLH-DSA)。其安全性完全依赖于哈希函数的安全性（十分稳健），不依赖其他数学假设，但签名体积较大。
-*   **基于编码的密码（Code-based Cryptography）**：如 McEliece 算法，历史悠久且从未被攻破，但公钥尺寸极大（KB 级别），限制了其应用。
+*   **基于编码的密码（Code-based Cryptography）**：如 McEliece 算法，历史悠久且从未被攻破，但公钥尺寸极大（数百 KB 至 1 MB 以上），限制了其应用。
 *   **多变量密码（Multivariate Cryptography）**：签名速度快且非常短，但公钥较大。
 
 对于区块链而言，升级到抗量子签名方案（如 Dilithium 或 SPHINCS+）是当务之急。以太坊等主流公链已经开始研究账户抽象（Account Abstraction）来支持签名算法的平滑切换，以应对未来的量子威胁。
@@ -3001,7 +2980,7 @@ Merkle 树逐层记录 Hash 值的特点，让它具有了一些独特的性质�
 
 以下图为例，基于数据 D0……D3 构造 Merkle 树，如果 D1 中数据被修改，会影响到 N1，N4 和 Root。
 
-![Merkle 树示例](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/05_crypto/_images/Merkle_tree.png)
+![Merkle 树示例](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/05_crypto/_images/Merkle_tree.png)
 
 因此，一旦发现某个节点如 Root 的数值发生变化，沿着 Root --> N4 --> N1，最多通过 O(lgN) 时间即可快速定位到实际发生改变的数据块 D1。
 
@@ -3028,7 +3007,7 @@ Merkle 树逐层记录 Hash 值的特点，让它具有了一些独特的性质�
 
 ##### 更高效的布隆过滤器
 
-![布隆过滤器](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/05_crypto/_images/bloom_filter.png)
+![布隆过滤器](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/05_crypto/_images/bloom_filter.png)
 
 布隆过滤器采用了多个 Hash 函数来提高空间利用率。
 
@@ -3770,7 +3749,7 @@ describe("SafeAuction", function () {
 ```bash
 
 # 运行覆盖率检查
-npx hardhat coverage
+npx hardhat test --coverage
 
 # 输出示例：
 # ¦ contracts/SafeAuction.sol ¦ 96.5 % ¦
@@ -3829,7 +3808,7 @@ echidna contracts/SafeAuction.sol --solc-args "--optimize"
 ```bash
 
 # 在区块链浏览器上验证源码
-npx hardhat verify --network mainnet 0xContractAddress --constructor-args args.js
+npx hardhat verify --network mainnet --constructor-args-path constructor-args.ts 0xContractAddress
 ```
 
 ###### 5.2 监控和告警
@@ -3914,7 +3893,7 @@ contract UpgradeableAuction is Initializable, OwnableUpgradeable, UUPSUpgradeabl
 | 漏洞 | 表现 | 防护措施 | 工具检测 |
 |------|------|--------|---------|
 | 重入 | 余额被重复扣除 | CEI 模式、重入锁 | Slither, Mythril |
-| 整数溢出 | 余额变为负数 | Solidity 0.8.0+ | Slither |
+| 整数溢出 | 余额回绕为极大值（或从极大值回绕为 0） | Solidity 0.8.0+ | Slither |
 | 权限缺失 | 任何人可调用关键函数 | onlyOwner, AccessControl | Slither |
 | 外部调用失败忽略 | 状态不一致 | 检查返回值、SafeERC20 | Slither |
 | 时间戳依赖 | 矿工操纵 | 添加时间范围、预言机 | Mythril |
@@ -4499,7 +4478,7 @@ Pedersen 承诺利用离散对数问题，在一个大阶质数阶循环群中�
 ### 比特币项目简介
 #### 比特币项目简介
 
-![比特币项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/bitcoin_logo.png)
+![比特币项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/bitcoin_logo.png)
 
 比特币（BitCoin，BTC）是基于区块链技术的一种加密货币；比特币网络是首个经过大规模、长时间检验的公有区块链系统。
 
@@ -4513,13 +4492,13 @@ Pedersen 承诺利用离散对数问题，在一个大阶质数阶循环群中�
 
 下图来自 [blockchain.com](https://www.blockchain.com/charts/market-price?timespan=all) 网站，可以看到比特币自诞生以来的汇率（以美元为单位）变化历史。
 
-![比特币汇率历史](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/bitcoin_price.png)
+![比特币汇率历史](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/bitcoin_price.png)
 
 ##### 比特币大事记
 
 ###### 2008 ~ 2013
 
-![比特币白皮书邮件](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/bitcoin_wp.png)
+![比特币白皮书邮件](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/bitcoin_wp.png)
 
 2008 年 10 月 31 日，中本聪在 metzdowd 的加密技术邮件列表发布比特币白皮书：“比特币：一种点对点的电子现金系统（Bitcoin: A Peer-to-Peer Electronic Cash System）”。
 
@@ -4786,7 +4765,7 @@ Pedersen 承诺利用离散对数问题，在一个大阶质数阶循环群中�
 
 用户可以从 blockchain.info 网站查看实时的交易信息，一个示例交易的内容如下图所示。
 
-![比特币交易的例子](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/transaction_example.png)
+![比特币交易的例子](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/transaction_example.png)
 
 ###### 交易脚本
 
@@ -4852,7 +4831,7 @@ SegWit 激活后，比特币区块不再只用“1 MB”描述容量上限。共
 
 一个示例区块如下图所示。
 
-![比特币区块的例子](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/block_example.png)
+![比特币区块的例子](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/block_example.png)
 
 ##### 创新设计
 
@@ -4962,7 +4941,7 @@ Hash 问题具有不可逆的特点，因此，目前除了暴力计算外，还
 
 有一个很直观的超市付款的例子，可以说明为何这种经济博弈模式会促使节点收敛到最大累计工作量链。
 
-![Pow 保证一致性](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/pow.png)
+![Pow 保证一致性](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/pow.png)
 
 假定超市只有一个出口，付款时需要排成一队，可能有人不守规矩要插队。超市管理员会检查队伍，认为累计排队成本最高的一条队伍是合法的，并让不合法的分叉队伍重新排队。新到来的人只要足够理智，就会自觉选择累计成本更高的队伍进行排队。这是因为，多条链的参与者看到累计工作量越高的链越有可能胜出，从而更倾向于选择这条链。
 
@@ -4993,11 +4972,11 @@ PoS 也有一些改进的算法，包括授权股权证明机制（DPoS），即
 
 比特币的区块链机制自身已经提供了很好的可信保障，但是相对较慢；另一方面考虑，对于大量的小额交易来说，是否真需要这么高的可信性？
 
-闪电网络主要通过引入智能合约的思想来完善链下的交易渠道。核心的概念主要有两个：RSMC（Recoverable Sequence Maturity Contract）和 HTLC（Hashed Timelock Contract）。前者保障两方之间的直接交易可以在链下完成，后者让支付可以沿着多跳通道路由。
+闪电网络主要通过引入智能合约的思想来完善链下的交易渠道。核心的概念主要有两个：RSMC（Revocable Sequence Maturity Contract）和 HTLC（Hashed Timelock Contract）。前者保障两方之间的直接交易可以在链下完成，后者让支付可以沿着多跳通道路由。
 
 ##### RSMC
 
-Recoverable Sequence Maturity Contract，即“可撤销的顺序成熟度合同”。这个词很绕，其实主要原理很简单，类似资金池机制。
+Revocable Sequence Maturity Contract，即“可撤销的顺序成熟度合同”。这个词很绕，其实主要原理很简单，类似资金池机制。
 
 首先假定交易双方之间存在一个“微支付通道”（资金池）。交易双方先预存一部分资金到“微支付通道”里，初始情况下双方的分配方案等于预存的金额。每次发生交易，需要对交易后产生资金分配结果共同进行确认，同时签字把旧版本的分配方案作废掉。任何一方需要提现时，可以将他手里双方签署过的交易结果写到区块链网络中，从而被确认。从这个过程中可以看到，只有在提现时候才需要通过区块链。
 
@@ -5041,7 +5020,7 @@ RSMC 保障了两个人之间的直接交易可以在链下完成，HTLC 让支�
 
 简单来讲，以比特币区块链作为主链（Parent chain），其他区块链作为侧链，二者通过双向挂钩（Two-way peg），可实现比特币从主链转移到侧链进行流通。不同侧链的安全假设不同：有的设计尝试用 SPV 证明表达跨链锁定状态，有的实际系统采用联盟或托管式挂钩，用户需要理解其信任模型。
 
-![比特币侧链](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/sidechain.png)
+![比特币侧链](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/sidechain.png)
 
 侧链可以是一个独立的区块链，有自己按需定制的账本、共识机制、交易类型、脚本和合约的支持等。侧链不能在比特币主链上发行新的 BTC，但可以通过挂钩机制在侧链上流通代表性资产。当比特币在侧链流通时，主链上对应的比特币会被锁定，直到比特币从侧链回到主链。可以看到，侧链机制可将一些定制化或高频的交易放到比特币主链之外进行，实现了比特币区块链的扩展。侧链的核心原理在于能够冻结一条链上的资产，然后在另一条链上产生，可以通过多种方式来实现。这里先讲解 Blockstream 早期白皮书中基于简单支付验证（Simplified Payment Verification，SPV）证明的通用思路；商业化系统 Liquid 使用的是联盟挂钩和 functionary 模型，并非无需信任的主链原生 SPV 双向挂钩。
 
@@ -5059,7 +5038,7 @@ RSMC 保障了两个人之间的直接交易可以在链下完成，HTLC 让支�
 
 侧链协议的设计难点在于如何让资产在主链和侧链之间安全流转。简而言之，接受资产的链必须确保发送资产的链上的币被可靠锁定。
 
-![侧链双向挂钩的过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/06_bitcoin/_images/sidechain_workflow.png)
+![侧链双向挂钩的过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/06_bitcoin/_images/sidechain_workflow.png)
 
 具体，协议采用双向挂钩机制实现比特币向侧链转移和返回。主链和侧链需要对对方的特定交易做 SPV 验证。完整过程如下：
 
@@ -5141,7 +5120,7 @@ Liquid 的信任模型不同于比特币主链 PoW。Liquid 由 Liquid Federatio
 
 在传统非 SegWit 交易中，发起者对交易的签名（scriptSig）位于交易的输入（vin）当中，属于 txid 承诺的交易序列化内容。交易 ID（txid）由交易序列化数据 Hash 得到，这就造成了一个问题：攻击者（尤其是签名方）可以通过改变 scriptSig 来改变 txid，而交易仍旧保持合法。例如，反转 ECDSA 签名过程中的 S 值，签名仍然合法，交易仍然能够被传播。SegWit 将签名等 witness 数据移出 txid 承诺范围，修复了主要的第三方交易延展性问题。
 
-这种延展性攻击能改变交易 ID，但交易的输入和输出不会被改变，所以攻击者不会直接盗取比特币。这也是为什么这一问题能在比特币网络中存在如此之久，而仍未被根治。
+这种延展性攻击能改变交易 ID，但交易的输入和输出不会被改变，所以攻击者不会直接盗取比特币。这也是为什么这一问题在比特币网络中存在了较长时间，直到 2017 年 SegWit 激活才修复了主要的第三方延展性问题。
 
 然而，延展性攻击仍然会带来一些问题。比如，在原始交易未被确认之前广播 ID 改变了的交易可能误导相关方对交易状态的判断，甚至发动拒绝服务攻击；多重签名场景下，一个签名者有能力改变交易 ID，给其他签名者的资产带来潜在风险。同时，延展性问题也会阻碍闪电网络等比特币扩展方案的实施。
 
@@ -5240,7 +5219,7 @@ Liquid 的信任模型不同于比特币主链 PoW。Liquid 由 Liquid Federatio
 ### 以太坊项目简介
 #### 以太坊项目简介
 
-![以太坊项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/07_ethereum/_images/ethereum_logo.png)
+![以太坊项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/07_ethereum/_images/ethereum_logo.png)
 
 以太坊（Ethereum）项目的最初目标，是打造一个运行智能合约的平台（Platform for Smart Contract）。该平台支持图灵完备的应用，按照智能合约的约定逻辑自动执行，理想情况下将不存在故障停机、审查、欺诈，以及第三方干预等问题。
 
@@ -5447,7 +5426,7 @@ UTXO 模型和账户模型的对比如下。
 *   **Rollups**：在链下批量处理交易，然后将压缩的交易数据和证明提交到 Layer 1。包括 Optimistic Rollups（如 Arbitrum、Optimism）和 ZK Rollups（如 zkSync、Starknet）。
 *   **Proto-Danksharding (EIP-4844)**：2024 年 3 月的 Dencun 升级引入了 Blob 数据类型，专门用于存储 Rollup 的数据，大幅降低了 Layer 2 的交易成本。2025 年 5 月的 Pectra 升级进一步提高了 blob 目标值；2025 年 12 月的 Fusaka 升级激活 PeerDAS（数据可用性采样），向完整 Danksharding 迈出关键一步。
 
-再往后，官方路线图上的下一次升级是 Glamsterdam（开发中，目标 2026 年第四季度，截至 2026 年 9 月尚未激活），之后是计划于 2027 年的 Hegotá。更远期，以太坊仍计划实现完整的 Danksharding，进一步扩大数据可用性容量。
+再往后，官方路线图上的下一次升级是 Glamsterdam（目标 2026 年第四季度，已在 Sepolia 测试网激活，主网日期尚未确定），之后是计划于 2027 年的 Hegotá。更远期，以太坊仍计划实现完整的 Danksharding，进一步扩大数据可用性容量。
 
 ### Layer 2 与扩容方案
 #### Layer 2 与扩容方案
@@ -5496,7 +5475,7 @@ EIP-4844 上线后，采用 Blob 的 Rollup 可以用更低成本发布数据，
 
 紧随其后的 **Fusaka 升级**（于 2025 年 12 月 3 日激活）以 PeerDAS（Peer Data Availability Sampling）为核心，让节点只需采样部分 blob 数据即可验证数据可用性，从而显著提升 blob 吞吐上限并降低节点存储 / 带宽压力。配合分阶段提高 blob 目标，Layer 2 的数据发布成本进一步下降。
 
-再往后是 **Glamsterdam 升级**，官方路线图列为「开发中」、目标窗口 2026 年第四季度（截至 2026 年 9 月尚未激活，也未公布主网确切日期），其后还有计划于 2027 年的 Hegotá。引用这类未激活升级时请注意：路线图上的季度目标常有滑期，以官方路线图与客户端发布说明的当期状态为准。
+再往后是 **Glamsterdam 升级**，官方路线图的目标窗口为 2026 年第四季度，主网日期尚未确定。它已于 2026 年 10 月 6 日在 Sepolia 测试网激活；[Hoodi 测试网的激活](https://blog.ethereum.org/2026/10/22/glamsterdam-hoodi-delay)原定 10 月 26 日，因需进一步研究 EIP-8037 与主网智能合约的交互而推迟，新日期未定。其后还有计划于 2027 年的 Hegotá。引用这类未激活升级时请注意：路线图上的季度目标常有滑期，以官方路线图与客户端发布说明的当期状态为准。
 
 ##### 总结
 
@@ -6351,7 +6330,7 @@ npx hardhat run scripts/deploy.ts --network sepolia
 **验证合约**（在 Etherscan 上公开代码）：
 
 ```bash
-npx hardhat verify --network sepolia CONTRACT_ADDRESS "constructor arguments"
+npx hardhat verify --network sepolia CONTRACT_ADDRESS
 ```
 
 ##### 实验 5：与合约交互
@@ -6615,7 +6594,7 @@ Solidity 中的合约（contract）类似面向对象编程语言中的类。每
 * `struct Voter`：投票人，其属性包括 `uint weight`（该投票人的权重）、`bool voted`（是否已投票）、`address delegate`（如果该投票人将投票委托给他人，则记录受委托人的账户地址）和 `uint vote`（投票做出的选择，即相应提案的索引号）。
 * `struct Proposal`：提案，其属性包括 `bytes32 name`（名称）和 `uint voteCount`（已获得的票数）。
 
-需要注意，`address` 类型记录了一个以太坊账户的地址。`address` 可看作一个数值类型，可以查询余额 `<address>.balance`。注意转账相关的 `transfer`/`send` 只属于 `address payable`，普通 `address` 上没有这两个成员；且官方文档已把 `transfer` 标记为废弃、计划移除，推荐改用 `call{value: ...}("")`（本书 [智能合约最佳实践](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/05_crypto/smart_contract_best_practices.md) 中即用此写法）。
+需要注意，`address` 类型记录了一个以太坊账户的地址。`address` 可看作一个数值类型，可以查询余额 `<address>.balance`。注意转账相关的 `transfer`/`send` 只属于 `address payable`，普通 `address` 上没有这两个成员；且官方文档已把 `transfer` 标记为废弃、计划移除，推荐改用 `call{value: ...}("")`（本书 [智能合约最佳实践](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/05_crypto/smart_contract_best_practices.md) 中即用此写法）。
 
 ###### 状态变量
 
@@ -6637,7 +6616,7 @@ Solidity 中的合约（contract）类似面向对象编程语言中的类。每
 
 合约中的函数用于处理业务逻辑。自 Solidity 0.5.0 起，函数**必须显式声明可见性**，省略会编译报错（状态变量则不同，默认为 `internal`）。可选值为 `public`（内外皆可调用，是合约的对外接口）、`external`、`internal` 和 `private`。
 
-本例实现了 6 个 `public` 函数，可看作 6 个对外接口，功能分别如下。
+本例实现了 1 个构造函数和 5 个 `public` 函数（后者是对外接口），功能分别如下。
 
 ###### 创建投票
 
@@ -6708,7 +6687,7 @@ Solidity 中的合约（contract）类似面向对象编程语言中的类。每
 ### 超级账本项目简介
 #### 超级账本项目简介
 
-![超级账本项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/hyperledger_logo.png)
+![超级账本项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/hyperledger_logo.png)
 
 2015 年 12 月，开源世界的旗舰组织 —— [Linux 基金会](https://www.linuxfoundation.org) 宣布启动超级账本（Hyperledger）联合项目；2016 年 2 月 9 日，[公布](https://www.linuxfoundation.org/press/press-release/linux-foundations-hyperledger-project-announces-30-founding-members-and-code-proposals-to-advance-blockchain-technology) 了 30 家创始企业成员（包括 IBM、Accenture、Intel、J.P.Morgan、R3、DAH、DTCC、FUJITSU、HITACHI、SWIFT、Cisco 等）。2024 年 9 月 16 日，Linux 基金会正式启动 [LF Decentralized Trust](https://www.lfdecentralizedtrust.org/announcements/linux-foundation-decentralized-trust-launches-with-17-projects-100-founding-members)，将 Hyperledger Foundation、Trust Over IP 等社区纳入更大的去中心化信任技术伞形组织；Hyperledger 相关技术成为 LFDT 项目，项目官方网站和目录以 [lfdecentralizedtrust.org](https://www.lfdecentralizedtrust.org/projects) 为准。
 
@@ -6724,7 +6703,7 @@ Solidity 中的合约（contract）类似面向对象编程语言中的类。每
 
 超级账本项目的企业会员和技术项目发展都十分迅速。下图为历史增长示意，具体项目状态以 LFDT 官方目录和治理页面为准。
 
-![Hyperledger 项目快速成长](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/community_growth.png)
+![Hyperledger 项目快速成长](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/community_growth.png)
 
 社区拥有数百家全球知名企业和机构会员，其中包括大量来自中国本土的企业，如华为、百度、腾讯等行业领军企业。此外，还有大量机构和高校成为超级账本联合会员，如英格兰银行、MIT 连接科学研究院、UCLA 区块链实验室、北京大学、浙江大学等。
 
@@ -6747,7 +6726,7 @@ LFDT 的组织治理由 Governing Board、Technical Advisory Council（TAC）、
 
 ##### 基本结构
 
-![Hyperledger 社区组织结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/orgnization.png)
+![Hyperledger 社区组织结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/orgnization.png)
 
 社区目前主要是如下结构：
 
@@ -6795,7 +6774,7 @@ Hyperledger/LFDT 项目代码主要托管在 [GitHub](https://github.com/hyperle
 
 这些项目在不同历史阶段分别从平台、工具和类库三个层次支撑 Hyperledger / LFDT 生态；其中活跃项目、孵化项目、休眠项目和归档项目的当前状态应以 LFDT Projects 与年度 TAC 评审为准。
 
-![Hyperledger 顶级项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/top_projects.png)
+![Hyperledger 顶级项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/top_projects.png)
 
 LFDT 当前治理文件中，项目正式生命周期包括孵化（Incubation）、毕业（Graduated）、休眠（Dormant）和归档（Archived）四种状态。提案（Proposal）是进入生命周期前的入口流程；被接受的项目从孵化状态开始。早期资料中的“活跃/退出/终结”称谓不再作为当前分类使用。
 
@@ -6803,7 +6782,7 @@ LFDT 当前治理文件中，项目正式生命周期包括孵化（Incubation�
 
 ##### Fabric 项目
 
-![Hyperledger Fabric 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/fabric.png)
+![Hyperledger Fabric 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/fabric.png)
 
 作为最早加入到超级账本项目中的顶级项目，Fabric 由 IBM、DAH 等企业于 2015 年底联合贡献到社区。项目在 GitHub 上地址为 https://github.com/hyperledger/fabric。
 
@@ -6817,7 +6796,7 @@ Fabric 是 LFDT/Hyperledger 已毕业项目。官方文档将 Fabric 2.5.x 标�
 
 ##### Sawtooth 项目
 
-![Hyperledger Sawtooth 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/sawtooth.png)
+![Hyperledger Sawtooth 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/sawtooth.png)
 
 Sawtooth 项目由 Intel 等企业于 2016 年 4 月提交到社区，包括 sawtooth-core、sawtooth-supply-chain、sawtooth-marketplace、sawtooth-seth、sawtooth-next-directory、sawtooth-explorer 等数十个子项目。核心代码在 GitHub 上地址为 https://github.com/hyperledger-archives/sawtooth-core。
 
@@ -6829,7 +6808,7 @@ Sawtooth 项目利用 Intel 芯片的专属功能，实现了低功耗的 Proof 
 
 ##### Iroha 项目
 
-![Hyperledger Iroha 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/iroha.png)
+![Hyperledger Iroha 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/iroha.png)
 
 Iroha 项目由 Soramitsu 等企业于 2016 年 10 月提交到社区，包括 iroha、iroha-android、iroha-ios、iroha-python、iroha-javascript 等子项目。核心代码在 GitHub 上地址为 https://github.com/hyperledger-iroha/iroha。
 
@@ -6841,7 +6820,7 @@ Iroha 项目在设计上类似 Fabric，同时提供了基于 C++ 的区块链�
 
 ##### Explorer 项目
 
-![Hyperledger Explorer 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/explorer.png)
+![Hyperledger Explorer 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/explorer.png)
 
 Explorer 项目由 Intel、DTCC、IBM 等企业于 2016 年 8 月提交到社区。历史核心代码当前重定向到 https://github.com/hyperledger-labs/blockchain-explorer，仓库已归档为只读状态。
 
@@ -6851,7 +6830,7 @@ Explorer 项目由 Intel、DTCC、IBM 等企业于 2016 年 8 月提交到社区
 
 ##### Cello 项目
 
-![Hyperledger Cello 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/cello.png)
+![Hyperledger Cello 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/cello.png)
 
 Cello 项目由笔者领导的技术团队于 2017 年 1 月贡献到社区。GitHub 上当前核心仓库地址为 https://github.com/hyperledger-cello/cello；历史数据分析仓库已重定向到 https://github.com/hyperledger-cello/cello-analytics 并处于归档只读状态。
 
@@ -6863,7 +6842,7 @@ Cello 的主要开发语言为 Python 和 JavaScript 等，底层支持包括裸
 
 ##### Indy 项目
 
-![Hyperledger Indy 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/indy.png)
+![Hyperledger Indy 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/indy.png)
 
 Indy 项目由 Sovrin 基金会牵头进行开发，致力于打造一个基于区块链和分布式账本技术的数字身份管理平台。该平台支持去中心化，支持跨区块链和跨应用的操作，实现全球化的身份管理。Indy 项目于 2017 年 3 月底正式加入到超级账本项目。目前包括 indy-node、indy-sdk、indy-plenum、indy-hipe、indy-crypto、indy-agent 等项目。
 
@@ -6873,7 +6852,7 @@ Indy 项目由 Sovrin 基金会牵头进行开发，致力于打造一个基于�
 
 ##### Composer 项目
 
-![Hyperledger Composer 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/composer.png)
+![Hyperledger Composer 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/composer.png)
 
 Composer 项目由 IBM 团队于 2017 年 3 月底贡献到社区，试图提供一个 Hyperledger Fabric 的开发辅助框架。使用 Composer，开发人员可以使用 JavaScript 语言定义应用逻辑，再加上资源、参与者、交易等模型和访问规则，生成 Hyperledger Fabric 支持的链码。
 
@@ -6883,7 +6862,7 @@ Composer 项目由 IBM 团队于 2017 年 3 月底贡献到社区，试图提供
 
 ##### Burrow 项目 [Archived]
 
-![Hyperledger Burrow 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/burrow.png)
+![Hyperledger Burrow 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/burrow.png)
 
 Burrow 项目由 Monax、Intel 等企业于 2017 年 4 月提交到社区。核心代码在 GitHub 上地址为 https://github.com/hyperledger-archives/burrow（项目已被归档，原地址已重定向至归档库）。
 
@@ -6895,7 +6874,7 @@ Burrow 项目提供了支持以太坊虚拟机的智能合约区块链平台，�
 
 ##### Quilt 项目
 
-![Hyperledger Quilt 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/quilt.png)
+![Hyperledger Quilt 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/quilt.png)
 
 Quilt 项目由 NTT、Ripple 等企业于 2017 年 10 月提交到社区。核心代码在 GitHub 上地址为 https://github.com/hyperledger-archives/quilt。
 
@@ -6905,7 +6884,7 @@ Quilt 项目前身为 W3C 支持的 Interledger 协议的 Java 实现，主要�
 
 ##### Caliper 项目
 
-![Hyperledger Caliper 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/caliper.png)
+![Hyperledger Caliper 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/caliper.png)
 
 Caliper 项目由华为于 2018 年 3 月提交到社区。核心代码在 GitHub 上地址为 https://github.com/hyperledger-caliper/caliper。
 
@@ -6915,7 +6894,7 @@ Caliper 项目希望能为评测区块链的性能（包括吞吐、延迟、资
 
 ##### Ursa 项目
 
-![Hyperledger Ursa 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/ursa.png)
+![Hyperledger Ursa 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/ursa.png)
 
 Ursa 项目前身为加密实现库项目，由 Fujitsu、Sovrin、Intel、DFINITY、State Street、IBM、Bitwise IO 等企业的开发者于 2018 年 11 月正式贡献到社区。核心代码在 GitHub 上地址为 https://github.com/hyperledger-archives/ursa。
 
@@ -6925,7 +6904,7 @@ Ursa 项目曾经提供一套方便、安全的密码学软件库（包括加解
 
 ##### Grid 项目
 
-![Hyperledger Grid 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/grid.png)
+![Hyperledger Grid 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/grid.png)
 
 Grid 项目由 Cargill、Intel 和 Bitwise IO 公司于 2018 年 12 月提交到社区。核心代码在 GitHub 上地址为 https://github.com/hyperledger-archives/grid。
 
@@ -6936,7 +6915,7 @@ Grid 项目为开发基于区块链的供应链场景应用提供框架支持和
 
 ##### Transact 项目
 
-![Hyperledger Transact 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/transact.png)
+![Hyperledger Transact 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/transact.png)
 
 Transact 项目由 Bitwise IO、Cargill、Intel、IBM、HACERA 等公司于 2019 年 5 月提交到社区。核心代码在 GitHub 上地址为 https://github.com/hyperledger-archives/transact。
 
@@ -6946,7 +6925,7 @@ Transact 项目为区块链提供交易执行的平台和代码库，其他的�
 
 ##### Aries 项目
 
-![Hyperledger Aries 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/aries.png)
+![Hyperledger Aries 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/aries.png)
 
 Aries 项目由 Sovrin、C3I 和 Evernym 等公司于 2019 年 5 月提交到社区。项目官方页面为 https://www.lfdecentralizedtrust.org/projects/aries。
 
@@ -6956,7 +6935,7 @@ Aries 项目已归档。官方页面说明，原 Aries 生态的核心组件已�
 
 ##### Besu 项目
 
-![Hyperledger Besu 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/besu.png)
+![Hyperledger Besu 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/besu.png)
 
 * Besu 项目由 Consensys、Hacera、JPM 和 Redhat 等公司于 2019 年 8 月正式贡献到社区。核心代码在 GitHub 上地址为 https://github.com/besu-eth/besu。
 
@@ -6966,7 +6945,7 @@ Besu 提供对以太坊协议的支持，由 Java 实现。
 
 ##### Avalon 项目
 
-![Hyperledger Avalon 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/avalon.png)
+![Hyperledger Avalon 项目](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/avalon.png)
 
 * Avalon 项目由 Intel、IEX、IBM 和 Consensys 等公司于 2019 年 9 月正式贡献到社区。主要提供链下的安全计算支持，重点考虑了安全性和可扩展性。项目核心代码在 https://github.com/hyperledger-archives/avalon。
 
@@ -6987,7 +6966,7 @@ Besu 提供对以太坊协议的支持，由 Java 实现。
 
 ##### GitHub Issues - 任务和进度管理
 
-![Jira 任务管理](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/jira.png)
+![Jira 任务管理](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/jira.png)
 
 Hyperledger 早期使用 Jira 管理任务和事项。当前开发应优先查看对应项目的 GitHub 仓库、Issues 和 Pull Requests。
 
@@ -7001,7 +6980,7 @@ Hyperledger 早期使用 Jira 管理任务和事项。当前开发应优先查�
 
 ##### GitHub - 代码仓库和 Review 管理
 
-![GitHub 代码仓库管理](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/github.png)
+![GitHub 代码仓库管理](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/github.png)
 
 GitHub 是全球最大的开源代码管理仓库服务，微软公司于 2018 年 7 月以 75 亿美金价格纳入旗下。
 
@@ -7011,7 +6990,7 @@ GitHub 是全球最大的开源代码管理仓库服务，微软公司于 2018 �
 
 ##### Discord - 在线沟通
 
-![RocketChat 在线沟通](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/rocket_chat.png)
+![RocketChat 在线沟通](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/rocket_chat.png)
 
 除了邮件列表外，社区也为开发者们提供在线沟通渠道。Hyperledger 已从 RocketChat 迁移到 Discord。
 
@@ -7247,7 +7226,7 @@ $ git branch -d issue-xxx
 
 ##### 完整流程
 
-![代码提交流程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/08_hyperledger/_images/patchset-lifecycle.png)
+![代码提交流程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/08_hyperledger/_images/patchset-lifecycle.png)
 
 总结一下，完整的流程如上图所示，开发者用 git 进行代码的版本管理，通过 GitHub Pull Request 进行代码的评审合作。
 
@@ -7286,7 +7265,7 @@ Hyperledger 项目当前同时提供经典 Fabric 与 Fabric-X 两种不同实�
 经典 Fabric 3.x | 经典 Fabric 的当前功能分支 | 从 2.x 滚动升级；先在 2.x 阶段清除已移除功能 | Kafka/Solo 改为 Raft、旧链码生命周期改为 v2 生命周期、移除系统通道并使用 Channel Participation API、配置组织级 `OrdererEndpoints`
 Fabric-X 1.x | 与经典 Fabric 并列的、面向高吞吐数字资产的独立实现 | 作为新平台单独部署和验收，规划应用、身份、治理与数据迁移 | **不是**从经典 Fabric 2.5/3.x 直接替换二进制即可完成的升级；API 或区块格式兼容性不等于受支持的原地升级路径
 
-判断依据以官方资料为准：[Fabric 2.5 LTS 说明](https://hyperledger-fabric.readthedocs.io/en/release-2.5/whatsnew.html)、[从 1.4/2.x 升级到 2.5 的注意事项](https://hyperledger-fabric.readthedocs.io/en/release-2.5/upgrade_to_newest_version.html)、[进入 Fabric 3.x 的前置条件](https://hyperledger-fabric.readthedocs.io/en/latest/upgrade_to_newest_version.html)、[Fabric 与 Fabric-X 的双实现定位](https://www.lfdecentralizedtrust.org/projects/fabric)及 [Fabric-X 路线图](https://www.lfdecentralizedtrust.org/blog/the-hyperledger-fabric-x-roadmap)。具体升级步骤见[运维章节的升级矩阵](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/upgrade.md)。
+判断依据以官方资料为准：[Fabric 2.5 LTS 说明](https://hyperledger-fabric.readthedocs.io/en/release-2.5/whatsnew.html)、[从 1.4/2.x 升级到 2.5 的注意事项](https://hyperledger-fabric.readthedocs.io/en/release-2.5/upgrade_to_newest_version.html)、[进入 Fabric 3.x 的前置条件](https://hyperledger-fabric.readthedocs.io/en/latest/upgrade_to_newest_version.html)、[Fabric 与 Fabric-X 的双实现定位](https://www.lfdecentralizedtrust.org/projects/fabric)及 [Fabric-X 路线图](https://www.lfdecentralizedtrust.org/blog/the-hyperledger-fabric-x-roadmap)。具体升级步骤见[运维章节的升级矩阵](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/upgrade.md)。
 
 ### 简介
 #### 简介
@@ -7319,7 +7298,7 @@ Fabric 首个主版本 1.0.0 于 2017 年 7 月发布，该版本根据之前测
 
 Fabric 网络中存在背书节点（Endorser）、记账节点（Committer）、排序节点（Orderer）和证书节点（CA）等不同组件，彼此协作完成整个区块链系统的记账功能。
 
-关于网络架构和详细的节点角色说明，请参考 [Fabric 架构与设计](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/13_fabric_design/README.md) 章节。
+关于网络架构和详细的节点角色说明，请参考 [Fabric 架构与设计](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/13_fabric_design/README.md) 章节。
 
 客户端可以向网络内发送交易，交易经过共识后被通道内的 Peer 节点接收并更新本地对应的账本。
 
@@ -7372,10 +7351,10 @@ chmod +x install-fabric.sh
 ./install-fabric.sh docker binary samples
 ```
 
-官方脚本默认使用当前 Fabric LTS 和 Fabric CA 版本。需要固定版本时显式指定，例如 Fabric v2.5.16 和 Fabric CA v1.5.21：
+官方脚本默认安装脚本内置的 Fabric 与 Fabric CA 版本，内置的 CA 版本未必是最新补丁版。需要固定版本时显式指定，例如 Fabric v2.5.16 和 Fabric CA v1.5.22：
 
 ```bash
-./install-fabric.sh --fabric-version 2.5.16 --ca-version 1.5.21 docker binary samples
+./install-fabric.sh --fabric-version 2.5.16 --ca-version 1.5.22 docker binary samples
 ```
 
 该脚本会执行以下操作：
@@ -7550,13 +7529,13 @@ Fabric 镜像通常提供多种标签：
 
 主要步骤如下图所示，下面进行具体讲解。
 
-![网络启动步骤](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/09_fabric_deploy/_images/network_bootup.png)
+![网络启动步骤](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/09_fabric_deploy/_images/network_bootup.png)
 
 ##### 规划初始网络拓扑
 
 示例网络拓扑如下图所示，包括 3 个 Orderer 节点和 4 个 Peer 节点，以及 1 个客户端操作节点（负责生成相关启动文件，在网络启动后作为客户端执行命令）。
 
-![网络拓扑结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/09_fabric_deploy/_images/network_topology.png)
+![网络拓扑结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/09_fabric_deploy/_images/network_topology.png)
 
 其中，排序服务采用 Raft 模式，所有节点都加入到新建的 businesschannel 中。4 个 Peer 节点分属两个组织：Org1 和 Org2，也都是应用通道成员。每个组织中的 peer0 节点作为锚节点（Anchor Peer）负责与其他组织节点分享信息。
 
@@ -8282,7 +8261,7 @@ $ osnadmin channel join \
 
 带系统通道的旧创建过程如下图所示。
 
-![创建应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_create_flow.png)
+![创建应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_create_flow.png)
 
 旧流程主要步骤包括：
 
@@ -8299,7 +8278,7 @@ $ osnadmin channel join \
 
 其中，最关键的数据结构是配置交易相关的 Envelope 结构，如下图所示。
 
-![通道配置交易结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_create_tx.png)
+![通道配置交易结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_create_tx.png)
 
 ##### 加入通道
 
@@ -8320,7 +8299,7 @@ Peer joined the channel!
 
 加入应用通道的主要过程如下图所示。
 
-![加入应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_join_flow.png)
+![加入应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_join_flow.png)
 
 主要步骤包括：
 
@@ -8332,7 +8311,7 @@ Peer joined the channel!
 
 其中，比较重要的数据结构包括 ChaincodeSpec、ChaincodeInvocationSpec、Proposal 等，它们的具体结构如下图所示。
 
-![加入通道时的 Signed Proposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_join_signed_proposal.png)
+![加入通道时的 Signed Proposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_join_signed_proposal.png)
 
 *注：权限不足情况下，执行加入通道命令可能不会报错，但实际上并没有加入到通道，也不会获取到通道内的数据。*
 
@@ -8351,7 +8330,7 @@ Channels peers has joined to:
 
 列出所加入应用通道的主要过程如下图所示。
 
-![列出所加入应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_list_flow.png)
+![列出所加入应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_list_flow.png)
 
 主要步骤包括：
 
@@ -8363,7 +8342,7 @@ Channels peers has joined to:
 
 其中，比较重要的数据结构同样也包括 ChaincodeSpec、ChaincodeInvocationSpec、Proposal 等，注意 channel 头部类型和 ChaincodeSpec 结构中数据与加入通道的消息中略有差异。
 
-![列出通道时的 Signed Proposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_list_signed_proposal.png)
+![列出通道时的 Signed Proposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_list_signed_proposal.png)
 
 ##### 获取某区块
 
@@ -8389,7 +8368,7 @@ $ peer channel fetch 1 businesschannel_1.block \
 
 获取区块的主要过程如下图所示。
 
-![获取区块过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_fetch_flow.png)
+![获取区块过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_fetch_flow.png)
 
 主要步骤包括：
 
@@ -8399,7 +8378,7 @@ $ peer channel fetch 1 businesschannel_1.block \
 
 其中，比较重要的数据结构包括 SeekInfo、Envelope 结构等，它们的具体结构如下图所示。
 
-![获取区块的请求消息](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_fetch_envelope.png)
+![获取区块的请求消息](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_fetch_envelope.png)
 
 ##### 更新通道配置
 
@@ -8430,7 +8409,7 @@ $ peer channel update \
 
 更新应用通道的主要过程如下图所示。
 
-![更新应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_update_flow.png)
+![更新应用通道过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_update_flow.png)
 
 主要步骤包括：
 
@@ -8445,7 +8424,7 @@ $ peer channel update \
 
 其中，最关键的数据结构是配置交易相关的 Envelope 结构，如下图所示。
 
-![通道配置交易结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_update_tx.png)
+![通道配置交易结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_update_tx.png)
 
 ##### 获取通道基本信息
 
@@ -8464,7 +8443,7 @@ Blockchain info: {"height":7,"currentBlockHash":"bHlVT/swOzeJ8JaTXyhStu40QL4JBxZ
 
 获取通道基本信息的主要过程如下图所示。
 
-![获取通道基本信息过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_getinfo_flow.png)
+![获取通道基本信息过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_getinfo_flow.png)
 
 主要步骤包括：
 
@@ -8475,7 +8454,7 @@ Blockchain info: {"height":7,"currentBlockHash":"bHlVT/swOzeJ8JaTXyhStu40QL4JBxZ
 
 其中，比较重要的数据结构包括 ChaincodeSpec、ChaincodeInvocationSpec、Proposal 等，它们的具体结构如下图所示。
 
-![获取通道基本信息时的 Signed Proposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/channel_getinfo_signed_proposal.png)
+![获取通道基本信息时的 Signed Proposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/channel_getinfo_signed_proposal.png)
 
 ##### 对通道配置更新添加签名
 
@@ -8564,7 +8543,7 @@ Raft 或 BFT 模式下的 Orderer 集群支持动态添加和移除节点。当�
 ### 管理链上代码
 #### 管理链上代码
 
-> **历史说明**：本节记录 Fabric 1.x 及未启用 `V2_0` 应用能力时的旧链码生命周期，包含 `peer chaincode install/instantiate/upgrade/list/package/signpackage` 和 LSCC（Lifecycle System Chaincode）内部流程。Fabric 2.5 LTS 和 Fabric 3.x 的生产网络应使用 `peer lifecycle chaincode` 命令族，详见 [管理链上代码（Lifecycle）](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/chaincode_v2.md)。在启用 `V2_0` 应用能力的通道上，旧生命周期不能再用于安装、实例化或升级链码；迁移场景中，旧生命周期部署过的链码仍可被调用。Fabric-X 是另一套实现，不能直接套用本节的经典 Fabric 链码部署命令，也不是从 2.5/3.x 原地升级得到；版本选择和迁移边界见[升级矩阵](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/upgrade.md)。
+> **历史说明**：本节记录 Fabric 1.x 及未启用 `V2_0` 应用能力时的旧链码生命周期，包含 `peer chaincode install/instantiate/upgrade/list/package/signpackage` 和 LSCC（Lifecycle System Chaincode）内部流程。Fabric 2.5 LTS 和 Fabric 3.x 的生产网络应使用 `peer lifecycle chaincode` 命令族，详见 [管理链上代码（Lifecycle）](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/chaincode_v2.md)。在启用 `V2_0` 应用能力的通道上，旧生命周期不能再用于安装、实例化或升级链码；迁移场景中，旧生命周期部署过的链码仍可被调用。Fabric-X 是另一套实现，不能直接套用本节的经典 Fabric 链码部署命令，也不是从 2.5/3.x 原地升级得到；版本选择和迁移边界见[升级矩阵](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/upgrade.md)。
 
 链上代码（Chaincode），简称链码，一般指的是用户编写的用来实现智能合约的应用代码。
 
@@ -8599,7 +8578,7 @@ signpackage | 本地操作 | 为给定链码包添加签名（旧生命周期）
 
 这些操作管理了链码的整个生命周期，如下图所示。
 
-![链码生命周期](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_lifecycle.png)
+![链码生命周期](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_lifecycle.png)
 
 旧生命周期中，用户需要将链码安装到 Peer 节点，之后可以在 Peer 所属的某个通道内实例化链码容器。此时链码处于运行状态，应用可以通过 invoke 或 query 来调用链码。链码在一定时间不被调用会处于空闲状态，可能被停止并在后续调用时重新启动。此外，用户还可以升级链码到新的版本。Fabric 2.5 LTS 和 3.x 中对应流程已经变为打包、安装、组织批准、提交链码定义，以及递增 `--sequence` 完成升级。
 
@@ -8687,7 +8666,7 @@ CIP 文件中主要包括如下数据。
 
 链码安装的整体实现流程如下图所示。
 
-![链码安装过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_install_flow.png)
+![链码安装过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_install_flow.png)
 
 主要步骤包括：
 
@@ -8704,7 +8683,7 @@ CIP 文件中主要包括如下数据。
 
 下图给出了链码安装过程中最为重要的 SignedProposal 数据结构，该结构对于大部分链码操作命令都是类似的，其中最重要的是 ChannelHeader 结构和 ChaincodeSpec 结构中参数的差异。
 
-![链码安装过程中所涉及的数据结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_install_structure.png)
+![链码安装过程中所涉及的数据结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_install_structure.png)
 
 ##### 实例化链码
 
@@ -8712,7 +8691,7 @@ CIP 文件中主要包括如下数据。
 
 执行 instantiate 命令的用户身份必须满足实例化的策略（默认为通道内 MSP 管理员角色），并且在所指定的通道上拥有写（Write）权限。在 instantiate 命令中可以通过 `-P` 参数指定链码调用的背书策略（Endorsement Policy），在 Commit 阶段会进行策略检查。
 
-旧版资料通常会展示 `peer chaincode instantiate` 命令；由于该路径在 Fabric 2.5 LTS 的新通道和 Fabric 3.x 中不再作为推荐生命周期，本节不再给出可复制的旧命令。当前网络应按 [管理链上代码（Lifecycle）](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/chaincode_v2.md) 使用 `peer lifecycle chaincode approveformyorg` 和 `commit` 提交链码定义。
+旧版资料通常会展示 `peer chaincode instantiate` 命令；由于该路径在 Fabric 2.5 LTS 的新通道和 Fabric 3.x 中不再作为推荐生命周期，本节不再给出可复制的旧命令。当前网络应按 [管理链上代码（Lifecycle）](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/chaincode_v2.md) 使用 `peer lifecycle chaincode approveformyorg` 和 `commit` 提交链码定义。
 
 旧命令中的 `collection.json` 为私密账本（sideDB）特性中使用（Fabric v1.1.0 开始支持），可以在同一通道内实现私密数据局部共享。在当前生命周期中，同样通过 collections config 随链码定义审批和提交。如果不指定该参数则默认不启用该特性，意味着通道内所有成员都可以看到链码调用结果。
 
@@ -8743,7 +8722,7 @@ collection.json 的一个示例如下所示。
 
 链码实例化实现的整体流程如下图所示。
 
-![链码实例化过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_instantiate_flow.png)
+![链码实例化过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_instantiate_flow.png)
 
 主要步骤包括：
 
@@ -8754,11 +8733,11 @@ collection.json 的一个示例如下所示。
 
 其中，SignedProposal 结构如下图所示。
 
-![链码实例化时的 SignedProposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_instantiate_signedproposal.png)
+![链码实例化时的 SignedProposal 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_instantiate_signedproposal.png)
 
 交易 Envelope 结构如下图所示。
 
-![交易 Envelope 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_instantiate_Envelope.png)
+![交易 Envelope 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_instantiate_Envelope.png)
 
 Peer 返回的 ProposalResponse 消息定义如下。
 
@@ -8803,7 +8782,7 @@ $ peer chaincode invoke \
 
 实现上，基本过程如下图所示。
 
-![链码调用过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_invoke_flow.png)
+![链码调用过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_invoke_flow.png)
 
 实现上，基本过程如下：
 
@@ -8814,11 +8793,11 @@ $ peer chaincode invoke \
 
 在此过程中，发给 Peer 节点的交易提案数据结构如下图所示。
 
-![链码调用过程发给 Peer 节点的交易提案](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_invoke_signedproposal.png)
+![链码调用过程发给 Peer 节点的交易提案](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_invoke_signedproposal.png)
 
 发给排序服务的交易数据结构如下图所示。
 
-![链码调用过程发给排序服务的交易结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_invoke_Envelope.png)
+![链码调用过程发给排序服务的交易结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_invoke_Envelope.png)
 
 注意 invoke 是异步操作，invoke 成功只能保证交易已经进入 Orderer 进行排序，但无法保证最终写到账本中（例如交易未通过 Committer 验证而被拒绝）。需要通过 eventHub 或查询方式来进行确认交易是否最终写入到账本上。
 
@@ -8900,7 +8879,7 @@ query 的主要实现过程如下所示。
 
 链码实例化实现的整体流程如下图所示，十分类似实例化过程。
 
-![链码升级过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_upgrade_flow.png)
+![链码升级过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_upgrade_flow.png)
 
 * 首先，需要创建一个封装了 LSCC 调用交易的 SignedProposal 消息。注意 instantiate 和 upgrade 支持指定 policy、escc、vscc 等参数。LSCC 的 ChaincodeSpec 结构中，Input 中包括类型（“upgrade”）、通道 ID、ChaincodeDeploymentSpec 结构、背书策略、escc 和 vscc 等。
 * 调用 EndorserClient，发送 gRPC 消息，将签名后的 Proposal 发给指定的 Peer 节点（Endorser），调用 `ProcessProposal(ctx context.Context, in *SignedProposal, opts ...grpc.CallOption) (*ProposalResponse, error)` 方法，进行背书处理。节点会模拟运行 LSCC 的调用交易，启动链码容器。实例化成功后会返回 ProposalResponse 消息（其中包括背书签名）。
@@ -8934,7 +8913,7 @@ Name: exp02, Version: 1.0, Path: examples/chaincode/go/chaincode_example02, Escc
 
 链码列出安装和实例化过程的实现流程如下图所示。
 
-![链码列出安装和实例化过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_list_flow.png)
+![链码列出安装和实例化过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_list_flow.png)
 
 * 首先，根据输入参数创建一个 LSCC 的链码调用规范。LSCC 的 ChaincodeSpec 结构中，Input 参数根据查询类型设置为 getinstalledchaincodes 或 getchaincodes。
 * 根据 LSCC 的链码调用规范封装为一个 Proposal 结构，头部类型为 ENDORSER_TRANSACTION，通道 ID 设置为空（查询安装信息）或给定的通道（查询实例化信息）。
@@ -8991,7 +8970,7 @@ $ peer chaincode signpackage ccpack.out signedccpack.out
 
 其中，Envelope 结构如下图所示。
 
-![打包过程中的 Envelope 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_package_Envelope.png)
+![打包过程中的 Envelope 结构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/chaincode_package_Envelope.png)
 
 ### 管理链上代码（Lifecycle）
 #### 管理链上代码（Lifecycle）
@@ -9011,7 +8990,15 @@ $ peer chaincode signpackage ccpack.out signedccpack.out
 
 之后，用户就可以调用或查询链码了。
 
-![Fabric 2.0 链码生命周期](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/chaincode_lifecycle.png)
+```mermaid
+flowchart TD
+    A["打包链码"] --> B["在需要运行链码的 Peer 上安装"]
+    B --> C["运行链码的组织批准定义并关联本地包 ID"]
+    E["其他组织可直接批准同一定义"] --> D["满足生命周期背书策略后，将定义提交通道"]
+    C --> D
+```
+
+图 10-1：Fabric 2.x 及以后版本的链码部署流程。
 
 #### 1. 打包链码 （Package）
 
@@ -9643,7 +9630,7 @@ Fabric 支持两类指标模式：Prometheus 是拉取方式，由 Prometheus �
 
 下图展示了链码 shim 层请求的执行延迟统计。
 
-![使用 prometheus 监控 Fabric 网络](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/_images/prometheus.png)
+![使用 prometheus 监控 Fabric 网络](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/_images/prometheus.png)
 
 ### 如何升级版本
 #### 如何升级版本
@@ -9878,7 +9865,7 @@ Fabric 在日志级别上，支持对不同组件提供不同的级别。推荐�
 
 ##### 链码升级
 
-在 Fabric 2.x 的链码生命周期（Lifecycle）下，升级链码本质上是更新链码定义：递增序列号（`--sequence`）、更新版本号并重新打包安装后，由各相关组织重新批准（approve），在满足通道的生命周期背书策略（默认为大多数组织，Majority）后，由任一组织提交（commit）生效。详见“[管理链上代码（Lifecycle）](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/10_fabric_op/chaincode_v2.md)”一节。
+在 Fabric 2.x 的链码生命周期（Lifecycle）下，升级链码本质上是更新链码定义：递增序列号（`--sequence`）、更新版本号并重新打包安装后，由各相关组织重新批准（approve），在满足通道的生命周期背书策略（默认为大多数组织，Majority）后，由任一组织提交（commit）生效。详见“[管理链上代码（Lifecycle）](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/10_fabric_op/chaincode_v2.md)”一节。
 
 与 1.x 旧 LSCC 机制不同，升级需要组织间达成共识；一旦新定义提交成功，便在通道范围内统一生效，而非由单个管理员单方面操作，也不会出现部分节点新旧版本并存的情况。
 
@@ -9957,7 +9944,7 @@ Fabric 2.3 之后支持 Peer 账本快照（ledger snapshot），可用于让新
 
 区块链应用一般由两部分组成：部署在区块链网络中的智能合约，以及调用这些智能合约的用户应用程序。典型结构如下图所示。
 
-![区块链应用程序](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/_images/blockchain_application.png)
+![区块链应用程序](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/_images/blockchain_application.png)
 
 用户访问与业务相关的上层应用程序，应用程序调用智能合约，智能合约再与账本直接交互。
 
@@ -10082,7 +10069,7 @@ Fabric v1 早期示例中的独立 `Query` 回调已经不是当前链码接口�
 ### 链码示例一：信息公证
 #### 链码示例一：信息公证
 
-[examples/example01/main.go](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/examples/example01/main.go) 使用 Go Contract API 实现一个最小键值账本：
+[examples/example01/main.go](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/examples/example01/main.go) 使用 Go Contract API 实现一个最小键值账本：
 
 * `InitLedger`：初始化 `hello_world` 的值；
 * `Write`：创建或更新指定 key 的 value；
@@ -10108,7 +10095,7 @@ func main() {
 ### 链码示例二：交易资产
 #### 链码示例二：交易资产
 
-[examples/example02/main.go](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/examples/example02/main.go) 使用 Go Contract API 实现两个账户之间的整数余额转账。
+[examples/example02/main.go](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/examples/example02/main.go) 使用 Go Contract API 实现两个账户之间的整数余额转账。
 
 ##### 主要交易函数
 
@@ -10128,7 +10115,7 @@ import "github.com/hyperledger/fabric-contract-api-go/v2/contractapi"
 ### 数字货币发行与管理
 #### 数字货币发行与管理
 
-[examples/example03/main.go](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/examples/example03/main.go) 演示一个简化的数字货币业务：中央银行发行货币，商业银行接收发行额度，企业接收和转移余额。
+[examples/example03/main.go](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/examples/example03/main.go) 演示一个简化的数字货币业务：中央银行发行货币，商业银行接收发行额度，企业接收和转移余额。
 
 ##### 数据结构
 
@@ -10153,7 +10140,7 @@ import "github.com/hyperledger/fabric-contract-api-go/v2/contractapi"
 ### 学历认证
 #### 学历认证
 
-[examples/example04/main.go](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/examples/example04/main.go) 演示学校、学生和学历变更记录的链上管理。示例为了便于阅读，使用派生字符串模拟地址、公钥、私钥和签名。
+[examples/example04/main.go](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/examples/example04/main.go) 演示学校、学生和学历变更记录的链上管理。示例为了便于阅读，使用派生字符串模拟地址、公钥、私钥和签名。
 
 ##### 数据结构
 
@@ -10175,7 +10162,7 @@ import "github.com/hyperledger/fabric-contract-api-go/v2/contractapi"
 ### 社区能源共享
 #### 社区能源共享
 
-[examples/example05/main.go](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/examples/example05/main.go) 演示社区能源微网中的家庭账户和电力交易。
+[examples/example05/main.go](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/examples/example05/main.go) 演示社区能源微网中的家庭账户和电力交易。
 
 ##### 数据结构
 
@@ -10191,12 +10178,12 @@ import "github.com/hyperledger/fabric-contract-api-go/v2/contractapi"
 
 交易逻辑会检查买方签名、卖方交易状态、卖方电量和买方余额，并拒绝买卖双方地址相同的交易。家庭状态只允许在不可交易（`0`）和可交易（`1`）之间发生实际变化。交易时间使用 Fabric 交易时间戳。
 
-> 与 [学历认证示例](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/chaincode_example04.md) 一样，本例使用派生字符串模拟签名验证，仅保留业务流程骨架。真实系统中应由客户端身份、证书和密码学库完成签名与验签。
+> 与 [学历认证示例](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/chaincode_example04.md) 一样，本例使用派生字符串模拟签名验证，仅保留业务流程骨架。真实系统中应由客户端身份、证书和密码学库完成签名与验签。
 
 ### 物流供应链简单案例
 #### 物流供应链简单案例
 
-[examples/example06/main.go](https://github.com/yeasy/blockchain_guide/blob/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/11_app_dev/examples/example06/main.go) 演示物流公司、快递点、寄件人、收件人和寄货单的基本流程。
+[examples/example06/main.go](https://github.com/yeasy/blockchain_guide/blob/5e5d259d22ce61ce61cf2172e2252f9addd508e3/11_app_dev/examples/example06/main.go) 演示物流公司、快递点、寄件人、收件人和寄货单的基本流程。
 
 ##### 数据结构
 
@@ -11132,7 +11119,7 @@ Fabric CA 负责网络内的身份管理，提供注册（Registration）和登�
 
 有了明确的角色分工后，我们可以清晰地梳理出 Fabric 中一笔交易从发起到最终确认的生命周期，也就是其引以为傲的 **“执行-排序-验证”** 流程。
 
-![示例交易过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/13_fabric_design/_images/transaction_flow.png)
+![示例交易过程](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/13_fabric_design/_images/transaction_flow.png)
 
 交易的完整生命周期可分为三个主要阶段：
 
@@ -11335,7 +11322,7 @@ Fabric 的架构设计很好地平衡了企业对高性能、高灵活性和高�
 
 下图给出了区块链即服务功能的参考架构，自上而下分为多层结构。最上层面向应用开发者和平台管理员提供不同的操作能力；核心层负责完成包括资源编排、系统监控、数据分析和权限管理等重要功能；下层可以通过多种类型的驱动和代理组件来访问和管理多种物理资源。
 
-![区块链服务参考架构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/refarch.png)
+![区块链服务参考架构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/refarch.png)
 
 典型地，BaaS 平台所提供的业务能力通常包括：
 
@@ -11383,7 +11370,7 @@ IBM Blockchain Platform 曾允许用户在任何计算环境（IBM Cloud、AWS�
 
 通过 IBM Blockchain Platform console，用户曾可以直观地管理网络。
 
-![IBM Blockchain Platform Console](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/bluemix_dashboard.png)
+![IBM Blockchain Platform Console](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/bluemix_dashboard.png)
 
 用户可以通过界面轻松完成以下操作：
 1.  **创建 CA 和节点**：快速部署 Peer、Orderer 和 CA 节点；
@@ -11404,7 +11391,7 @@ Azure 是微软推出的云计算平台，向用户提供开放的 IaaS 和 PaaS
 
 用户可以在 Azure 应用市场（https://azuremarketplace.microsoft.com/en-us/marketplace/apps）中搜索 “blockchain” 关键字查看最新的区块链相关镜像、模板或合作伙伴方案。需要注意：市场条目不等同于 Azure 官方托管区块链服务，部署前应核对发布方、维护状态和安全更新策略。
 
-![Azure 上的区块链服务](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/azure_marketplace.png)
+![Azure 上的区块链服务](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/azure_marketplace.png)
 
 ##### 替代方案：在 AKS 上自建 Hyperledger Fabric
 
@@ -11424,7 +11411,7 @@ Azure 是微软推出的云计算平台，向用户提供开放的 IaaS 和 PaaS
 
 从前面的讲解中可以看到，区块链服务平台能够有效加速对区块链技术的应用，解决企业和开发者进行手动运营管理的负担。但是这些方案都是商业用途，并且只能在线使用。
 
-![Cello 典型应用场景](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello.png)
+![Cello 典型应用场景](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello.png)
 
 超级账本的 Cello 项目为本地搭建区块链服务管理平台提供了开源的解决方案，可以实现在多种类型的物理资源上实现区块链网络的生命周期管理。
 
@@ -11436,7 +11423,7 @@ Azure 是微软推出的云计算平台，向用户提供开放的 IaaS 和 PaaS
 
 Cello 项目由笔者领导的 IBM 技术团队于 2017 年 1 月贡献到超级账本社区，主要基于 Python 和 JavaScript 语言编写。该项目的定位为区块链管理平台，支持部署、运行时管理和数据分析等功能，可以实现一套完整的 BaaS 系统的快速搭建。其基本架构如下图所示。
 
-![Cello 基本架构](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_arch.png)
+![Cello 基本架构](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_arch.png)
 
 在实现区块链环境快速部署的同时，Cello 也提供了不少对区块链平台进行运行时管理的特性，这些特性总结如下。
 
@@ -11456,7 +11443,7 @@ Cello 采用了典型的主从（Master-Worker）架构。用户可以自行准�
 
 下图中展示了一个典型的 Master-Worker 部署拓扑。每个节点默认为 Linux（如 Ubuntu 22.04）服务器或虚拟机。
 
-![Cello 部署拓扑示例](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_deployment_topo.png)
+![Cello 部署拓扑示例](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_deployment_topo.png)
 
 为了支持区块链网络，Worker 和 Master 节点需要配备足够的物理资源。例如，如果希望在一个 Worker 节点上能够启动至少 10 个区块链集群，则建议节点配置至少为 8 CPU、16G 内存、100G 硬盘容量。
 
@@ -11564,7 +11551,7 @@ Cello 服务启动后，管理员可以通过 Cello 的 Dashboard 页面管理�
 
 默认情况下，可通过 Master 节点的 8081 端口访问 Dashboard（例如 localhost:8081）。默认的登录用户名和密码为 `admin:pass`；该凭据仅适合本地测试，首次登录后应立即修改，并且在修改前不要把 Dashboard 暴露到共享网络。
 
-![Cello Dashboard](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_dashboard.png)
+![Cello Dashboard](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_dashboard.png)
 
 如图，Dashboard 有多个页面，各页面的功能如下。
 
@@ -11581,7 +11568,7 @@ Cello 服务启动后，管理员可以通过 Cello 的 Dashboard 页面管理�
 
 在 Hosts 页面，管理员可以管理所有资源池中已存在的主机，或添加新主机。表格中会显示主机的类型、状态、正在运行的区块链数量、区块链数量上限等。所有设定为 non-schedulable （不会自动分配给用户）的主机会用灰色背景标识，如下图所示。
 
-![Hosts 页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_dashboard_hosts.png)
+![Hosts 页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_dashboard_hosts.png)
 
 点击一个主机的 Action 下拉菜单，有如下选项可供操作该主机。
 
@@ -11593,13 +11580,13 @@ Cello 服务启动后，管理员可以通过 Cello 的 Dashboard 页面管理�
 
 点击 Hosts 页面的 Add Host 按钮，可以向资源池中添加主机。需要设定该主机的名称、Daemon URL 地址（例如，Worker 节点的 docker daemon 监听地址和端口）、链数量上限、日志配置、是否启动区块链至数量上限、是否可向用户自动分配，如下图所示。
 
-![添加主机](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_dashboard_addhost.png)
+![添加主机](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_dashboard_addhost.png)
 
 ###### Active Chains 页面
 
 Active Chains 页面会显示所有正在运行的链，包括链的名称、类型、状态、健康状况、规模、所属主机等信息。正在被用户占用的链会用灰色背景标识，如下图所示。
 
-![Active Chains 页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_dashboard_activechains.png)
+![Active Chains 页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_dashboard_activechains.png)
 
 点击一条链的 Actions 下拉菜单，有如下选项可供操作该链。
 
@@ -11611,49 +11598,49 @@ Active Chains 页面会显示所有正在运行的链，包括链的名称、类
 
 点击 Active Chains 页面的 Add Chain 按钮，可以向资源池中添加更多链（如果还有未被占满的主机），如下图所示。
 
-![添加链](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_dashboard_addcluster.png)
+![添加链](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_dashboard_addcluster.png)
 
 ##### 用户控制台，申请使用 Chain
 
 用户可以登录 User Dashboard 来申请和使用 Chain
 
-![登录页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_user_dashboard_login.png)
+![登录页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_user_dashboard_login.png)
 
 ###### Chain 列表页面
 
 Chain 列表页面显示所有用户已经申请的链。
 
-![Chain 列表页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_user_dashboard_chain_list.png)
+![Chain 列表页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_user_dashboard_chain_list.png)
 
 ###### Chain 详情页面
 
 Chain 详情页面可以查看链的基本信息（链高度，channel 数，链码安装/实例化个数，最近的 block/transaction），操作历史记录。
 
-![Chain 详情页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_user_dashboard_chain_info.png)
+![Chain 详情页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_user_dashboard_chain_info.png)
 
 ###### 智能合约模板列表页面
 
 这个页面列出用户自己上传的智能合约代码模板，支持多个版本管理。
 
-![智能合约模板列表页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_user_dashboard_chain_code_template.png)
+![智能合约模板列表页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_user_dashboard_chain_code_template.png)
 
 ###### 智能合约模板详情页面
 
 在合约模板详情页面可以查看智能合约模板的详情，包括合约多版本列表，部署列表，部署合约。
 
-![智能合约详情页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_user_dashboard_chain_code_template_info.png)
+![智能合约详情页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_user_dashboard_chain_code_template_info.png)
 
 ###### 智能合约操作页面
 
 在这个页面可以 invoke/query 已经部署好的智能合约。
 
-![智能合约操作页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_user_dashboard_chain_code_operate.png)
+![智能合约操作页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_user_dashboard_chain_code_operate.png)
 
 ###### 智能合约运行列表页面
 
 这个页面可以查看所有已经部署，包括成功和失败的智能合约的列表。
 
-![智能合约运行列表页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/14_baas/_images/cello_user_dashboard_chain_code_running.png)
+![智能合约运行列表页面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/14_baas/_images/cello_user_dashboard_chain_code_running.png)
 
 ##### 基于 Cello 进行功能扩展
 
@@ -14490,7 +14477,7 @@ zk 证明方案：一个零知识证明 → 几百字节，且验证成本恒定
 
 ##### 概述与背景
 
-GENIUS Act（Guiding and Establishing National Innovation for US Stablecoins）是一部建立美国联邦稳定币监管框架的突破性法案。该法案于 2025 年 6 月 17 日在美国参议院以 68-30 票通过，2025 年 7 月 17 日经众议院通过，并于 2025 年 7 月 18 日由特朗普总统签署成为法律。按法案文本，生效时间取决于“签署后 18 个月”和“最终实施细则发布后 120 天”二者中的更早者，因此不能简单把 2027 年 1 月 18 日写成唯一固定生效日。
+GENIUS Act（Guiding and Establishing National Innovation for US Stablecoins）是一部建立美国联邦稳定币监管框架的突破性法案。该法案于 2025 年 6 月 17 日在美国参议院以 68-30 票通过，2025 年 7 月 17 日经众议院通过，并于 2025 年 7 月 18 日由特朗普总统签署成为法律。按法案文本，生效时间取决于“签署后 18 个月”和“最终实施细则发布后 120 天”二者中的更早者。OCC 于 2026 年 10 月 21 日发布最终规则，其后 120 天晚于签署后 18 个月，因此法案于 2027 年 1 月 18 日生效。
 
 ###### 历史背景与必要性
 
@@ -14505,7 +14492,7 @@ GENIUS Act 的出现正是为了在“创新友好”与“风险防范”之间
 
 ###### 立法与执行时间表
 
-GENIUS Act 的执行涉及多个阶段，其中包含了重要的 OCC（货币监管机构）和美联储的规则制定过程：
+GENIUS Act 的执行涉及多个阶段，其中包含了重要的 OCC（美国货币监理署）和美联储的规则制定过程：
 
 ###### 已完成阶段
 
@@ -14519,25 +14506,25 @@ GENIUS Act 的执行涉及多个阶段，其中包含了重要的 OCC（货币�
 - 2025 年 12 月，FDIC 发布面向 FDIC 监管存款机构子公司发行稳定币的申请程序 NPRM，评论期后延至 2026 年 5 月 18 日
 - 2026 年 4 月 7 日，FDIC 董事会批准另一项 GENIUS Act 要求与审慎标准 NPRM，评论期为《联邦公报》发布后 60 天
 - 2026 年 2 月 25 日，OCC 发布了 GENIUS Act 实施 NPRM，修订 12 CFR 第 3、6、8、19 部分，建立第 15 部分新规则
-- **公众意见期**：OCC NPRM 评论期至 2026 年 5 月 1 日；FDIC 申请程序 NPRM 评论期至 2026 年 5 月 18 日。此后各机构又陆续发布多份提案，评论期一路延伸到 2026 年秋季，包括：NCUA《实施 GENIUS Act》提案（2026 年 5 月 18 日发布）、FDIC 面向受其监管 PPSI 的 BSA/制裁合规标准提案（6 月 5 日发布）、FinCEN 的 PPSI 客户身份识别（CIP）提案（6 月 22 日发布，评论期至 8 月 21 日）、OCC 的 PPSI 反洗钱/制裁合规风险管理提案（6 月 24 日发布），美联储的反洗钱/反恐怖融资项目提案（7 月 9 日发布，评论期至 9 月 8 日），以及财政部本身于 8 月 18 日发布的《GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale》提案——这一份直指稳定币的发行、要约与销售，**评论期至 2026 年 10 月 19 日**。因此规则制定仍处在持续新增征求意见事项的阶段，而非收尾整合
+- **公众意见期**：OCC NPRM 评论期至 2026 年 5 月 1 日；FDIC 申请程序 NPRM 评论期至 2026 年 5 月 18 日。此后各机构又陆续发布多份提案，评论期一路延伸到 2026 年秋季，包括：NCUA《实施 GENIUS Act》提案（2026 年 5 月 18 日发布）、FDIC 面向受其监管 PPSI 的 BSA/制裁合规标准提案（6 月 5 日发布）、FinCEN 的 PPSI 客户身份识别（CIP）提案（6 月 22 日发布，评论期至 8 月 21 日）、OCC 的 PPSI 反洗钱/制裁合规风险管理提案（6 月 24 日发布），美联储的反洗钱/反恐怖融资项目提案（7 月 9 日发布，评论期至 9 月 8 日），以及财政部本身于 8 月 18 日发布的《GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale》提案——这一份直指稳定币的发行、要约与销售，**评论期至 2026 年 10 月 19 日**；美联储又于 9 月 29 日发布实施提案和申请程序提案，评论期至 11 月 30 日
 - 关键争点：
   - 合格储备资产的集中度、托管和利率风险标准
   - 风险为本资本、流动性和运营风险要求如何量化
   - 链上实时报告的技术标准与频率
 
-**第二步：最终规则发布与评论整合（法定期限已过，尚未完成）**
+**第二步：最终规则发布与评论整合（法定期限已过，OCC 已定稿，其余机构未完成）**
 - 各监管机构须在 2026 年 7 月 18 日前（法案签署后 1 年）发布《最终规则》（Final Rule）
 - 包含：修订的条例条文、解释说明和合规指导
-- **该法定期限已经错过**：《联邦公报》上与 PPSI 相关的文件仍全部是提案规则（NPRM）和通知，没有任何一份最终规则——按其检索接口筛选 2026 年 6 月以来提及 GENIUS Act 的全部文件，12 份里 6 份是 Proposed Rule、6 份是 Notice，最终规则为零。多份提案的评论期本身就排到了 2026 年秋季，晚于 7 月 18 日的期限
+- **该法定期限已经错过**：OCC 是首个定稿的主要监管机构，其[最终规则](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html)于 2026 年 10 月 21 日发布，修订 12 CFR 第 3、6 等部分并新增第 15 部分，2027 年 1 月 18 日生效；反洗钱、银行保密法和制裁要求另行制定规则。财政部于 9 月 30 日发布州监管制度认证审查程序的暂行最终规则。FDIC、美联储和 NCUA 的对应规则仍处于提案阶段
 - 法案生效日期为以下两者中的较早者：
   - (1) 最终规则发布后 120 天
   - (2) 法案签署后 18 个月（2027 年 1 月 18 日）
-- 由于 2027 年 1 月 18 日往前推 120 天为 2026 年 9 月 20 日，而财政部 8 月 18 日那份核心提案的评论期要到 10 月 19 日才结束——评论期结束之后才谈得上整合意见、发布最终规则，所以最终规则不可能早于 9 月 20 日落地。因此实际生效日将由 18 个月的兜底条款决定，即 2027 年 1 月 18 日
+- OCC 最终规则发布后 120 天为 2027 年 2 月 18 日，晚于 2027 年 1 月 18 日，因此法案生效日由 18 个月的兜底条款决定，即 2027 年 1 月 18 日
 
 **第三步：执行启动（规则制定完成后）**
-- 监管机构在最终规则生效后正式开始受理稳定币发行人的牌照申请
-- OCC 已于 2026 年 2 月 25 日发布综合 NPRM，修订联邦银行条例 12 CFR 第 3、6、8、19 部分，并建立新的 12 CFR 第 15 部分
-- 首批审批时间取决于最终规则发布日期、申请数量和监管资源
+- OCC 在[申请指引](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html)中规定，获得 OMB 最终批准后开始受理稳定币发行人的申请，并以新闻稿公布起始时间
+- 2027 年 1 月 18 日或之前已有实质完整申请待审的发行人，可向 OCC 申请豁免事前批准要求，豁免期自该日起不超过 12 个月
+- 首批审批时间取决于各机构最终规则的进度、申请数量和监管资源
 
 ###### 具体时间轴图示
 
@@ -14550,14 +14537,15 @@ timeline
     2026年2月25日 : OCC发布GENIUS Act实施NPRM，修订联邦银行条例
     2026年3月 : OCC提案公众征询（Comments due May 1, 2026）
     2026年4月7日 : FDIC董事会批准GENIUS Act要求与标准NPRM
-    2026年5-8月 : NCUA、FDIC、FinCEN、OCC、美联储陆续发布 PPSI 相关提案
+    2026年5-9月 : NCUA、FDIC、FinCEN、OCC、美联储陆续发布 PPSI 相关提案
                : 财政部8月18日发布发行/要约/销售提案，评论期至10月19日
-               : 评论期延伸至2026年10月
+               : 美联储9月29日发布实施提案，评论期至11月30日
                : 关键争点：风险为本资本/流动性要求、储备资产定义、链上报告规范
     2026年7月18日（法定期限） : 法定的《最终规则》(Final Rule) 发布期限
-                          : 期限已过，各机构均未发布最终规则，仍停留在提案阶段
+                          : 期限已过，各机构均未按期发布最终规则
+    2026年10月21日 : OCC发布实施最终规则，FDIC、美联储、NCUA仍在提案阶段
     2027年1月18日 : 法案生效日期（生效日为：最终规则发布后120天 或 2027年1月18日中的较早者）
-                : 因核心提案评论期至10月19日，最终规则不可能早于2026年9月20日，故由该兜底日期决定
+                : OCC最终规则发布后120天晚于该日，故由该兜底日期决定
     2027年上半年（预期） : 【PHASE 2】首批认证与发放
                        : OCC处理稳定币发行牌照申请
                        : 合规稳定币逐步获得联邦授权
@@ -14586,6 +14574,8 @@ timeline
 | 储备资产范围 | 储备应以现金、受保存款、短期美国国债、合格回购/逆回购、政府货币市场基金、央行准备金等高流动性资产为主 | 集中度、利率风险和托管安排的细化标准 |
 | 披露与认证 | 月度储备披露、管理层认证和法定检查/审计要求 | 是否引入更高频链上披露，以及披露模板 |
 | 新项目进入门槛 | 允许受保存款机构子公司、合格非银行发行人、合格州路径和注册外国发行人等不同路径 | 各路径的审批流程、过渡安排和互认条件 |
+
+对 OCC 监管的发行人，储备资产、资本与运营后备、托管等细则已由 12 CFR 第 15 部分规定；受 FDIC、美联储和 NCUA 监管的发行人仍待相应规则定稿。
 
 ###### 立法的政治经济学
 
@@ -14799,7 +14789,7 @@ USDC 现有储备披露和合规基础相对完整，但 GENIUS Act 最终规则
 | **跨国通行** | 外国发行人进入美国渠道需要注册和满足可比监管要求 | 欧盟 27 个成员国范围内按授权和 passporting 机制运行 |
 | **费用成本** | 高，尤其体现在储备、托管、赎回、合规和监管报告 | 中高，取决于 ART/EMT 分类和是否被认定为重大代币 |
 | **创新自由度** | 受限于支付型稳定币和合格储备资产边界 | 原则性框架较完整，但对 EMT/ART 的发行和服务提供有明确门槛 |
-| **生效时间** | 2025 年 7 月 18 日签署；具体适用取决于最终规则和法定“较早者”条款 | ART/EMT 规则自 2024 年 6 月 30 日起适用，CASP 框架自 2024 年 12 月 30 日起适用并有成员国过渡安排 |
+| **生效时间** | 2025 年 7 月 18 日签署；2027 年 1 月 18 日生效 | ART/EMT 规则自 2024 年 6 月 30 日起适用，CASP 框架自 2024 年 12 月 30 日起适用并有成员国过渡安排 |
 
 ###### 实际影响对比案例
 
@@ -15026,6 +15016,7 @@ GENIUS Act 代表了美国对稳定币的“从宽容到规制”的转变。其
 
 - [GENIUS Act 法案文本](https://www.congress.gov/bill/119th-congress/senate-bill/1582/text)
 - [美国 OCC GENIUS Act 规则制定页面](https://www.occ.gov/topics/supervision-and-examination/financial-technology/index-financial-technology.html)
+- [OCC GENIUS Act 最终规则公告](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html)
 - [FDIC GENIUS Act 要求与标准 NPRM](https://www.fdic.gov/news/financial-institution-letters/2026/notice-proposed-rulemaking-establish-genius-act)
 - [FDIC 稳定币发行申请 NPRM 评论期延长通知](https://www.fdic.gov/federal-register-notice-extension-comment-period-through-may-18-2026.pdf)
 - [欧盟 MiCA 法规文本](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
@@ -15196,7 +15187,7 @@ RWA 将传统金融资产（如国债、房地产、艺术品）引入区块链�
 
 **问：区块链是如何保证没有人作恶的？**
 
-答：恰恰相反，区块链并没有试图保证每一个人都不作恶。以比特币区块链为例，通过经济博弈手段来容忍部分参与者作恶。参与者默认在最长的链（唯一合法链）上进行扩展。当作恶者尝试延续一个非法链的时候，实际上在跟所有的合作者们进行投票竞争。因此，当作恶者占比不高（如不超过一半）时，概率意义上无法造成破坏。而作恶代价是所付出的资源（例如算力）都将浪费掉。
+答：以比特币为例，节点先验证区块及交易，再在有效链中选择累计工作量最大的链。诚实算力占多数时，交易被重组撤回的概率会随确认数增加而下降，工作量证明也会提高重组所需的资源成本。
 
 **问：区块链的智能合约应该怎么设计？**
 
@@ -15258,7 +15249,7 @@ RWA 将传统金融资产（如国债、房地产、艺术品）引入区块链�
 
 **问：超级账本 Fabric 里的安全性和隐私性是如何保证的？**
 
-答：首先，Fabric 1.0 及往后的版本提供了对多通道的支持，不同通道之间的链码和交易是不可见的，即交易只会发送到该通道内的 Peer 节点。此外，在进行背书阶段，客户端可以根据背书策略来选择性的发送交易到通道内的某些特定 Peer 节点。更进一步的，用户可以对交易的内容进行加密（基于证书的权限管理）或使用私密数据，同时，只有得到授权的节点或用户才能访问到私密数据。另外，排序节点无须访问到交易内容，因此，可以选择不将完整交易（对交易输入数据进行隐藏，或者干脆进行加密或 Hash 处理）发送到排序节点。最后，所有数据在传输过程中可以通过 TLS 来进行安全保护。许多层级的保护需要配合使用来获得不同层级的安全性。
+答：Fabric 通过通道隔离账本和链码，通过背书策略规定哪些组织须为交易背书。同一通道内若只允许部分组织看到某些数据，可以使用[私有数据集合](https://hyperledger-fabric.readthedocs.io/en/latest/private-data/private-data.html#transaction-flow-with-private-data)。客户端通过提案的 `transient` 字段将敏感数据交给背书节点，背书节点再按集合策略通过 gossip 向获授权的节点分发。排序服务收到的交易包含公开读写集和私有数据的哈希，不含明文私有数据。通道权限和集合策略控制数据可见范围，TLS 保护数据传输。
 
 实践过程中，也需要对节点自身进行安全保护，通过防火墙、IDS 等防护对节点自身的攻击；另外可以通过审计和分析系统对可疑行为进行探测和响应。
 
@@ -15299,7 +15290,7 @@ RWA 将传统金融资产（如国债、房地产、艺术品）引入区块链�
 * 能链：早期关注能源产品相关区块链应用的创业项目，原公开站点已不可稳定访问，适合作为历史案例而非当前活跃项目引用。
 * [恒生电子](https://www.hundsun.com/)：2016 年牵头成立“金链盟”，希望通过区块链技术为金融行业提供更简单的产品。
 * [布比](https://bubi.cn)：主要关注数字资产管理的技术型创业企业，区块链相关平台和产品。
-* [小蚁](https://neo.org/)：主要关注对资产和权益进行数字化，2014 年于上海组建成立。
+* [Neo（原小蚁 Antshares）](https://neo.org/about)：项目始于 2014 年，2017 年更名为 Neo，支持通过智能合约管理数字资产。
 * [HTX（原火币）](https://www.htx.com/)：火币于 2023 年宣布品牌更新为 HTX。需注意中国人民银行等部门 2021 年通知已明确虚拟货币相关业务活动在中国大陆的监管红线，境外交易所面向境内居民提供服务同样属于非法金融活动。
 * BeLink：关注保险行业积分系统，主要产品为数贝荷包。
 * BitSe：主要产品为唯链（Vechain），面向物品防伪追踪、数字版权管理相关。
@@ -15438,7 +15429,7 @@ $ godoc package [name ...]
 $ godoc -http=:6060 -index -play
 ```
 
-![godoc 启动本地网站](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/appendix/golang/_images/godoc.png)
+![godoc 启动本地网站](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/appendix/golang/_images/godoc.png)
 
 ###### go build
 
@@ -15757,7 +15748,7 @@ $ pprof -http=localhost:6060 main cpu.prof
 
 用户可以根据需要从不同角度查看运行信息，并分析程序消耗资源较多的环节。如下图所示。
 
-![pprof Web 界面](https://raw.githubusercontent.com/yeasy/blockchain_guide/a8c0c9191b7b4d5e9c55de941fbb1d4f82242867/appendix/golang/_images/pprof.png)
+![pprof Web 界面](https://raw.githubusercontent.com/yeasy/blockchain_guide/5e5d259d22ce61ce61cf2172e2252f9addd508e3/appendix/golang/_images/pprof.png)
 
 另外，runtime 包中也提供了如 `runtime/trace` 等工具包，可以生成 trace 文件供进行事件追踪分析，使用方法与 `runtime/pprof` 包类似，在此不再赘述。
 
@@ -16095,7 +16086,7 @@ Greeting: Hello world
 * M. Castro and B. Liskov, “Practical Byzantine Fault Tolerance,” Proc. Symp. Oper. Syst. Des. Implement., no. February, pp. 1–14, 1999.
 * Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2008.
 * A. Back, M. Corallo, L. Dashjr, M. Friedenbach, G. Maxwell, A. Miller, A. Poelstra, J. Timón, and P. Wuille, “Enabling Blockchain Innovations with Pegged Sidechains,” pp. 1–25, 2014.
-* T. D. Joseph Poon, “The Bitcoin Lightning Network: Scalable Off-Chain Payments,” https://lightning.network/lightning-network-paper.pdf, pp. 1–59, 2016.
+* J. Poon and T. Dryja, “The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments,” https://lightning.network/lightning-network-paper.pdf, pp. 1–59, 2016.
 * Gentry C., Halevi S., “Implementing Gentry’s Fully-Homomorphic Encryption Scheme”. In: Paterson K.G. (eds) Advances in Cryptology – EUROCRYPT 2011. EUROCRYPT 2011. Lecture Notes in Computer Science, vol 6632. Springer, Berlin, Heidelberg.
 * van Dijk M., Gentry C., Halevi S., Vaikuntanathan V., "Fully Homomorphic Encryption over the Integers". In: Gilbert H. (eds) Advances in Cryptology – EUROCRYPT 2010. EUROCRYPT 2010. Lecture Notes in Computer Science, vol 6110. Springer, Berlin, Heidelberg.
 * López-Alt, Adriana, Eran Tromer, and Vinod Vaikuntanathan. "On-the-Fly Multiparty Computation on the Cloud via Multikey Fully Homomorphic Encryption.". Proceeding STOC '12 Proceedings of the forty-fourth annual ACM symposium on Theory of computing, Pages 1219-1234.

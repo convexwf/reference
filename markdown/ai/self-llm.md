@@ -11,7 +11,7 @@ tags:
   - "inference"
   - "tutorial"
 published_at: "2023-11-16"
-updated_at: "2026-08-26"
+updated_at: "2026-10-29"
 ---
 
 # 开源大模型食用指南
@@ -23,15 +23,9 @@ updated_at: "2026-08-26"
 | 文档标题 | 开源大模型食用指南 |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [datawhalechina/self-llm](https://github.com/datawhalechina/self-llm) |
-| 锁定提交 | [e0fe14a35123](https://github.com/datawhalechina/self-llm/commit/e0fe14a35123f5cab6d32cb9e716b571bf0994cf) |
-| 提交时间 | 2026-09-12T10:51:10+08:00 |
-| 生成器版本 | `self_llm@1;engine@9` |
-
-> 本文件由 reference 仓库自动生成。请修改上游源文件或本仓库的清单/适配器后重新生成，不要直接编辑此文件。
-
-## 阅读说明
-
-本文档按清单中的阅读顺序合并上游 Markdown。图片被改写为锁定提交的 GitHub Raw 链接，章节内有效的本地文档链接被改写为同一提交的 GitHub 源文件链接。
+| 锁定提交 | [4da223bd0a25](https://github.com/datawhalechina/self-llm/commit/4da223bd0a25eeedc247696b1de51deafb58563e) |
+| 提交时间 | 2026-11-17T18:52:53+08:00 |
+| 生成器版本 | `self_llm@1;engine@12` |
 
 ## 目录
 
@@ -352,13 +346,13 @@ updated_at: "2026-08-26"
 
 ### 开源大模型食用指南
 
-![head-img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/head-img.png)
+![head-img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/head-img.png)
   <h1>开源大模型食用指南</h1>
 
 
 
 
-中文 | [English](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/README_en.md)
+中文 | [English](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/README_en.md)
 
 
 
@@ -417,13 +411,13 @@ updated_at: "2026-08-26"
 
 ##### Example 系列
 
-- [Chat-嬛嬛](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/examples/Chat-%E5%AC%9B%E5%AC%9B/readme.md)： Chat-甄嬛是利用《甄嬛传》剧本中所有关于甄嬛的台词和语句，基于LLM进行LoRA微调得到的模仿甄嬛语气的聊天语言模型。
+- [Chat-嬛嬛](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/examples/Chat-%E5%AC%9B%E5%AC%9B/readme.md)： Chat-甄嬛是利用《甄嬛传》剧本中所有关于甄嬛的台词和语句，基于LLM进行LoRA微调得到的模仿甄嬛语气的聊天语言模型。
 
-- [Tianji-天机](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/examples/Tianji-%E5%A4%A9%E6%9C%BA/readme.md)：天机是一款基于人情世故社交场景，涵盖提示词工程 、智能体制作、 数据获取与模型微调、RAG 数据清洗与使用等全流程的大语言模型系统应用教程。
+- [Tianji-天机](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/examples/Tianji-%E5%A4%A9%E6%9C%BA/readme.md)：天机是一款基于人情世故社交场景，涵盖提示词工程 、智能体制作、 数据获取与模型微调、RAG 数据清洗与使用等全流程的大语言模型系统应用教程。
 
-- [AMChat](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/examples/AMchat-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/readme.md): AM (Advanced Mathematics) chat 是一个集成了数学知识和高等数学习题及其解答的大语言模型。该模型使用 Math 和高等数学习题及其解析融合的数据集，基于 InternLM2-Math-7B 模型，通过 xtuner 微调，专门设计用于解答高等数学问题。
+- [AMChat](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/examples/AMchat-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/readme.md): AM (Advanced Mathematics) chat 是一个集成了数学知识和高等数学习题及其解答的大语言模型。该模型使用 Math 和高等数学习题及其解析融合的数据集，基于 InternLM2-Math-7B 模型，通过 xtuner 微调，专门设计用于解答高等数学问题。
 
-- [数字生命](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/examples/%E6%95%B0%E5%AD%97%E7%94%9F%E5%91%BD/readme.md): 本项目将以我为原型，利用特制的数据集对大语言模型进行微调，致力于创造一个能够真正反映我的个性特征的AI数字人——包括但不限于我的语气、表达方式和思维模式等等，因此无论是日常聊天还是分享心情，它都以一种既熟悉又舒适的方式交流，仿佛我在他们身边一样。整个流程是可迁移复制的，亮点是数据集的制作。
+- [数字生命](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/examples/%E6%95%B0%E5%AD%97%E7%94%9F%E5%91%BD/readme.md): 本项目将以我为原型，利用特制的数据集对大语言模型进行微调，致力于创造一个能够真正反映我的个性特征的AI数字人——包括但不限于我的语气、表达方式和思维模式等等，因此无论是日常聊天还是分享心情，它都以一种既熟悉又舒适的方式交流，仿佛我在他们身边一样。整个流程是可迁移复制的，亮点是数据集的制作。
 
 ##### 已支持模型
 
@@ -508,9 +502,9 @@ updated_at: "2026-08-26"
 ##### AMD GPU 专区
 
 
-![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/rocm_logo.png)
+![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/rocm_logo.png)
   &nbsp;&nbsp;&nbsp;
-![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/aup_logo.png)
+![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/aup_logo.png)
 
 
 
@@ -562,6 +556,29 @@ updated_at: "2026-08-26"
       • AISBench 测试工具环境配置<br>
       • 昇腾大模型服务化性能测试<br>
       • 昇腾大模型服务化精度测试
+    </td>
+  </tr>
+</table>
+
+##### 摩尔线程 MUSA 专区
+
+
+  **🚀 摩尔线程 MUSA 平台已支持模型**<br>
+  *提供 MUSA 环境配置、模型推理与 LoRA 微调教程*<br>
+  📖 **<a href="./support_model_musa.md">查看完整摩尔线程 MUSA 平台模型列表和教程</a>**<br>
+
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      • <a href="./support_model_musa.md#qwen3">Qwen3-4B</a><br>
+      • transformers 原生推理<br>
+      • 思考模式与流式输出
+    </td>
+    <td valign="top" width="50%">
+      • <a href="./support_model_musa.md#qwen35">Qwen3.5-4B</a><br>
+      • LoRA 微调<br>
+      • SwanLab 训练可视化
     </td>
   </tr>
 </table>
@@ -659,9 +676,9 @@ updated_at: "2026-08-26"
 
 
   *感谢 AMD University Program（AMD 大学计划）对本项目的支持*<br>
-![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/rocm_logo.png)
+![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/rocm_logo.png)
   &nbsp;&nbsp;&nbsp;
-![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/aup_logo.png)
+![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/aup_logo.png)
 
 
 <div align=center style="margin-top: 30px;">
@@ -673,7 +690,7 @@ updated_at: "2026-08-26"
 ##### Star History
 
 <div align=center style="margin-top: 30px;">
-![star-history-20251220](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/star-history-20251220.png)
+![star-history-20251220](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/star-history-20251220.png)
 </div>
 
 ## 模型与环境导航
@@ -751,66 +768,66 @@ updated_at: "2026-08-26"
 ##### Hy3
 
 [Hy3](https://huggingface.co/tencent/Hy3)
-  - [x] [Hy3 vLLM docker部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hy3/01-Hy3-vLLM%20docker%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
+  - [x] [Hy3 vLLM docker部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hy3/01-Hy3-vLLM%20docker%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
 
 
 ##### DeepSeek-V4-Flash
 
 [DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
-  - [x] [DeepSeek-V4-Flash LoRA 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md)
+  - [x] [DeepSeek-V4-Flash LoRA 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md)
 
 ##### MiniCPM5
 
 [MiniCPM5-1B](https://www.modelscope.cn/models/OpenBMB/MiniCPM5-1B)
-  - [x] [MiniCPM5-1B vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/01-MiniCPM5-1B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
-  - [x] [MiniCPM5-1B SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/02-MiniCPM5-1B-SGLang%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
-  - [x] [MiniCPM5-1B LoRA 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/03-MiniCPM5-1B-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md)
+  - [x] [MiniCPM5-1B vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/01-MiniCPM5-1B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
+  - [x] [MiniCPM5-1B SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/02-MiniCPM5-1B-SGLang%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
+  - [x] [MiniCPM5-1B LoRA 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/03-MiniCPM5-1B-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md)
   - [x] [MiniCPM5-1B LoRA Docker 镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/MiniCPM5)
 
 ##### Qwen3.5
 
 [Qwen3.5-4B](https://www.modelscope.cn/models/Qwen/Qwen3.5-4B)
-  - [x] [Qwen3.5-4B vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/01-Qwen3.5-4B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
-  - [x] [Qwen3.5-4B SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/02-Qwen3.5-4B-SGLang%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
-  - [x] [Qwen3.5-4B LoRA 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/03-Qwen3.5-4B-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md)
-  - [x] [AMD / ROCm 部署专区（Qwen3.5）](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/support_model_amd.md#qwen35) · [vLLM on ROCm](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/3-vllm-rocm7-deploy.md)
+  - [x] [Qwen3.5-4B vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/01-Qwen3.5-4B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
+  - [x] [Qwen3.5-4B SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/02-Qwen3.5-4B-SGLang%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)
+  - [x] [Qwen3.5-4B LoRA 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/03-Qwen3.5-4B-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md)
+  - [x] [AMD / ROCm 部署专区（Qwen3.5）](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/support_model_amd.md#qwen35) · [vLLM on ROCm](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/3-vllm-rocm7-deploy.md)
 
 ##### Kimi-K2.5
 
 [Kimi-K2.5](https://huggingface.co/moonshotai/Kimi-K2.5)
-- [x] [Kimi-K2.5 论文解读](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/01-Kimi-K2.5-%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB.md) @樊奇
-- [x] [Kimi-K2.5 vLLM 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/02-Kimi-2.5-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @谢好冉
-- [x] [Kimi-K2.5 SGLang 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/03-Kimi-2.5-SGLang%E9%83%A8%E7%BD%B2%E5%BA%94%E7%94%A8.md) @谭斐然
+- [x] [Kimi-K2.5 论文解读](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/01-Kimi-K2.5-%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB.md) @樊奇
+- [x] [Kimi-K2.5 vLLM 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/02-Kimi-2.5-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @谢好冉
+- [x] [Kimi-K2.5 SGLang 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/03-Kimi-2.5-SGLang%E9%83%A8%E7%BD%B2%E5%BA%94%E7%94%A8.md) @谭斐然
 
 ##### Step-3.5-Flash
 
 [Step-3.5-Flash](https://huggingface.co/stepfun-ai/Step-3.5-Flash)
-- [x] [Step-3.5-Flash vLLM 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/01-Step-3.5-Flash-vLLM%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B.md) @郑远婧
-- [x] [Step-3.5-Flash SGLang 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/02-Step-3.5-Flash-SGLang.md) @陈辅元
+- [x] [Step-3.5-Flash vLLM 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/01-Step-3.5-Flash-vLLM%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B.md) @郑远婧
+- [x] [Step-3.5-Flash SGLang 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/02-Step-3.5-Flash-SGLang.md) @陈辅元
 - [x] Step-3.5-Flash Lora 微调及 Docker 镜像
 
 ##### GLM-4.7-Flash
 
 [GLM-4.7-Flash](https://huggingface.co/zai-org/GLM-4.7-Flash)
-- [x] [GLM-4.7-Flash vLLM 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/01-GLM-4.7-Flash-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @谢好冉
-- [x] [GLM-4.7-Flash SGLang 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/02-GLM-4.7-Flash%20SGLang%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @三水
-- [x] [GLM-4.7-Flash Lora 微调及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/03-GLM-4.7-Flash-Lora%E5%BE%AE%E8%B0%83%E5%8F%8ADocker%E9%95%9C%E5%83%8F.md) @余洋
+- [x] [GLM-4.7-Flash vLLM 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/01-GLM-4.7-Flash-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @谢好冉
+- [x] [GLM-4.7-Flash SGLang 部署调用及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/02-GLM-4.7-Flash%20SGLang%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @三水
+- [x] [GLM-4.7-Flash Lora 微调及 Docker 镜像](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/03-GLM-4.7-Flash-Lora%E5%BE%AE%E8%B0%83%E5%8F%8ADocker%E9%95%9C%E5%83%8F.md) @余洋
 
 ##### GLM-5.2
 
 [GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)
-- [x] [GLM-5.2 技术报告解读](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/1-GLM-5.2-%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E8%A7%A3%E8%AF%BB.md)
-- [x] [GLM-5.2 vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/2-GLM-5.2-vLLM.md)
-- [x] [GLM-5.2 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/3-GLM-5.2-SGLang.md)
+- [x] [GLM-5.2 技术报告解读](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/1-GLM-5.2-%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E8%A7%A3%E8%AF%BB.md)
+- [x] [GLM-5.2 vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/2-GLM-5.2-vLLM.md)
+- [x] [GLM-5.2 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/3-GLM-5.2-SGLang.md)
 
 ##### 谷歌-Gemma3
 
 [谷歌-Gemma3](https://huggingface.co/google/gemma-7b-it)
-- [x] [gemma-2b-it FastApi 部署调用 ](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/01-Gemma-2B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @陈榆
-- [x] [gemma-2b-it langchain 接入 ](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/02-Gemma-2B-Instruct%20langchain%20%E6%8E%A5%E5%85%A5.md) @陈榆
-- [x] [gemma-2b-it WebDemo 部署 ](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/03-Gemma-2B-Instruct%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @陈榆
-- [x] [gemma-2b-it Peft Lora 微调 ](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/04-Gemma-2B-Instruct%20Lora%E5%BE%AE%E8%B0%83.md) @陈榆
-- [X] [AMD / ROCm 部署专区（Gemma4）](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/support_model_amd.md#谷歌-gemma4) · 详见 [models_amd/gemma4](https://github.com/datawhalechina/self-llm/tree/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4)（环境准备 / LM Studio / vLLM / Ollama / llama.cpp）
+- [x] [gemma-2b-it FastApi 部署调用 ](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/01-Gemma-2B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @陈榆
+- [x] [gemma-2b-it langchain 接入 ](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/02-Gemma-2B-Instruct%20langchain%20%E6%8E%A5%E5%85%A5.md) @陈榆
+- [x] [gemma-2b-it WebDemo 部署 ](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/03-Gemma-2B-Instruct%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @陈榆
+- [x] [gemma-2b-it Peft Lora 微调 ](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/04-Gemma-2B-Instruct%20Lora%E5%BE%AE%E8%B0%83.md) @陈榆
+- [X] [AMD / ROCm 部署专区（Gemma4）](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/support_model_amd.md#谷歌-gemma4) · 详见 [models_amd/gemma4](https://github.com/datawhalechina/self-llm/tree/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4)（环境准备 / LM Studio / vLLM / Ollama / llama.cpp）
 
 ##### MiniMax-M3
 
@@ -818,9 +835,9 @@ updated_at: "2026-08-26"
 - [x] [MiniMax-M3 在线体验地址](https://agent.minimax.io/)
 - [x] [MiniMax-M3 Hugging Face 地址](https://huggingface.co/MiniMaxAI/MiniMax-M3)
 - [x] [MiniMax-M3 Text Generation Guide](https://platform.minimax.io/docs/guides/text-generation)
-- [x] [MiniMax-M3 vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M3/1-MiniMax-M3-vLLM.md)
-- [x] [MiniMax-M3 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M3/2-MiniMax-M3-SGLang.md)
-- [x] [MiniMax-M3 Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M3/3-MiniMax-M3-Transformers.md)
+- [x] [MiniMax-M3 vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M3/1-MiniMax-M3-vLLM.md)
+- [x] [MiniMax-M3 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M3/2-MiniMax-M3-SGLang.md)
+- [x] [MiniMax-M3 Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M3/3-MiniMax-M3-Transformers.md)
 
 ##### MiniMax-M2.7
 
@@ -828,9 +845,9 @@ updated_at: "2026-08-26"
 - [x] [MiniMax-M2.7 online experience](https://agent.minimax.io/)
 - [x] [MiniMax-M2.7 on Hugging Face](https://huggingface.co/MiniMaxAI/MiniMax-M2.7)
 - [x] [MiniMax-M2.7 text generation guide](https://platform.minimax.io/docs/guides/text-generation)
-- [x] [MiniMax-M2.7 vLLM deployment](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2.7/1-MiniMax-M2.7-vLLM.md)
-- [x] [MiniMax-M2.7 SGLang deployment](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2.7/2-MiniMax-M2.7-SGLang.md)
-- [x] [MiniMax-M2.7 Transformers deployment](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2.7/3-MiniMax-M2.7-Transformers.md)
+- [x] [MiniMax-M2.7 vLLM deployment](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2.7/1-MiniMax-M2.7-vLLM.md)
+- [x] [MiniMax-M2.7 SGLang deployment](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2.7/2-MiniMax-M2.7-SGLang.md)
+- [x] [MiniMax-M2.7 Transformers deployment](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2.7/3-MiniMax-M2.7-Transformers.md)
 
 ##### MiniMax-M2.5
 
@@ -838,9 +855,9 @@ updated_at: "2026-08-26"
 - [x] [MiniMax-M2.5 在线体验地址](https://agent.minimax.io/)
 - [x] [MiniMax-M2.5 Hugging Face 地址](https://huggingface.co/MiniMaxAI/MiniMax-M2.5)
 - [x] [MiniMax-M2.5 Text Generation Guide](https://platform.minimax.io/docs/guides/text-generation)
-- [x] [MiniMax-M2.5 vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2.5/1-MiniMax-M2.5-vLLM.md)
-- [x] [MiniMax-M2.5 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2.5/2-MiniMax-M2.5-SGLang.md)
-- [x] [MiniMax-M2.5 Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2.5/3-MiniMax-M2.5-Transformers.md)
+- [x] [MiniMax-M2.5 vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2.5/1-MiniMax-M2.5-vLLM.md)
+- [x] [MiniMax-M2.5 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2.5/2-MiniMax-M2.5-SGLang.md)
+- [x] [MiniMax-M2.5 Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2.5/3-MiniMax-M2.5-Transformers.md)
 
 ##### MiniMax-M2
 
@@ -848,301 +865,301 @@ updated_at: "2026-08-26"
 - [x] [MiniMax-M2 在线体验地址](https://agent.minimax.io/)
 - [x] [MiniMax-M2 Hugging Face 地址](https://huggingface.co/MiniMaxAI/MiniMax-M2)
 - [x] [MiniMax-M2 Text Generation Guide](https://platform.minimax.io/docs/guides/text-generation)
-- [x] [MiniMax-M2 模型结构解析 Blog](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/1-MiniMax-M2-Blog.md) @王泽宇
-- [x] [MiniMax-M2 vllm 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/2-MiniMax-M2-vLLM.md) @姜舒凡
-- [x] [MiniMax-M2 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/3-MiniMax-M2-SGLang.md) @姜舒凡
-- [x] [MiniMax-M2 evalscope 智商情商评测及并发评测](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/4-MiniMax-M2-EvalScope.md) @姜舒凡
+- [x] [MiniMax-M2 模型结构解析 Blog](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/1-MiniMax-M2-Blog.md) @王泽宇
+- [x] [MiniMax-M2 vllm 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/2-MiniMax-M2-vLLM.md) @姜舒凡
+- [x] [MiniMax-M2 SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/3-MiniMax-M2-SGLang.md) @姜舒凡
+- [x] [MiniMax-M2 evalscope 智商情商评测及并发评测](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/4-MiniMax-M2-EvalScope.md) @姜舒凡
 - [x] [AutoDL MiniMax-M2 vllm部署及evalscope镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/mimimax-m2) @姜舒凡
 
 ##### Qwen3-VL-4B-Instruct
 
 [Qwen3-VL-4B-Instruct](https://github.com/QwenLM/Qwen3-VL)
-  - [x] [Qwen3-VL 模型结构解析（DeepStack解析）](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/01-Qwen3-VL-MoE-%E6%A8%A1%E5%9E%8B%E7%BB%93%E6%9E%84%E8%A7%A3%E6%9E%90-Blog.md) @王泽宇
-  - [x] [Qwen3-VL-4B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/02-Qwen3-VL-4B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王嘉鹏
-  - [x] [Qwen3-VL-4B-Instruct vLLM 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/04-Qwen3-VL-4B-Instruct-vLLM.md) @姜舒凡
-  - [x] [Qwen3-VL-4B-Instruct Lora 可视化微调案例-LaTexOCR](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/05-Qwen3-VL-4B-Instruct%20%20Lora%20%E5%8F%AF%E8%A7%86%E5%8C%96%E5%BE%AE%E8%B0%83%E6%A1%88%E4%BE%8B%20-%20LaTexOCR.md) @李秀奇
+  - [x] [Qwen3-VL 模型结构解析（DeepStack解析）](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/01-Qwen3-VL-MoE-%E6%A8%A1%E5%9E%8B%E7%BB%93%E6%9E%84%E8%A7%A3%E6%9E%90-Blog.md) @王泽宇
+  - [x] [Qwen3-VL-4B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/02-Qwen3-VL-4B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王嘉鹏
+  - [x] [Qwen3-VL-4B-Instruct vLLM 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/04-Qwen3-VL-4B-Instruct-vLLM.md) @姜舒凡
+  - [x] [Qwen3-VL-4B-Instruct Lora 可视化微调案例-LaTexOCR](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/05-Qwen3-VL-4B-Instruct%20%20Lora%20%E5%8F%AF%E8%A7%86%E5%8C%96%E5%BE%AE%E8%B0%83%E6%A1%88%E4%BE%8B%20-%20LaTexOCR.md) @李秀奇
 
 ##### BGE-M3
 
 [BGE-M3](https://huggingface.co/BAAI/bge-m3)
-  - [x] [代码检索场景微调实战 微调BGE-M3 embedding模型](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/README.md) @李秀奇
+  - [x] [代码检索场景微调实战 微调BGE-M3 embedding模型](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/README.md) @李秀奇
 
 ##### gpt-oss-20b
 
 [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
-  - [x] [gpt-oss-20b vllm 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/1-gpt-oss-20b%20vllm%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)@郭宣伯
-  - [x] [gpt-oss-20b EvalScope 并发评测](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/2-gpt-oss-20b%20Evalscope%E5%B9%B6%E5%8F%91%E6%B5%8B%E8%AF%95.md) @郭宣伯
-  - [x] [gpt-oss-20b lmstudio 本地部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/3-gpt-oss-20b%20lmstudio%20%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @郭
-  - [x] [gpt-oss-20b Lora 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/4-gpt-oss-20b%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @郭宣伯
-  - [x] [gpt-oss-20b DPO 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/5-gpt-oss-20b%20DPO%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @郭宣伯
+  - [x] [gpt-oss-20b vllm 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/1-gpt-oss-20b%20vllm%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)@郭宣伯
+  - [x] [gpt-oss-20b EvalScope 并发评测](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/2-gpt-oss-20b%20Evalscope%E5%B9%B6%E5%8F%91%E6%B5%8B%E8%AF%95.md) @郭宣伯
+  - [x] [gpt-oss-20b lmstudio 本地部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/3-gpt-oss-20b%20lmstudio%20%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @郭
+  - [x] [gpt-oss-20b Lora 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/4-gpt-oss-20b%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @郭宣伯
+  - [x] [gpt-oss-20b DPO 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/5-gpt-oss-20b%20DPO%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @郭宣伯
 
 ##### GLM-4.1-Thinking
 
 [GLM-4.1-Thinking](https://github.com/zai-org/GLM-4.1V-Thinking)
-  - [x] [GLM-4.1V-Thinking vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/01-GLM-4%201V-Thinking%20vLLM%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @林恒宇
-  - [x] [GLM-4.1V-Thinking Gradio部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/02-GLM-4%201V-Thinking%20Gradio%E9%83%A8%E7%BD%B2.md) @林恒宇
-  - [x] [GLM-4.1V-Thinking Lora 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/03-GLM-4%201V-Thinking%20LoRA%20%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @林恒宇
+  - [x] [GLM-4.1V-Thinking vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/01-GLM-4%201V-Thinking%20vLLM%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @林恒宇
+  - [x] [GLM-4.1V-Thinking Gradio部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/02-GLM-4%201V-Thinking%20Gradio%E9%83%A8%E7%BD%B2.md) @林恒宇
+  - [x] [GLM-4.1V-Thinking Lora 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/03-GLM-4%201V-Thinking%20LoRA%20%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @林恒宇
   - [x] [GLM-4.1V-Thinking Docker 镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/GLM4.1V-Thinking-lora) @林恒宇
 
 ##### GLM-4.5-Air
 
 [GLM-4.5-Air](https://github.com/zai-org/GLM-4.5)
-  - [x] [GLM-4.5-Air vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/01-GLM-4.5-Air-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @不要葱姜蒜
-  - [x] [GLM-4.5-Air EvalScope 智商情商 && 并发评测](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/02-GLM-4.5-Air%20EvalScope%20%E5%B9%B6%E5%8F%91%E6%B5%8B%E8%AF%95.md) @不要葱姜蒜
-  - [x] [GLM-4.5-Air Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/03-GLM-4.5-Air-Lora%20%E5%8F%8A%20Swanlab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [GLM-4.5-Air vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/01-GLM-4.5-Air-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @不要葱姜蒜
+  - [x] [GLM-4.5-Air EvalScope 智商情商 && 并发评测](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/02-GLM-4.5-Air%20EvalScope%20%E5%B9%B6%E5%8F%91%E6%B5%8B%E8%AF%95.md) @不要葱姜蒜
+  - [x] [GLM-4.5-Air Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/03-GLM-4.5-Air-Lora%20%E5%8F%8A%20Swanlab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
   - [x] [GLM-4.5-Air Ucloud Docker 镜像](https://www.compshare.cn/images/lUQhKDCeCdZW?referral_code=ELukJdQS3vvCwYIfgsQf2C&ytag=GPU_yy_github_selfllm) @不要葱姜蒜
 
 ##### ERNIE-4.5
 
 [ERNIE-4.5](https://huggingface.co/baidu/ERNIE-4.5-0.3B-PT)
-  - [x] [ERNIE-4.5-0.3B-PT Lora 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ERNIE-4.5/01-ERNIE-4.5-0.3B-PT%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @不要葱姜蒜
+  - [x] [ERNIE-4.5-0.3B-PT Lora 微调及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ERNIE-4.5/01-ERNIE-4.5-0.3B-PT%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @不要葱姜蒜
   - [x] [ERNIE-4.5-0.3B-PT Lora Docker 镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/ERNIE-4.5-lora) @不要葱姜蒜
 
 ##### Hunyuan-A13B-Instruct
 
 [Hunyuan-A13B-Instruct](https://github.com/Tencent-Hunyuan/Hunyuan-A13B)
-  - [x] [Hunyuan-A13B-Instruct 模型架构解析 Blog](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/01-Hunyuan-A13B-Instruct%20%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84%E8%A7%A3%E6%9E%90%20Blog.md) @卓堂越
-  - [x] [Hunyuan-A13B-Instruct SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/03-Hunyuan-A13B-Instruct-SGLang%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @fancy
-  - [x] [Hunyuan-A13B-Instruct Lora SwanLab 可视化微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/05-Hunyuan-A13B-Instruct-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @谢好冉
+  - [x] [Hunyuan-A13B-Instruct 模型架构解析 Blog](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/01-Hunyuan-A13B-Instruct%20%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84%E8%A7%A3%E6%9E%90%20Blog.md) @卓堂越
+  - [x] [Hunyuan-A13B-Instruct SGLang 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/03-Hunyuan-A13B-Instruct-SGLang%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @fancy
+  - [x] [Hunyuan-A13B-Instruct Lora SwanLab 可视化微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/05-Hunyuan-A13B-Instruct-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @谢好冉
   - [x] [Hunyuan-A13B-Instruct Lora Docker 镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/Hunyuan-A13B-Instruct-lora) @谢好冉
 
 ##### Qwen3
 
 [Qwen3](https://github.com/QwenLM/Qwen3)
-  - [x] [Qwen3 模型结构解析 Blog](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/01-Qwen3-%E6%A8%A1%E5%9E%8B%E7%BB%93%E6%9E%84%E8%A7%A3%E6%9E%90-Blog.md) @王泽宇
-  - [x] [Qwen3-8B vllm 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/02-Qwen3-8B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李娇娇
-  - [x] [Qwen3-8B Windows LMStudio 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/03-Qwen3-7B-Instruct%20Windows%20LMStudio%20%E9%83%A8%E7%BD%B2.md) @王熠明
-  - [x] [Qwen3-8B Evalscope 智商情商评测](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/04-Qwen3-8B%20EvalScope%E6%99%BA%E5%95%86%E6%83%85%E5%95%86%E8%AF%84%E6%B5%8B.md) @李娇娇
-  - [x] [Qwen3-8B Lora 微调及SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/05-Qwen3-8B-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @姜舒凡
-  - [x] [Qwen3-30B-A3B 微调及SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/06-Qwen3-30B-A3B%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @高立业
-  - [x] [Qwen3 Think 解密 Blog](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/07-Qwen3-Think-%E8%A7%A3%E5%AF%86-Blog.md) @樊奇
+  - [x] [Qwen3 模型结构解析 Blog](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/01-Qwen3-%E6%A8%A1%E5%9E%8B%E7%BB%93%E6%9E%84%E8%A7%A3%E6%9E%90-Blog.md) @王泽宇
+  - [x] [Qwen3-8B vllm 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/02-Qwen3-8B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李娇娇
+  - [x] [Qwen3-8B Windows LMStudio 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/03-Qwen3-7B-Instruct%20Windows%20LMStudio%20%E9%83%A8%E7%BD%B2.md) @王熠明
+  - [x] [Qwen3-8B Evalscope 智商情商评测](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/04-Qwen3-8B%20EvalScope%E6%99%BA%E5%95%86%E6%83%85%E5%95%86%E8%AF%84%E6%B5%8B.md) @李娇娇
+  - [x] [Qwen3-8B Lora 微调及SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/05-Qwen3-8B-LoRA%E5%8F%8ASwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @姜舒凡
+  - [x] [Qwen3-30B-A3B 微调及SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/06-Qwen3-30B-A3B%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @高立业
+  - [x] [Qwen3 Think 解密 Blog](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/07-Qwen3-Think-%E8%A7%A3%E5%AF%86-Blog.md) @樊奇
   - [x] [Qwen3-8B Docker 镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/Qwen3) @高立业
-  - [x] [Qwen3-0.6B 的小模型有什么用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/08-Qwen3_0_6B%E7%9A%84%E5%B0%8F%E6%A8%A1%E5%9E%8B%E6%9C%89%E4%BB%80%E4%B9%88%E7%94%A8.md) @不要葱姜蒜
-  - [x] [Qwen3-1.7B 医学推理式对话微调 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/09-Qwen3-1.7B-%E5%8C%BB%E5%AD%A6%E6%8E%A8%E7%90%86%E5%BC%8F%E5%AF%B9%E8%AF%9D%E5%BE%AE%E8%B0%83%20%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @林泽毅
-  - [x] [Qwen3-8B GRPO微调及通过swanlab可视化](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/10-Qwen3-8B%20GRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
-  - [X] [AMD / ROCm 部署专区（Qwen3.5）](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/support_model_amd.md#qwen35) · 详见 [models_amd/qwen3.5](https://github.com/datawhalechina/self-llm/tree/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5)（环境准备 / LM Studio / vLLM / Ollama / llama.cpp）
+  - [x] [Qwen3-0.6B 的小模型有什么用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/08-Qwen3_0_6B%E7%9A%84%E5%B0%8F%E6%A8%A1%E5%9E%8B%E6%9C%89%E4%BB%80%E4%B9%88%E7%94%A8.md) @不要葱姜蒜
+  - [x] [Qwen3-1.7B 医学推理式对话微调 及 SwanLab 可视化记录](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/09-Qwen3-1.7B-%E5%8C%BB%E5%AD%A6%E6%8E%A8%E7%90%86%E5%BC%8F%E5%AF%B9%E8%AF%9D%E5%BE%AE%E8%B0%83%20%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.md) @林泽毅
+  - [x] [Qwen3-8B GRPO微调及通过swanlab可视化](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/10-Qwen3-8B%20GRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
+  - [X] [AMD / ROCm 部署专区（Qwen3.5）](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/support_model_amd.md#qwen35) · 详见 [models_amd/qwen3.5](https://github.com/datawhalechina/self-llm/tree/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5)（环境准备 / LM Studio / vLLM / Ollama / llama.cpp）
 
 ##### Kimi
 
 [Kimi](https://github.com/MoonshotAI/Kimi-VL)
-  - [x] [Kimi-VL-A3B 技术报告解读](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/02-Kimi-VL-%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E8%A7%A3%E8%AF%BB.md) @王泽宇
-  - [x] [Kimi-VL-A3B-Thinking WebDemo 部署（网页对话助手）](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/01-Kimi-VL-%E5%AF%B9%E8%AF%9D%E5%8A%A9%E6%89%8B.md) @姜舒凡
+  - [x] [Kimi-VL-A3B 技术报告解读](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/02-Kimi-VL-%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E8%A7%A3%E8%AF%BB.md) @王泽宇
+  - [x] [Kimi-VL-A3B-Thinking WebDemo 部署（网页对话助手）](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/01-Kimi-VL-%E5%AF%B9%E8%AF%9D%E5%8A%A9%E6%89%8B.md) @姜舒凡
 
 ##### Llama4
 
 [Llama4](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct)
-  - [x] [Llama4 对话助手](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama4/01-Llama4-%E5%AF%B9%E8%AF%9D%E5%8A%A9%E6%89%8B/01-Llama4-%E5%AF%B9%E8%AF%9D%E5%8A%A9%E6%89%8B.md) @姜舒凡
+  - [x] [Llama4 对话助手](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama4/01-Llama4-%E5%AF%B9%E8%AF%9D%E5%8A%A9%E6%89%8B/01-Llama4-%E5%AF%B9%E8%AF%9D%E5%8A%A9%E6%89%8B.md) @姜舒凡
 
 ##### SpatialLM
 
 [SpatialLM](https://github.com/manycore-research/SpatialLM)
-  - [x] [SpatialLM 3D点云理解与目标检测模型部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/SpatialLM/readme.md) @王泽宇
+  - [x] [SpatialLM 3D点云理解与目标检测模型部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/SpatialLM/readme.md) @王泽宇
 
 ##### Hunyuan3D-2
 
 [Hunyuan3D-2](https://huggingface.co/tencent/Hunyuan3D-2)
-  - [x] [Hunyuan3D-2 系列模型部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/01-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2.md) @林恒宇
-  - [x] [Hunyuan3D-2 系列模型代码调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/02-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A0%81%E8%B0%83%E7%94%A8.md) @林恒宇
-  - [x] [Hunyuan3D-2 系列模型Gradio部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/03-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8BGradio%E9%83%A8%E7%BD%B2.md) @林恒宇
-  - [x] [Hunyuan3D-2 系列模型API Server](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/04-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8BAPI%20Server.md) @林恒宇
+  - [x] [Hunyuan3D-2 系列模型部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/01-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2.md) @林恒宇
+  - [x] [Hunyuan3D-2 系列模型代码调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/02-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A0%81%E8%B0%83%E7%94%A8.md) @林恒宇
+  - [x] [Hunyuan3D-2 系列模型Gradio部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/03-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8BGradio%E9%83%A8%E7%BD%B2.md) @林恒宇
+  - [x] [Hunyuan3D-2 系列模型API Server](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/04-Hunyuan3D-2%20%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8BAPI%20Server.md) @林恒宇
   - [x] [Hunyuan3D-2 Docker 镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/Hunyuan3D-2) @林恒宇
 
 ##### Gemma3
 
 [Gemma3](https://huggingface.co/google/gemma-3-4b-it)
-  - [x] [gemma-3-4b-it FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/01-gemma-3-4b-it%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @杜森
-  - [x] [gemma-3-4b-it ollama + open-webui部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/03-gemma-3-4b-it-ollama%20+%20open-webui%E9%83%A8%E7%BD%B2.md) @孙超
-  - [x] [gemma-3-4b-it evalscope 智商情商评测](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/04-Gemma3-4b%20%20evalscope%E6%99%BA%E5%95%86%E6%83%85%E5%95%86%E8%AF%84%E6%B5%8B.md) @张龙斐
-  - [x] [gemma-3-4b-it Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/05-gemma-3-4b-it%20LoRA.md) @荞麦
+  - [x] [gemma-3-4b-it FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/01-gemma-3-4b-it%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @杜森
+  - [x] [gemma-3-4b-it ollama + open-webui部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/03-gemma-3-4b-it-ollama%20+%20open-webui%E9%83%A8%E7%BD%B2.md) @孙超
+  - [x] [gemma-3-4b-it evalscope 智商情商评测](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/04-Gemma3-4b%20%20evalscope%E6%99%BA%E5%95%86%E6%83%85%E5%95%86%E8%AF%84%E6%B5%8B.md) @张龙斐
+  - [x] [gemma-3-4b-it Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/05-gemma-3-4b-it%20LoRA.md) @荞麦
   - [x] [gemma-3-4b-it Docker 镜像](https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-gemma3) @姜舒凡
-  - [x] [gemma-3-4b-it GRPO微调及通过swanlab可视化](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/6-gemma3-4B-itGRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
+  - [x] [gemma-3-4b-it GRPO微调及通过swanlab可视化](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/6-gemma3-4B-itGRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
 
 ##### DeepSeek-R1-Distill
 
 [DeepSeek-R1-Distill](https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B)
-  - [x] [DeepSeek-R1-Distill-Qwen-7B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/01-DeepSeek-R1-Distill-Qwen-7B%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @骆秀韬
-  - [x] [DeepSeek-R1-Distill-Qwen-7B Langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/02-DeepSeek-R1-Distill-Qwen-7B%20Langchain%20%E6%8E%A5%E5%85%A5.md) @骆秀韬
-  - [x] [DeepSeek-R1-Distill-Qwen-7B WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/03-DeepSeek-R1-Distill-Qwen-7B%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @骆秀韬
-  - [x] [DeepSeek-R1-Distill-Qwen-7B vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/04-DeepSeek-R1-Distill-Qwen-7B%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @骆秀韬
-  - [x] [DeepSeek-R1-0528-Qwen3-8B-GRPO及swanlab可视化](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/05-DeepSeek-R1-0528-Qwen3-8B-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
+  - [x] [DeepSeek-R1-Distill-Qwen-7B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/01-DeepSeek-R1-Distill-Qwen-7B%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @骆秀韬
+  - [x] [DeepSeek-R1-Distill-Qwen-7B Langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/02-DeepSeek-R1-Distill-Qwen-7B%20Langchain%20%E6%8E%A5%E5%85%A5.md) @骆秀韬
+  - [x] [DeepSeek-R1-Distill-Qwen-7B WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/03-DeepSeek-R1-Distill-Qwen-7B%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @骆秀韬
+  - [x] [DeepSeek-R1-Distill-Qwen-7B vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/04-DeepSeek-R1-Distill-Qwen-7B%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @骆秀韬
+  - [x] [DeepSeek-R1-0528-Qwen3-8B-GRPO及swanlab可视化](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/05-DeepSeek-R1-0528-Qwen3-8B-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
 
 ##### MiniCPM-o-2_6
 
 [MiniCPM-o-2_6](https://github.com/OpenBMB/MiniCPM-o)
-  - [x] [minicpm-o-2.6 FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/01MiniCPM-o%202%206%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8%20.md) @林恒宇
-  - [x] [minicpm-o-2.6 WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/02minicpm-o-2.6WebDemo_streamlit.py) @程宏
-  - [x] [minicpm-o-2.6 多模态语音能力](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/03-MiniCPM-o-2.6%20%E5%A4%9A%E6%A8%A1%E6%80%81%E8%AF%AD%E9%9F%B3%E8%83%BD%E5%8A%9B.md) @邓恺俊
-  - [x] [minicpm-o-2.6 可视化 LaTeX_OCR Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/04-MiniCPM-0-2.6%20Lora%E5%BE%AE%E8%B0%83.md) @林泽毅
+  - [x] [minicpm-o-2.6 FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/01MiniCPM-o%202%206%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8%20.md) @林恒宇
+  - [x] [minicpm-o-2.6 WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/02minicpm-o-2.6WebDemo_streamlit.py) @程宏
+  - [x] [minicpm-o-2.6 多模态语音能力](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/03-MiniCPM-o-2.6%20%E5%A4%9A%E6%A8%A1%E6%80%81%E8%AF%AD%E9%9F%B3%E8%83%BD%E5%8A%9B.md) @邓恺俊
+  - [x] [minicpm-o-2.6 可视化 LaTeX_OCR Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/04-MiniCPM-0-2.6%20Lora%E5%BE%AE%E8%B0%83.md) @林泽毅
 
 ##### InternLM3
 
 [InternLM3](https://github.com/InternLM/InternLM)
-  - [x] [internlm3-8b-instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/01-InternLM3-8B-Instruct%20FastAPI.md) @苏向标
-  - [x] [internlm3-8b-instruct Langchian接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/02-internlm3-8b-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @赵文恺
-  - [x] [internlm3-8b-instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/03-InternLM3-8B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @王泽宇
-  - [x] [internlm3-8b-instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/04-InternLM3-8B-Instruct%20LoRA.md) @程宏
-  - [x] [internlm3-8b-instruct o1-like推理链实现](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/05-internlm3-8b-instruct%20%E4%B8%8Eo1%20.md) @陈睿
+  - [x] [internlm3-8b-instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/01-InternLM3-8B-Instruct%20FastAPI.md) @苏向标
+  - [x] [internlm3-8b-instruct Langchian接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/02-internlm3-8b-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @赵文恺
+  - [x] [internlm3-8b-instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/03-InternLM3-8B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @王泽宇
+  - [x] [internlm3-8b-instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/04-InternLM3-8B-Instruct%20LoRA.md) @程宏
+  - [x] [internlm3-8b-instruct o1-like推理链实现](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/05-internlm3-8b-instruct%20%E4%B8%8Eo1%20.md) @陈睿
 
 ##### phi4
 
 [phi4](https://huggingface.co/microsoft/phi-4)
-  - [x] [phi4 FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/01-Phi-4%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @杜森
-  - [x] [phi4 langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/02-Phi-4-Langchain%E6%8E%A5%E5%85%A5.md) @小罗
-  - [x] [phi4 WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/03-Phi-4%20WebDemo%E9%83%A8%E7%BD%B2.md) @杜森
-  - [x] [phi4 Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/04-Phi-4-Lora%20%E5%BE%AE%E8%B0%83.md) @郑远婧
-  - [x] [phi4 Lora 微调 NER任务 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/05-Phi-4-Lora%20%E5%BE%AE%E8%B0%83%20%E5%91%BD%E5%90%8D%E5%AE%9E%E4%BD%93%E8%AF%86%E5%88%AB.md) @林泽毅
-  - [x] [phi4 GRPO微调及通过swanlab可视化](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/06-Phi-4-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
+  - [x] [phi4 FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/01-Phi-4%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @杜森
+  - [x] [phi4 langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/02-Phi-4-Langchain%E6%8E%A5%E5%85%A5.md) @小罗
+  - [x] [phi4 WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/03-Phi-4%20WebDemo%E9%83%A8%E7%BD%B2.md) @杜森
+  - [x] [phi4 Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/04-Phi-4-Lora%20%E5%BE%AE%E8%B0%83.md) @郑远婧
+  - [x] [phi4 Lora 微调 NER任务 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/05-Phi-4-Lora%20%E5%BE%AE%E8%B0%83%20%E5%91%BD%E5%90%8D%E5%AE%9E%E4%BD%93%E8%AF%86%E5%88%AB.md) @林泽毅
+  - [x] [phi4 GRPO微调及通过swanlab可视化](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/06-Phi-4-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.md) @郭宣伯
 
 ##### Qwen2.5-Coder
 
 [Qwen2.5-Coder](https://github.com/QwenLM/Qwen2.5-Coder)
-  - [x] [Qwen2.5-Coder-7B-Instruct FastApi部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/01-Qwen2.5-Coder-7B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @赵文恺
-  - [x] [Qwen2.5-Coder-7B-Instruct Langchian接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/02-Qwen2.5-7B-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @杨晨旭
-  - [x] [Qwen2.5-Coder-7B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/03-Qwen2.5-Coder-7B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @王泽宇
-  - [x] [Qwen2.5-Coder-7B-Instruct vLLM 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/04-Qwen2.5-Coder-7B-Instruct%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王泽宇
-  - [x] [Qwen2.5-Coder-7B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/Qwen2.5-Coder-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @荞麦
-  - [x] [Qwen2.5-Coder-7B-Instruct Lora 微调 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/05-Qwen2.5-Coder-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.md) @杨卓
+  - [x] [Qwen2.5-Coder-7B-Instruct FastApi部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/01-Qwen2.5-Coder-7B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @赵文恺
+  - [x] [Qwen2.5-Coder-7B-Instruct Langchian接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/02-Qwen2.5-7B-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @杨晨旭
+  - [x] [Qwen2.5-Coder-7B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/03-Qwen2.5-Coder-7B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @王泽宇
+  - [x] [Qwen2.5-Coder-7B-Instruct vLLM 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/04-Qwen2.5-Coder-7B-Instruct%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王泽宇
+  - [x] [Qwen2.5-Coder-7B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/Qwen2.5-Coder-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @荞麦
+  - [x] [Qwen2.5-Coder-7B-Instruct Lora 微调 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/05-Qwen2.5-Coder-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.md) @杨卓
 
 ##### Qwen2-vl
 
 [Qwen2-vl](https://github.com/QwenLM/Qwen2-VL)
-  - [x] [Qwen2-vl-2B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/01-Qwen2-VL-2B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
-  - [x] [Qwen2-vl-2B WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/02-Qwen2-VL-2B-Instruct%20Web%20Demo%E9%83%A8%E7%BD%B2.md) @赵伟
-  - [x] [Qwen2-vl-2B vLLM 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/03-Qwen2-VL-2B-Instruct%20vLLM%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @荞麦
-  - [x] [Qwen2-vl-2B Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/04-Qwen2-VL-2B%20Lora%20%E5%BE%AE%E8%B0%83.md) @李柯辰
-  - [x] [Qwen2-vl-2B Lora 微调 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/05-Qwen2-VL-2B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.md) @林泽毅
-  - [x] [Qwen2-vl-2B Lora 微调案例 - LaTexOCR](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/06-Qwen2-VL-2B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%E6%A1%88%E4%BE%8B%20-%20LaTexOCR.md) @林泽毅
+  - [x] [Qwen2-vl-2B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/01-Qwen2-VL-2B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
+  - [x] [Qwen2-vl-2B WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/02-Qwen2-VL-2B-Instruct%20Web%20Demo%E9%83%A8%E7%BD%B2.md) @赵伟
+  - [x] [Qwen2-vl-2B vLLM 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/03-Qwen2-VL-2B-Instruct%20vLLM%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @荞麦
+  - [x] [Qwen2-vl-2B Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/04-Qwen2-VL-2B%20Lora%20%E5%BE%AE%E8%B0%83.md) @李柯辰
+  - [x] [Qwen2-vl-2B Lora 微调 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/05-Qwen2-VL-2B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.md) @林泽毅
+  - [x] [Qwen2-vl-2B Lora 微调案例 - LaTexOCR](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/06-Qwen2-VL-2B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%E6%A1%88%E4%BE%8B%20-%20LaTexOCR.md) @林泽毅
 
 ##### Qwen2.5
 
 [Qwen2.5](https://github.com/QwenLM/Qwen2.5)
-  - [x] [Qwen2.5-7B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/01-Qwen2.5-7B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @娄天奥
-  - [x] [Qwen2.5-7B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/02-Qwen2.5-7B-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @娄天奥
-  - [x] [Qwen2.5-7B-Instruct vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/03-Qwen2.5-7B-Instruct%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
-  - [x] [Qwen2.5-7B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/04-Qwen2_5-7B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @高立业
-  - [x] [Qwen2.5-7B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/05-Qwen2.5-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @左春生
-  - [x] [Qwen2.5-7B-Instruct o1-like 推理链实现](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/06-Qwen2.5-7B-Instruct%20o1-like%20%E6%8E%A8%E7%90%86%E9%93%BE%E5%AE%9E%E7%8E%B0.md) @姜舒凡
-  - [x] [Qwen2.5-7B-Instruct Lora 微调 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/07-Qwen2.5-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.md) @林泽毅
+  - [x] [Qwen2.5-7B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/01-Qwen2.5-7B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @娄天奥
+  - [x] [Qwen2.5-7B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/02-Qwen2.5-7B-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @娄天奥
+  - [x] [Qwen2.5-7B-Instruct vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/03-Qwen2.5-7B-Instruct%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
+  - [x] [Qwen2.5-7B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/04-Qwen2_5-7B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @高立业
+  - [x] [Qwen2.5-7B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/05-Qwen2.5-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @左春生
+  - [x] [Qwen2.5-7B-Instruct o1-like 推理链实现](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/06-Qwen2.5-7B-Instruct%20o1-like%20%E6%8E%A8%E7%90%86%E9%93%BE%E5%AE%9E%E7%8E%B0.md) @姜舒凡
+  - [x] [Qwen2.5-7B-Instruct Lora 微调 SwanLab 可视化记录版](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/07-Qwen2.5-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.md) @林泽毅
 
 ##### Apple OpenELM
 
 [Apple OpenELM](https://machinelearning.apple.com/research/openelm)
-  - [x] [OpenELM-3B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/OpenELM/01-OpenELM-3B-Instruct%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王泽宇
-  - [x] [OpenELM-3B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/OpenELM/02-OpenELM-3B-Instruct%20Lora%E5%BE%AE%E8%B0%83.md) @王泽宇
+  - [x] [OpenELM-3B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/OpenELM/01-OpenELM-3B-Instruct%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王泽宇
+  - [x] [OpenELM-3B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/OpenELM/02-OpenELM-3B-Instruct%20Lora%E5%BE%AE%E8%B0%83.md) @王泽宇
 
 ##### Llama3_1-8B-Instruct
 
 [Llama3_1-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3.1-8B-Instruct)
-  - [x] [Llama3_1-8B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/01-Llama3_1-8B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @不要葱姜蒜
-  - [x] [Llama3_1-8B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/02-Llama3_1-8B-Instruct%20langchain%E6%8E%A5%E5%85%A5.md) @张晋
-  - [x] [Llama3_1-8B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/03-Llama3_1-8B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @张晋
-  - [x] [Llama3_1-8B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/04-Llama3_1-8B--Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
-  - [x] [动手转换GGUF模型并使用Ollama本地部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/%E5%8A%A8%E6%89%8B%E8%BD%AC%E6%8D%A2GGUF%E6%A8%A1%E5%9E%8B%E5%B9%B6%E4%BD%BF%E7%94%A8Ollama%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2.md) @Gaoboy
+  - [x] [Llama3_1-8B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/01-Llama3_1-8B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @不要葱姜蒜
+  - [x] [Llama3_1-8B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/02-Llama3_1-8B-Instruct%20langchain%E6%8E%A5%E5%85%A5.md) @张晋
+  - [x] [Llama3_1-8B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/03-Llama3_1-8B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @张晋
+  - [x] [Llama3_1-8B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/04-Llama3_1-8B--Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [动手转换GGUF模型并使用Ollama本地部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/%E5%8A%A8%E6%89%8B%E8%BD%AC%E6%8D%A2GGUF%E6%A8%A1%E5%9E%8B%E5%B9%B6%E4%BD%BF%E7%94%A8Ollama%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2.md) @Gaoboy
 
 ##### Gemma-2-9b-it
 
 [Gemma-2-9b-it](https://huggingface.co/google/gemma-2-9b-it)
-  - [x] [Gemma-2-9b-it FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/01-Gemma-2-9b-it%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @不要葱姜蒜
-  - [x] [Gemma-2-9b-it langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/02-Gemma-2-9b-it%20langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
-  - [x] [Gemma-2-9b-it WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/03-Gemma-2-9b-it%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @不要葱姜蒜
-  - [x] [Gemma-2-9b-it Peft Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/04-Gemma-2-9b-it%20peft%20lora%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [Gemma-2-9b-it FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/01-Gemma-2-9b-it%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @不要葱姜蒜
+  - [x] [Gemma-2-9b-it langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/02-Gemma-2-9b-it%20langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
+  - [x] [Gemma-2-9b-it WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/03-Gemma-2-9b-it%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @不要葱姜蒜
+  - [x] [Gemma-2-9b-it Peft Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/04-Gemma-2-9b-it%20peft%20lora%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
 
 ##### Yuan2.0
 
 [Yuan2.0](https://github.com/IEIT-Yuan/Yuan-2.0)
-  - [x] [Yuan2.0-2B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/01-Yuan2.0-2B%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张帆
-  - [x] [Yuan2.0-2B Langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/02-Yuan2.0-2B%20Langchain%20%E6%8E%A5%E5%85%A5.md) @张帆
-  - [x] [Yuan2.0-2B WebDemo部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/03-Yuan2.0-2B%20WebDemo%E9%83%A8%E7%BD%B2.md) @张帆
-  - [x] [Yuan2.0-2B vLLM部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/04-Yuan2.0-2B%20vLLM%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张帆
-  - [x] [Yuan2.0-2B Lora微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/05-Yuan2.0-2B%20Lora%E5%BE%AE%E8%B0%83.md) @张帆
+  - [x] [Yuan2.0-2B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/01-Yuan2.0-2B%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张帆
+  - [x] [Yuan2.0-2B Langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/02-Yuan2.0-2B%20Langchain%20%E6%8E%A5%E5%85%A5.md) @张帆
+  - [x] [Yuan2.0-2B WebDemo部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/03-Yuan2.0-2B%20WebDemo%E9%83%A8%E7%BD%B2.md) @张帆
+  - [x] [Yuan2.0-2B vLLM部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/04-Yuan2.0-2B%20vLLM%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张帆
+  - [x] [Yuan2.0-2B Lora微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/05-Yuan2.0-2B%20Lora%E5%BE%AE%E8%B0%83.md) @张帆
 
 ##### Yuan2.0-M32
 
 [Yuan2.0-M32](https://github.com/IEIT-Yuan/Yuan2.0-M32)
-  - [x] [Yuan2.0-M32 FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/01-Yuan2.0-M32%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张帆
-  - [x] [Yuan2.0-M32 Langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/02-Yuan2.0-M32%20Langchain%20%E6%8E%A5%E5%85%A5.md) @张帆
-  - [x] [Yuan2.0-M32 WebDemo部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/03-Yuan2.0-M32%20WebDemo%E9%83%A8%E7%BD%B2.md) @张帆
+  - [x] [Yuan2.0-M32 FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/01-Yuan2.0-M32%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张帆
+  - [x] [Yuan2.0-M32 Langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/02-Yuan2.0-M32%20Langchain%20%E6%8E%A5%E5%85%A5.md) @张帆
+  - [x] [Yuan2.0-M32 WebDemo部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/03-Yuan2.0-M32%20WebDemo%E9%83%A8%E7%BD%B2.md) @张帆
 
 ##### DeepSeek-Coder-V2
 
 [DeepSeek-Coder-V2](https://github.com/deepseek-ai/DeepSeek-Coder-V2)
-  - [x] [DeepSeek-Coder-V2-Lite-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/01-DeepSeek-Coder-V2-Lite-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
-  - [x] [DeepSeek-Coder-V2-Lite-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/02-DeepSeek-Coder-V2-Lite-Instruct%20%E6%8E%A5%E5%85%A5%20LangChain.md) @姜舒凡
-  - [x] [DeepSeek-Coder-V2-Lite-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/03-DeepSeek-Coder-V2-Lite-Instruct%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @Kailigithub
-  - [x] [DeepSeek-Coder-V2-Lite-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/04-DeepSeek-Coder-V2-Lite-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @余洋
+  - [x] [DeepSeek-Coder-V2-Lite-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/01-DeepSeek-Coder-V2-Lite-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
+  - [x] [DeepSeek-Coder-V2-Lite-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/02-DeepSeek-Coder-V2-Lite-Instruct%20%E6%8E%A5%E5%85%A5%20LangChain.md) @姜舒凡
+  - [x] [DeepSeek-Coder-V2-Lite-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/03-DeepSeek-Coder-V2-Lite-Instruct%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @Kailigithub
+  - [x] [DeepSeek-Coder-V2-Lite-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/04-DeepSeek-Coder-V2-Lite-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @余洋
 
 ##### 哔哩哔哩 Index-1.9B
 
 [哔哩哔哩 Index-1.9B](https://github.com/bilibili/Index-1.9B)
-  - [x] [Index-1.9B-Chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/01-Index-1.9B-chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @邓恺俊
+  - [x] [Index-1.9B-Chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/01-Index-1.9B-chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @邓恺俊
   - [x] [Index-1.9B-Chat langchain 接入](./models/bilibili_Index-1.9B/02-Index-1.9B-Chat%20接入%20LangChain.md) @张友东
   - [x] [Index-1.9B-Chat WebDemo 部署](./models/bilibili_Index-1.9B/03-Index-1.9B-chat%20WebDemo部署.md) @程宏
-  - [x] [Index-1.9B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/04-Index-1.9B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @姜舒凡
+  - [x] [Index-1.9B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/04-Index-1.9B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @姜舒凡
 
 ##### Qwen2
 
 [Qwen2](https://github.com/QwenLM/Qwen2)
-  - [x] [Qwen2-7B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/01-Qwen2-7B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @康婧淇
-  - [x] [Qwen2-7B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/02-Qwen2-7B-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
-  - [x] [Qwen2-7B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/03-Qwen2-7B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @三水
-  - [x] [Qwen2-7B-Instruct vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/04-Qwen2-7B-Instruct%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
-  - [x] [Qwen2-7B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/05-Qwen2-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @散步
+  - [x] [Qwen2-7B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/01-Qwen2-7B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @康婧淇
+  - [x] [Qwen2-7B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/02-Qwen2-7B-Instruct%20Langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
+  - [x] [Qwen2-7B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/03-Qwen2-7B-Instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @三水
+  - [x] [Qwen2-7B-Instruct vLLM 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/04-Qwen2-7B-Instruct%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @姜舒凡
+  - [x] [Qwen2-7B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/05-Qwen2-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @散步
 
 ##### GLM-4
 
 [GLM-4](https://github.com/THUDM/GLM-4.git)
-  - [x] [GLM-4-9B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/01-GLM-4-9B-chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张友东
-  - [x] [GLM-4-9B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/02-GLM-4-9B-chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @谭逸珂
-  - [x] [GLM-4-9B-chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/03-GLM-4-9B-Chat%20WebDemo.md) @何至轩
-  - [x] [GLM-4-9B-chat vLLM 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/04-GLM-4-9B-Chat%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王熠明
-  - [x] [GLM-4-9B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/05-GLM-4-9B-chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @肖鸿儒
-  - [x] [GLM-4-9B-chat-hf Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/05-GLM-4-9B-chat-hf%20Lora%20%E5%BE%AE%E8%B0%83.md) @付志远
+  - [x] [GLM-4-9B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/01-GLM-4-9B-chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @张友东
+  - [x] [GLM-4-9B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/02-GLM-4-9B-chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @谭逸珂
+  - [x] [GLM-4-9B-chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/03-GLM-4-9B-Chat%20WebDemo.md) @何至轩
+  - [x] [GLM-4-9B-chat vLLM 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/04-GLM-4-9B-Chat%20vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @王熠明
+  - [x] [GLM-4-9B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/05-GLM-4-9B-chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @肖鸿儒
+  - [x] [GLM-4-9B-chat-hf Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/05-GLM-4-9B-chat-hf%20Lora%20%E5%BE%AE%E8%B0%83.md) @付志远
 
 
 ##### Qwen 1.5
 
 [Qwen 1.5](https://github.com/QwenLM/Qwen1.5.git)
-  - [x] [Qwen1.5-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/01-Qwen1.5-7B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @颜鑫
-  - [x] [Qwen1.5-7B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/02-Qwen1.5-7B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @颜鑫
-  - [x] [Qwen1.5-7B-chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/03-Qwen1.5-7B-Chat%20WebDemo.md) @颜鑫
-  - [x] [Qwen1.5-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/04-Qwen1.5-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
-  - [x] [Qwen1.5-72B-chat-GPTQ-Int4 部署环境](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/05-Qwen1.5-7B-Chat-GPTQ-Int4%20%20WebDemo.md) @byx020119
-  - [x] [Qwen1.5-MoE-chat Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/06-Qwen1.5-MoE-A2.7B.md) @丁悦
-  - [x] [Qwen1.5-7B-chat vLLM推理部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/07-Qwen1.5-7B-Chat%20vLLM%20%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @高立业
-  - [x] [Qwen1.5-7B-chat Lora 微调 接入SwanLab实验管理平台](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/08-Qwen1.5-7B-chat%20LoRA%E5%BE%AE%E8%B0%83%E6%8E%A5%E5%85%A5%E5%AE%9E%E9%AA%8C%E7%AE%A1%E7%90%86.md) @黄柏特
+  - [x] [Qwen1.5-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/01-Qwen1.5-7B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @颜鑫
+  - [x] [Qwen1.5-7B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/02-Qwen1.5-7B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @颜鑫
+  - [x] [Qwen1.5-7B-chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/03-Qwen1.5-7B-Chat%20WebDemo.md) @颜鑫
+  - [x] [Qwen1.5-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/04-Qwen1.5-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [Qwen1.5-72B-chat-GPTQ-Int4 部署环境](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/05-Qwen1.5-7B-Chat-GPTQ-Int4%20%20WebDemo.md) @byx020119
+  - [x] [Qwen1.5-MoE-chat Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/06-Qwen1.5-MoE-A2.7B.md) @丁悦
+  - [x] [Qwen1.5-7B-chat vLLM推理部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/07-Qwen1.5-7B-Chat%20vLLM%20%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @高立业
+  - [x] [Qwen1.5-7B-chat Lora 微调 接入SwanLab实验管理平台](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/08-Qwen1.5-7B-chat%20LoRA%E5%BE%AE%E8%B0%83%E6%8E%A5%E5%85%A5%E5%AE%9E%E9%AA%8C%E7%AE%A1%E7%90%86.md) @黄柏特
 
 ##### phi-3
 
 [phi-3](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct)
-  - [x] [Phi-3-mini-4k-instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/01-Phi-3-mini-4k-instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @郑皓桦
-  - [x] [Phi-3-mini-4k-instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/02-Phi-3-mini-4k-instruct%20langchain%20%E6%8E%A5%E5%85%A5.md) @郑皓桦
-  - [x] [Phi-3-mini-4k-instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/03-Phi-3-mini-4k-instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @丁悦
-  - [x] [Phi-3-mini-4k-instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/04-Phi-3-mini-4k-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @丁悦
+  - [x] [Phi-3-mini-4k-instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/01-Phi-3-mini-4k-instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @郑皓桦
+  - [x] [Phi-3-mini-4k-instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/02-Phi-3-mini-4k-instruct%20langchain%20%E6%8E%A5%E5%85%A5.md) @郑皓桦
+  - [x] [Phi-3-mini-4k-instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/03-Phi-3-mini-4k-instruct%20WebDemo%E9%83%A8%E7%BD%B2.md) @丁悦
+  - [x] [Phi-3-mini-4k-instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/04-Phi-3-mini-4k-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @丁悦
 
 ##### CharacterGLM-6B
 
 [CharacterGLM-6B](https://github.com/thu-coai/CharacterGLM-6B)
-  - [x] [CharacterGLM-6B Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/CharacterGLM/01-CharacterGLM-6B%20Transformer%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @孙健壮
-  - [x] [CharacterGLM-6B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/CharacterGLM/02-CharacterGLM-6B%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @孙健壮
-  - [x] [CharacterGLM-6B webdemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/CharacterGLM/03-CharacterGLM-6B-chat.md) @孙健壮
-  - [x] [CharacterGLM-6B Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/CharacterGLM/04-CharacterGLM-6B%20Lora%E5%BE%AE%E8%B0%83.md) @孙健壮
+  - [x] [CharacterGLM-6B Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/CharacterGLM/01-CharacterGLM-6B%20Transformer%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @孙健壮
+  - [x] [CharacterGLM-6B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/CharacterGLM/02-CharacterGLM-6B%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @孙健壮
+  - [x] [CharacterGLM-6B webdemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/CharacterGLM/03-CharacterGLM-6B-chat.md) @孙健壮
+  - [x] [CharacterGLM-6B Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/CharacterGLM/04-CharacterGLM-6B%20Lora%E5%BE%AE%E8%B0%83.md) @孙健壮
 
 ##### LLaMA3-8B-Instruct
 
 [LLaMA3-8B-Instruct](https://github.com/meta-llama/llama3.git)
-  - [x] [LLaMA3-8B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/01-LLaMA3-8B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @高立业
-  - [X] [LLaMA3-8B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/02-LLaMA3-8B-Instruct%20langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
-  - [x] [LLaMA3-8B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/03-LLaMA3-8B-Instruct%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @不要葱姜蒜
-  - [x] [LLaMA3-8B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/04-LLaMA3-8B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @高立业
+  - [x] [LLaMA3-8B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/01-LLaMA3-8B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @高立业
+  - [X] [LLaMA3-8B-Instruct langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/02-LLaMA3-8B-Instruct%20langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
+  - [x] [LLaMA3-8B-Instruct WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/03-LLaMA3-8B-Instruct%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @不要葱姜蒜
+  - [x] [LLaMA3-8B-Instruct Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/04-LLaMA3-8B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md) @高立业
 
 ##### XVERSE-7B-Chat
 
 [XVERSE-7B-Chat](https://modelscope.cn/models/xverse/XVERSE-7B-Chat/summary)
-  - [x] [XVERSE-7B-Chat transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/01-XVERSE-7B-chat%20Transformers%E6%8E%A8%E7%90%86.md) @郭志航
-  - [x] [XVERSE-7B-Chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/02-XVERSE-7B-chat%20FastAPI%E9%83%A8%E7%BD%B2.md) @郭志航
-  - [x] [XVERSE-7B-Chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/03-XVERSE-7B-chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @郭志航
-  - [x] [XVERSE-7B-Chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/04-XVERSE-7B-chat%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @郭志航
-  - [x] [XVERSE-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/05-XVERSE-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @郭志航
+  - [x] [XVERSE-7B-Chat transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/01-XVERSE-7B-chat%20Transformers%E6%8E%A8%E7%90%86.md) @郭志航
+  - [x] [XVERSE-7B-Chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/02-XVERSE-7B-chat%20FastAPI%E9%83%A8%E7%BD%B2.md) @郭志航
+  - [x] [XVERSE-7B-Chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/03-XVERSE-7B-chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @郭志航
+  - [x] [XVERSE-7B-Chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/04-XVERSE-7B-chat%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @郭志航
+  - [x] [XVERSE-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/05-XVERSE-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @郭志航
 
 ##### TransNormerLLM
 
@@ -1155,128 +1172,128 @@ updated_at: "2026-08-26"
 ##### BlueLM Vivo 蓝心大模型
 
 [BlueLM Vivo 蓝心大模型](https://github.com/vivo-ai-lab/BlueLM.git)
-  - [x] [BlueLM-7B-Chat FatApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/01-BlueLM-7B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2.md) @郭志航
-  - [x] [BlueLM-7B-Chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/02-BlueLM-7B-Chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @郭志航
-  - [x] [BlueLM-7B-Chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/03-BlueLM-7B-Chat%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @郭志航
-  - [x] [BlueLM-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/04-BlueLM-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @郭志航
+  - [x] [BlueLM-7B-Chat FatApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/01-BlueLM-7B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2.md) @郭志航
+  - [x] [BlueLM-7B-Chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/02-BlueLM-7B-Chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @郭志航
+  - [x] [BlueLM-7B-Chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/03-BlueLM-7B-Chat%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @郭志航
+  - [x] [BlueLM-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/04-BlueLM-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @郭志航
 
 ##### InternLM2
 
 [InternLM2](https://github.com/InternLM/InternLM)
-  - [x] [InternLM2-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/01-InternLM2-7B-chat%20FastAPI%E9%83%A8%E7%BD%B2.md) @不要葱姜蒜
-  - [x] [InternLM2-7B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/02-InternLM2-7B-chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
-  - [x] [InternLM2-7B-chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/03-InternLM2-7B-chat%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @郑皓桦
-  - [x] [InternLM2-7B-chat Xtuner Qlora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/04-InternLM2-7B-chat%20Xtuner%20Qlora%20%E5%BE%AE%E8%B0%83.md) @郑皓桦
+  - [x] [InternLM2-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/01-InternLM2-7B-chat%20FastAPI%E9%83%A8%E7%BD%B2.md) @不要葱姜蒜
+  - [x] [InternLM2-7B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/02-InternLM2-7B-chat%20langchain%20%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
+  - [x] [InternLM2-7B-chat WebDemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/03-InternLM2-7B-chat%20WebDemo%20%E9%83%A8%E7%BD%B2.md) @郑皓桦
+  - [x] [InternLM2-7B-chat Xtuner Qlora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/04-InternLM2-7B-chat%20Xtuner%20Qlora%20%E5%BE%AE%E8%B0%83.md) @郑皓桦
 
 ##### DeepSeek 深度求索
 
 [DeepSeek 深度求索](https://github.com/deepseek-ai/DeepSeek-LLM)
-  - [x] [DeepSeek-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/01-DeepSeek-7B-chat%20FastApi.md) @不要葱姜蒜
-  - [x] [DeepSeek-7B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/02-DeepSeek-7B-chat%20langchain.md) @不要葱姜蒜
-  - [x] [DeepSeek-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/03-DeepSeek-7B-chat%20WebDemo.md) @不要葱姜蒜
-  - [x] [DeepSeek-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/04-DeepSeek-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
-  - [x] [DeepSeek-7B-chat 4bits量化 Qlora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/05-DeepSeek-7B-chat%204bits%E9%87%8F%E5%8C%96%20Qlora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
-  - [x] [DeepSeek-MoE-16b-chat Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/06-DeepSeek-MoE-16b-chat%20Transformer%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @Kailigithub
+  - [x] [DeepSeek-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/01-DeepSeek-7B-chat%20FastApi.md) @不要葱姜蒜
+  - [x] [DeepSeek-7B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/02-DeepSeek-7B-chat%20langchain.md) @不要葱姜蒜
+  - [x] [DeepSeek-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/03-DeepSeek-7B-chat%20WebDemo.md) @不要葱姜蒜
+  - [x] [DeepSeek-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/04-DeepSeek-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [DeepSeek-7B-chat 4bits量化 Qlora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/05-DeepSeek-7B-chat%204bits%E9%87%8F%E5%8C%96%20Qlora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [DeepSeek-MoE-16b-chat Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/06-DeepSeek-MoE-16b-chat%20Transformer%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @Kailigithub
   - [x] [DeepSeek-MoE-16b-chat FastApi 部署调用](./models/DeepSeek/06-DeepSeek-MoE-16b-chat%20FastApi.md) @Kailigithub
-  - [x] [DeepSeek-coder-6.7b finetune colab](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/07-deepseek_fine_tune.ipynb) @Swiftie
-  - [x] [Deepseek-coder-6.7b webdemo colab](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/08-deepseek_web_demo.ipynb) @Swiftie
+  - [x] [DeepSeek-coder-6.7b finetune colab](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/07-deepseek_fine_tune.ipynb) @Swiftie
+  - [x] [Deepseek-coder-6.7b webdemo colab](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/08-deepseek_web_demo.ipynb) @Swiftie
 
 ##### MiniCPM
 
 [MiniCPM](https://github.com/OpenBMB/MiniCPM.git)
-  - [x] [MiniCPM-2B-chat transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/MiniCPM-2B-chat%20transformers%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @Kailigithub
-  - [x] [MiniCPM-2B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/MiniCPM-2B-chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @Kailigithub
-  - [x] [MiniCPM-2B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/MiniCPM-2B-chat%20langchain%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
-  - [x] [MiniCPM-2B-chat webdemo 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/MiniCPM-2B-chat%20WebDemo%E9%83%A8%E7%BD%B2.md) @Kailigithub
-  - [x] [MiniCPM-2B-chat Lora && Full 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/MiniCPM-2B-chat%20Lora%20&&%20Full%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [MiniCPM-2B-chat transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/MiniCPM-2B-chat%20transformers%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @Kailigithub
+  - [x] [MiniCPM-2B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/MiniCPM-2B-chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @Kailigithub
+  - [x] [MiniCPM-2B-chat langchain 接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/MiniCPM-2B-chat%20langchain%E6%8E%A5%E5%85%A5.md) @不要葱姜蒜
+  - [x] [MiniCPM-2B-chat webdemo 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/MiniCPM-2B-chat%20WebDemo%E9%83%A8%E7%BD%B2.md) @Kailigithub
+  - [x] [MiniCPM-2B-chat Lora && Full 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/MiniCPM-2B-chat%20Lora%20&&%20Full%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
   - [x] 官方友情链接：[面壁小钢炮MiniCPM教程](https://modelbest.feishu.cn/wiki/D2tFw8Pcsi5CIzkaHNacLK64npg) @OpenBMB
   - [x] 官方友情链接：[MiniCPM-Cookbook](https://github.com/OpenBMB/MiniCPM-CookBook) @OpenBMB
 
 ##### Qwen-Audio
 
 [Qwen-Audio](https://github.com/QwenLM/Qwen-Audio.git)
-  - [x] [Qwen-Audio FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen-Audio/01-Qwen-Audio-chat%20FastApi.md) @陈思州
-  - [x] [Qwen-Audio WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen-Audio/02-Qwen-Audio-chat%20WebDemo.md) @陈思州
+  - [x] [Qwen-Audio FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen-Audio/01-Qwen-Audio-chat%20FastApi.md) @陈思州
+  - [x] [Qwen-Audio WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen-Audio/02-Qwen-Audio-chat%20WebDemo.md) @陈思州
 
 ##### Qwen
 
 [Qwen](https://github.com/QwenLM/Qwen.git)
-  - [x] [Qwen-7B-chat Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/01-Qwen-7B-Chat%20Transformers%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李娇娇
-  - [x] [Qwen-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/02-Qwen-7B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李娇娇
-  - [x] [Qwen-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/03-Qwen-7B-Chat%20WebDemo.md) @李娇娇
-  - [x] [Qwen-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
-  - [x] [Qwen-7B-chat ptuning 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/05-Qwen-7B-Chat%20Ptuning%20%E5%BE%AE%E8%B0%83.md) @肖鸿儒
-  - [x] [Qwen-7B-chat 全量微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/06-Qwen-7B-chat%20%E5%85%A8%E9%87%8F%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
-  - [x] [Qwen-7B-Chat 接入langchain搭建知识库助手](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/07-Qwen-7B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @李娇娇
-  - [x] [Qwen-7B-chat 低精度训练](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/08-Qwen-7B-Chat%20Lora%20%E4%BD%8E%E7%B2%BE%E5%BA%A6%E5%BE%AE%E8%B0%83.md) @肖鸿儒
-  - [x] [Qwen-1_8B-chat CPU 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/09-Qwen-1_8B-chat%20CPU%20%E9%83%A8%E7%BD%B2%20.md) @散步
+  - [x] [Qwen-7B-chat Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/01-Qwen-7B-Chat%20Transformers%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李娇娇
+  - [x] [Qwen-7B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/02-Qwen-7B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李娇娇
+  - [x] [Qwen-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/03-Qwen-7B-Chat%20WebDemo.md) @李娇娇
+  - [x] [Qwen-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [Qwen-7B-chat ptuning 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/05-Qwen-7B-Chat%20Ptuning%20%E5%BE%AE%E8%B0%83.md) @肖鸿儒
+  - [x] [Qwen-7B-chat 全量微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/06-Qwen-7B-chat%20%E5%85%A8%E9%87%8F%E5%BE%AE%E8%B0%83.md) @不要葱姜蒜
+  - [x] [Qwen-7B-Chat 接入langchain搭建知识库助手](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/07-Qwen-7B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @李娇娇
+  - [x] [Qwen-7B-chat 低精度训练](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/08-Qwen-7B-Chat%20Lora%20%E4%BD%8E%E7%B2%BE%E5%BA%A6%E5%BE%AE%E8%B0%83.md) @肖鸿儒
+  - [x] [Qwen-1_8B-chat CPU 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/09-Qwen-1_8B-chat%20CPU%20%E9%83%A8%E7%BD%B2%20.md) @散步
 
 ##### Yi 零一万物
 
 [Yi 零一万物](https://github.com/01-ai/Yi.git)
-  - [x] [Yi-6B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/01-Yi-6B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李柯辰
-  - [x] [Yi-6B-chat langchain接入](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/02-Yi-6B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @李柯辰
-  - [x] [Yi-6B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/03-Yi-6B-chat%20WebDemo.md) @肖鸿儒
-  - [x] [Yi-6B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/04-Yi-6B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @李娇娇
+  - [x] [Yi-6B-chat FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/01-Yi-6B-Chat%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @李柯辰
+  - [x] [Yi-6B-chat langchain接入](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/02-Yi-6B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @李柯辰
+  - [x] [Yi-6B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/03-Yi-6B-chat%20WebDemo.md) @肖鸿儒
+  - [x] [Yi-6B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/04-Yi-6B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @李娇娇
 
 ##### Baichuan 百川智能
 
 [Baichuan 百川智能](https://www.baichuan-ai.com/home)
   - [x] [Baichuan2-7B-chat FastApi 部署调用](./BaiChuan/01-Baichuan2-7B-chat%2BFastApi%2B%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @惠佳豪
-  - [x] [Baichuan2-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/02-Baichuan-7B-chat+WebDemo.md) @惠佳豪
-  - [x] [Baichuan2-7B-chat 接入 LangChain 框架](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/03-Baichuan2-7B-chat%E6%8E%A5%E5%85%A5LangChain%E6%A1%86%E6%9E%B6.md) @惠佳豪
-  - [x] [Baichuan2-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/04-Baichuan2-7B-chat+lora+%E5%BE%AE%E8%B0%83.md) @惠佳豪
+  - [x] [Baichuan2-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/02-Baichuan-7B-chat+WebDemo.md) @惠佳豪
+  - [x] [Baichuan2-7B-chat 接入 LangChain 框架](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/03-Baichuan2-7B-chat%E6%8E%A5%E5%85%A5LangChain%E6%A1%86%E6%9E%B6.md) @惠佳豪
+  - [x] [Baichuan2-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/04-Baichuan2-7B-chat+lora+%E5%BE%AE%E8%B0%83.md) @惠佳豪
 
 ##### InternLM
 
 [InternLM](https://github.com/InternLM/InternLM.git)
-  - [x] [InternLM-Chat-7B Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/01-InternLM-Chat-7B%20Transformers%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @小罗
-  - [x] [InternLM-Chat-7B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/02-internLM-Chat-7B%20FastApi.md) @不要葱姜蒜
-  - [x] [InternLM-Chat-7B WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/03-InternLM-Chat-7B.md) @不要葱姜蒜
-  - [x] [Lagent+InternLM-Chat-7B-V1.1 WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/04-Lagent+InternLM-Chat-7B-V1.1.md) @不要葱姜蒜
-  - [x] [浦语灵笔图文理解&创作 WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/05-%E6%B5%A6%E8%AF%AD%E7%81%B5%E7%AC%94%E5%9B%BE%E6%96%87%E7%90%86%E8%A7%A3&%E5%88%9B%E4%BD%9C.md) @不要葱姜蒜
-  - [x] [InternLM-Chat-7B 接入 LangChain 框架](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/06-InternLM%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @Logan Zou
+  - [x] [InternLM-Chat-7B Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/01-InternLM-Chat-7B%20Transformers%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @小罗
+  - [x] [InternLM-Chat-7B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/02-internLM-Chat-7B%20FastApi.md) @不要葱姜蒜
+  - [x] [InternLM-Chat-7B WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/03-InternLM-Chat-7B.md) @不要葱姜蒜
+  - [x] [Lagent+InternLM-Chat-7B-V1.1 WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/04-Lagent+InternLM-Chat-7B-V1.1.md) @不要葱姜蒜
+  - [x] [浦语灵笔图文理解&创作 WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/05-%E6%B5%A6%E8%AF%AD%E7%81%B5%E7%AC%94%E5%9B%BE%E6%96%87%E7%90%86%E8%A7%A3&%E5%88%9B%E4%BD%9C.md) @不要葱姜蒜
+  - [x] [InternLM-Chat-7B 接入 LangChain 框架](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/06-InternLM%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @Logan Zou
 
 ##### Atom (llama2)
 
 [Atom (llama2)](https://hf-mirror.com/FlagAlpha/Atom-7B-Chat)
-  - [x] [Atom-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/01-Atom-7B-chat-WebDemo.md) @Kailigithub
-  - [x] [Atom-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/02-Atom-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @Logan Zou
-  - [x] [Atom-7B-Chat 接入langchain搭建知识库助手](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/03-Atom-7B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @陈思州
-  - [x] [Atom-7B-chat 全量微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/04-Atom-7B-chat%20%E5%85%A8%E9%87%8F%E5%BE%AE%E8%B0%83.md) @Logan Zou
+  - [x] [Atom-7B-chat WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/01-Atom-7B-chat-WebDemo.md) @Kailigithub
+  - [x] [Atom-7B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/02-Atom-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md) @Logan Zou
+  - [x] [Atom-7B-Chat 接入langchain搭建知识库助手](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/03-Atom-7B-Chat%20%E6%8E%A5%E5%85%A5langchain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @陈思州
+  - [x] [Atom-7B-chat 全量微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/04-Atom-7B-chat%20%E5%85%A8%E9%87%8F%E5%BE%AE%E8%B0%83.md) @Logan Zou
 
 ##### ChatGLM3
 
 [ChatGLM3](https://github.com/THUDM/ChatGLM3.git)
-  - [x] [ChatGLM3-6B Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/01-ChatGLM3-6B%20Transformer%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @丁悦
-  - [x] [ChatGLM3-6B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/02-ChatGLM3-6B%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @丁悦
-  - [x] [ChatGLM3-6B chat WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/03-ChatGLM3-6B-chat.md) @不要葱姜蒜
-  - [x] [ChatGLM3-6B Code Interpreter WebDemo](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/04-ChatGLM3-6B-Code-Interpreter.md) @不要葱姜蒜
-  - [x] [ChatGLM3-6B 接入 LangChain 框架](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/05-ChatGLM3-6B%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @Logan Zou
-  - [x] [ChatGLM3-6B Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/06-ChatGLM3-6B-Lora%E5%BE%AE%E8%B0%83.md) @肖鸿儒
+  - [x] [ChatGLM3-6B Transformers 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/01-ChatGLM3-6B%20Transformer%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @丁悦
+  - [x] [ChatGLM3-6B FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/02-ChatGLM3-6B%20FastApi%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @丁悦
+  - [x] [ChatGLM3-6B chat WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/03-ChatGLM3-6B-chat.md) @不要葱姜蒜
+  - [x] [ChatGLM3-6B Code Interpreter WebDemo](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/04-ChatGLM3-6B-Code-Interpreter.md) @不要葱姜蒜
+  - [x] [ChatGLM3-6B 接入 LangChain 框架](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/05-ChatGLM3-6B%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md) @Logan Zou
+  - [x] [ChatGLM3-6B Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/06-ChatGLM3-6B-Lora%E5%BE%AE%E8%B0%83.md) @肖鸿儒
 
 ##### 通用环境配置
 
-- [x] [pip、conda 换源](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/01-pip%E3%80%81conda%E6%8D%A2%E6%BA%90.md) @不要葱姜蒜
-- [x] [AutoDL 开放端口](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/02-AutoDL%E5%BC%80%E6%94%BE%E7%AB%AF%E5%8F%A3.md) @不要葱姜蒜
+- [x] [pip、conda 换源](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/01-pip%E3%80%81conda%E6%8D%A2%E6%BA%90.md) @不要葱姜蒜
+- [x] [AutoDL 开放端口](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/02-AutoDL%E5%BC%80%E6%94%BE%E7%AB%AF%E5%8F%A3.md) @不要葱姜蒜
 
 - 模型下载
-  - [x] [hugging face](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md) @不要葱姜蒜
+  - [x] [hugging face](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md) @不要葱姜蒜
   - [x] [hugging face](./General-Setting/03-模型下载.md) 镜像下载 @不要葱姜蒜
-  - [x] [modelscope](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md) @不要葱姜蒜
-  - [x] [git-lfs](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md) @不要葱姜蒜
-  - [x] [Openxlab](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md)
+  - [x] [modelscope](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md) @不要葱姜蒜
+  - [x] [git-lfs](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md) @不要葱姜蒜
+  - [x] [Openxlab](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/03-%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD.md)
 - Issue && PR
-  - [x] [Issue 提交](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/04-Issue&PR&update.md) @肖鸿儒
-  - [x] [PR 提交](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/04-Issue&PR&update.md) @肖鸿儒
-  - [x] [fork更新](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/04-Issue&PR&update.md) @肖鸿儒
+  - [x] [Issue 提交](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/04-Issue&PR&update.md) @肖鸿儒
+  - [x] [PR 提交](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/04-Issue&PR&update.md) @肖鸿儒
+  - [x] [fork更新](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/04-Issue&PR&update.md) @肖鸿儒
 
 ### AMD GPU 平台模型导航
 
 
-![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/rocm_logo.png)
+![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/rocm_logo.png)
   &nbsp;&nbsp;&nbsp;
-![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/aup_logo.png)
+![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/aup_logo.png)
 
 
 
@@ -1306,7 +1323,7 @@ updated_at: "2026-08-26"
 | **AUP Learning Cloud（推荐）** | AMD 大学合作部学习云，GitHub 授权登录，适合正式训练与 Notebook 调试 | [tpe.aupcloud.io](https://tpe.aupcloud.io) |
 | **AMD Radeon Cloud（备用）** | AMD AI 开发者计划中文站云算力，适合快速启动现成 ROCm 模板做验证 | [AMD 开发者云](https://developer.amd.com.cn/login?source=91kadjjnI) |
 
-📖 **完整使用指南：** [AMD ROCm 云平台使用指南（AUP Learning Cloud 优先）](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/README_00_AMD_AUP%E5%85%8D%E8%B4%B9%E4%BA%91%E5%B9%B3%E5%8F%B0%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)
+📖 **完整使用指南：** [AMD ROCm 云平台使用指南（AUP Learning Cloud 优先）](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/README_00_AMD_AUP%E5%85%8D%E8%B4%B9%E4%BA%91%E5%B9%B3%E5%8F%B0%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)
 
 > 额度、镜像、硬件与授权方式以各平台当前页面及管理员通知为准。建议先走 AUP Learning Cloud 完成主流程，再用 Radeon Cloud 做快速验证。
 
@@ -1322,22 +1339,22 @@ updated_at: "2026-08-26"
 
 [Gemma 4](https://huggingface.co/collections/google/gemma-4)（示例以 `gemma-4-E4B-it` 为主）
 
-- [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/1-env-prepare-ubuntu24-rocm7.md)
-- [Gemma 4 模型介绍](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/2-gemma4_model.md)
-- [LM Studio 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/3-lm-studio-rocm7-deploy.md)
-- [vLLM 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/4-vllm-rocm7-deploy.md)
-- [Ollama 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/5-ollama-rocm7-deploy.md)
-- [llama.cpp 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/6-llamacpp-rocm7-deploy.md)
+- [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/1-env-prepare-ubuntu24-rocm7.md)
+- [Gemma 4 模型介绍](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/2-gemma4_model.md)
+- [LM Studio 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/3-lm-studio-rocm7-deploy.md)
+- [vLLM 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/4-vllm-rocm7-deploy.md)
+- [Ollama 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/5-ollama-rocm7-deploy.md)
+- [llama.cpp 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/6-llamacpp-rocm7-deploy.md)
 
 ##### Qwen3.5
 
 [Qwen3.5](https://github.com/QwenLM/Qwen3.5)
 
-- [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)
-- [LM Studio 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/2-lm-studio-rocm7-deploy.md)
-- [vLLM 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/3-vllm-rocm7-deploy.md)
-- [Ollama 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/4-ollama-rocm7-deploy.md)
-- [llama.cpp 部署](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/5-llamacpp-rocm7-deploy.md)
+- [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)
+- [LM Studio 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/2-lm-studio-rocm7-deploy.md)
+- [vLLM 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/3-vllm-rocm7-deploy.md)
+- [Ollama 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/4-ollama-rocm7-deploy.md)
+- [llama.cpp 部署](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/5-llamacpp-rocm7-deploy.md)
 
 #### AMD / ROCm 环境配置通用指南
 
@@ -1443,15 +1460,15 @@ A: 欢迎向本仓库提交 PR；更系统的 ROCm 教程也欢迎贡献到 [hel
 ##### Qwen3
 
 [Qwen3](https://github.com/QwenLM/Qwen3)
-- [x] [Qwen3-8B MindIE 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/01-Qwen3-8B-MindIE%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @刘十一
-- [x] [Qwen3-8B vLLM-ascend 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/02-Qwen3-8B-vLLM-ascend%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @刘十一
-- [x] [Qwen3-8B sglang-ascend 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/03-Qwen3-8B-sglang-ascend%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @陈辅元
+- [x] [Qwen3-8B MindIE 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/01-Qwen3-8B-MindIE%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @刘十一
+- [x] [Qwen3-8B vLLM-ascend 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/02-Qwen3-8B-vLLM-ascend%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @刘十一
+- [x] [Qwen3-8B sglang-ascend 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/03-Qwen3-8B-sglang-ascend%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @陈辅元
 
 
 ##### Qwen3.5/3.6
 
 [Qwen3.6](https://github.com/QwenLM/Qwen3.6)
-- [x] [Qwen3.6-35B-A3B vLLM-ascend 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3.5/3.6/01-Qwen3.6-35B-A3B-vLLM-ascend%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @刘志文
+- [x] [Qwen3.6-35B-A3B vLLM-ascend 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3.5/3.6/01-Qwen3.6-35B-A3B-vLLM-ascend%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md) @刘志文
 
 
 ##### 大模型服务化性能和精度测试
@@ -1480,7 +1497,7 @@ A: 欢迎向本仓库提交 PR；更系统的 ROCm 教程也欢迎贡献到 [hel
     # 检查 NPU 设备状态
     npu-smi info
     ```
-    ![0-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/images/01-01.png)
+    ![0-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/images/01-01.png)
 
 **Docker 环境：**
 - 安装 Docker 并配置镜像源
@@ -1530,7 +1547,7 @@ A: 可以使用以下命令检查硬件支持情况：
 # 检查 NPU 设备状态
 npu-smi info
 ```
-![0-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/images/01-01.png)
+![0-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/images/01-01.png)
 
 ##### Q: 如何贡献新的 Ascend NPU 模型教程？
 A: 欢迎提交 PR 到本仓库，我们特别期待：
@@ -2031,7 +2048,7 @@ pip install datasets==2.20.0
 ]
 ```
 
-> Chat-嬛嬛 的数据：[*chat-甄嬛*](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+> Chat-嬛嬛 的数据：[*chat-甄嬛*](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 
 所以，在这一步处理数据的大致思路就是：
 
@@ -2057,7 +2074,7 @@ model_dir = snapshot_download('LLM-Research/Meta-Llama-3.1-8B-Instruct', cache_d
 
 其次，准备训练代码。对于熟悉 `self-llm` 的同学来说，这一步可能再简单不过了，在此处我会在当前目录下放置`train.py`，大家修改其中的数据集路径和模型路径即可。
 
-> *当然也可以使用 `self-llm` 中的 `lora` 微调教程。教程地址：[Link](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/04-LLaMA3-8B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md)*
+> *当然也可以使用 `self-llm` 中的 `lora` 微调教程。教程地址：[Link](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/04-LLaMA3-8B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.md)*
 
 在命令行运行以下指令：
 
@@ -2463,7 +2480,7 @@ extract_and_merge_conversations(folder_path, output_file)
 
 ##### 环境准备
 
-接下来我们准备微调的环境，由于时间关系（标准流程是一样的），这里只做省略快速操作，详细操作请参考 xtuner的官方教程 [https://github.com/InternLM/Tutorial/tree/main/xtuner](https://github.com/InternLM/Tutorial/tree/main/xtuner)，或者是self-llm 项目中关于Xtuner Qlora的部分：[https://github.com/datawhalechina/self-llm/blob/master/InternLM2/04-InternLM2-7B-chat Xtuner Qlora 微调.md](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/InternLM2/04-InternLM2-7B-chat%20Xtuner%20Qlora%20%E5%BE%AE%E8%B0%83.md)
+接下来我们准备微调的环境，由于时间关系（标准流程是一样的），这里只做省略快速操作，详细操作请参考 xtuner的官方教程 [https://github.com/InternLM/Tutorial/tree/main/xtuner](https://github.com/InternLM/Tutorial/tree/main/xtuner)，或者是self-llm 项目中关于Xtuner Qlora的部分：[https://github.com/datawhalechina/self-llm/blob/master/InternLM2/04-InternLM2-7B-chat Xtuner Qlora 微调.md](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/InternLM2/04-InternLM2-7B-chat%20Xtuner%20Qlora%20%E5%BE%AE%E8%B0%83.md)
 
 ⚠ 以下基于 **python 3.10** 构建全过程，请注意版本
 
@@ -3157,7 +3174,7 @@ MBTI数据集github地址（[[https://huggingface.co/datasets/pandalla/Machine_M
 
 
 成功后，效果大概会是下面这样：
-![](<https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/examples/%E6%95%B0%E5%AD%97%E7%94%9F%E5%91%BD/image/readme/1738593252102.png>)
+![](<https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/examples/%E6%95%B0%E5%AD%97%E7%94%9F%E5%91%BD/image/readme/1738593252102.png>)
 那现在你就可以日常没事逗逗他/她啦~
 
 好啦，如果你到这一步结束了，恭喜你！！！！已经拥有了你梦寐以求的那个人的灵魂分身了，它应该可以让你或者别的用户沉浸式体验有温度的陪伴啦！！！当然，这个还可以拓展，主要是这个思路，还能继续迁移到别的应用场景，比如你喜欢的世界上可能不存在的动漫角色，比如早已离你而去的亲人，都可以，只要是情感陪伴相关的，其实都可以尝试一下，*我们的终极目标就是降低成本，让更多的人可以享受到这种形式的暖心陪伴，然后探索怎么在这个过程中不让人出戏，想想，要是在你向它倾诉时，出于一些敏感词的规避设置，它回你一句对不起，我只是一个语言大模型，那真是让人心都凉了呢~*
@@ -3172,7 +3189,7 @@ MBTI数据集github地址（[[https://huggingface.co/datasets/pandalla/Machine_M
 
 在[autodl](https://www.autodl.com/)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`PyTorch`-->`2.0.0`-->`3.8(ubuntu20.04)`-->`11.8`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -3239,15 +3256,15 @@ cd /root/autodl-tmp/Llama2-Chinese/
 python examples/chat_gradio.py --model_name_or_path /root/autodl-tmp/FlagAlpha/Atom-7B-Chat/
 ```
 启动成功后终端显示如下：
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-2.png)
 #### 设置代理访问
 在Autodl容器实例页面找到自定义服务，下载对应的代理工具
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-3.png)
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-4.png)
 启动代理工具，拷贝对应的ssh指令及密码，设置代理端口为7860，点击开始代理
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-5.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-5.png)
 代理成功后点击下方链接即可访问web-demo
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-6.png)
 
 ### 02-Atom-7B-Chat Lora 微调
 
@@ -3268,7 +3285,7 @@ pip install datasets==2.10.1
 pip install accelerate==0.20.3
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)，将基座模型参数放置在根目录 [/model](https://github.com/datawhalechina/self-llm/tree/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)，将基座模型参数放置在根目录 [/model](https://github.com/datawhalechina/self-llm/tree/4da223bd0a25eeedc247696b1de51deafb58563e/models)。
 
 #### 指令集构建
 
@@ -3448,7 +3465,7 @@ class ModifiedTrainer(Trainer):
 
 #### 参数解析
 
-由于模型微调需要用到众多参数，最好以命令行方式传入，再通过 bash 脚本调用（例如 [train.sh](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/02-Atom-7B-Chat-Lora/train.sh) 脚本）。微调参数众多，transformers 提供了众多参数的解析，我们需要额外定义一个参数解析类，解析 transformers 没有提供的、用于 Lora 微调的参数解析：
+由于模型微调需要用到众多参数，最好以命令行方式传入，再通过 bash 脚本调用（例如 [train.sh](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/02-Atom-7B-Chat-Lora/train.sh) 脚本）。微调参数众多，transformers 提供了众多参数的解析，我们需要额外定义一个参数解析类，解析 transformers 没有提供的、用于 Lora 微调的参数解析：
 
 ```python
 # dataclass：Python 类修饰符，数据类，封装了__init__()、 __repr__()和__eq__()函数
@@ -3574,7 +3591,7 @@ model.save_pretrained(training_args.output_dir)
 print("模型参数保存在{}".format(training_args.output_dir))
 ```
 
-通过上述代码，我们即可完成 Atom-7B-Chat 模型的 Lora 微调。我们将上述代码封装为 [train.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/02-Atom-7B-Chat-Lora/train.py) 脚本，同时，提供一个启动训练的 [bash 脚本](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/02-Atom-7B-Chat-Lora/train.sh)：
+通过上述代码，我们即可完成 Atom-7B-Chat 模型的 Lora 微调。我们将上述代码封装为 [train.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/02-Atom-7B-Chat-Lora/train.py) 脚本，同时，提供一个启动训练的 [bash 脚本](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/02-Atom-7B-Chat-Lora/train.sh)：
 
 ```bash
 python train.py \
@@ -3598,7 +3615,7 @@ python train.py \
 ### 03-Atom-7B-Chat 接入langchain搭建知识库助手
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-1.png)
 接下来打开刚刚租用服务器的JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行demo。
 
 pip换源和安装依赖包
@@ -3927,7 +3944,7 @@ from LLM import Atom
 llm = Atom(model_path = "/root/autodl-tmp/FlagAlpha/Atom-7B-Chat")
 llm.predict("你是谁")
 ```
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-7.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-7.png)
 
 构建检索问答链，还需要构建一个 Prompt Template，该 Template 其实基于一个带变量的字符串，在检索之后，LangChain 会将检索到的相关文档片段填入到 Template 的变量中，从而实现带知识的 Prompt 构建。我们可以基于 LangChain 的 Template 基类来实例化这样一个 Template 对象：
 
@@ -3964,7 +3981,7 @@ print("大模型回答 question 的结果：")
 print(result_2)
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-8.png)可以看到，使用检索问答链生成的答案更接近知识库里的内容。
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-8.png)可以看到，使用检索问答链生成的答案更接近知识库里的内容。
 
 #### 部署WebDemo
 
@@ -4092,7 +4109,7 @@ demo.launch()
 
 通过将上述代码封装为 run_gradio.py 脚本，直接通过在终端运行命令 python run_gradio.py ，即可在本地启动知识库助手的 Web Demo，默认会在 7860 端口运行，使用类似于部署的方式将服务器端口映射到本地端口即可访问:
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Atom/images/image-9.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Atom/images/image-9.png)
 
 ### Atom / 03-Atom-7B-Chat 接入langchain搭建知识库助手
 存储本项目相关代码文件。包括：
@@ -4314,7 +4331,7 @@ Baichuan 2 是百川智能推出的新一代开源大语言模型，采用 2.6 �
 
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以） 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image1.png)
 
 
 
@@ -4438,7 +4455,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用curl调用，如下所示：
 
@@ -4460,7 +4477,7 @@ curl -X POST "http://127.0.0.1:6006"
 
 运行显示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image3.png)
 
 也可以使用python中的requests库进行调用，如下所示：
 
@@ -4480,7 +4497,7 @@ if __name__ == '__main__':
 
 运行显示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image4.png)
 
 ### 02-Baichuan-7B-chat+WebDemo
 
@@ -4492,7 +4509,7 @@ Baichuan 2 是百川智能推出的新一代开源大语言模型，采用 2.6 �
 
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以） 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image1.png)
 
 pip换源和安装依赖包
 
@@ -4600,17 +4617,17 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 如下所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image20.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image20.png)
 
 ### 03-Baichuan2-7B-chat接入LangChain框架
 
-这篇主要讲 `Baichuan2-7B-chat` 如何对接`Langchain`中 `langchain.llms.base` 的 `LLM` 模块，并且提供一个快捷搭建向量数据库、Agent等多功能的Langchain应用的部署方案；关于如何具体对接向量数据库和`gradio`的部分请参考[internLM langchain](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/InternLM/06-InternLM%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md)模块。
+这篇主要讲 `Baichuan2-7B-chat` 如何对接`Langchain`中 `langchain.llms.base` 的 `LLM` 模块，并且提供一个快捷搭建向量数据库、Agent等多功能的Langchain应用的部署方案；关于如何具体对接向量数据库和`gradio`的部分请参考[internLM langchain](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/InternLM/06-InternLM%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md)模块。
 
 #### 环境准备
 
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以） 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image1.png)
 
 #### 安装依赖
 
@@ -4696,7 +4713,7 @@ llm = baichuan2_LLM('/root/autodl-tmp/baichuan-inc/Baichuan2-7B-Chat')
 llm('你是谁')
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image6.png)
 
 #### 附加案例：使用Langchain-Chatchat快速搭建基于百川2的多功能问答平台
 
@@ -4710,17 +4727,17 @@ llm('你是谁')
 
 ##### 创建实例：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image7.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image7.png)
 
 #### 环境准备
 
 在autodl平台中租一个3090等24G显存的显卡机器
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image8.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image8.png)
 
 #### 默认的模型：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image9.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image9.png)
 
 #### 模型下载:
 
@@ -4741,11 +4758,11 @@ model_dir = snapshot_download('baichuan-inc/Baichuan2-7B-Chat',cache_dir='/root/
 
 可选择多种模型：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image10.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image10.png)
 
 添加本地模型地址：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image11.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image11.png)
 
 #### 调用：
 
@@ -4757,7 +4774,7 @@ conda activate /root/pyenv
 python startup.py -a
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image12.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image12.png)
 
 可以考虑vsc的端口vsc端口转发功能，转发端口，本地运行
 
@@ -4765,11 +4782,11 @@ python startup.py -a
 
 多模型选择对话：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image13.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image13.png)
 
 知识库管理：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image14.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image14.png)
 
 还有其他功能，可以自行尝试
 
@@ -4779,7 +4796,7 @@ python startup.py -a
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Baichuan2-7B-chat模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/DeepSeek/04-DeepSeek-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/DeepSeek/04-DeepSeek-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 安装依赖
 
@@ -4942,7 +4959,7 @@ trainer = Trainer(
 )
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image25.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image25.png)
 
 #### 模型推理
 
@@ -4957,7 +4974,7 @@ result = tokenizer.decode(outputs[0], skip_special_tokens=True)
 print(result)
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image26.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image26.png)
 
 或者重新加载模型：
 
@@ -4989,7 +5006,7 @@ outputs = model.generate(
 print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BaiChuan/images/image27.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BaiChuan/images/image27.png)
 
 ### BGE-M3-finetune-embedding-with-valid
 
@@ -5140,11 +5157,11 @@ $P(\text{正样本}) = \frac{8103.1}{8103.1 + 2981.0 + 148.4 + 7.4} = \frac{8103
 
 为了方便大家看出两者之间的差距，我把他们之间的概率变化可视化了，下面可以从图片中看出来其中的变化。
 
-![不同温度下概率分布的变化](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/%E4%B8%8D%E5%90%8C%E6%B8%A9%E5%BA%A6%E4%B8%8B%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83%E7%9A%84%E5%8F%98%E5%8C%96.png)
+![不同温度下概率分布的变化](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/%E4%B8%8D%E5%90%8C%E6%B8%A9%E5%BA%A6%E4%B8%8B%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83%E7%9A%84%E5%8F%98%E5%8C%96.png)
 
 上面的是折线图，可能不太好看出两者的变化程度，我们来换一个柱形图。
 
-![不同温度下概率分布的变化](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/%E4%B8%8D%E5%90%8C%E6%B8%A9%E5%BA%A6%E4%B8%8B%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83%E7%9A%84%E5%8F%98%E5%8C%96-%E6%9F%B1%E5%BD%A2%E5%9B%BE.png)
+![不同温度下概率分布的变化](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/%E4%B8%8D%E5%90%8C%E6%B8%A9%E5%BA%A6%E4%B8%8B%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83%E7%9A%84%E5%8F%98%E5%8C%96-%E6%9F%B1%E5%BD%A2%E5%9B%BE.png)
 
 从图片这个概率分布，我们是不是能看出前后的区别就是温度低会使得概率分布变得更尖锐，我的意思是说会使得第一的概率会变得越来越高，其他的都会降低。
 
@@ -5156,7 +5173,7 @@ $P(\text{正样本}) = \frac{8103.1}{8103.1 + 2981.0 + 148.4 + 7.4} = \frac{8103
 
 换另外一个角度思考，放大之后的值其实会放到指数的位置上，指数的增长是爆炸性的，只需要放大一点点，数值差距就会很快被拉开的，可以看下面这张图：
 
-![e的指数函数](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/e%E7%9A%84%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.png)
+![e的指数函数](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/e%E7%9A%84%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.png)
 
 图上显示的是 $e^x$ 的 $x$ 从0-10之间的函数图像，越到后面，数值会接近无穷大，几乎没法显示，只要稍微加一个次方就会导致样本之间的概率有很明显的差距。
 
@@ -5253,7 +5270,7 @@ $$
 \text{softmax}(x_i) = \frac{\exp(x_i)}{\sum_{j=1}^{n}\exp(x_j)}
 $$
 
-![softmax函数曲线图](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/softmax%E5%87%BD%E6%95%B0%E6%9B%B2%E7%BA%BF%E5%9B%BE-%E6%95%B0%E5%AD%A6%E5%87%BD%E6%95%B0%E5%9B%BE%E5%83%8F.png)
+![softmax函数曲线图](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/softmax%E5%87%BD%E6%95%B0%E6%9B%B2%E7%BA%BF%E5%9B%BE-%E6%95%B0%E5%AD%A6%E5%87%BD%E6%95%B0%E5%9B%BE%E5%83%8F.png)
 
 从上图可以看出，softmax函数的一个重要特性是：
 
@@ -5275,7 +5292,7 @@ $$
 
 在损失函数中，我们使用了 $-\log$ 来计算损失。这有以下几个重要原因：
 
-![对数函数 y=log(x)的图像](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-2.png)
+![对数函数 y=log(x)的图像](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-2.png)
 
 从对数函数图像上可以看出，当数值越接近1的时候，log(x) 就越接近0，损失就越小，当数值越接近0的时候，log(x) 就越接近一个非常大的负数，-log(x) 就接近非常大的正数。
 
@@ -5674,7 +5691,7 @@ $$\nabla_{\text{effective}} = \frac{1}{K}\sum_{k=1}^{K}\nabla_k$$
 scheduler = get_cosine_schedule_with_warmup(optimizer, num_warmup_steps=int(0.1*total_steps), num_training_steps=total_steps)
 ```
 
-![学习率调度](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-3.png)
+![学习率调度](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-3.png)
 
 简单来说，这个函数创建了一个学习率调度策略：
 
@@ -5934,25 +5951,25 @@ modelscope download --model BAAI/bge-m3  --local_dir ./bge-m3
 
 打开链接之后你可以看到页面大概是这样的：
 
-![mbpp数据集](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-4.png)
+![mbpp数据集](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-4.png)
 
 你可以切换到数据预览页面，查看我们的数据大概是什么样子的：
 
-![数据预览页面](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-5.png)
+![数据预览页面](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-5.png)
 
 如果你看完了，或者想要继续进行数据准备工作，可以切换到数据文件页面，然后进行数据集下载：
 
-![数据文件下载页面](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-6.png)
+![数据文件下载页面](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-6.png)
 
 如果你在模型训练完成并完成评测最终你可以获得到这样的目录结构：
 
-![目录结构说明](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-7.png)
+![目录结构说明](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-7.png)
 
 其中的c_mteb_results是完成了C-MTEB之后的评测结果，如果你没有完成就不会输出，c_mteb_results也是我们的评测的缓存，如果你完成了一次完整的模型缓存，那么下次会直接从这里进行加载。
 
 你只需要从modelscope下载箭头指向的两个文件即可：
 
-![箭头指向的两个文件](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-8.png)
+![箭头指向的两个文件](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-8.png)
 
 下载完成之后确保你的文件名和我的示例目录下的文件名相同，如果不一样，请你修改成一样的名字，其中的sanitized-mbpp.json是我们本次使用到的数据集。
 
@@ -5990,7 +6007,7 @@ watch -n 2 nvidia-smi
 
 在最后的可视化部分，我们可以看到第一个图是模型的训练配置，如下图所示。
 
-![模型训练配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-9.png)
+![模型训练配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-9.png)
 
 本次模型训练采用了以下配置参数：
 
@@ -6008,7 +6025,7 @@ watch -n 2 nvidia-smi
 
 第二个图是模型训练的损失函数以及微调前后模型测试效果对比，如下图所示。
 
-![模型训练的损失函数以及微调前后模型测试效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-10.png)
+![模型训练的损失函数以及微调前后模型测试效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-10.png)
 
 图由三部分组成：左侧的 step losses 显示训练过程中每一步的损失从约 0.8 快速下降到接近 0,或者说是在0.1附近，并伴有若干波动与偶发突增（说明每步噪声/小批次差异或梯度累积影响）。
 
@@ -6022,7 +6039,7 @@ watch -n 2 nvidia-smi
 
 ###### 微调前后在C-MTEB上的评估结果
 
-![微调前后在C-MTEB上的评估结果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BGE-M3-finetune-embedding-with-valid/images/01-11.png)
+![微调前后在C-MTEB上的评估结果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BGE-M3-finetune-embedding-with-valid/images/01-11.png)
 
 微调后的模型在 C‑MTEB 的整体指标（如 ndcg、map、recall、precision、mrr 在 @1/@3/@5/@10 等）相较原始 BGE‑M3 出现了普遍下降。
 
@@ -6095,7 +6112,7 @@ model_dir = snapshot_download('IndexTeam/Index-1.9B-Chat', cache_dir='/root/auto
 
 终端出现下图结果表示下载成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image01-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image01-0.png)
 
 
 
@@ -6202,7 +6219,7 @@ python api.py
 
 终端出现以下结果表示启用 `api` 服务成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image01-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image01-2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以重新开启一个终端使用 `curl` 调用，如下所示：
 
@@ -6225,7 +6242,7 @@ curl -X POST "http://127.0.0.1:6006" \
 
 调用示例结果如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image01-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image01-3.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -6245,7 +6262,7 @@ if __name__ == '__main__':
 
 调用结果如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image01-4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image01-4.png)
 
 ### 02-Index-1.9B-Chat LangChain 接入
 
@@ -6301,7 +6318,7 @@ model_dir = snapshot_download('IndexTeam/Index-1.9B-Chat', cache_dir='/root/auto
 
 终端出现下图结果表示下载成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image01-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image01-0.png)
 
 
 
@@ -6396,7 +6413,7 @@ llm = Index_LLM(mode_name_or_path = "/root/autodl-tmp/Index-1.9B-Chat")
 print(llm("你是谁？"))
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image02-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image02-2.png)
 
 ### 03-Index-1.9B-Chat WebDemo 部署
 
@@ -6453,7 +6470,7 @@ model_dir = snapshot_download('IndexTeam/Index-1.9B-Chat', cache_dir='/root/auto
 
 终端出现下图结果表示下载成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image01-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image01-0.png)
 
 
 
@@ -6461,9 +6478,9 @@ model_dir = snapshot_download('IndexTeam/Index-1.9B-Chat', cache_dir='/root/auto
 
 在`/root/autodl-tmp`路径下新建 `chatBot.py` 文件并在其中输入以下内容，粘贴代码后记得保存文件。下面的代码有很详细的注释，大家如有不理解的地方，欢迎提出issue。
 
-![03-11.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/03-11.png)
+![03-11.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/03-11.png)
 
-![03-12.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/03-12.png)
+![03-12.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/03-12.png)
 
 chatBot.py代码如下
 
@@ -6542,27 +6559,27 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 点击自定义服务
 
-![03-13.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/03-13.png)
+![03-13.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/03-13.png)
 
 点开linux
 
-![03-14.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/03-14.png)
+![03-14.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/03-14.png)
 
 然后win+R打开powershell
 
-![03-15.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/03-15.png)
+![03-15.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/03-15.png)
 
 输入ssh与密码，按下回车至这样即可
 
-![03-16.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/03-16.png)
+![03-16.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/03-16.png)
 
-在浏览器中打开链接 http://localhost:6006/ ，即可看到聊天界面。运行效果如下：![03-17.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/03-17.png)
+在浏览器中打开链接 http://localhost:6006/ ，即可看到聊天界面。运行效果如下：![03-17.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/03-17.png)
 
 ### 04-Index-1.9B-Chat Lora 微调
 
 本节我们简要介绍如何基于 `transformers`、`peft` 等框架，对哔哩哔哩的 `Index-1.9B-Chat` 大语言模型进行 `Lora` 微调。`Lora` 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [Notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/04-Index-1.9B-Chat%20Lora.ipynb) 文件，来帮助大家更好地学习。
+这个教程会在同目录下给大家提供一个 [Notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/04-Index-1.9B-Chat%20Lora.ipynb) 文件，来帮助大家更好地学习。
 
 
 
@@ -6600,7 +6617,7 @@ pip install datasets==2.20.0
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在 `AutoDL` 平台准备了 `Index-1.9B-Chat` 的环境镜像。点击下方链接并直接创建 `Autodl` 示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/Index***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 
 
@@ -6623,7 +6640,7 @@ model_dir = snapshot_download('deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct', cac
 
 > 注意：记得修改 `cache_dir` 为你的模型下载路径哦~
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/bilibili_Index-1.9B/images/image01-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/bilibili_Index-1.9B/images/image01-0.png)
 
 
 
@@ -6827,7 +6844,7 @@ BlueLM-7B 是由 vivo AI 全球研究院自主研发的大规模预训练语言�
 
 这里在 [Autodl](https://www.autodl.com/) 平台中租赁一个3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->1.11.0-->3.8(ubuntu20.04)-->11.3，Cuda版本在11.3以上都可以。
 
-![image-20240319162858866](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/images/202403191628941.png)
+![image-20240319162858866](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/images/202403191628941.png)
 
 接下来打开刚刚租用服务器的 JupyterLab(也可以使用vscode ssh远程连接服务器)，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
@@ -6944,7 +6961,7 @@ python api.py
 
 终端出现以下输出表示服务正在运行
 
-![image-20240319181346315](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/images/202403191813385.png)
+![image-20240319181346315](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/images/202403191813385.png)
 
 默认服务端口为6006，通过 POST 方法进行调用，可以使用 curl 调用，新建一个终端在里面输入以下内容:
 
@@ -6976,7 +6993,7 @@ if __name__ == '__main__':
 {"response":"你好 你好！很高兴见到你，有什么我可以帮助你的吗？","status":200,"time":"2024-03-20 12:09:29"}
 ```
 
-![image-20240320121025609](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/images/202403201210690.png)
+![image-20240320121025609](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/images/202403201210690.png)
 
 ### 02-BlueLM-7B-Chat langchain 接入
 
@@ -6996,7 +7013,7 @@ BlueLM-7B 是由 vivo AI 全球研究院自主研发的大规模预训练语言�
 
 在 autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->1.11.0-->3.8(ubuntu20.04)-->11.3，Cuda版本在11.3以上都可以。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/images/202403191628941.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/images/202403191628941.png)
 
 接下来打开刚刚租用服务器的 JupyterLab(也可以使用vscode ssh远程连接服务器)，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
@@ -7085,7 +7102,7 @@ llm('你好')
 
 如下图所示：
 
-![image-20240320122929440](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/images/202403201229542.png)
+![image-20240320122929440](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/images/202403201229542.png)
 
 ### 03-BlueLM-7B-Chat WebDemo 部署
 
@@ -7105,7 +7122,7 @@ BlueLM-7B 是由 vivo AI 全球研究院自主研发的大规模预训练语言�
 
 在 autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->1.11.0-->3.8(ubuntu20.04)-->11.3，Cuda版本在11.3以上都可以。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/images/202403191628941.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/images/202403191628941.png)
 
 接下来打开刚刚租用服务器的 JupyterLab(也可以使用vscode ssh远程连接服务器)，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
@@ -7279,7 +7296,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 如下所示：
 
-![image-20240320215320315](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/images/202403202153465.png)
+![image-20240320215320315](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/images/202403202153465.png)
 
 ### 04-BlueLM-7B-Chat Lora 微调
 
@@ -7287,7 +7304,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 BlueLM-7B-Chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/04-BlueLM-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/04-BlueLM-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 环境配置
 
@@ -7302,7 +7319,7 @@ pip install tiktoken
 pip install transformers_stream_generator
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -7441,7 +7458,7 @@ result = tokenizer.decode(outputs[0], skip_special_tokens=True)
 print(result)
 ```
 
-完整代码请看：[BlueLM-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/BlueLM/04-BlueLM-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb)
+完整代码请看：[BlueLM-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/BlueLM/04-BlueLM-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb)
 
 ### 01-CharacterGLM-6B Transformer部署调用
 
@@ -7819,7 +7836,7 @@ pip install accelerate==0.21.0
 
 ```
 
-在本节内容中，将微调数据集放置在根目录[/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节内容中，将微调数据集放置在根目录[/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -8070,7 +8087,7 @@ TrainingArguments 这个类的源码也介绍了每个参数的具体作用。
 
 在[autodl](https://www.autodl.com/)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`PyTorch`-->`2.0.0`-->`3.8(ubuntu20.04)`-->`11.8`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -8137,7 +8154,7 @@ cd /root/autodl-tmp
 python trans.py
 ```
 观察命令行中loading checkpoint表示模型正在加载，等待模型加载完成产生对话，如下图所示
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-6.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-6.png)
 
 ### 02-ChatGLM3-6B FastApi部署调用
 
@@ -8145,7 +8162,7 @@ python trans.py
 
 在[autodl](https://www.autodl.com/)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`PyTorch`-->`1.11.0`-->`3.8(ubuntu20.04)`-->`11.3`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -8270,7 +8287,7 @@ curl -X POST "http://127.0.0.1:6006" \
 ```
 调用示例结果如下图所示
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-7.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-7.png)
 
 也可以使用python中的requests库进行调用，如下所示：
 
@@ -8300,7 +8317,7 @@ if __name__ == '__main__':
 ```
 调用结果如下图所示
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-8.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-8.png)
 
 ### 03-ChatGLM3-6B-chat
 
@@ -8308,7 +8325,7 @@ if __name__ == '__main__':
 
 在[autodl](https://www.autodl.com/)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`PyTorch`-->`2.0.0`-->`3.8(ubuntu20.04)`-->`11.8`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -8367,7 +8384,7 @@ unset http_proxy && unset https_proxy
 
 修改代码路径，将 `/root/autodl-tmp/ChatGLM3/basic_demo/web_demo2.py`中 13 行的模型更换为本地的`/root/autodl-tmp/ZhipuAI/chatglm3-6b`。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-2.png)
 
 
 #### demo运行
@@ -8390,7 +8407,7 @@ streamlit run ./basic_demo/web_demo2.py --server.address 127.0.0.1 --server.port
 
 注意：要在浏览器打开`http://localhost:6006`页面后，模型才会加载，如下图所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-3.png)
 
 ### 04-ChatGLM3-6B-Code-Interpreter
 
@@ -8400,7 +8417,7 @@ streamlit run ./basic_demo/web_demo2.py --server.address 127.0.0.1 --server.port
 
 由于项目需要`python 3.10`或更高版本，所以我们在在[autodl](https://www.autodl.com/)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`Miniconda`-->`conda3`-->`3.10(ubuntu20.04)`-->`11.8`。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-4.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -8483,7 +8500,7 @@ streamlit run /root/autodl-tmp/ChatGLM3/composite_demo/main.py --server.address 
 
 如下图所示，可以愉快的玩耍代码解释器了~
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-5.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-5.png)
 
 ### 05-ChatGLM3-6B接入LangChain搭建知识库助手
 
@@ -8934,7 +8951,7 @@ demo.launch()
 
 通过将上述代码封装为 run_gradio.py 脚本，直接通过 python 命令运行，即可在本地启动知识库助手的 Web Demo，默认会在 7860 端口运行，使用类似于部署的方式将服务器端口映射到本地端口即可访问:
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/image-9.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/image-9.png)
 
 ### 06-ChatGLM3-6B-Lora微调
 
@@ -8942,9 +8959,9 @@ demo.launch()
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 ChatGLM3-6B-chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-本节所讲述的代码脚本在同级目录 [ChatGLM3-6B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/06-ChatGLM3-6B-Lora%E5%BE%AE%E8%B0%83.py) 下，运行该脚本来执行微调过程，但注意，本文代码未使用分布式框架，微调 ChatGLM3-6B-Chat 模型至少需要 21G 及以上的显存，且需要修改脚本文件中的模型路径和数据集路径。
+本节所讲述的代码脚本在同级目录 [ChatGLM3-6B-chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/06-ChatGLM3-6B-Lora%E5%BE%AE%E8%B0%83.py) 下，运行该脚本来执行微调过程，但注意，本文代码未使用分布式框架，微调 ChatGLM3-6B-Chat 模型至少需要 21G 及以上的显存，且需要修改脚本文件中的模型路径和数据集路径。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/06-ChatGLM3-6B-Lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/06-ChatGLM3-6B-Lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 鸣谢大佬的详细讲解与教程: [transformers-code](https://github.com/zyds/transformers-code)
 
 #### 环境配置
@@ -8958,7 +8975,7 @@ pip install datasets==2.10.1
 pip install accelerate==0.21.0
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)。
 
 #### 指令集构建
 
@@ -9204,7 +9221,7 @@ uv pip install -r requirements.txt
 1. 打开jupyter切换ipykernel，选择我们新创建的环境
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-1.png)
 1.jpg
 
 
@@ -9219,7 +9236,7 @@ model_dir = snapshot_download('ZhipuAI/chatglm3-6b', cache_dir='/root/autodl-tmp
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-2.png)
 2.jpg
 
 
@@ -9256,7 +9273,7 @@ print("模型加载完成！")
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-3.png)
 3.jpg
 
 
@@ -9285,7 +9302,7 @@ print(f"ChatGLM: {response}")
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-4.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-4.png)
 4.jpg
 
 
@@ -9384,7 +9401,7 @@ curl -X POST http://localhost:6006 -H "Content-Type: application/json" -d '{
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-5.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-5.png)
 5.jpg
 
 
@@ -9393,7 +9410,7 @@ curl -X POST http://localhost:6006 -H "Content-Type: application/json" -d '{
 服务返回的状态如下：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-6.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-6.png)
 6.jpg
 
 
@@ -9418,7 +9435,7 @@ vim web_demo_streamlit.py
 修改MODEL_PATH和TOKENIZER_PATH为：'/root/autodl-tmp/ZhipuAI/chatglm3-6b'
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-7.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-7.png)
 7.jpg
 
 
@@ -9429,7 +9446,7 @@ streamlit run web_demo_streamlit.py --server.address 127.0.0.1 --server.port 600
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-8.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-8.png)
 8.jpg
 
 
@@ -9437,7 +9454,7 @@ streamlit run web_demo_streamlit.py --server.address 127.0.0.1 --server.port 600
 在AutoDL中，需要通过实例的自定义服务，把接口映射到本地，具体操作参考如下步骤：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-9.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-9.png)
 9.jpg
 
 
@@ -9445,7 +9462,7 @@ streamlit run web_demo_streamlit.py --server.address 127.0.0.1 --server.port 600
 在本地通过http://localhost:6006访问demo，效果如下：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-10.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-10.png)
 10.jpg
 
 
@@ -9469,7 +9486,7 @@ git clone https://github.com/datawhalechina/hugging-llm.git
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-11.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-11.png)
 11.jpg
 
 
@@ -9505,7 +9522,7 @@ except Exception as e:
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-12.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-12.png)
 12.jpg
 
 
@@ -9684,7 +9701,7 @@ print(f"向量化的文本块数量: {len(split_docs)}")
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-13.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-13.png)
 13.jpg
 
 
@@ -9694,7 +9711,7 @@ print(f"向量化的文本块数量: {len(split_docs)}")
 `Failed to send telemetry event`只是ChromaDB尝试发送使用统计信息时的版本兼容问题告警，重要的是向量数据库本身工作正常。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-14.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-14.png)
 14.jpg
 
 
@@ -9820,7 +9837,7 @@ if __name__ == "__main__":
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-15.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-15.png)
 15.jpg
 
 
@@ -10021,7 +10038,7 @@ if __name__ == "__main__":
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-16.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-16.png)
 16.jpg
 
 
@@ -10082,7 +10099,7 @@ for question in test_questions:
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-17.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-17.png)
 17.jpg
 
 
@@ -10115,21 +10132,21 @@ streamlit run main.py --server.port 6006
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-18.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-18.png)
 18.jpg
 
 
 运行界面为：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-19.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-19.png)
 19.jpg
 
 
 切换为Code Interpreter模式做提问，可以运行代码生成结果：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ChatGLM/images/extra-images/image-20.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ChatGLM/images/extra-images/image-20.png)
 20.jpg
 
 ### 01-DeepSeek-Coder-V2-Lite-Instruct FastApi 部署调用
@@ -10281,11 +10298,11 @@ python api.py
 
 终端出现以下结果表示启用 `api` 服务成功。
 
-![fig1-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/fig1-5.png)
+![fig1-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/fig1-5.png)
 
 此时我们可以观察一下模型权重加载后显存的占用情况😄
 
-![fig1-9](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/fig1-9.png)
+![fig1-9](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/fig1-9.png)
 
 默认部署在 `6006` 端口，通过 `POST` 方法进行调用，可以新建一个终端使用 `curl` 调用，如下所示：
 
@@ -10313,7 +10330,7 @@ curl -X POST "http://127.0.0.1:6006" \
 
 调用示例结果如下图所示：
 
-![fig1-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/fig1-6.png)
+![fig1-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/fig1-6.png)
 
 我们也可以使用 `Python` 中的 `requests` 库进行调用，如下所示：
 
@@ -10360,7 +10377,7 @@ if __name__ == '__main__':
 
 调用示例结果如下图所示：
 
-![fig1-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/fig1-7.png)
+![fig1-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/fig1-7.png)
 
 ### 02-DeepSeek-Coder-V2-Lite-Instruct 接入 LangChain
 
@@ -10521,11 +10538,11 @@ print(llm("你是谁？"))
 
 调用示例结果如下图所示：
 
-![fig2-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/fig2-1.png)
+![fig2-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/fig2-1.png)
 
 另外，根据官方的文档说明，`DeepSeek-Coder-V2-Lite-Instruct` 模型也有着极强的代码能力
 
-![fig2-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/fig2-3.png)
+![fig2-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/fig2-3.png)
 
 所以我们不妨也来测试一个经典的代码问题🥰
 
@@ -10590,7 +10607,7 @@ while True:
 
 调用示例结果如下图所示：
 
-![fig2-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/fig2-2.png)
+![fig2-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/fig2-2.png)
 
 ### 03-DeepSeek-Coder-V2-Lite-Instruct WebDemo 部署
 
@@ -10645,13 +10662,13 @@ model_dir = snapshot_download('deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct', cac
 
 终端出现下图结果表示下载成功。
 
-![03-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/image03-2.png)
+![03-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/image03-2.png)
 
 #### 代码准备
 
 在`/root/autodl-tmp`路径下新建 `chatBot.py` 文件并在其中输入以下内容，粘贴代码后记得保存文件。下面的代码有很详细的注释，大家如有不理解的地方，欢迎提出issue。
 
-![03-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/image03-3.png)
+![03-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/image03-3.png)
 
 chatBot.py代码如下
 
@@ -10728,18 +10745,18 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 点击自定义服务
 
-![03-5.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/image03-5.png)
+![03-5.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/image03-5.png)
 
-点击访问![03-6.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/image03-6.png)
+点击访问![03-6.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/image03-6.png)
 即可看到聊天界面。运行效果如下：
-![03-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/images/image03-4.png)
+![03-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/images/image03-4.png)
 
 ### 04-DeepSeek-Coder-V2-Lite-Instruct Lora 微调
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 DeepSeek-Coder-V2-Lite-Instruct 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-Coder-V2/04-DeepSeek-Coder-V2-Lite-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-Coder-V2/04-DeepSeek-Coder-V2-Lite-Instruct%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 > **注意**：微调 DeepSeek-Coder-V2-Lite-Instruct 模型需要 4×3090 显卡。
 
@@ -10781,7 +10798,7 @@ pip install datasets==2.20.0
 
 > 注意：flash-attn 安装会比较慢，大概需要十几分钟。
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 
 
@@ -11133,7 +11150,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/01-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/01-1.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -11143,7 +11160,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -d '{"prompt": "请简要说明，把大象放进冰箱分为几步？"}'
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/01-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/01-2.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -11167,7 +11184,7 @@ if __name__ == '__main__':
 {'response': '<think>\n好，用户想要了解如何将大象放进冰箱。首先，大象非常重，通常超过几吨，这远远超过了冰箱的容量。冰箱通常只有几立方英尺，所以直接放进冰箱里是不可能的。首先需要考虑大象的体重和形状，然后拆分大象，比如分成几只小象，再分装进冰箱。另外，还需要考虑冰箱的容量是否足够，是否有其他工具可以辅助装箱。最后，确保大象安全，安全措施很重要。这样一步步来，就能解决大象放进冰箱的问题了。\n</think>\n\n将大象放进冰箱需要分步骤进行，具体如下：\n\n1. **评估大象的重量和形状**：大象通常非常重，超过几吨，而冰箱的容量通常只有几立方英尺，因此直接将大象放进冰箱是不可能的。\n\n2. **拆分大象**：将大象拆分为多个较小的部分，比如分成几只小象或分多个箱子里装大象。这种分拆方法可以逐步将大象放进冰箱。\n\n3. **分装大象**：将拆分后的大象部分逐一放入冰箱中，逐步将大象装入冰箱，确保大象安全。\n\n4. **检查冰箱容量**：确保冰箱的容量足够容纳大象，如果有其他工具可以辅助装箱，可以考虑使用。\n\n5. **安全措施**：确保大象在装箱过程中安全，避免意外情况发生。\n\n通过以上步骤，可以逐步将大象放进冰箱。', 'think': '好，用户想要了解如何将大象放进冰箱。首先，大象非常重，通常超过几吨，这远远超过了冰箱的容量。冰箱通常只有几立方英尺，所以直接放进冰箱里是不可能的。首先需要考虑大象的体重和形状，然后拆分大象，比如分成几只小象，再分装进冰箱。另外，还需要考虑冰箱的容量是否足够，是否有其他工具可以辅助装箱。最后，确保大象安全，安全措施很重要。这样一步步来，就能解决大象放进冰箱的问题了。', 'answer': '将大象放进冰箱需要分步骤进行，具体如下：\n\n1. **评估大象的重量和形状**：大象通常非常重，超过几吨，而冰箱的容量通常只有几立方英尺，因此直接将大象放进冰箱是不可能的。\n\n2. **拆分大象**：将大象拆分为多个较小的部分，比如分成几只小象或分多个箱子里装大象。这种分拆方法可以逐步将大象放进冰箱。\n\n3. **分装大象**：将拆分后的大象部分逐一放入冰箱中，逐步将大象装入冰箱，确保大象安全。\n\n4. **检查冰箱容量**：确保冰箱的容量足够容纳大象，如果有其他工具可以辅助装箱，可以考虑使用。\n\n5. **安全措施**：确保大象在装箱过程中安全，避免意外情况发生。\n\n通过以上步骤，可以逐步将大象放进冰箱。', 'status': 200, 'time': '2025-02-02 09:53:01'}
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/01-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/01-3.png)
 
 ### 02-DeepSeek-R1-Distill-Qwen-7B Langchain 接入
 
@@ -11304,7 +11321,7 @@ print(f"{"-"*20}回答{"-"*20}")
 print(answer) # 输出回答
 ```
 
-![对话示例](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/02-1.png)
+![对话示例](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/02-1.png)
 
 ### 03-DeepSeek-R1-Distill-Qwen-7B WebDemo 部署
 
@@ -11449,7 +11466,7 @@ streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 
 在本地浏览器中打开链接 http://localhost:6006/ ，即可查看部署的 `WebDemo` 聊天界面。运行效果如下：
 
-![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/03-1.png)
+![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/03-1.png)
 
 ### 04-DeepSeek-R1-Distill-Qwen-7B vLLM 部署调用
 
@@ -11591,7 +11608,7 @@ python vllm_model.py
 Prompt: '请帮我制定个简短的初学者Python学习计划<think>\n', Think: '好的，我现在要帮用户制定一个简短的初学者Python学习计划。首先，我得考虑用户的使用场景和需求。用户可能是刚接触Python的新手，可能不太熟悉编程的基本概念，所以计划需要既全面又简短。\n\n用户的需求很明确，就是制定一个学习计划，但可能还需要一些指导。所以，我应该提供结构化的建议，分阶段学习，逐步深入，同时加入一些实用的建议，比如练习和资源推荐。\n\n接下来，我得分析用户的可能使用场景。用户可能在赶时间，或者希望有一个系统的学习路径。所以，计划需要高效，每个阶段的时间不宜过长，避免用户感到压力。\n\n然后，我需要考虑用户可能的背景。用户可能没有太多编程经验，所以计划中的内容要从基础开始，逐步引入高级概念。同时，要提醒用户不要急于求成，保持耐心和持续学习。\n\n用户可能的深层需求是希望在有限的时间内快速提升，或者希望通过系统的学习来逐步掌握编程。因此，计划需要涵盖基本概念、编程结构、函数、模块和框架，以及高级内容，确保用户能够全面掌握。\n\n现在，我得把这些思考整合成一个结构化的计划。首先，明确学习目标，然后分阶段安排，包括基础、编程结构、函数、模块和框架，最后是高级内容。每个阶段的建议要具体，比如使用在线资源、练习、阅读书籍等。\n\n另外，我需要提醒用户注意不要急于求成，保持学习的热情和耐心。这样，用户在学习过程中不会感到压力，反而会感到成就感和满足感。\n\n最后，我得确保整个计划简洁明了，每个阶段的时间安排合理，不会让用户感到累重。同时，加入一些实用的建议，如使用在线资源、练习、阅读书籍等，帮助用户更有效地学习。\n\n总结一下，我的计划应该包括以下几个阶段：基础入门、编程结构、函数与模块、框架与高级内容，每个阶段都有具体的学习建议，同时提醒用户保持学习的热情和耐心。\n', Answer: '\n\n以下是一个简短的初学者Python学习计划，分为几个阶段，建议合理安排时间：\n\n---\n\n### **阶段一：Python入门（10天）**\n**目标：** 掌握基本的Python语法和基本编程概念。\n- **学习内容：**\n  - 基本语法：变量、类型、运算符、条件语句、循环（for, while）\n  - 函数：定义、调用、返回值\n  - 列表、元组、集合：基本操作\n  - 字典：基本操作\n  - 代码结构：if语句、try-except块\n- **建议：**\n  - 使用在线资源（Codecademy, LeetCode等）练习\n  - 每天学习1-2小时，完成两到三个练习题\n  - 完成每章课程后进行测试\n\n---\n\n### **阶段二：Python编程（15天）**\n**目标：** 掌握基本编程技巧，学习一些常见的编程问题。\n- **学习内容：**\n  - 逻辑思维：解决简单的问题\n  - 代码结构：函数的嵌套、多线程\n  - 数据结构：数组、字典、集合的高级使用\n  - 交互界面：使用input()和print()函数\n  - 代码优化：使用注释、调试工具\n- **建议：**\n  - 使用在线资源（Codecademy, LeetCode等）解决实际问题\n  - 每天学习1-2小时，完成两到三个练习题\n  - 完成每章课程后进行测试\n\n---\n\n### **阶段三：Python高级内容（10天）**\n**目标：** 掌握Python的高级功能和常用库。\n- **学习内容：**\n  - 梯度下降法、机器学习基础（假设你对机器学习感兴趣）\n  - 解决常见问题：文件处理、图像处理、数据分析\n  - 日期和时间处理：datetime模块\n  - 异常处理：try-except块\n  - 应用编程：解决实际项目\n- **建议：**\n  - 使用在线资源（Codecademy, LeetCode等）解决实际问题\n  - 每天学习1-2小时，完成两到三个练习题\n  - 完成每章课程后进行测试\n\n---\n\n### **阶段四：Python社区与实践（10天）**\n**目标：** 学习Python的社区和实践，提升代码质量和团队协作。\n- **学习内容：**\n  - 代码社区：GitHub、GitHub Pages、Stack Overflow等\n  - 代码风格：使用PEP 8规范\n  - 团队协作：使用GitHub和Git\n  - 项目实践：完成一个完整的项目\n- **建议：**\n  - 使用在线资源（Codecademy, LeetCode等）解决实际问题\n  - 每天学习1-2小时，完成两到三个练习题\n  - 完成每章课程后进行测试\n\n---\n\n### **结束建议：**\n- **保持耐心：** Python学习需要时间和积累，不要急于求成\n- **持续学习：** 每天花1-2小时学习，保持学习的热情\n- **记录学习进展：** 定期记录学习内容和成果，逐步完善计划\n\n希望这个计划能帮助你快速掌握Python！如果还有其他问题，随时提问！'
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/04-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/04-1.png)
 
 
 
@@ -11619,7 +11636,7 @@ python -m vllm.entrypoints.openai.api_server \
 
 加载完毕后出现如下信息说明服务成功启动
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/04-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/04-2.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -11814,7 +11831,7 @@ ChatCompletion(id='chatcmpl-34386ff2bc8145d0af8f8245fa792197', choices=[Choice(f
 ```
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息😊
-![03-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/04-3.png)
+![03-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/04-3.png)
 
 
 
@@ -11863,7 +11880,7 @@ Throughput: 29.34 requests/s, 5632.68 total tokens/s, 3755.12 output tokens/s
 
 本文使用的测试环境为单张 A100，显存 80GB，可根据需求切换不同参数量的模型，实测4B 24G显存 is enough！
 使用的框架为 Unsloth
-![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/05-1.png)
+![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/05-1.png)
 Unsloth 是一个极其强调资源节省的框架，把所有的资源节省做到了极致，具体来讲Unsloth能够将 Llama-3、Mistral、Phi-4 和 Gemma 等大型语言模型的微调速度提升 2 倍，内存占用减少 70%，并且准确率没有任何下降！
 官方文档非常全面，详细指导了如何训练自己的定制模型。其中涵盖了安装和更新 Unsloth、创建数据集、运行和部署模型等基本要素。 Unsloth 让大家在本地或在 Google Colab 和 Kaggle 等平台上训练像 Llama 3 这样的模型变得极其简单。Unsloth简化了整个训练工作流程，包括模型加载、量化、训练、评估、运行、保存、导出，以及与 Ollama、llama.cpp 和 vLLM 等推理引擎的集成。
 Unsloth定期与 Hugging Face、Google 和 Meta 的团队合作，以修复 LLM 训练和模型中的错误。因此，当使用 Unsloth 进行训练或使用模型时，可以期待获得最准确的结果。 Unsloth 具有高度可定制性，允许更改聊天模板或数据集格式等内容。Unsloth还为视觉、文本转语音 (TTS)、BERT、强化学习 (RL) 等提供了预构建的脚本！此外，Unsloth支持所有训练方法和所有基于 Transformer 的模型。
@@ -12577,7 +12594,7 @@ if False:
 
 ###### GRPO阶段
 
-![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/05-3.png)
+![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/05-3.png)
 400个step之后loss会有明显变化
 
 #### 教程总结
@@ -12623,7 +12640,7 @@ Congratulations！看到了这，你已经初步实现了一个简单的RL实战
 
 ### 相关链接
 
-- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/05-DeepSeek-R1-Distill-Qwen3-8B-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
+- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/05-DeepSeek-R1-Distill-Qwen3-8B-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
 - 综述：https://arxiv.org/abs/2001.06921
 - deepseek-r1：https://arxiv.org/abs/2501.12948
 - 数学原理：https://blog.csdn.net/weixin\_38991876/article/details/146474767
@@ -12632,18 +12649,18 @@ Congratulations！看到了这，你已经初步实现了一个简单的RL实战
 ### DeepSeek-R1-Distill-Qwen
 DeepSeek-R1-Zero是一个通过大规模强化学习（RL）训练的模型，没有监督微调（SFT）作为初步步骤，在推理方面表现出色。通过RL，DeepSeek-R1-Zero自然地出现了许多强大而有趣的推理行为。然而，DeepSeek-R1-Zero遇到了诸如无休止的重复、可读性差和语言混合等挑战。为了解决这些问题并进一步提高推理性能，DeepSeek团队引入了DeepSeek-R1，它在强化学习之前整合了冷启动数据。DeepSeek-R2在数学、代码和推理任务方面的性能与OpenAI-o1相当。为了支持研究界，DeepSeek团队开源了DeepSeek-R1-Zero、DeepSeek-R1，以及基于Llama和Qwen从DeepSeek-R2中提取的六个密集模型。DeepSeek-R1-Distill-Qwen-32B在各种基准测试中表现优于OpenAI-o1-mini，为密集模型实现了最新的最先进结果。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-R1-Distill-Qwen/images/benchmark.jpg)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-R1-Distill-Qwen/images/benchmark.jpg)
 
 ### 01-DeepSeek-V4-Flash-LoRA及SwanLab可视化记录
 
-本节介绍如何基于 transformers、peft 等框架，使用开源 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**对 DeepSeek-V4-Flash 的 BF16 权重进行 LoRA 微调，以构建能够模拟甄嬛对话风格的个性化 LLM。数据集路径为 [`../../dataset/huanhuan.jsonl`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)，训练过程使用 [SwanLab](https://github.com/swanhubx/swanlab) 记录和可视化指标。
+本节介绍如何基于 transformers、peft 等框架，使用开源 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**对 DeepSeek-V4-Flash 的 BF16 权重进行 LoRA 微调，以构建能够模拟甄嬛对话风格的个性化 LLM。数据集路径为 [`../../dataset/huanhuan.jsonl`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)，训练过程使用 [SwanLab](https://github.com/swanhubx/swanlab) 记录和可视化指标。
 
 > **LoRA** 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 LoRA](https://zhuanlan.zhihu.com/p/650197598)。
 
-- 训练代码：[01-DeepSeek-V4-Flash-LoRA.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA.py)
-- 推理代码：[01-DeepSeek-V4-Flash-LoRA-Inference.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA-Inference.py)
+- 训练代码：[01-DeepSeek-V4-Flash-LoRA.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA.py)
+- 推理代码：[01-DeepSeek-V4-Flash-LoRA-Inference.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA-Inference.py)
 - 模型：[DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)，本文训练使用社区发布的 [BF16 权重](https://huggingface.co/RedHatAI/DeepSeek-V4-Flash-BF16)
-- 数据集：[huanhuan](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)
+- 数据集：[huanhuan](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)
 - 实验硬件：8 张 NVIDIA RTX PRO 6000 Blackwell Server Edition 96GB 显卡
 
 <br>
@@ -12757,7 +12774,7 @@ LLM 的微调一般指指令微调过程。所谓指令微调，是说我们使�
 }
 ```
 
-本节使用的示例数据集位于 [`../../dataset/huanhuan.jsonl`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)，共 3729 条 `instruction/input/output` 数据。
+本节使用的示例数据集位于 [`../../dataset/huanhuan.jsonl`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)，共 3729 条 `instruction/input/output` 数据。
 
 #### 4. 数据格式化
 
@@ -12999,7 +13016,7 @@ trainer.save_model(args.output_dir)
 tokenizer.save_pretrained(args.output_dir)
 ```
 
-完整训练代码见 [01-DeepSeek-V4-Flash-LoRA.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA.py)。在 8 张显卡的环境中，可以使用以下命令启动训练并开启 SwanLab 记录：
+完整训练代码见 [01-DeepSeek-V4-Flash-LoRA.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA.py)。在 8 张显卡的环境中，可以使用以下命令启动训练并开启 SwanLab 记录：
 
 ```shell
 python 01-DeepSeek-V4-Flash-LoRA.py \
@@ -13015,7 +13032,7 @@ python 01-DeepSeek-V4-Flash-LoRA.py \
 
 在 SwanLab 上查看训练过程中的 loss、grad_norm、learning_rate 和 epoch 变化：
 
-![SwanLab 训练过程](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/01-01.png)
+![SwanLab 训练过程](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/01-01.png)
 
 本次实验完成 200 step，训练耗时约 74 分钟，最终 `train_loss` 为 2.605。
 
@@ -13031,7 +13048,7 @@ python 01-DeepSeek-V4-Flash-LoRA.py \
 
 #### 11. 加载 LoRA 权重推理
 
-得到 checkpoint 之后，加载官方 FP4 + FP8 基础模型并挂载 LoRA 权重进行推理。完整推理代码见 [01-DeepSeek-V4-Flash-LoRA-Inference.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA-Inference.py)：
+得到 checkpoint 之后，加载官方 FP4 + FP8 基础模型并挂载 LoRA 权重进行推理。完整推理代码见 [01-DeepSeek-V4-Flash-LoRA-Inference.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/01-DeepSeek-V4-Flash-LoRA-Inference.py)：
 
 ```python
 from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -13192,7 +13209,7 @@ test -f "$MODEL_PATH/model.safetensors.index.json" && echo "index OK"
 
 正常情况下应输出 46 个分片、没有 `.incomplete` 文件，模型目录约为 149GB。
 
-![模型权重检查](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/02-02.png)
+![模型权重检查](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/02-02.png)
 
 ##### 1.2 检查硬件
 
@@ -13292,7 +13309,7 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available(), tor
 python -m sglang.launch_server --help | grep -o "deepseek-v4" | head
 ```
 
-![SGLang 环境检查](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/02-03.png)
+![SGLang 环境检查](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/02-03.png)
 
 ##### 3.2 启动服务
 
@@ -13330,7 +13347,7 @@ Uvicorn running on http://0.0.0.0:30000
 The server is fired up and ready to roll!
 ```
 
-![H200 服务启动成功](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/02-04.png)
+![H200 服务启动成功](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/02-04.png)
 
 另开一个终端检查 4 张卡的显存：
 
@@ -13358,7 +13375,7 @@ curl -sS http://127.0.0.1:30000/v1/chat/completions \
   }' | python -m json.tool --no-ensure-ascii
 ```
 
-![普通对话测试](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/02-05.png)
+![普通对话测试](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/02-05.png)
 
 ##### 4.2 流式输出
 
@@ -13394,7 +13411,7 @@ print()
 python test_chat_stream.py
 ```
 
-![流式输出测试](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/02-06.png)
+![流式输出测试](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/02-06.png)
 
 ##### 4.3 思考模式
 
@@ -13439,7 +13456,7 @@ print()
 python test_reasoning.py
 ```
 
-![思考模式测试](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/02-07.png)
+![思考模式测试](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/02-07.png)
 
 ##### 4.4 工具调用
 
@@ -13477,7 +13494,7 @@ print(response.choices[0].message.tool_calls)
 python test_tool.py
 ```
 
-![工具调用测试](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/02-08.png)
+![工具调用测试](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/02-08.png)
 
 #### 5. 实验验证
 
@@ -13599,7 +13616,7 @@ test -f "$MODEL_PATH/model.safetensors.index.json" && echo "index OK"
 - `nvcc` 为 CUDA 13.0；
 - 模型包含 46 个权重分片，且没有 `.incomplete` 文件。
 
-![CUDA、拓扑和模型检查](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-01.png)
+![CUDA、拓扑和模型检查](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-01.png)
 
 #### 2. RTX PRO 6000 官方 Docker 部署
 
@@ -13714,7 +13731,7 @@ sm120-pr-41834-stable-preview-20260717
 f63bfd3d7b425b10e0b5e0e2c130fe113a85d009
 ```
 
-![vLLM 固定源码版本](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-02.png)
+![vLLM 固定源码版本](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-02.png)
 
 如果服务器无法访问 GitHub，可以在本地电脑下载并上传：
 
@@ -13833,7 +13850,7 @@ python -c "from importlib.metadata import version; print('flashinfer-python', ve
 flashinfer show-config
 ```
 
-![CUDA 依赖版本](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-03.png)
+![CUDA 依赖版本](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-03.png)
 
 首次执行 `flashinfer show-config` 时显示 `compiled: 0` 属于正常的 JIT 初始状态，不代表 vLLM 编译失败。
 
@@ -13875,7 +13892,7 @@ uv pip install --verbose --no-progress --no-build-isolation -e . \
 
 编译用时与 CPU 核数有关，本次实验约为 2 小时。日志末尾出现 `Built vllm` 和 `Installed vllm` 表示安装完成。
 
-![vLLM 编译完成](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-04.png)
+![vLLM 编译完成](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-04.png)
 
 ##### 5.1 验证编译产物
 
@@ -13917,7 +13934,7 @@ PY
 
 预期版本为 `20260717`，并输出两个原生扩展路径、`scaled_fp4_quant registered: True` 和 4 个 `(12, 0)`。
 
-![vLLM 原生扩展与 FP4 算子检查](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-05.png)
+![vLLM 原生扩展与 FP4 算子检查](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-05.png)
 
 #### 6. 启动服务
 
@@ -13967,11 +13984,11 @@ vllm serve "$MODEL_PATH" \
 
 日志出现 `Application startup complete` 后服务即可访问：
 
-![vLLM 服务启动成功](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-06.png)
+![vLLM 服务启动成功](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-06.png)
 
 模型加载完成后，每张卡约占用 84GB 显存：
 
-![vLLM 四卡显存占用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-07.png)
+![vLLM 四卡显存占用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-07.png)
 
 ##### 6.1 关键参数说明
 
@@ -13999,7 +14016,7 @@ curl -sS http://127.0.0.1:8000/v1/models \
   | python -m json.tool --no-ensure-ascii
 ```
 
-![查询模型信息](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-08.png)
+![查询模型信息](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-08.png)
 
 ##### 7.2 普通中文输出
 
@@ -14039,7 +14056,7 @@ print(response.choices[0].message.content)
 python test_chat.py
 ```
 
-![普通中文对话输出](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-10.png)
+![普通中文对话输出](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-10.png)
 
 ##### 7.3 流式输出
 
@@ -14072,7 +14089,7 @@ print()
 ```shell
 python test_chat_stream.py
 ```
-![中文流式输出](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-11.png)
+![中文流式输出](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-11.png)
 
 
 ##### 7.4 思考模式
@@ -14121,7 +14138,7 @@ print()
 ```shell
 python test_reasoning.py
 ```
-![思考内容与最终回答](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-12.png)
+![思考内容与最终回答](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-12.png)
 
 输出应分为“思考”和“回答”两部分。
 
@@ -14170,7 +14187,7 @@ for tool_call in response.choices[0].message.tool_calls or []:
 ```shell
 python test_tool.py
 ```
-![工具调用结果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-13.png)
+![工具调用结果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-13.png)
 预期输出包含 `get_weather` 和北京。
 
 
@@ -14179,7 +14196,7 @@ python test_tool.py
 
 本教程在 4 张 RTX PRO 6000 Blackwell Server Edition 上完成了源码编译、模型加载和 OpenAI 兼容接口验证。服务运行时 4 张显卡均参与推理，单卡显存占用约为 84GB。
 
-![请求期间 GPU 利用率](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-09.png)
+![请求期间 GPU 利用率](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-09.png)
 
 
 #### 9. 可选优化
@@ -14213,7 +14230,7 @@ vllm serve "$MODEL_PATH" \
 
 首次启动会重新捕获 CUDA Graph。日志出现 `Application startup complete`，说明服务在同时启用 CUDA Graph、Prefix Cache 和 MTP2 后完成启动。
 
-![优化配置服务启动成功](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-14.png)
+![优化配置服务启动成功](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-14.png)
 
 ##### 9.2 验证 MTP2 推测解码
 
@@ -14223,7 +14240,7 @@ vllm serve "$MODEL_PATH" \
 python test_chat_stream.py
 ```
 
-![使用流式请求触发 MTP2 解码](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-15.png)
+![使用流式请求触发 MTP2 解码](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-15.png)
 
 随后查询 vLLM 的推测解码指标：
 
@@ -14234,7 +14251,7 @@ curl -sS http://127.0.0.1:8000/metrics \
 
 本次测试共产生 444 个 draft token，其中 264 个被接受，draft token 接受率约为 59.5%。`draft_tokens` 和 `accepted_tokens` 均大于 0，说明 MTP2 已参与生成过程。
 
-![MTP2 推测解码指标](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-16.png)
+![MTP2 推测解码指标](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-16.png)
 
 ##### 9.3 验证 Prefix Cache
 
@@ -14298,7 +14315,7 @@ curl -sS http://127.0.0.1:8000/metrics \
 
 本次测试中，首次请求的 TTFT 为 18.686 秒，第二次请求降至 0.470 秒，同时 `prefix_cache_hits_total` 大于 0，说明相同长前缀的 KV Cache 已被复用。
 
-![Prefix Cache 命中与 TTFT 对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek-V4-Flash/images/03-17.png)
+![Prefix Cache 命中与 TTFT 对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek-V4-Flash/images/03-17.png)
 
 该配置成功后仍可重复第 7 节的思考模式和工具调用测试；如果优化配置启动失败，继续使用已经验证的 Eager 配置即可，不影响基础部署。
 
@@ -14311,7 +14328,7 @@ curl -sS http://127.0.0.1:8000/metrics \
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以）
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-1.png)
 pip换源和安装依赖包
 ```
 # 升级pip
@@ -14423,7 +14440,7 @@ cd /root/autodl-tmp
 python api.py
 ```
 加载完毕后出现如下信息说明成功。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用curl调用，如下所示：
 ```
@@ -14454,11 +14471,11 @@ if __name__ == '__main__':
     'time': '2023-12-01 17:06:10'
 }
 ```
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-3.png)
 
 ### 02-DeepSeek-7B-chat langchain
 
-这篇主要讲 `DeepSeek-7B-chat` 如何对接`Langchain`中 `langchain.llms.base` 的 `LLM` 模块，其他关于如何对接向量数据库和`gradio`的部分请参考[internLM langchain](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/06-InternLM%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md)模块。
+这篇主要讲 `DeepSeek-7B-chat` 如何对接`Langchain`中 `langchain.llms.base` 的 `LLM` 模块，其他关于如何对接向量数据库和`gradio`的部分请参考[internLM langchain](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/06-InternLM%E6%8E%A5%E5%85%A5LangChain%E6%90%AD%E5%BB%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E5%8A%A9%E6%89%8B.md)模块。
 
 #### 安装依赖
 
@@ -14529,7 +14546,7 @@ llm('你好')
 
 如下图所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-4.png)
 
 ### 03-DeepSeek-7B-chat WebDemo
 
@@ -14540,7 +14557,7 @@ llm('你好')
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以）
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-1.png)
 pip换源和安装依赖包
 ```
 # 升级pip
@@ -14646,7 +14663,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 如下所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-5.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-5.png)
 
 ### 04-DeepSeek-7B-chat Lora 微调
 
@@ -14654,7 +14671,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 DeepSeek-7B-chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/04-DeepSeek-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/04-DeepSeek-7B-chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 环境配置
 
@@ -14669,7 +14686,7 @@ pip install tiktoken
 pip install transformers_stream_generator
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -14830,7 +14847,7 @@ Assistant: 菩萨也会看错眼的时候。
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 DeepSeek-7B-chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/05-DeepSeek-7B-chat%204bits%E9%87%8F%E5%8C%96%20Qlora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/05-DeepSeek-7B-chat%204bits%E9%87%8F%E5%8C%96%20Qlora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 ***通过这种方式训练，可以用6G显存轻松训练一个7B的模型。我的笔记本也能训练大模型辣！太酷啦！***
 
@@ -14848,7 +14865,7 @@ pip install transformers_stream_generator
 pip install bitsandbytes==0.41.1
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -15025,7 +15042,7 @@ DeepSeek MoE目前推出的版本参数量为160亿，实际激活参数量大�
 #### 环境准备
 在autodl平台中租一个**双卡3090等24G（共计48G）**显存的显卡机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-6.png)
 pip换源和安装依赖包
 ```shell
 # 因为涉及到访问github因此最好打开autodl的学术镜像加速
@@ -15134,7 +15151,7 @@ cd /root/autodl-tmp
 python api.py
 ```
 加载完毕后出现如下信息说明成功。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-8.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-8.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用curl调用，建议max_length为100，多了容易爆显存，少了容易回答输出不全，如下所示：
 ```shell
@@ -15157,7 +15174,7 @@ if __name__ == '__main__':
     print(get_completion("你好,你是谁？",100))
 ```
 得到的返回值如下所示：
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-9.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-9.png)
 
 ### 06-DeepSeek-MoE-16b-chat Transformer部署调用
 
@@ -15168,7 +15185,7 @@ DeepSeek MoE目前推出的版本参数量为160亿，实际激活参数量大�
 #### 环境准备
 在autodl平台中租一个**双卡3090等24G（共计48G）**显存的显卡机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-6.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -15246,22 +15263,22 @@ cd /root/autodl-tmp
 python trains.py
 ```
 观察命令行中loading checkpoint表示模型正在加载，等待模型加载完成产生对话，如下图所示
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/DeepSeek/images/image-7.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/DeepSeek/images/image-7.png)
 
 ### 01-ERNIE-4.5-0.3B-PT Lora 微调及 SwanLab 可视化记录
 
-本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 ERNIE-4.5-0.3B-PT 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。同时使用 [SwanLab](https://github.com/swanhubx/swanlab) 监控训练过程与评估模型效果。
+本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 ERNIE-4.5-0.3B-PT 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。同时使用 [SwanLab](https://github.com/swanhubx/swanlab) 监控训练过程与评估模型效果。
 
 [图片资源缺失或路径失效：06-01.png]
 
 > **LoRA** 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 LoRA](https://zhuanlan.zhihu.com/p/650197598)。
 
-> 本教程会在同目录下给大家提供一个 [**notebook 文件** ERNIE-4.5-0.3B-PT Lora 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ERNIE-4.5/01-ERNIE-4.5-0.3B-PT%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb) ，来帮助大家更好的学习。
+> 本教程会在同目录下给大家提供一个 [**notebook 文件** ERNIE-4.5-0.3B-PT Lora 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ERNIE-4.5/01-ERNIE-4.5-0.3B-PT%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb) ，来帮助大家更好的学习。
 
-- 代码：文本的完整微调代码部分，或本目录下的 [01-ERNIE-4.5-0.3B-PT Lora 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ERNIE-4.5/01-ERNIE-4.5-0.3B-PT%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb)
+- 代码：文本的完整微调代码部分，或本目录下的 [01-ERNIE-4.5-0.3B-PT Lora 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/ERNIE-4.5/01-ERNIE-4.5-0.3B-PT%20Lora%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb)
 - 可视化训练过程：[datawhale-kmno4/self-llm](https://swanlab.cn/@datawhale-kmno4/self-llm/overview)
 - 模型：[ERNIE-4.5-0.3B-PT](https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-0.3B-PT)
-- 数据集：[huanhuan](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+- 数据集：[huanhuan](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 - 显存需求：约 24GB
 
 <br>
@@ -15595,7 +15612,7 @@ trainer.train()                  # 开始训练
 
 可以看到在 3 个 epoch 之后，微调后的 ERNIE-4.5-0.5B 的 loss 降低到了不错的水平。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/ERNIE-4.5/images/01-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/ERNIE-4.5/images/01-1.png)
 
 至此，你已经完成了 ERNIE-4.5-0.5B Lora 微调的训练！如果需要加强微调效果，可以尝试增加训练的数据量。
 
@@ -15662,7 +15679,7 @@ generate_text: 我是甄嬛，家父是大理寺少卿甄远道。
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-1.png)
 
 #### 环境配置
 
@@ -15700,13 +15717,13 @@ model_dir = snapshot_download('LLM-Research/gemma-2-9b-it', cache_dir='/root/aut
 
 点击自定义服务，开启AutoDL开放端口。
 
-![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-4-0.png)
+![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-4-0.png)
 
 有些区域的机器需要配置AutoDL开放端口，配置方法写在本项目中General-Setting目录，首次使用请参考该文档。
 
 配置方法如下图所示。
 
-![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-4-1.png)
+![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-4-1.png)
 
 新建 api.py 文件并在其中输入以下内容，粘贴代码后请及时保存文件。
 
@@ -15798,7 +15815,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-5.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-5.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -15808,7 +15825,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -d '{"prompt": "你好"}'
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-6.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-6.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -15826,7 +15843,7 @@ if __name__ == '__main__':
     print(get_completion('你好'))
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-7.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-7.png)
 
 ### 02-Gemma-2-9b-it langchain 接入
 
@@ -15834,7 +15851,7 @@ if __name__ == '__main__':
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-1.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
@@ -15935,7 +15952,7 @@ llm = Gemma2_LLM('/root/autodl-tmp/LLM-Research/gemma-2-9b-it')
 print(llm("你是谁"))
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/02-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/02-1.png)
 
 ### 03-Gemma-2-9b-it WebDemo 部署
 
@@ -15943,7 +15960,7 @@ print(llm("你是谁"))
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/01-1.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
@@ -16041,15 +16058,15 @@ if prompt := st.chat_input():
 
 复制机器ssh登录指令
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/03-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/03-0.png)
 
 粘贴到本地电脑的.ssh/config，并修改成如下格式
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/03-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/03-1.png)
 
 然后连接到此ssh，选择linx
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/03-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/03-2.png)
 
 复制密码并输入，按下回车即可登录到机器
 
@@ -16065,14 +16082,14 @@ streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 
 运行效果如下：
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/03-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/03-3.png)
 
 ### 04-Gemma-2-9b-it peft lora微调
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Gemma-2-9b-it 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/04-Gemma-2-9b-it%20peft%20lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/04-Gemma-2-9b-it%20peft%20lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 模型下载
 
@@ -16100,7 +16117,7 @@ pip install datasets peft
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在AutoDL平台准备了Gemma2 的环境镜像，该镜像适用于该仓库的 Gemma2 教程所有部署环境。点击下方链接并直接创建Autodl示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-gemma2***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -16234,7 +16251,7 @@ trainer = Trainer(
 trainer.train()
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/04-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/04-1.png)
 
 #### 加载 lora 权重推理
 
@@ -16268,7 +16285,7 @@ outputs = tokenizer.decode(outputs[0])
 response = outputs.split('model')[-1].replace('<end_of_turn>\n<eos>', '')
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma2/images/04-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma2/images/04-2.png)
 
 ### 01-gemma-3-4b-it FastApi 部署调用
 
@@ -16500,7 +16517,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/01-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/01-1.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -16548,7 +16565,7 @@ if __name__ == '__main__':
 	"tokens_generated": 364
 }
 ```
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/01-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/01-2.png)
 
 #### message 支持的几种类型
 
@@ -16722,11 +16739,11 @@ export HF_ENDPOINT=https://hf-mirror.com
 
 在开启ollama服务并运行gemma 3-4b模型后，openwebui会**自动检测到ollama服务**并**自动调用gemma 3-4b模型**。
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/03-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/03-1.png)
 
 #### 测试gemma 3-4b 模型可用性
 
-![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/03-2.png)
+![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/03-2.png)
 
 ### 04-Gemma3-4b  evalscope智商情商评测
 #### 大模型评测是什么
@@ -16820,25 +16837,25 @@ run_task(task_cfg=task_cfg)
 新建一个bash窗口，也就是控制台中执行。
 控制台运行`python eval_api.py`命令即可。
 等待3分钟左右评测就完成啦，控制台输出的结果如下图所示：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/04-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/04-01.png)
 实验结果可能有误差，因为在评测任务配置中我们把temperature调到了1.0，如果调小一些，可能会得到更精确的结果。
 可以看到模型的得分还是不错的，模型评测的文件保存在`/root/outputs/Gemma3-4b/20250315_164601/reviews/Gemma3-4b`目录下。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/04-05.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/04-05.png)
 #### evalscope简介：
 - 支持多种模型评测backend，包括OpenAI API、OpenCompass、VLMEvalKit、RAGEval等。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/04-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/04-02.png)
 - 支持自定义评测任务和数据集，支持多种评测指标。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/04-03.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/04-03.png)
 
 模型评测对于验证和优化大模型如Gemma3-4b至关重要。通过评测，我们可以全面了解模型的性能、能力边界及潜在问题，确保其在实际应用中的表现符合预期，并推动持续改进。此外，评测还能检测模型的公平性和安全性，提升用户体验，并为不同模型间的对比分析提供客观依据。最终，评测结果为后续版本迭代提供了关键数据支持，保障模型在实际场景中的可靠性和有效性。
 
 ### 05-gemma-3-4b-it LoRA
 
-本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 gemma-3-4b-it 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 gemma-3-4b-it 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 > **LoRA** 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 LoRA](https://zhuanlan.zhihu.com/p/650197598)。
 
-> 本教程会在同目录下给大家提供一个 [**notebook** 文件 (05-gemma-3-4b-it LoRA.ipynb)](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/05-gemma-3-4b-it%20LoRA.ipynb) ，来帮助大家更好的学习。
+> 本教程会在同目录下给大家提供一个 [**notebook** 文件 (05-gemma-3-4b-it LoRA.ipynb)](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/05-gemma-3-4b-it%20LoRA.ipynb) ，来帮助大家更好的学习。
 
 #### 环境配置
 
@@ -17218,7 +17235,7 @@ with torch.no_grad():
 
 本文使用的测试环境为单张 A100，显存 80GB，可根据需求切换不同参数量的模型，实测4B 24G显存 is enough！
 使用的框架为 Unsloth
-![06-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/06-01.png)
+![06-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/06-01.png)
 Unsloth 是一个极其强调资源节省的框架，把所有的资源节省做到了极致，具体来讲Unsloth能够将 Llama-3、Mistral、Phi-4 和 Gemma 等大型语言模型的微调速度提升 2 倍，内存占用减少 70%，并且准确率没有任何下降！
 官方文档非常全面，详细指导了如何训练自己的定制模型。其中涵盖了安装和更新 Unsloth、创建数据集、运行和部署模型等基本要素。 Unsloth 让大家在本地或在 Google Colab 和 Kaggle 等平台上训练像 Llama 3 这样的模型变得极其简单。Unsloth简化了整个训练工作流程，包括模型加载、量化、训练、评估、运行、保存、导出，以及与 Ollama、llama.cpp 和 vLLM 等推理引擎的集成。
 Unsloth定期与 Hugging Face、Google 和 Meta 的团队合作，以修复 LLM 训练和模型中的错误。因此，当使用 Unsloth 进行训练或使用模型时，可以期待获得最准确的结果。 Unsloth 具有高度可定制性，允许更改聊天模板或数据集格式等内容。Unsloth还为视觉、文本转语音 (TTS)、BERT、强化学习 (RL) 等提供了预构建的脚本！此外，Unsloth支持所有训练方法和所有基于 Transformer 的模型。
@@ -17834,7 +17851,7 @@ if False:  # 设置为True以执行保存
 
 #### Swanlab
 
-![06-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/06-02.png)
+![06-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/06-02.png)
 
 > ++[SwanLab](https://github.com/swanhubx/swanlab)++ 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -17885,7 +17902,7 @@ training_args = GRPOConfig(
 
 ###### GRPO阶段
 
-![06-03](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/06-03.png)
+![06-03](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/06-03.png)
 400个step之后loss会有明显变化
 
 #### 教程总结
@@ -17931,7 +17948,7 @@ Congratulations！看到了这，你已经初步实现了一个简单的RL实战
 
 ### 相关链接
 
-- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/6-gemma3-4B%20-it%20GRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
+- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/6-gemma3-4B%20-it%20GRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
 - 综述：https://arxiv.org/abs/2001.06921
 - deepseek-r1：https://arxiv.org/abs/2501.12948
 - 数学原理：https://blog.csdn.net/weixin\_38991876/article/details/146474767
@@ -18066,7 +18083,7 @@ CPU AI 395
 > 请确定AMD芯片的版本，目前支持AI 395和 AI 370
 
 下载 lemonade-server 进行安装
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/11-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/11-01.png)
 > NPU 需要配备 AMD Ryzen AI 300 系列的 Windows 11 电脑及驱动安装。请先下载并安装 NPU 驱动程序，再继续操作,请参考 7-gemma3-4b-itAMD环境部署.md
 
 
@@ -18158,20 +18175,20 @@ if __name__ == "__main__":
 
 ```
 #### 支持的硬件加速器
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/11-05.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/11-05.png)
 
 #### 支持的推理引擎
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/11-06.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/11-06.png)
 
 #### 启动服务
 > 在菜单栏里输入 Lemonade Server 启动，点击菜单里中对应的图标
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/11-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/11-02.png)
 
 然后选中对应的模型即可启动，可以对外输出兼容OpenAI的服务接口
 
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/11-03.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/11-03.png)
 
 #### 服务测试
 
@@ -18215,7 +18232,7 @@ print(response)
 
 ```
 返回结果如下
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma3/images/11-04.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma3/images/11-04.png)
 
 ### 01-gemma-4-E4B-it FastApi 部署调用
 
@@ -18279,13 +18296,13 @@ model_dir = snapshot_download("google/gemma-4-E4B-it", cache_dir="/root/autodl-t
 modelscope download --model google/gemma-4-E4B-it --local_dir /dataset/gemma-4-E4B-it
 ```
 
-下载完成后，目录内应包含 `config.json`、`model.safetensors`、`tokenizer.json`、`processor_config.json` 等。启动 API 前设置环境变量 **`GEMMA_MODEL_PATH`** 指向该目录（例如 `/dataset/gemma-4-E4B-it`）；若不设置，[api.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/api.py) 默认使用该路径。
+下载完成后，目录内应包含 `config.json`、`model.safetensors`、`tokenizer.json`、`processor_config.json` 等。启动 API 前设置环境变量 **`GEMMA_MODEL_PATH`** 指向该目录（例如 `/dataset/gemma-4-E4B-it`）；若不设置，[api.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/api.py) 默认使用该路径。
 
 > 注意：`cache_dir` / `--local_dir` 请改为你本机实际路径；单文件 `model.safetensors` 体积较大，请预留磁盘与显存。
 
 #### 代码准备
 
-本仓库已在同目录提供可运行的 **[api.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/api.py)**（经实测可在本地权重目录下正常推理）。你也可以新建 `api.py` 并粘贴下方代码，或直接使用仓库内文件。
+本仓库已在同目录提供可运行的 **[api.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/api.py)**（经实测可在本地权重目录下正常推理）。你也可以新建 `api.py` 并粘贴下方代码，或直接使用仓库内文件。
 
 > **环境版本提示（2026 实测）**
 > - 需 **较新的 `transformers`**（例如 **≥ 4.51**；当前常见发行版为 **5.x**），才导出 **`AutoModelForMultimodalLM`**。
@@ -18496,7 +18513,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/01-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/01-1.png)
 
 默认部署在 **6006** 端口，通过 **POST** `/chat/completions` 调用。
 
@@ -18558,7 +18575,7 @@ if __name__ == '__main__':
 ```
 
 图文同类请求在相同环境下约 **40s 级** 可完成（`max_new_tokens` 较小时会更短），以本机实测为准。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/01-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/01-2.png)
 
 #### message 支持的几种类型
 
@@ -18734,11 +18751,11 @@ export HF_ENDPOINT=https://hf-mirror.com
 
 在开启 Ollama 服务并运行 `gemma4:e4b` 后，Open WebUI 会**自动检测**本地 Ollama 并选用该模型。
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/03-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/03-1.png)
 
 #### 测试 Gemma 4 E4B-it 可用性
 
-![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/03-2.png)
+![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/03-2.png)
 
 ### 04-Gemma4-E4B-it  evalscope智商情商评测
 
@@ -18835,15 +18852,15 @@ run_task(task_cfg=task_cfg)
 新建一个bash窗口，也就是控制台中执行。
 控制台运行`python eval_api.py`命令即可。
 等待3分钟左右评测就完成啦，控制台输出的结果如下图所示：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/04-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/04-01.png)
 实验结果可能有误差，因为在评测任务配置中我们把temperature调到了1.0，如果调小一些，可能会得到更精确的结果。
 可以看到模型的得分还是不错的，模型评测的文件保存在`/root/outputs/Gemma4-E4B-it/20250315_164601/reviews/Gemma4-E4B-it`目录下。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/04-05.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/04-05.png)
 #### evalscope简介：
 - 支持多种模型评测backend，包括OpenAI API、OpenCompass、VLMEvalKit、RAGEval等。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/04-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/04-02.png)
 - 支持自定义评测任务和数据集，支持多种评测指标。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/04-03.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/04-03.png)
 
 模型评测对于验证和优化大模型如Gemma4-E4B-it至关重要。通过评测，我们可以全面了解模型的性能、能力边界及潜在问题，确保其在实际应用中的表现符合预期，并推动持续改进。此外，评测还能检测模型的公平性和安全性，提升用户体验，并为不同模型间的对比分析提供客观依据。最终，评测结果为后续版本迭代提供了关键数据支持，保障模型在实际场景中的可靠性和有效性。
 
@@ -18851,11 +18868,11 @@ run_task(task_cfg=task_cfg)
 
 > 基座模型：**[google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it)**（Gemma 4 多模态指令版，详见 [Gemma 4 发布博文](https://huggingface.co/blog/gemma4)）。以下 LoRA 示例以**纯文本对话**数据为主，与官方模型卡中的 `AutoModelForCausalLM` 文本路径一致；若需图像/音频管线请改用 `AutoModelForMultimodalLM`。
 
-本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 gemma-4-E4B-it 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 gemma-4-E4B-it 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 > **LoRA** 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 LoRA](https://zhuanlan.zhihu.com/p/650197598)。
 
-> 本教程会在同目录下给大家提供一个 [**notebook** 文件 (05-gemma-4-E4B-it LoRA.ipynb)](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/05-gemma-4-E4B-it%20LoRA.ipynb) ，来帮助大家更好的学习。
+> 本教程会在同目录下给大家提供一个 [**notebook** 文件 (05-gemma-4-E4B-it LoRA.ipynb)](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/05-gemma-4-E4B-it%20LoRA.ipynb) ，来帮助大家更好的学习。
 
 #### 环境配置
 
@@ -19235,7 +19252,7 @@ with torch.no_grad():
 
 本文使用的测试环境为单张 A100，显存 80GB，可根据需求切换不同参数量的模型；Gemma 4 **E4B-it** 在 24GB 级显存上可按量化与序列长度实测调整。
 使用的框架为 Unsloth
-![06-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/06-01.png)
+![06-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/06-01.png)
 Unsloth 是一个极其强调资源节省的框架，把所有的资源节省做到了极致，具体来讲Unsloth能够将 Llama-3、Mistral、Phi-4 和 Gemma 等大型语言模型的微调速度提升 2 倍，内存占用减少 70%，并且准确率没有任何下降！
 官方文档非常全面，详细指导了如何训练自己的定制模型。其中涵盖了安装和更新 Unsloth、创建数据集、运行和部署模型等基本要素。 Unsloth 让大家在本地或在 Google Colab 和 Kaggle 等平台上训练像 Llama 3 这样的模型变得极其简单。Unsloth简化了整个训练工作流程，包括模型加载、量化、训练、评估、运行、保存、导出，以及与 Ollama、llama.cpp 和 vLLM 等推理引擎的集成。
 Unsloth定期与 Hugging Face、Google 和 Meta 的团队合作，以修复 LLM 训练和模型中的错误。因此，当使用 Unsloth 进行训练或使用模型时，可以期待获得最准确的结果。 Unsloth 具有高度可定制性，允许更改聊天模板或数据集格式等内容。Unsloth还为视觉、文本转语音 (TTS)、BERT、强化学习 (RL) 等提供了预构建的脚本！此外，Unsloth支持所有训练方法和所有基于 Transformer 的模型。
@@ -19851,7 +19868,7 @@ if False:  # 设置为True以执行保存
 
 #### Swanlab
 
-![06-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/06-02.png)
+![06-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/06-02.png)
 
 > ++[SwanLab](https://github.com/swanhubx/swanlab)++ 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -19902,7 +19919,7 @@ training_args = GRPOConfig(
 
 ###### GRPO阶段
 
-![06-03](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/06-03.png)
+![06-03](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/06-03.png)
 400个step之后loss会有明显变化
 
 #### 教程总结
@@ -19948,7 +19965,7 @@ Congratulations！看到了这，你已经初步实现了一个简单的RL实战
 
 ### 相关链接
 
-- 完整可运行的代码：[GitHub](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/6-gemma4-E4B-itGRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
+- 完整可运行的代码：[GitHub](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/6-gemma4-E4B-itGRPO%E5%BE%AE%E8%B0%83%E5%8F%8A%E9%80%9A%E8%BF%87swanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
 - 综述：https://arxiv.org/abs/2001.06921
 - deepseek-r1：https://arxiv.org/abs/2501.12948
 - 数学原理：https://blog.csdn.net/weixin\_38991876/article/details/146474767
@@ -20087,7 +20104,7 @@ CPU AI 395
 > 请确定AMD芯片的版本，目前支持AI 395和 AI 370
 
 下载 lemonade-server 进行安装
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/11-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/11-01.png)
 > NPU 需要配备 AMD Ryzen AI 300 系列的 Windows 11 电脑及驱动安装。请先下载并安装 NPU 驱动程序，再继续操作,请参考 7-gemma4-E4B-it AMD环境准备.md
 
 
@@ -20179,20 +20196,20 @@ if __name__ == "__main__":
 
 ```
 #### 支持的硬件加速器
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/11-05.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/11-05.png)
 
 #### 支持的推理引擎
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/11-06.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/11-06.png)
 
 #### 启动服务
 > 在菜单栏里输入 Lemonade Server 启动，点击菜单里中对应的图标
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/11-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/11-02.png)
 
 然后选中对应的模型即可启动，可以对外输出兼容OpenAI的服务接口
 
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/11-03.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/11-03.png)
 
 #### 服务测试
 
@@ -20236,7 +20253,7 @@ print(response)
 
 ```
 返回结果如下
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma4/images/11-04.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma4/images/11-04.png)
 
 ### 01-Gemma-2B-Instruct FastApi 部署调用
 
@@ -20245,7 +20262,7 @@ print(response)
 在 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-1.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -20374,7 +20391,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -20410,7 +20427,7 @@ if __name__ == '__main__':
     print(get_completion('你好'))
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-3.png)
 
 ### 02-Gemma-2B-Instruct langchain 接入
 
@@ -20420,7 +20437,7 @@ if __name__ == '__main__':
 
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-1.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -20511,7 +20528,7 @@ llm = Gemma2B(model_name_or_path = "/root/autodl-tmp/Lucachen/gemma2b")
 llm("你是谁")
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-4.png)
 
 ### 03-Gemma-2B-Instruct WebDemo 部署
 
@@ -20521,7 +20538,7 @@ llm("你是谁")
 在 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-1.png)
 
 pip换源和安装依赖包
 
@@ -20633,20 +20650,20 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 ```
 如下所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-5.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-5.png)
 
 ### 04-Gemma-2B-Instruct Lora微调
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Gemma2b 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/04-Gemma-2B-Lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/04-Gemma-2B-Lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 环境准备
 
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Gemma/images/image-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Gemma/images/image-1.png)
 
 #### 环境配置
 
@@ -20671,7 +20688,7 @@ MAX_JOBS=8 pip install flash-attn --no-build-isolation
 > 注意：flash-attn 安装会比较慢，大概需要十几分钟。
 
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -20933,7 +20950,7 @@ EOF
 
 将 `autodl `的端口映射到本地的 [http://localhost:6006](http://localhost:6006/) 仅在此处展示一次，以下两个 Demo 都是同样的方法把 `autodl `中的 `6006 `端口映射到本机的 `http://localhost:6006`的方法都是相同的，方法如图所示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/pic/%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/pic/%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84.png)
 
 ### 03-模型下载
 #### 模型下载
@@ -21031,8 +21048,8 @@ download(model_repo='OpenLMLab/InternLM-7b', model_name='InternLM-7b', output='y
 
 #### 1.1 从零开始提issue与pr：
 - 一般情况下，第一次提pr都是先提一个issue来描述你的问题或者提议，以确保你的工作符合要求。但这不是必须的，完全可以直接fork仓库并提交pr。提issue很简单,操作如下：
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/pic/Issue1.png)
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/pic/Issue2.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/pic/Issue1.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/pic/Issue2.png)
 - fork仓库后，在自己fork的仓库里面进行修改，然后点击自己fork仓库上面的pull request，将你的更改合并到原始仓库中，详情见下：
 
 #### 1.2 pr修改与改正
@@ -21058,7 +21075,7 @@ download(model_repo='OpenLMLab/InternLM-7b', model_name='InternLM-7b', output='y
 
 `'your/folk_repo_utl'`查看方法：
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/pic/PR5.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/pic/PR5.png)
 
 ```
 git clone 'your/folk_repo_utl'  # 克隆到本地
@@ -21069,7 +21086,7 @@ cd /path/to/your/local/folder  # 进入你的本地文件夹
 - 增删减改之后:
 
 在此处要使用```git bash```：
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/General-Setting/pic/PR6.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/General-Setting/pic/PR6.png)
 
 ```
 git init  # 初始化为 Git 仓库
@@ -21256,11 +21273,11 @@ print(f"Assistant: {raw}")
 
 使用的视频文件示例：
 
-[vdieo-1.mp4](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/vdieo-1.mp4)
+[vdieo-1.mp4](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/vdieo-1.mp4)
 
 执行代码结果如下：
 
-![image-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-2.png)
+![image-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-2.png)
 
 ```
 Assistant: <think>用户现在需要描述视频内容。首先看画面：主要是Logi品牌的键盘，有手在操作按键。要分解每个细节：键盘是黑色带银色上沿，有数字键、功能键（如ins、delete、home等），手部动作是点击不同按键（比如数字键、功能键），背景有桌面、耳机（白色耳机和黑色耳机线），还有其他物品。需要按时间顺序或场景描述，说明是手在键盘上操作，按键的交互，以及环境元素。
@@ -21321,7 +21338,7 @@ print(outputs[0].outputs[0].text)
 
 执行代码结果如下：
 
-![image-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-3.png)
+![image-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-3.png)
 
 GLM-4.1V-9B-Thinking支持多种类型的多模态输入，但有特定限制：
 
@@ -21354,7 +21371,7 @@ vllm serve /root/autodl-tmp/ZhipuAI/GLM-4.1V-9B-Thinking
     --allowed-local-media-path /
 ```
 
-![image-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-4.png)
+![image-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-4.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -21412,7 +21429,7 @@ curl http://localhost:8000/v1/completions \
 
  得到的返回值如下所示
 
-![image-5.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-5.png)
+![image-5.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-5.png)
 
 • 用 `Python` 脚本请求 `OpenAI Chat Completions API` 的单图像示例
 
@@ -21479,11 +21496,11 @@ print(response.choices[0].message.content.strip())
 
 示例使用的图像如下所示：
 
-![image-6.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-6.png)
+![image-6.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-6.png)
 
 得到的结果如下所示：
 
-![image-7.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-7.png)
+![image-7.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-7.png)
 
 • 用 `Python` 脚本请求 `OpenAI Chat Completions API` 的多图像分析
 
@@ -21509,8 +21526,8 @@ messages = [
 
 示例使用的图像如下所示：
 <div style="display: flex; justify-content: center; gap: 20px; margin: 20px 0;">
-![image-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-8.jpg)
-![image-9](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-9.jpg)
+![image-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-8.jpg)
+![image-9](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-9.jpg)
 </div>
 
 执行代码结果如下：
@@ -21536,7 +21553,7 @@ Assistant: 根据提供的参考信息，这两张图片之间可能存在以下
 
 THUDM也提供一个gradio界面脚本，搭建一个可以直接使用的 Web 界面，支持图片，视频，PDF，PPT等多模态输入。当然，如果glm4.1v在本地调用的及修改对应的模型路径即可。
 
-![image-10.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-10.png)
+![image-10.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-10.png)
 
 ```bash
 python /root/autodl-tmp/GLM-4.1V-Thinking/inference/trans_infer_gradio.py
@@ -21550,13 +21567,13 @@ ssh -F /dev/null -CNg -L 7860:127.0.0.1:7860 [root@connect.nma1.seetacloud.com](
 
 #### 启动示例
 
-![image-11.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-11.png)
+![image-11.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-11.png)
 
-![image-12.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-12.png)
+![image-12.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-12.png)
 
-![image-13.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-13.png)
+![image-13.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-13.png)
 
-![image-14.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-14.png)
+![image-14.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-14.png)
 
 ### 03-GLM-4 1V-Thinking LoRA 及 SwanLab 可视化记录
 
@@ -21712,7 +21729,7 @@ swanlab_callback = SwanLabCallback(
 
 训练完成后可以看到自己训练过程中训练的相关参数曲线
 
-![image-15.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-15.png)
+![image-15.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-15.png)
 
 #### 加载LoRA模型推理
 
@@ -21809,7 +21826,7 @@ print(output_text)
 
 `喵呜~这个皮革看起来很舒服喵！就像本雪的毛一样柔软喵~你觉得呢喵？本雪想摸一摸喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）喵~（蹭蹭）喵~（舔毛）喵~（打滚）喵~（摇尾巴）喵~（喵喵叫）喵~（跳起来）喵~（扑过去）`
 
-![image-16.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.1V-Thinking/images/image-16.png)
+![image-16.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.1V-Thinking/images/image-16.png)
 
 hhhhh
 
@@ -21973,7 +21990,7 @@ vllm serve /model/ModelScope/ZhipuAI/GLM-4.5-Air \
 
 加载完毕后出现如下信息说明服务成功启动
 
-![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/images/01-1.png)
+![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/images/01-1.png)
 
 - 使用 `curl` 命令测试 `OpenAI Completions API`
 
@@ -22051,7 +22068,7 @@ ChatCompletion(id='chatcmpl-15cc50f749054f8da5c9d0e4b753bba7', choices=[Choice(f
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息:
 
-![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/images/01-02.png)
+![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/images/01-02.png)
 
 ### 02-GLM-4.5-Air EvalScope 并发测试
 
@@ -22178,7 +22195,7 @@ run_task(task_cfg=task_cfg)
 
 等待 3 分钟左右评测就完成啦，控制台输出的结果如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/images/02-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/images/02-01.png)
 
 #### 并发测试
 
@@ -22227,7 +22244,7 @@ evalscope perf \
 
 测试结果可以在我的 [性能评测](https://swanlab.cn/@kmno4/perf_benchmark/charts) 上查看，如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/images/02-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/images/02-02.png)
 
 ### 03-GLM-4.5-Air-Lora 及 Swanlab 可视化微调
 
@@ -22282,7 +22299,7 @@ model_dir = snapshot_download('ZhipuAI/GLM-4.5-Air', cache_dir='your_model_dir',
 }
 ```
 
-所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 
 #### 数据准备
 
@@ -22431,7 +22448,7 @@ args = TrainingArguments(
 
 #### SwanLab 简介
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/images/03-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/images/03-01.png)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -22473,7 +22490,7 @@ trainer.train()
 
 训练完成后，打开 `SwanLab` ，可以查看训练过程中记录的参数和可视化的训练 loss 曲线：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.5-Air/images/03-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.5-Air/images/03-02.png)
 
 #### 加载 lora 权重推理
 
@@ -22683,7 +22700,7 @@ vllm serve /root/autodl-fs/ZhipuAI/GLM-4.7-Flash \
 
 加载完毕后出现如下信息说明服务成功启动
 
-![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/images/01-01.png)
+![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/images/01-01.png)
 
 - 使用 `curl` 命令测试 `OpenAI Completions API`
 
@@ -22936,7 +22953,7 @@ python vllm_openai_completions.py
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息:
 
-![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/images/01-02.png)
+![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/images/01-02.png)
 
 ### 02-GLM-4.7-Flash SGLang 部署调用
 
@@ -23065,7 +23082,7 @@ python start_server.py
 
 服务启动成功后将监听 `http://127.0.0.1:8000/v1`。
 
-![02-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/images/02-1.png)
+![02-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/images/02-1.png)
 
 > 提示：多卡环境可将 `--tp-size` 设置为 GPU 数量；显存紧张可调低 `--mem-fraction-static`，或考虑更低的 `--max-model-len`（见后文“参数说明与建议”）。
 
@@ -23089,7 +23106,7 @@ python3 -m sglang.launch_server \
   --port 8000
 ```
 
-![02-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/images/02-2.png)
+![02-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/images/02-2.png)
 
 8 卡部署：
 
@@ -23109,9 +23126,9 @@ python3 -m sglang.launch_server \
   --port 8000
 ```
 
-![02-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/images/02-3.png)
+![02-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/images/02-3.png)
 
-![02-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/images/02-4.png)
+![02-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/images/02-4.png)
 
 #### 调用示例
 
@@ -23528,7 +23545,7 @@ pip install peft
 
 ```
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4.7-Flash/03-GLM-4.7-Flash-Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4.7-Flash/03-GLM-4.7-Flash-Lora.ipynb) 文件，来让大家更好的学习。
 
 考虑到部分同学配置环境可能会遇到一些问题，我们在 ucloud 平台准备了 GLM-4.7-Flash-Lora的环境镜像，点击下方链接并直接创建 ucloud 示例即可。
 
@@ -23566,7 +23583,7 @@ model_dir = snapshot_download('ZhipuAI/GLM-4.7-Flash', cache_dir='your_model_dir
 }
 ```
 
-所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 
 #### 数据准备
 
@@ -23791,7 +23808,7 @@ print(tokenizer.decode(outputs[0][len(inputs[0]):], skip_special_tokens=True))
 
 在 [AutoDL](https://www.autodl.com/) 平台中租一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch`-->`2.1.0`-->`3.10(ubuntu22.04)`-->`12.1`。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image01-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image01-1.png)
 
 接下来打开刚刚租用服务器的 `JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行 `demo`。
 
@@ -23831,7 +23848,7 @@ model_dir = snapshot_download('ZhipuAI/glm-4-9b-chat', cache_dir='/root/autodl-t
 
 终端出现下图结果表示下载成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image01-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image01-2.png)
 
 #### 代码准备
 
@@ -23923,7 +23940,7 @@ python api.py
 
 终端出现以下结果表示启用 `api` 服务成功。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image01-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image01-3.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以重新开启一个终端使用 `curl` 调用，如下所示：
 
@@ -23946,7 +23963,7 @@ curl -X POST "http://127.0.0.1:6006" \
 
 调用示例结果如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image01-4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image01-4.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -23966,7 +23983,7 @@ if __name__ == '__main__':
 
 调用结果如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image01-5.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image01-5.png)
 
 > 如果在使用本教程时，出现以下错误
 >
@@ -24074,14 +24091,14 @@ llm = ChatGLM4_LLM(mode_name_or_path="/root/autodl-tmp/ZhipuAI/glm-4-9b-chat", g
 print(llm.invoke("你是谁"))
 ```
 
-![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image02-1.png)
+![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image02-1.png)
 
 ### 03-GLM-4-9B-Chat WebDemo
 
 #### 环境准备
 在autodl平台中租一个4090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image03-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image03-1.png)
 pip换源和安装依赖包
 ```bash
 # 升级pip
@@ -24190,7 +24207,7 @@ streamlit run /root/autodl-tmp/ChatBot.py --server.address 127.0.0.1 --server.po
 
 如下所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image03-2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image03-2.png)
 
 ### 04-GLM-4-9B-Chat vLLM 部署调用
 
@@ -24210,7 +24227,7 @@ vLLM 框架是一个高效的大型语言模型（LLM）**推理和部署服务�
 
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image04-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image04-1.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -24529,14 +24546,14 @@ Throughput: 3.40 requests/s, 652.15 tokens/s
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 LLaMA3-8B-Instruct 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/05-GLM-4-9B-chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/05-GLM-4-9B-chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 环境准备
 
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image-1.png)
 
 #### 环境配置
 
@@ -24563,7 +24580,7 @@ MAX_JOBS=8 pip install flash-attn --no-build-isolation
 
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在 AutoDL 平台准备了 GLM-4 的环境镜像，该镜像适用于本教程需要 GLM-4 的部署环境。点击下方链接并直接创建 AutoDL 示例即可。（vLLM 对 torch 版本要求较高，且越高的版本对模型的支持更全，效果更好，所以新建一个全新的镜像。） **https://www.codewithgpu.com/i/datawhalechina/self-llm/GLM-4**
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -24760,7 +24777,7 @@ with torch.no_grad():
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 GLM4-9B-chat-hf 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/05-GLM-4-9B-chat-hf%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/05-GLM-4-9B-chat-hf%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 请注意，GLM-4-9B 系列对话模型 (不含视觉模型) 实现已经被 Hugging Face transformers 合并并标准化，自 4.46.0 版本起， 原有的GLM4-9B-chat模型可能无法正常使用。
 
@@ -24769,7 +24786,7 @@ with torch.no_grad():
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-4/images/image-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-4/images/image-1.png)
 
 #### 环境配置
 
@@ -24795,7 +24812,7 @@ MAX_JOBS=8 pip install flash-attn --no-build-isolation
 > 注意：flash-attn 安装会比较慢，大概需要十几分钟。
 
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -25058,15 +25075,15 @@ GLM-5.2 的主要能力体现在长程工程任务、代码与智能体执行以
 
 ###### 1.2.1 效果对比
 
-![GLM-5.2 长程工程任务评测结果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/01-01.png)
+![GLM-5.2 长程工程任务评测结果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/01-01.png)
 
 > GLM-5.2 在三项长程工程评测里均为表现最好的开源模型，其中 FrontierSWE 和 PostTrainBench 接近 Opus 4.8，但在 SWE-Marathon 上仍有明显差距。
 
-![GLM-5.2 综合能力评测结果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/01-02.png)
+![GLM-5.2 综合能力评测结果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/01-02.png)
 
 > GLM-5.2 在代码、终端操作、仓库理解和工具调用等任务上表现较为均衡，其中 Terminal-Bench 2.1 和 MCP-Atlas 已接近前沿闭源模型，但在 DeepSWE、NL2Repo 和 Tool-Decathlon 等复杂任务上仍有明显提升空间。
 
-![GLM-5.2 不同思考强度的效果与 token 开销](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/01-03.png)
+![GLM-5.2 不同思考强度的效果与 token 开销](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/01-03.png)
 
 > GLM-5.2 可以通过调节思考强度，在任务效果、执行速度和计算成本之间进行权衡；在相近的 token 预算下，其 Agentic Coding 能力明显高于 GLM-5.1，整体表现大致位于 Claude Opus 4.7 与 Claude Opus 4.8 之间。
 
@@ -25078,7 +25095,7 @@ GLM-5.2 的主要能力体现在长程工程任务、代码与智能体执行以
 
 GLM-5 采用了 DeepSeek-V3.2 提出的 DeepSeek Sparse Attention（DSA，稀疏注意力），并通过持续预训练将其适配到自身的多头潜在注意力（MLA）架构中。在此基础上，GLM-5.2 针对多层网络重复执行索引计算的问题，进一步引入跨层索引共享机制 IndexShare。
 
-![GLM-5.2 面向 1M 上下文的整体架构](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/01-04.png)
+![GLM-5.2 面向 1M 上下文的整体架构](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/01-04.png)
 
 > 图片来源：[GLM-5.2 官方技术博客](https://z.ai/blog/glm-5.2)。
 
@@ -25146,7 +25163,7 @@ GLM-5 在 DeepSeek-V3 的 MTP 设计基础上，将训练阶段的 MTP 展开为
 
 GLM-5.2 从计算效率和接受率两个方面进一步优化了多步 MTP：仅在第一个预测步骤运行 Indexer，后续步骤复用其 Top-K 索引，并在训练时同步复用第一步的 KV Cache。
 
-![GLM-5.2 MTP 中的 IndexShare 与 KVShare](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/01-05.png)
+![GLM-5.2 MTP 中的 IndexShare 与 KVShare](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/01-05.png)
 
 > 图片来源：[GLM-5.2 官方技术博客](https://z.ai/blog/glm-5.2)。
 
@@ -25245,7 +25262,7 @@ GLM-5.2 借鉴了 Qwen 团队提出的 Bebop 方法：在训练阶段使用端�
 
 随着 GLM-5.2 将上下文窗口扩展到 100 万 token，推理瓶颈逐渐从单纯的 GPU 计算转向 KV Cache 容量、长上下文算子和 CPU 调度开销。由于每个 token 的 KV Cache 大小并未随计算量同步下降，因此需要进一步优化推理系统，才能在有限 GPU 资源下兼顾超长上下文、并发能力和 token 吞吐量。
 
-![GLM-5.2 长上下文推理吞吐表现](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/01-06.png)
+![GLM-5.2 长上下文推理吞吐表现](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/01-06.png)
 
 > 图片来源：[GLM-5.2 官方技术博客](https://z.ai/blog/glm-5.2)。
 
@@ -25257,7 +25274,7 @@ GLM-5.2 借鉴了 Qwen 团队提出的 Bebop 方法：在训练阶段使用端�
 
 在 GLM 系列中，slime 已在 GLM-4.5 中用于强化学习后训练；GLM-5 延续这一框架，并将其作为统一的后训练基础设施。它主要用于解决强化学习训练中 rollout 数据生成效率低、长程智能体轨迹阻塞同步训练，以及不同任务和智能体框架难以接入同一训练流程的问题。slime 的核心架构如下图所示：
 
-![slime 强化学习基础设施架构](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/01-07.png)
+![slime 强化学习基础设施架构](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/01-07.png)
 
 > 图片来源：[THUDM/slime](https://github.com/THUDM/slime)。
 
@@ -25307,7 +25324,7 @@ GLM-5 并没有为 slime 引入新的系统组件，而是继续将其作为统�
 
 在 [AutoDL](https://www.autodl.com/) 平台租用一台配备 8 张 NVIDIA RTX PRO 6000 Blackwell Server Edition GPU 的实例，每张 GPU 显存为 96 GB。基础镜像依次选择 `PyTorch` → `2.12.1` → `Python 3.12（Ubuntu 22.04）` → `CUDA 13.0`，如下图所示。
 
-![AutoDL 的 RTX PRO 6000 与基础镜像选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/02-01.png)
+![AutoDL 的 RTX PRO 6000 与基础镜像选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/02-01.png)
 
 本教程使用基础镜像中已有的 PyTorch 和 CUDA Toolkit，并从源码编译安装 vLLM，因此需要先激活镜像预装的 CUDA 编译工具链。
 
@@ -25463,11 +25480,11 @@ CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7 vllm serve "$MODEL" \
 
 当终端输出 `Starting vLLM server on http://0.0.0.0:8000` 和 `Application startup complete.` 时，表示 GLM-5.2-NVFP4 已成功部署，OpenAI 兼容 API 服务已在 8000 端口启动。
 
-![vLLM 服务成功启动](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/02-02.png)
+![vLLM 服务成功启动](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/02-02.png)
 
 此时可以通过 `/v1/models` 和 `/v1/chat/completions` 等接口访问模型服务。
 
-![通过 vLLM 的 models 接口查询模型信息](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/02-03.png)
+![通过 vLLM 的 models 接口查询模型信息](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/02-03.png)
 
 ##### 6.1 工具调用测试
 
@@ -25526,7 +25543,7 @@ print("最终回答：", final["choices"][0]["message"]["content"])
 
 输出结果：
 
-![vLLM 工具调用测试结果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/02-04.png)
+![vLLM 工具调用测试结果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/02-04.png)
 
 ##### 6.2 MTP 推测解码加速测试
 
@@ -25667,7 +25684,7 @@ Per-position acceptance (%):
 
 在 [AutoDL](https://www.autodl.com/) 平台选择 H20-NVLink 96 GB GPU 实例。基础镜像依次选择 `PyTorch` → `2.12.1` → `Python 3.12（Ubuntu 22.04）` → `CUDA 13.0`，如下图所示。
 
-![AutoDL 的 H20 与基础镜像选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/03-01.png)
+![AutoDL 的 H20 与基础镜像选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/03-01.png)
 
 本教程使用基础镜像中已有的 PyTorch 和 CUDA Toolkit，并从源码编译安装 SGLang，因此需要先激活镜像预装的 CUDA 编译工具链。
 
@@ -25878,11 +25895,11 @@ python -m sglang.launch_server \
 
 当终端输出 `Application startup complete.`、`Uvicorn running on http://0.0.0.0:8000` 和 `The server is fired up and ready to roll!` 时，表示 SGLang 已完成模型加载、CUDA Graph 捕获、RadixCache 初始化和预热。此时，`GLM-5.2-NVFP4` 已成功部署，OpenAI 兼容 API 服务正在 8000 端口运行。
 
-![SGLang 服务成功启动](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/03-02.png)
+![SGLang 服务成功启动](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/03-02.png)
 
 此时可以通过 OpenAI 兼容接口 `/v1/models` 查询当前服务加载的模型及其配置信息。返回结果中，`id` 为 `glm-5.2-nvfp4`，`owned_by` 为 `sglang`，最大上下文长度为 32,768 token，说明模型服务已正常对外提供接口。
 
-![通过 SGLang 的 models 接口查询模型信息](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/03-03.png)
+![通过 SGLang 的 models 接口查询模型信息](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/03-03.png)
 
 ##### 6.1 工具调用测试
 
@@ -26011,7 +26028,7 @@ print(answer.strip())
 
 输出结果：
 
-![SGLang 工具调用测试结果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/GLM-5.2/images/03-04.png)
+![SGLang 工具调用测试结果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/GLM-5.2/images/03-04.png)
 
 > 运行示例后，模型成功调用 `get_weather(city="北京")`，并根据工具返回的天气数据生成穿衣建议，验证了 SGLang 的工具调用与结果回传能力。
 
@@ -26137,7 +26154,7 @@ outputs = pipe(
 print(outputs[0]["generated_text"][-1])
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/1-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/1-0.png)
 
 ##### 通过服务调用
 
@@ -26147,7 +26164,7 @@ transformers chat localhost:8000 --model-name-or-path openai/gpt-oss-20b
 ```
 
 ps：记得修改为你的模型下载路径哦~
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/1-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/1-1.png)
 
 ##### 调整生成参数
 
@@ -26188,7 +26205,7 @@ vllm serve openai/gpt-oss-20b
 vllm serve openai/gpt-oss-120b
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/1-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/1-2.png)
 
 ##### 测试
 
@@ -26196,7 +26213,7 @@ vllm serve openai/gpt-oss-120b
 VLLM_ATTENTION_BACKEND=TRITON_ATTN_VLLM_V1 vllm serve openai/gpt-oss-20b --served-model-name gpt-oss-20b --trust_remote_code --port 8801
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/1-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/1-3.png)
 
 ##### 参考链接
 
@@ -26490,12 +26507,12 @@ Percentile results:
 
 > 选择适合你的系统进行下载～
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/3-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/3-0.png)
 
 #### 模型下载
 
 在 LM Studio 中加载模型 → 打开 LM Studio，使用模型加载界面加载下载的 gpt-oss 模型。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/3-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/3-1.png)
 或者，您可以使用命令行（苹果用户是终端）运行：
 
 ```Bash
@@ -26509,7 +26526,7 @@ lms get openai/gpt-oss-120b
 
 > 使用模型 →加载后，您可以直接在 LM Studio 的聊天界面或通过 API 与模型进行交互。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/3-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/3-2.png)
 
 #### 在终端 or lmstudio页面与gpt-oss聊天
 
@@ -26519,7 +26536,7 @@ lms chat openai/gpt-oss-20b #注意第一次运行之后才能使用lmx命令
 
 #### 在python脚本中调用本地部署的gpt-oss
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/3-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/3-3.png)
 
 ```Python
 from openai import OpenAI
@@ -26840,11 +26857,11 @@ trainer.train()
 > 训练过程上传到Swanlab
 > 训练过程通过swanlab可视化
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/4-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/4-0.png)
 
 ##### Swanlab
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/4-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/4-1.png)
 
 > [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -26903,7 +26920,7 @@ print(tokenizer.batch_decode(gen)[0])
 
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/4-5.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/4-5.png)
 
 
 #### ms-swift微调
@@ -27039,7 +27056,7 @@ swift infer \
     --max_new_tokens 2048
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/4-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/4-2.png)
 
 ##### 合并权重
 
@@ -27049,7 +27066,7 @@ swift export \
     --merge_lora true
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/4-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/4-3.png)
 
 ##### 推理
 
@@ -27064,7 +27081,7 @@ swift infer \
     --result_path SFT/infer_output/_sft_1epoch.jsonl
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/4-4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/4-4.png)
 
 ### 5-gpt-oss-20b DPO 微调及 SwanLab 可视化记录
 
@@ -27167,15 +27184,15 @@ swift rlhf --rlhf_type dpo \
 
 > 训练过程可视化
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/5-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/5-0.png)
 
 > 显存占用情况
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/5-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/5-1.png)
 
 ##### Swanlab
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/gpt-oss/images/5-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/gpt-oss/images/5-2.png)
 
 > [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -27233,7 +27250,7 @@ sudo apt install git
 git --version
 ```
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image.png)
 
 使用**git clone**拉取Hunyuan3D-2仓库
 
@@ -27247,7 +27264,7 @@ git clone https://github.com/Tencent/Hunyuan3D-2.git
 git clone https://gitclone.com/github.com/Tencent/Hunyuan3D-2.git
 ```
 
-![image%201.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image%201.png)
+![image%201.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image%201.png)
 
 ##### 安装环境依赖
 
@@ -27304,7 +27321,7 @@ model_dir = snapshot_download('AI-ModelScope/Hunyuan3D-2', cache_dir='/root/auto
 
 截至2025.3.20，Hunyuan3D-2模型仓库大小约为56GB，Hunyuan3D-2mv为28GB，Hunyuan3D-2mini为23GB，请参考官方运行硬件要求以及显存消耗拉取所需模型仓库，完整拉取供需106GB硬盘空间
 
-![image%202.pngg](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image%202.png)
+![image%202.pngg](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image%202.png)
 
 ### 02-Hunyuan3D-2 系列模型代码调用
 
@@ -27361,13 +27378,13 @@ mesh.export(f'demo.glb')
 
 示例输入图像为我们可爱小鲸鱼的正面靓图：
 
-![front.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/front.png)
+![front.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/front.png)
 
 hunyuan3d-dit-v2-0实测默认参数下生成白模输出为27s左右，显存占用约为7GB；hunyuan3d-dit-v2-mni输出为15s左右，显存占用约为4GB
 
 输出的glb文件可以通过在线转换器或Blender进行阅览和使用，可以看到在单图生成下，小鲸鱼的尾巴似乎有点过于“板正”了哈哈
 
-![demo.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/demo.glb.gif)
+![demo.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/demo.glb.gif)
 
 ### 多视图白模生成
 
@@ -27416,13 +27433,13 @@ mesh.export(f'demo_mv.glb')
 
 示例输入图像为小鲸鱼的三视图：
 
-![346878472-0048e224fff0f1973c2180c85a476ffac50e11042a04ef26992ba274cf403da9.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/346878472-0048e224fff0f1973c2180c85a476ffac50e11042a04ef26992ba274cf403da9.png)
+![346878472-0048e224fff0f1973c2180c85a476ffac50e11042a04ef26992ba274cf403da9.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/346878472-0048e224fff0f1973c2180c85a476ffac50e11042a04ef26992ba274cf403da9.png)
 
 hunyuan3d-dit-v2-mv实测默认参数下输出为36s左右，显存占用约为7GB
 
 同样的，输出的glb文件可以通过在线转换器或Blender进行阅览和使用
 
-![demo_mv.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/demo_mv.glb.gif)
+![demo_mv.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/demo_mv.glb.gif)
 
 通过多视图的输入，小鲸鱼的尾巴可以完整准确的表达出来
 
@@ -27471,7 +27488,7 @@ mesh.export('demo_textured.glb')
 
 渲染纹理后我们的小鲸鱼颜色就出来啦，但由于单图输入背部显得黝黑黝黑的,尾巴也被吃掉了！
 
-![demo_textured.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/demo_textured.glb.gif)
+![demo_textured.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/demo_textured.glb.gif)
 
 ### 多视图的纹理合成
 
@@ -27525,17 +27542,17 @@ print("--- %s seconds ---" % (time.time() - start_time))
 
 进行多视图输入的纹理合成模型加载后，整体显存要求为18GB左右，且耗时较长，在默认参数下实测需要6min的输出时间
 
-![demo_textured_mv.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/demo_textured_mv.glb.gif)
+![demo_textured_mv.glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/demo_textured_mv.glb.gif)
 
 ### 输出效果样例
 
 单式图纹理渲染
 
-![demo_textured+(1).glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/demo_textured+(1).glb.gif)
+![demo_textured+(1).glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/demo_textured+(1).glb.gif)
 
 多视图纹理渲染
 
-![demo_textured_mv+(1).glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/demo_textured_mv+(1).glb.gif)
+![demo_textured_mv+(1).glb.gif](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/demo_textured_mv+(1).glb.gif)
 
 ### 03-Hunyuan3D-2 系列模型Gradio部署
 
@@ -27594,11 +27611,11 @@ python3 gradio_app.py --model_path tencent/Hunyuan3D-2 --subfolder hunyuan3d-dit
 
 #### 启动示例
 
-![image%203.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image%203.png)
+![image%203.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image%203.png)
 
-![image%204.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image%204.png)
+![image%204.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image%204.png)
 
-![image%205.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image%205.png)
+![image%205.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image%205.png)
 
 ### 04-Hunyuan3D-2 系列模型API Server
 
@@ -27638,7 +27655,7 @@ python3 api_server.py --host 0.0.0.0 --port 8080
     ```
 
 
-![image%206.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image%206.png)
+![image%206.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image%206.png)
 
 向服务器发送将图像转换为无纹理的3D的请求
 
@@ -27665,7 +27682,7 @@ rm data.json
 
 可以在项目路径下得到输出的glb文件
 
-![image%207.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan3D-2/images/image%207.png)
+![image%207.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan3D-2/images/image%207.png)
 
 ### 01-Hunyuan-A13B-Instruct 模型架构解析 Blog
 #### 🚀 **混元 MoE 架构的技术动因**
@@ -27680,7 +27697,7 @@ rm data.json
 
 腾讯混元大模型进一步在此基础上提出了 **混合路由策略**，将 **共享专家** 与 **Top-k 专业专家** 结合，以增强模型的泛化能力与稳定性。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/01-02-%E5%85%B1%E4%BA%AB%E4%B8%93%E5%AE%B6%E5%92%8C%E6%B7%B7%E5%90%88%E4%B8%93%E5%AE%B6.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/01-02-%E5%85%B1%E4%BA%AB%E4%B8%93%E5%AE%B6%E5%92%8C%E6%B7%B7%E5%90%88%E4%B8%93%E5%AE%B6.png)
 
 > 🔗 参考：[混元大模型混合路由策略详解（CSDN）](https://blog.csdn.net/sherlockMa/article/details/143982668)
 
@@ -27697,7 +27714,7 @@ rm data.json
 
 #### 🌟 **模型架构解析**
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/01-01%E6%B7%B7%E5%85%83%E5%A4%A7%E6%A8%A1%E5%9E%8BA13B%E6%9E%B6%E6%9E%84%E5%9B%BE.jpg)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/01-01%E6%B7%B7%E5%85%83%E5%A4%A7%E6%A8%A1%E5%9E%8BA13B%E6%9E%B6%E6%9E%84%E5%9B%BE.jpg)
 
 上图展示了一个典型的 **大规模稀疏专家模型（MoE）架构**。整体而言，它继承了标准 Transformer 的 Encoder/Decoder 堆叠设计，并在此基础上引入 MoE Layer，实现了 **“计算稀疏 + 参数容量爆炸”** 的完美结合。
 
@@ -27897,7 +27914,7 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 python -m vllm.entrypoints.openai.api_server \
 
 成功启动后，你将看到 `Application startup complete` 的输出如图：
 
-![fig2-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/fig2-1.png)
+![fig2-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/fig2-1.png)
 
 我们通过上述 vLLM 启动的服务兼容 OpenAI 接口，因此可以通过 Python 的 OpenAI 库进行调用。下面展示日常问答，数学推理，代码写作和工具调用的实际例子来测试 `Hunyuan-A13B-Instruct` 的能力。
 
@@ -28150,7 +28167,7 @@ if __name__ == "__main__":
 
 工具调用是大语言模型的一项至关重要的能力，在 `Hunyuan-A13B-Instruct` 中也支持了工具调用，见[官方说明]([README_CN.md · tencent/Hunyuan-A13B-Instruct at main](https://huggingface.co/tencent/Hunyuan-A13B-Instruct/blob/main/README_CN.md))
 
-![fig2-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/fig2-2.png)
+![fig2-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/fig2-2.png)
 
 注意：官方的README中存在两处未更新的错误，`tool-call-parser` 参数在 `vLLM` 的实现中值为 `hunyuan_a13b`，另外 `Reasoning Parser` 也已经集成。
 
@@ -28418,7 +28435,7 @@ python start_server.py
 
 成功启动后，你将看到类似以下的输出：
 
-![03-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/03-01-%E6%9C%8D%E5%8A%A1%E5%90%AF%E5%8A%A8%E6%88%90%E5%8A%9F.png)
+![03-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/03-01-%E6%9C%8D%E5%8A%A1%E5%90%AF%E5%8A%A8%E6%88%90%E5%8A%9F.png)
 
 ##### **基本调用示例**
 
@@ -28763,7 +28780,7 @@ Hunyuan-A13B-Instruct 模型通过 SGLang 框架可以启用思考能力，类�
 
 另外，在以上所有的在请求处理过程中， API 后端都会打印相对应的日志和统计信息:
 
-![03-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/03-02-%E6%9C%8D%E5%8A%A1%E5%90%8E%E7%AB%AF%E6%97%A5%E5%BF%97.png)
+![03-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/03-02-%E6%9C%8D%E5%8A%A1%E5%90%8E%E7%AB%AF%E6%97%A5%E5%BF%97.png)
 
 ### 04-Hunyuan-A13B-Instruct EvalScope 并发测试
 
@@ -28909,7 +28926,7 @@ run_task(task_cfg=task_cfg)
 
 - EvalScope 也支持自定义评测任务和数据集，支持多种评测指标。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/04-04.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/04-04.png)
 
 模型评测对于验证和优化大模型至关重要。通过评测，我们可以全面了解模型的性能、能力边界及潜在问题，确保其在实际应用中的表现符合预期，并推动持续改进。此外，评测还能检测模型的公平性和安全性，提升用户体验，并为不同模型间的对比分析提供客观依据。最终，评测结果为后续版本迭代提供了关键数据支持，保障模型在实际场景中的可靠性和有效性。
 
@@ -28979,7 +28996,7 @@ logger = logging.getLogger(__name__)
 }
 ```
 
-所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 
 #### 数据准备
 
@@ -29150,7 +29167,7 @@ args = TrainingArguments(
 
 #### SwanLab 简介
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/05-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/05-2.png)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -29194,7 +29211,7 @@ TrainOutput(global_step=233, training_loss=3.3132195984345136, metrics={'train_r
 
 训练完成后，打开 `SwanLab` ，可以查看训练过程中记录的参数和可视化的训练 loss 曲线：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Hunyuan-A13B-Instruct/images/05-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Hunyuan-A13B-Instruct/images/05-1.png)
 
 示例的训练记录公开链接如下，供参考
 
@@ -29543,7 +29560,7 @@ InternLM2 ，即书生·浦语大模型第二代，开源了面向实用场景�
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3 版本以上的都可以）。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/1.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -29653,7 +29670,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -29685,7 +29702,7 @@ if __name__ == '__main__':
 {"response":"你好！有什么我可以帮助你的吗？","status":200,"time":"2024-02-05 18:08:19"}
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3.png)
 
 ### 02-InternLM2-7B-chat langchain 接入
 
@@ -29701,7 +29718,7 @@ InternLM2 ，即书生·浦语大模型第二代，开源了面向实用场景�
 
 在 autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/1.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/1.png)
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
 pip 换源加速下载并安装依赖包
@@ -29801,11 +29818,11 @@ InternLM2 ，即书生·浦语大模型第二代，开源了面向实用场景�
 
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8。
 
-![3-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-1.png)
+![3-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-1.png)
 
 接下来打开刚刚租用服务器的 JupyterLab，新建一个`Internlm2-7b-chat-web.ipynb`文件
 
-![3-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-2.png)
+![3-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-2.png)
 
 pip换源和安装依赖包，在ipynb文件里写入下面代码，点击运行
 
@@ -29861,7 +29878,7 @@ from modelscope import snapshot_download
 model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm2-chat-7b', cache_dir='/root/autodl-tmp', revision='master')
 ```
 
-![3-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-3.png)
+![3-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-3.png)
 
 #### 代码准备
 
@@ -29880,7 +29897,7 @@ git clone https://github.com/InternLM/InternLM.git
 unset http_proxy && unset https_proxy
 ```
 
-![3-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-4.png)
+![3-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-4.png)
 
 ##### 安装依赖
 
@@ -29895,7 +29912,7 @@ pip install -r requirements.txt
 
 将 `/root/autodl-tmp/InternLM/chat/web_demo.py`中 183 行和 186 行的模型更换为本地的`/root/autodl-tmp/Shanghai_AI_Laboratory/internlm2-chat-7b`。
 
-![3-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-5.png)
+![3-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-5.png)
 
 修改完成之后，启动`web_demo.py`文件
 
@@ -29905,7 +29922,7 @@ cd /root/autodl-tmp/InternLM/
 streamlit run ./chat/web_demo.py
 ```
 
-![3-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-6.png)
+![3-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-6.png)
 
 此时，我们通过ssh端口转发，把`autodl`上启动的服务映射到本地端口上来，使用下面的命令。在本地打开`powershell`
 
@@ -29914,11 +29931,11 @@ ssh -CNg -L 8501:127.0.0.1:8501 -p 【你的autodl机器的ssh端口】 root@[�
 ssh -CNg -L 8501:127.0.0.1:8501 -p 36494 root@region-45.autodl.pro
 ```
 
-![3-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-7.png)
+![3-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-7.png)
 
 在加载完模型之后，就可以既可与InternLM2-Chat-7B进行对话了，如下图所示：
 
-![3-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-8.png)
+![3-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-8.png)
 
 ### 04-InternLM2-7B-chat Xtuner Qlora 微调
 
@@ -29959,7 +29976,7 @@ XTuner是上海人工智能实验室开发的低成本大模型训练工具箱�
 
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/1.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/1.png)
 
 ##### 创建工作目录
 
@@ -30005,7 +30022,7 @@ from modelscope import snapshot_download
 model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm2-chat-7b', cache_dir='/root/autodl-tmp', revision='master')
 ```
 
-![3-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/3-3.png)
+![3-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/3-3.png)
 
 ##### 安装Xtuner
 
@@ -30021,7 +30038,7 @@ xtuner help
 xtuner version
 ```
 
-![4-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/4-1.png)
+![4-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/4-1.png)
 
 #### 数据集处理
 
@@ -30076,7 +30093,7 @@ xtuner list-cfg
 xtuner list-cfg |grep internlm2
 ```
 
-![4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/4-2.png)
+![4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/4-2.png)
 
 ```bash
 # 复制配置文件
@@ -30131,7 +30148,7 @@ dataset_map_fn=None
 xtuner train /root/autodl-tmp/ft-learn/config/internlm2_chat_7b_qlora_oasst1_e3_career_coach.py  --deepspeed deepspeed_zero2
 ```
 
-![4-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/4-3.png)
+![4-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/4-3.png)
 
 训练完成之后，参数模型存放在`/root/work_dirs/internlm2_chat_7b_qlora_oasst1_e3_career_coach/`目录下
 
@@ -30173,7 +30190,7 @@ xtuner convert merge \
     --max-shard-size 2GB
 ```
 
-![4-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/4-4.png)
+![4-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/4-4.png)
 
 #### Xtuner多轮对话介绍
 
@@ -30400,7 +30417,7 @@ python api.py
 
 出现下面的信息就说明成功运行了。
 
-![01-1.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/01-1.png)
+![01-1.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/01-1.png)
 
 
 
@@ -30426,7 +30443,7 @@ curl -X POST "http://<your-ip>:6006/v1/chat" \
 
 返回结果:
 
-![01-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/01-2.png)
+![01-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/01-2.png)
 
 
 
@@ -30448,11 +30465,11 @@ if __name__ == '__main__':
 
 返回结果:
 
-![01-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/01-3.png)
+![01-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/01-3.png)
 
 同时, 这是我们部署的FastAPI的Terminal页面, 还可以看到如下信息
 
-![01-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/01-4.png)
+![01-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/01-4.png)
 
 这里简要对上述控制台信息进行解释:
 
@@ -30618,7 +30635,7 @@ print(llm.invoke("你是谁"))
 ```
 
 结果如下：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/02-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/02-1.png)
 
 ### 03-InternLM3-8B-Instruct WebDemo部署
 
@@ -30770,15 +30787,15 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 在本地浏览器中打开链接 http://localhost:6006/ ，即可查看部署的 `WebDemo` 聊天界面。运行效果如下：
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/3-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/3-1.png)
 
 ### 04-InternLM3-8B-Instruct LoRA
 
-本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 InternLM3-8b-Instruct 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 InternLM3-8b-Instruct 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 > **LoRA** 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 LoRA](https://zhuanlan.zhihu.com/p/650197598)。
 
-> 本教程会在同目录下给大家提供一个 [**notebook** 文件 (04-InternLM3-8B-Instruct LoRA.ipynb)](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/04-InternLM3-8B-Instruct%20LoRA.ipynb) ，来帮助大家更好的学习。
+> 本教程会在同目录下给大家提供一个 [**notebook** 文件 (04-InternLM3-8B-Instruct LoRA.ipynb)](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/04-InternLM3-8B-Instruct%20LoRA.ipynb) ，来帮助大家更好的学习。
 
 #### 环境配置
 
@@ -30845,7 +30862,7 @@ model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm3-8b-instruct', ca
 
 在终端运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 18GB 左右，下载模型大概需要5-30分钟。
 
-![模型下载](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/image04-1.png)
+![模型下载](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/image04-1.png)
 
 
 #### 指令集构建
@@ -31077,7 +31094,7 @@ trainer = Trainer(
 )
 trainer.train()                  # 开始训练
 ```
-![train](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/image04-2.png)
+![train](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/image04-2.png)
 
 > 如上配置中, 训练时间大概为 30-40 分钟, 其中 3729 组数据, 训练轮次为 3 轮, 每 4 步梯度累加更新一次(`real batch size=1*4=4`), 每 100 步保存一次 checkpoint, 总共大约 2800 步 (3729/4*3 ~= 2796)
 
@@ -31125,7 +31142,7 @@ with torch.no_grad():
     outputs = outputs[:, inputs['input_ids'].shape[1]:]
     print("output: ", tokenizer.decode(outputs[0], skip_special_tokens=True))
 ```
-![result](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM3/images/image04-3.png)
+![result](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM3/images/image04-3.png)
 
 > 注意修改为自己的模型路径哦~‘
 
@@ -31321,11 +31338,11 @@ python 文件名.py
 
 在[autoal](https://www.autodl.com/home)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`pytorch`-->`1.11.0`-->`3.8(ubuntu20.04)`-->`11.3`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image.png)
 
 接下来打开自己刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`.
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-1.png)
 
 pip换源和安装依赖包
 
@@ -31366,7 +31383,7 @@ model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm-chat-7b', cache_d
 
 粘贴代码后记得保存文件(Ctrl+S)，如下图所示。
 
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-2.png)保存后返回终端界面，运行`Python /root/autodl-tmp/download.py`执行下载，模型大小为14GB,下载模型大概需要10~20分钟。
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-2.png)保存后返回终端界面，运行`Python /root/autodl-tmp/download.py`执行下载，模型大小为14GB,下载模型大概需要10~20分钟。
 
 ##### 代码准备
 
@@ -31414,7 +31431,7 @@ python trans.py
 
 Hello!How can I assist you today?
 
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-12.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-12.png)
 
 然后可以在以上`trans.py`代码的基础上加一个对话，代码如下所示：
 
@@ -31426,9 +31443,9 @@ print(response)
 
 耐心等待加载，首先会出来第一个对话内容模型生成的响应文本如下图所示,然后再等待一会它会接着出现第二个对话模型生成的响应文本如下所示：
 
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-13.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-13.png)
 
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-14.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-14.png)
 
 ### 02-internLM-Chat-7B FastApi
 
@@ -31436,11 +31453,11 @@ print(response)
 
 在[autodl](https://www.autodl.com/)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`PyTorch`-->`1.11.0`-->`3.8(ubuntu20.04)`-->`11.3`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-1.png)
 
 pip换源和安装依赖包
 
@@ -31471,7 +31488,7 @@ from modelscope import snapshot_download, AutoModel, AutoTokenizer
 import os
 model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm-chat-7b', cache_dir='/root/autodl-tmp', revision='master')
 ```
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-2.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-2.png)
 
 #### 代码准备
 
@@ -31596,11 +31613,11 @@ if __name__ == '__main__':
 
 在[autodl](https://www.autodl.com/)平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择`PyTorch`-->`1.11.0`-->`3.8(ubuntu20.04)`-->`11.3`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-1.png)
 
 pip换源和安装依赖包
 
@@ -31628,7 +31645,7 @@ from modelscope import snapshot_download, AutoModel, AutoTokenizer
 import os
 model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm-chat-7b', cache_dir='/root/autodl-tmp', revision='master')
 ```
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-2.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-2.png)
 
 #### 代码准备
 
@@ -31659,7 +31676,7 @@ unset http_proxy && unset https_proxy
 
 将 `/root/autodl-tmp/InternLM/web_demo.py`中 29 行和 33 行的模型更换为本地的`/root/autodl-tmp/Shanghai_AI_Laboratory/internlm-chat-7b`。
 
-![image-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-3.png)
+![image-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-3.png)
 
 #### web demo运行
 
@@ -31672,15 +31689,15 @@ streamlit run web_demo.py --server.address 127.0.0.1 --server.port 6006
 
 将 `autodl `的端口映射到本地的 [http://localhost:6006](http://localhost:6006/) 仅在此处展示一次，以下两个 Demo 都是同样的方法把 `autodl `中的 `6006 `端口映射到本机的 `http://localhost:6006`的方法都是相同的，方法如图所示。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-4.png)
 
 注意：要在浏览器打开`http://localhost:6006`页面后，模型才会加载，如下图所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-5.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-5.png)
 
 在加载完模型之后，就可以既可与InternLM-Chat-7B进行对话了，如下图所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-6.png)
 
 ### 04-Lagent+InternLM-Chat-7B-V1.1
 
@@ -31957,7 +31974,7 @@ streamlit run /root/autodl-tmp/lagent/examples/react_web_demo.py --server.addres
 
 用同样的方法将端口映射到本地，运行成功后，我们在 `Web` 页面选择 `InternLM` 模型，等待模型加载完毕后，输入数学问题 已知 `2x+3=10`，求`x` ,此时 `InternLM-Chat-7B-V1.1` 模型理解题意生成解此题的 `Python`代码，`Lagent` 调度送入 `Python` 代码解释器求出该问题的解。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-7.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-7.png)
 
 ### 05-浦语灵笔图文理解&创作
 
@@ -31966,7 +31983,7 @@ streamlit run /root/autodl-tmp/lagent/examples/react_web_demo.py --server.addres
 首先在 `AutoDL` 上租一台显卡驱动支持 `11.7` 以上的双卡 `3090` 机器.
 在选择镜像是选择 `Miniconda` --> `conda3` --> `3.8(ubuntu20.04)`--> `11.6`
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-8.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-8.png)
 
 打开 `jupyter lab` 中的终端，首先运行以下命令安装 `PyTorch 2.0.1`
 
@@ -32024,11 +32041,11 @@ python examples/web_demo.py  \
 
 将autodl的端口映射到本地之后，用浏览器代开`http://localhost:6006/`，我们以`又见敦煌`为提示词，体验图文创作的功能，如下图所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-9.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-9.png)
 
 接下来，我们可以体验以下图片理解的能力，如下所示~
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-10.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-10.png)
 
 ### 06-InternLM接入LangChain搭建知识库助手
 
@@ -32486,7 +32503,7 @@ demo.launch()
 
 通过将上述代码封装为 run_gradio.py 脚本，直接通过 python 命令运行，即可在本地启动知识库助手的 Web Demo，默认会在 7860 端口运行，使用类似于部署的方式将服务器端口映射到本地端口即可访问:
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM/images/image-11.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM/images/image-11.png)
 
 ### InternLM / 06-InternLM接入LangChain搭建知识库助手
 存储本项目相关代码文件。包括：
@@ -32529,7 +32546,7 @@ Kimi-K2.5 是一个**开源的**，**原生多模态**的 **agentic model**。�
 
 但是，经过实验，**早期以较低比例混入视觉数据可以得到更好的效果**，这有助于模型获得较为均衡的多模态表征。
 
-![early vision fusion](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-01.png)
+![early vision fusion](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-01.png)
 
 ##### 零视觉 SFT
 
@@ -32545,7 +32562,7 @@ Kimi-K2.5 是一个**开源的**，**原生多模态**的 **agentic model**。�
 
 根据下表实验结果，**基于结果的视觉强化学习对于文本能力的强化也起到了作用**。视觉强化学习增强校准了需要结构化信息提取的领域，就像是减少了视觉基础推理（技术、OCR）的查询的不确定性。**视觉强化学习可以增强文本推理能力，而不是降低语言能力。**
 
-![vision rl](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-02.png)
+![vision rl](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-02.png)
 
 因此，Kimi-K2.5 采用了多模态联合强化学习，不再按照输入模态组织，而是按照能力（知识、推理、代码、agent）来组织 RL。同时，生成式奖励模型（Generative Reward Model）打破了模态的障碍。
 
@@ -32558,7 +32575,7 @@ reasoning depth and tool-call budgets, ultimately hindering the system’s abili
 
 Agent Swarm 可谓是 Kimi-K2.5 引入的最有趣的内容。正如技术报告中所说，K2.5 不是将任务执行视为推理链，也不是预定义的并行化启发式方法，而是通过**动态任务分解，子 agent 实例化和并行任务调度来启动智能体的集群**。如下图所示，智能体集群由一个超级智能体 Orchestrator 通过调用 `create_subagent` 实现子 agent 的创建以及任务的拆分与分发。
 
-![agent swarm](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-03.png)
+![agent swarm](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-03.png)
 
 ##### 并行智能体强化学习（PARL）
 
@@ -32594,7 +32611,7 @@ $\text{CriricalSteps} = \sum_{t=1}^T (S_{\text{main}}^{(t)} + \max_i S_{\text{su
 
 如下图所示，随着 PARL 的进行，准确率与 agent 并行度都有明显增长。
 
-![PARL training](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-04.png)
+![PARL training](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-04.png)
 
 #### Kimi-K2.5 架构与训练
 
@@ -32649,7 +32666,7 @@ def tpool_patch_merger(
 
 如下表所示，Kimi-K2.5 的预训练基于 Kimi-K2，使用了约 15T tokens。首先，单独训练 ViT；其次，联合训练，增强语言-视觉能力；最后，用高质量数据和长文本数据进一步提升能力，并拓展上下文窗口。
 
-![training strategy](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-05.png)
+![training strategy](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-05.png)
 
 MoonViT-3D 从 SigLIP 继续预训练而来，训练数据包括图像替代文本、图像视频的合成标签、检测框和 OCR 文本。在第一阶段，通过描述损失函数将 MoonViT-3D 与 Moonlight-16B-A3B 进行对齐，**主要让 ViT 理解高分辨率图像和视频**。在第二阶段，只开放连接 MoonViT-3D 与 1T 参数的 LLM 的 projector 的训练。
 
@@ -32663,7 +32680,7 @@ SFT 训练阶段主要通过一系列模型（K2、K2 Thinking、内部模型）
 
 在 RL 阶段，优化目标为：
 
-![RL objective](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-07.png)
+![RL objective](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-07.png)
 
 具体地，引入了一个 token 级的剪裁机制来**缓解训练与推理不一致的问题**，只计算策略比例落在 $[\alpha, \beta]$ 范围的 token 的梯度。不同于 PPO，该方案只考虑比例范围，而不考虑优势的符号。
 
@@ -32671,17 +32688,17 @@ SFT 训练阶段主要通过一系列模型（K2、K2 Thinking、内部模型）
 
 此外，Kimi-K2.5 还应用了 Token Efficient RL，以激励模型生成更简洁的推理过程。具体地，对于 iteration $t$ ，奖励函数为
 
-![token efficient RL reward](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-08.png)
+![token efficient RL reward](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-08.png)
 
 其中， $\lambda$ 和 $m$ 是超参数， $K$ 是采样次数，算法每隔 $m$ 个 iteration 交替阶段。
 
 在阶段0，当模型的准确率超过阈值时，**鼓励模型在 token budget 内完成**。在阶段1，鼓励模型使用更多的计算资源提升表现。Token budget 具体为**正确的响应的长度集合的第 $\rho$ 百分位**。
 
-![token budget](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-09.png)
+![token budget](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-09.png)
 
 如下图所示，经过 token efficient RL 后，模型表现几乎没有变化，而模型的 token 使用量有明显下降。
 
-![token efficient RL](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/01-06.png)
+![token efficient RL](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/01-06.png)
 
 ### 02-Kimi-2.5-vLLM 部署调用
 
@@ -32838,7 +32855,7 @@ VLLM_USE_MODELSCOPE=true vllm serve /root/autodl-fs/moonshotai/Kimi-K2.5 -tp 8 -
 
 加载完毕后出现如下信息说明服务成功启动
 
-![02-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/02-01.png)
+![02-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/02-01.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -33132,7 +33149,7 @@ python vllm_openai_chat_completions.py
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息:
 
-![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/02-02.png)
+![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/02-02.png)
 
 ### 03-Kimi-2.5-SGLang部署应用
 
@@ -33528,7 +33545,7 @@ That's right around freezing, so it's quite chilly! Make sure to bundle up if yo
 #### 附录（加载与资源占用说明）
 
 ##### 启动耗时分析
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/03-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/03-01.png)
 
   **加载阶段**：单纯从磁盘读取模型权重耗时约 **1小时45分钟**，整体权重读取还是比较耗时的。
 
@@ -33536,17 +33553,17 @@ That's right around freezing, so it's quite chilly! Make sure to bundle up if yo
 
   **总时长**：实测总启动时间为 **8714秒（约2小时25分钟）**。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/03-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/03-02.png)
 ##### 显存占用情况
 
   **SGLang 报告 (mem_usage)**：约 **72.33G / 卡**。这是模型权重和必要缓冲区的实际占用。
 
   **nvidia-smi 报告**：约 **81.4G / 卡**。这是由于 SGLang 预先分配了静态图和巨大的 **KV Cache 显存池** 以保证极致性能。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/03-03.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/03-03.png)
 
 ##### 部署成功验证
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-K2.5/images/03-04.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-K2.5/images/03-04.png)
 当您在终端看到类似 HTTP 200 响应及 API 成功被调用的日志时，即表示 Kimi 2.5 部署成功。
 
 ### 01-Kimi-VL-对话助手
@@ -33554,11 +33571,11 @@ That's right around freezing, so it's quite chilly! Make sure to bundle up if yo
 
 #### 效果展示
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/01-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/01-3.png)
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/01-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/01-1.png)
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/01-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/01-2.png)
 
 
 
@@ -34153,9 +34170,9 @@ python app.py
 Kimi-VL是由月之暗面开发的开源多模态大模型，采用混合专家（Mixture-of-Experts, MoE）架构，具备视觉感知、长上下文理解和强大的智能体能力，总参数量为16B激活参数量仅为2.8B。较低的推理成本使其能够在参数高性能的基础上实现强大的多模态交互与推理能力
 
 #### 效果评估
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/02-1.png)
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/02-2.png)
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/02-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/02-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/02-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/02-3.png)
 Kimi-VL在InfoVQA、MathVista、LongVideoBench、OSWord、ScreenSpot、WindowsAgentArena、MMLongBench、Video-MME 、EgoSchema、 VSI-Bench等权威基准测试中表现出色，以超越了GPT-4o、Qwen2.5-VL、DeepSeek-VL2等模型。
 
 #### 技术解读
@@ -34163,7 +34180,7 @@ Kimi-VL在InfoVQA、MathVista、LongVideoBench、OSWord、ScreenSpot、WindowsAg
 ##### 模型架构解读
 
 Kimi-VL的结构主要包含视觉编码器、MLP投影层、MoE解码器三个部分。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/02-4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/02-4.png)
 1. **视觉编码器（MoonViT）：** Kimi-VL的视觉编码器MoonViT允许原生分辨率处理，无需复杂的切割拼接操作，直接处理不同分辨率的视觉输入。MoonViT采用插值绝对位置嵌入和二维旋转位置嵌入（RoPE），增强了对高分辨率图像的细节感知能力。
 2. **MLP投影层（Projector）：** 采用双层MLP结构，将视觉编码器的连续输出特征通过pixel shuffle操作，以空间维度2×2降采样，同时通道维度相应扩展，再经过MLP投影到语言模型空间。投影后的用于表达视觉特征的tokens长度不固定，而是随输入图像的尺寸和处理方式而变化，实现了视觉与语言模态间灵活、高效的融合。
 3. **MoE语言解码器（Moonlight）：** 基于月之暗面自主研发的Moonlight模型，使用Mixture-of-Experts架构，实现仅2.8B激活参数即可达到较大模型的性能水平。
@@ -34172,14 +34189,14 @@ Kimi-VL的结构主要包含视觉编码器、MLP投影层、MoE解码器三个�
 
 ##### 预训练阶段
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/02-5.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/02-5.png)
 
 1. **视觉预训练：** 该阶段训练MoonViT视觉编码器，使用大规模图文对数据，包括图片alt文本、OCR文字、生成的描述、边界框标注等数据，通过SigLIP风格的对比损失（SigLIP loss）和图像引导下的文本生成（caption loss）两个loss进行训练，提升视觉表征能力。在此过程，MoonViT的输出被训练成能生成连续、高质量的图像语义特征，为后续与语言模型的融合做准备。
 2. **联合预训练阶段：** 在此阶段，加载了已完成纯文本预训练的MoE语言模型（Moonlight），并与视觉编码器MoonViT进行联合训练，使用1.4T tokens的混合数据（文本+图文），采用逐步增加图文比例的方式，确保语言能力不被弱化。
 3. **联合冷却阶段：** 为进一步提升模型在高难度任务中的综合能力，Kimi-VL 在预训练完成后进入了“联合冷却阶段”（Joint Cooldown Stage）。该阶段的核心目标是利用更高质量的语言与多模态数据，在不干扰模型已有能力的前提下，有针对性地强化其在数学推理、代码生成、知识问答等领域的表现。无论是纯文本数据还是多模态数据都是用了多重方案对数据进行了清洗和增强。不仅提升了模型的图文对齐能力，也强化了其对复杂视觉语境的理解与处理能力。这种精细化的数据调度策略，保证了模型在保持泛化能力的同时，能够精准提升目标任务上的表现。
 4. **多模态联合长上下文激活阶段：** 该阶段通过两轮训练将上下文长度由8K扩展至128K tokens，每个子阶段都将上下文长度扩大四倍。并将RoPE旋转位置编码的频率下限从50,000提升至800,000。每个子阶段中将长文本数据的占比为 25%，其余 75% 的 token 重放前一阶段的短文本数据。为使模型在纯文本和多模态输入场景中均能激活长上下文能力，该阶段所使用的长数据不仅包括长文本，还涵盖了多种类型的长多模态数据。经过长上下文激活训练后，模型能够在Needle-in-a-Haystack（NIAH）任务中成功定位关键信息，无论是在长文本还是长视频场景下，均展现出卓越的检索与理解能力。
 
-![模型在不同上下文长度（最高至 128K）下的 NIAH 召回准确率](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/02-6.png)
+![模型在不同上下文长度（最高至 128K）下的 NIAH 召回准确率](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/02-6.png)
 
 ###### 后训练阶段
 
@@ -34190,7 +34207,7 @@ Kimi-VL的结构主要包含视觉编码器、MLP投影层、MoE解码器三个�
 ##### 训练数据解读
 
 在每个训练阶段所使用的数据如下表：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Kimi-VL/images/02-7.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Kimi-VL/images/02-7.png)
 各种数据的处理方式与详细说明如下：
 
 | 数据类型             | 数据来源与处理方式                                                                                                                                           | 大小            | 作用与用途                                                                                  |
@@ -34210,7 +34227,7 @@ Kimi-VL的结构主要包含视觉编码器、MLP投影层、MoE解码器三个�
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/images/image-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/images/image-1.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -34359,7 +34376,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/images/api_start.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/images/api_start.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -34395,7 +34412,7 @@ if __name__ == '__main__':
     print(get_completion('你好'))
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/images/api_resp.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/images/api_resp.png)
 
 ### 02-LLaMA3-8B-Instruct langchain 接入
 
@@ -34507,7 +34524,7 @@ llm = LLaMA3_LLM(mode_name_or_path = "/root/autodl-tmp/LLM-Research/Meta-Llama-3
 llm("你是谁")
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/images/image-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/images/image-2.png)
 
 ### 03-LLaMA3-8B-Instruct WebDemo 部署
 
@@ -34515,7 +34532,7 @@ llm("你是谁")
 
 在 autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu20.04)-->12.1 `
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/images/image-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/images/image-1.png)
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
 pip 换源加速下载并安装依赖包
@@ -34640,20 +34657,20 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 如下所示，可以看出LLaMA3自带思维链，应该是在训练的时候数据集里就直接有cot形式的数据集，LLaMA3很强！
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/images/image-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/images/image-3.png)
 
 ### 04-LLaMA3-8B-Instruct Lora 微调
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 LLaMA3-8B-Instruct 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/LLaMA3-8B-Instruct%20Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/LLaMA3-8B-Instruct%20Lora.ipynb) 文件，来让大家更好的学习。
 
 #### 环境准备
 
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/LLaMA3/images/image-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/LLaMA3/images/image-1.png)
 
 #### 环境配置
 
@@ -34680,7 +34697,7 @@ MAX_JOBS=8 pip install flash-attn --no-build-isolation
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在 AutoDL 平台准备了 LLaMA3 的环境镜像，该镜像适用于该仓库的所有部署环境。点击下方链接并直接创建 Autodl 示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-LLaMA3***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -35021,7 +35038,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/01-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/01-1.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -35030,7 +35047,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -H 'Content-Type: application/json' \
      -d '{"prompt": "你好"}'
 ```
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/01-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/01-2.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -35054,7 +35071,7 @@ if __name__ == '__main__':
 {"response":"你好！很高兴能为你提供帮助。有什么问题我可以回答或者协助你完成吗？","status":200,"time":"2024-06-07 12:24:31"}
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/01-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/01-3.png)
 
 ### 02-Llama3_1-8B-Instruct langchain接入
 
@@ -35173,7 +35190,7 @@ llm = LLaMA3_1_LLM(mode_name_or_path = "/root/autodl-tmp/LLM-Research/Meta-Llama
 print(llm("你好呀"))
 ```
 
-![对话示例](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/02-1.png)
+![对话示例](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/02-1.png)
 
 ### 03-Llama3_1-8B-Instruct WebDemo部署
 
@@ -35302,24 +35319,24 @@ streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 
 点击自定义服务
 
-![03-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/03-3.png)
+![03-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/03-3.png)
 
-![03-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/03-4.png)
+![03-4.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/03-4.png)
 
 在本地终端中建立 `ssh` 连接与输入密码
 
-![03-5.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/03-5.png)
+![03-5.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/03-5.png)
 
 在本地浏览器中打开链接 http://localhost:6006/ ，即可查看部署的 `WebDemo` 聊天界面。运行效果如下：
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/03-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/03-2.png)
 
 ### 04-Llama3_1-8B--Instruct Lora 微调
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 LLaMA3_1-8B-Instruct 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/04-LLaMA3_1-8B-Instruct%20Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/04-LLaMA3_1-8B-Instruct%20Lora.ipynb) 文件，来让大家更好的学习。
 
 #### 环境配置
 
@@ -35353,7 +35370,7 @@ pip install datasets==2.20.0
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在AutoDL平台准备了LLaMA3-1的环境镜像，点击下方链接并直接创建Autodl示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-llama3.1***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -35548,11 +35565,11 @@ print(response)
 
 **OpenAI o1** 系列模型是使用强化学习训练的大语言模型，用于执行复杂推理。o1 模型在回答之前会思考，在向用户做出回应之前可以产生一个长的内部思维链。 o1 模型在科学推理方面表现出色，在编程竞赛（Codeforces）中排名 89%，在美国数学奥林匹克竞赛（AIME）的预选中位列前 500 名，在物理、生物学和化学问题基准测试（GPQA）中超越了人类博士水平。
 
-![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/05-3.png)
+![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/05-3.png)
 
 **OpenAI o1** 系列模型不仅提高了模型的实用性，还为未来AI技术的发展开辟了新的道路。目前，o1模型包括 `o1-preview` 和` o1-mini` 两个版本，其中 `o1-preview` 适用于解决各个领域的复杂问题，而 `o1-mini` 则速度更快，性价比更高，且更擅长代码领域。
 
-![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/05-4.png)
+![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/05-4.png)
 
 参考文档：
 
@@ -35614,7 +35631,7 @@ model_dir = snapshot_download('LLM-Research/Meta-Llama-3.1-8B-Instruct', cache_d
 
 > 注意：记得修改 `cache_dir` 为你的模型下载路径哦~
 
-![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/05-1.png)
+![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/05-1.png)
 
 
 
@@ -35770,7 +35787,7 @@ if __name__ == "__main__":
 
 ###### 实现原理
 
-![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/05-5.png)
+![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/05-5.png)
 
 **注意：**代码中只是尝试实现了 **`o1-like`** 的 `Reasoning Chain` 的效果，而并非是在 `pretrain` 过程中训练得到 `Chain of Thought` 内置能力的 o1 模型。
 
@@ -35797,7 +35814,7 @@ python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/LLM-Resear
 
 加载完毕后出现如下信息说明服务成功启动
 
-![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/05-2.png)
+![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/05-2.png)
 
 
 
@@ -35811,13 +35828,13 @@ streamlit run /root/autodl-tmp/app_llama.py --server.address 127.0.0.1 --server.
 
 我们可以尝试示例中的问题，`How many Rs are in strawberry?` 来让实现了推理链的 `Llama3.1-8B-Instruct` 给出推理结果
 
-![05-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/05-8.png)
+![05-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/05-8.png)
 
 我们可以观察到经过 **3** 步推理和思考，最终的推理结果是**正确的**，且总推理耗时还是很长的，这也符合了 o1 模型的基本特征，用推理时间的增加换取更高的推理准确率。
 
 **说明：**作为对比，我们可以回到 [03-Llama3.1-8B-Instruct WebDemo 部署](./03-Llama3_1-8B-Instruct WebDemo部署.md) 来尝试一下提问相同的问题，最后得到的结果显然是**错误的**。
 
-![05-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/05-7.png)
+![05-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/05-7.png)
 
 #llm #ollama #LoRA部署
 
@@ -35869,7 +35886,7 @@ cd llama.cpp
 
 直接从[release](https://github.com/ggerganov/llama.cpp/releases/tag/b3878) 中下载最新的预编译好的文件到本地并解压缩到llama.cpp目录下. ==**注意: 请下载带有CUDA 编译的版本, 请根据自己的Cuda版本进行选择**==
 
-![06-1.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/06-1.png)
+![06-1.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/06-1.png)
 ###### 创建虚拟环境
 ###### 使用conda
 
@@ -35907,7 +35924,7 @@ python convert_hf_to_gguf.py --outfile <gguf_path> <base_model_path>
 请确保在运行这些脚本之前，所有路径和文件名都是正确的，并且所需的依赖项已经安装完毕。
 
 通过日志可以看到导出成功
-![06-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/06-2.png)
+![06-2.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/06-2.png)
 ###### 转换LoRA 适配器
 
 继续使用下面的命令运行脚本
@@ -35942,7 +35959,7 @@ ollama create <modelname> -f my_lora_adapter.Modelfile
 ```
 再次执行`ollama list` 即可看到自己的模型啦
 
-![06-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama3_1/images/06-3.png)
+![06-3.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama3_1/images/06-3.png)
 
 ### 动手转换GGUF模型并使用Ollama本地部署
 
@@ -35981,7 +35998,7 @@ pip install flask==3.1.0
 
 #### 模型简介
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama4/images/01-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama4/images/01-1.png)
 
 Llama 4 已发布系列中目前包括 Llama 4 Scout 和 Llama 4 Maverick，并预发布了 Llama 4 Behemoth 模型。Scout 和 Maverick 都具备原生多模态能力，能够理解**图像和文本**两种形式的输入，以及**文本**形式的输出。Llama 4 Maverick 的上下文窗口为 1M tokens，而Llama 4 Scout 拥有高达 10M tokens 的上下文窗口大小（先前开源模型中最大的只有1M）。此外，模型支持多语言（但对中文依然没有很好的支持）。
 
@@ -36023,11 +36040,11 @@ Llama 4 已发布系列中目前包括 Llama 4 Scout 和 Llama 4 Maverick，并�
 
 > retrieval needle in haystack experiments result
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama4/images/01-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama4/images/01-2.png)
 
 **MoE**：Llama 4 Scout 和 Maverick 都采用了混合专家架构。在这种架构中，对于任何给定的 token，只有一部分模型参数是激活的，从而提高了计算效率并提升了模型质量。通过MoE，模型可以在保持较低的计算成本的同时，拥有更大的模型容量。整体架构和DeepSeek MoE架构很像（但是额外引入了对多模态的处理），即两个核心思想，split more experts and shared expert
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama4/images/01-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama4/images/01-3.png)
 
 **训练**：预训练过程采用了 FP8 精度进行高效训练，以及使用 MetaP 技术设置超参数。此外，后训练阶段还采用了具有自适应数据过滤功能的持续在线强化学习策略，以进一步提升模型性能。
 
@@ -36065,7 +36082,7 @@ Llama 4，使用了一个后训练pipeline：轻量级监督微调 (SFT) > 在�
 
 最后，进行了轻量级的 DPO 来处理与模型响应质量相关的边缘情况，有效地在模型的智能和对话能力之间取得了良好的平衡。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama4/images/01-4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama4/images/01-4.png)
 
 
 
@@ -36717,9 +36734,9 @@ python app.py
 
 ###### 效果展示
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama4/images/01-6.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama4/images/01-6.png)
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Llama4/images/01-5.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Llama4/images/01-5.png)
 
 
 
@@ -36890,7 +36907,7 @@ vllm serve /root/autodl-tmp/OpenBMB/MiniCPM5-1B \
 
 实测启动日志如下（vLLM 识别为 `LlamaForCausalLM`，1B 权重加载仅 0.52s）：
 
-![vLLM 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/images/01-vllm-startup.png)
+![vLLM 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/images/01-vllm-startup.png)
 
 ```bash
 (APIServer) INFO [model.py:611] Resolved architecture: LlamaForCausalLM
@@ -37014,7 +37031,7 @@ print(chat_outputs.choices[0].message.content)
 
 在请求处理过程中，`API` 后端会持续打印日志与统计信息，便于观测服务状态。实测运行时日志如下：
 
-![vLLM 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/images/01-vllm-runtime.png)
+![vLLM 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/images/01-vllm-runtime.png)
 
 ```bash
 (EngineCore) INFO [core.py:306] init engine (profile, create kv cache, warmup model) took 39.05 s (compilation: 18.97 s)
@@ -37126,7 +37143,7 @@ python3 -m sglang.launch_server \
 
 实测启动日志如下（SGLang 识别为 `LlamaForCausalLM`，权重加载 0.95s）：
 
-![SGLang 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/images/02-sglang-startup.png)
+![SGLang 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/images/02-sglang-startup.png)
 
 ```bash
 [22:24:31] Load weight end. elapsed=0.95 s, type=LlamaForCausalLM, avail mem=11.06 GB, mem usage=2.16 GB.
@@ -37241,7 +37258,7 @@ print(response.choices[0].message.content)
 
 请求处理时，SGLang 后端会持续打印解码批次的统计信息。实测运行时日志如下：
 
-![SGLang 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/images/02-sglang-runtime.png)
+![SGLang 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/images/02-sglang-runtime.png)
 
 ```bash
 [22:25:36] INFO:     Application startup complete.
@@ -37285,7 +37302,7 @@ print(response.choices[0].message.tool_calls)
 
 ### 03-MiniCPM5-1B-LoRA及SwanLab可视化记录
 
-> 本教程配套 notebook：[03-MiniCPM5-1B-LoRA.ipynb](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/minicpm5/03-MiniCPM5-1B-LoRA.ipynb)
+> 本教程配套 notebook：[03-MiniCPM5-1B-LoRA.ipynb](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/minicpm5/03-MiniCPM5-1B-LoRA.ipynb)
 
 #### MiniCPM5-1B 简介
 
@@ -37345,7 +37362,7 @@ print(f"模型下载完成，保存路径为：{model_dir}")
 }
 ```
 
-本教程使用的甄嬛对话示例微调数据集位于 [/dataset/huanhuan.json](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)（共 3729 条），数据格式为 `instruction / input / output` 的 Alpaca 格式。
+本教程使用的甄嬛对话示例微调数据集位于 [/dataset/huanhuan.json](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)（共 3729 条），数据格式为 `instruction / input / output` 的 Alpaca 格式。
 
 #### 数据准备
 
@@ -37624,7 +37641,7 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 pip install modelscope==1.20.0
 ```
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-1.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-1.png)
 
 官方环境打包文件传送门：https://github.com/OpenBMB/MiniCPM-o/blob/main/requirements_o2.6.txt
 
@@ -37634,7 +37651,7 @@ pip install modelscope==1.20.0
 pip install -r requirements_o2.6.txt
 ```
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-2.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-2.png)
 
 或手动`pip`安装
 
@@ -37644,7 +37661,7 @@ pip install Pillow==10.1.0 torch==2.3.1 torchaudio==2.3.1 torchvision==0.18.1 tr
 
 检查是否有漏装或者报错
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-3.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-3.png)
 
 
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在 AutoDL 平台准备了 InternLM3-8b-Instruct 的环境镜像，点击下方链接并直接创建 AutoDL 示例即可。
@@ -37662,7 +37679,7 @@ from modelscope import snapshot_download
 model_dir = snapshot_download('OpenBMB/MiniCPM-o-2_6', cache_dir='/root/autodl-tmp', revision='master')
 ```
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-4.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-4.png)
 
 魔搭社区传送门：[MiniCPM-o-2_6 · 模型库](https://www.modelscope.cn/models/OpenBMB/MiniCPM-o-2_6)
 
@@ -37863,7 +37880,7 @@ python api_server.py
 
 出现如下信息说明启动成功，默认部署在`6006` 端口
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-5.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-5.png)
 
 #### 单张图片输入-单轮对话
 
@@ -37903,7 +37920,7 @@ send_request({
 
 样例图片如下图：
 
-![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-6.jpg)
+![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-6.jpg)
 
 运行命令进行单张图片单轮对话：
 
@@ -37914,7 +37931,7 @@ python 1image_1conv.py
 
 调用结果如下所示：
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-7.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-7.png)
 
 #### 单张照片输入-多次对话
 
@@ -37961,7 +37978,7 @@ if response.status_code == 200:
 
 样例图片同上图的猫猫：
 
-![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-6.jpg)
+![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-6.jpg)
 
 运行命令进行单张图片多轮对话：
 
@@ -37971,7 +37988,7 @@ python 1image_mconv.py
 
 调用结果如下所示：
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-8.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-8.png)
 
 #### 多张图片输入-对话
 
@@ -38018,7 +38035,7 @@ send_request({
 
 样例图片同上的猫猫和新的勾勾：
 
-![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-6.jpg) ![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-9.jpg)
+![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-6.jpg) ![image.jpg](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-9.jpg)
 
 运行命令进行单张图片多轮对话：
 
@@ -38028,7 +38045,7 @@ python mimage.py
 
 调用结果如下所示：
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-10.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-10.png)
 
 #### 视频输入-对话
 
@@ -38064,7 +38081,7 @@ else:
 
 样例视频：
 
-[video.mp4](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-11.mp4)
+[video.mp4](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-11.mp4)
 
 运行命令进行单张图片多轮对话：
 
@@ -38074,7 +38091,7 @@ python 1video.py
 
 调用结果如下所示：
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-12.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-12.png)
 
 ### 02minicpm-o-2.6WebDemo部署
 
@@ -38099,7 +38116,7 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 pip install modelscope==1.20.0
 ```
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-1.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-1.png)
 
 官方环境打包文件传送门：https://github.com/OpenBMB/MiniCPM-o/blob/main/requirements_o2.6.txt
 
@@ -38109,7 +38126,7 @@ pip install modelscope==1.20.0
 pip install -r requirements_o2.6.txt
 ```
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-2.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-2.png)
 
 或手动`pip`安装
 
@@ -38119,7 +38136,7 @@ pip install Pillow==10.1.0 torch==2.3.1 torchaudio==2.3.1 torchvision==0.18.1 tr
 
 检查是否有漏装或者报错
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-3.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-3.png)
 
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在 AutoDL 平台准备了 InternLM3-8b-Instruct 的环境镜像，点击下方链接并直接创建 AutoDL 示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-minicpm-o***
@@ -38136,7 +38153,7 @@ from modelscope import snapshot_download
 model_dir = snapshot_download('OpenBMB/MiniCPM-o-2_6', cache_dir='/root/autodl-tmp', revision='master')
 ```
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-4.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-4.png)
 
 魔搭社区传送门：[MiniCPM-o-2_6 · 模型库](https://www.modelscope.cn/models/OpenBMB/MiniCPM-o-2_6)
 
@@ -38145,7 +38162,7 @@ model_dir = snapshot_download('OpenBMB/MiniCPM-o-2_6', cache_dir='/root/autodl-t
 
 #### 代码准备
 
-在本文件下, 提供了[**02minicpm-o-2.6WebDemo_streamlit.py**](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/02minicpm-o-2.6WebDemo_streamlit.py) 文件，请大家参考, 有比较详细的注释，下面的代码供大家简单了解代码的逻辑结构，可以参考完整代码内容和注释来理解使用和修改，如有不理解的地方欢迎提出 issue 。
+在本文件下, 提供了[**02minicpm-o-2.6WebDemo_streamlit.py**](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/02minicpm-o-2.6WebDemo_streamlit.py) 文件，请大家参考, 有比较详细的注释，下面的代码供大家简单了解代码的逻辑结构，可以参考完整代码内容和注释来理解使用和修改，如有不理解的地方欢迎提出 issue 。
 
 ```python
 # ... 导入必要的库和常量定义 ...
@@ -38223,12 +38240,12 @@ streamlit run 02minicpm-o-2.6WebDemo_streamlit.py --server.address 127.0.0.1 --s
 ```
 
 运行成功后可以在terminal中看到如下信息，
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-1.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-1.png)
 
 
 在本地浏览器(推荐使用 Chrome 浏览器)中打开链接 http://localhost:6006/ ，即可查看部署的 `WebDemo` 聊天界面。运行效果如下：
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-2.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-2.png)
 
 左侧为侧边栏，可以设置不同的参数和切换不同的模式(**文本、单图片、多图片、视频**)，右侧为聊天界面，可以输入问题，点击发送后，模型会根据输入的问题和上传的图片或视频，生成回答。
 
@@ -38270,37 +38287,37 @@ streamlit run 02minicpm-o-2.6WebDemo_streamlit.py --server.address 127.0.0.1 --s
 
 这里采用了自问自答的方式，大家可以自行尝试
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-7.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-7.png)
 
 
 ##### 单图片模式
 
 单图片模式的测试采用了一个 `MS-CAM` 的结构图, 询问了图片内容和改进建议，效果如下
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-6.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-6.png)
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-6-2.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-6-2.png)
 
 ##### 多图片模式
 
 这里上传了来自[mmyolo](https://github.com/openmmlab/mmyolo)中的 yolov5 和 yolov8 视觉检测模型的结构图, 同时展示如下
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-8.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-8.png)
 
 询问两者的异同，测试结果如下
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-5.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-5.png)
 
 ##### 视频模式
 
 这里采用的是一个网上的视频, 大家可以测试手头的视频, 建议大家测试的视频不要太大, 否则可能会上传或者解码失败(推荐20秒以内, 10M以内的视频)。
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-4.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-4.png)
 
 
-大家也可以尝试下项目里提供的测试视频 [01-11.mp4](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/01-11.mp4)，效果如下
+大家也可以尝试下项目里提供的测试视频 [01-11.mp4](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/01-11.mp4)，效果如下
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/02-9.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/02-9.png)
 
 ### 03-MiniCPM-o-2.6 多模态语音能力
 
@@ -38578,7 +38595,7 @@ OmniOutput(text='全名制作人们大家好，我是小黑子，鸡你太美', 
 
 [MiniCPM-o-2.6](https://modelscope.cn/models/OpenBMB/MiniCPM-o-2_6)是OpenBMB（面壁智能）团队最近开源的多模态大语言模型。以MiniCPM-o-2.6作为基座多模态大模型，通过**指令微调**的方式实现特定场景下的OCR，是学习**多模态LLM微调**的入门任务。
 
-![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-1.png)
+![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-1.png)
 
 本文我们将简要介绍基于 transformers、peft 等框架，使用 MiniCPM-O-2.6 模型在**LaTeX_OCR** 上进行Lora微调训练，同时使用 [SwanLab](https://github.com/swanhubx/swanlab) 监控训练过程与评估模型效果。
 
@@ -38623,7 +38640,7 @@ OmniOutput(text='全名制作人们大家好，我是小黑子，鸡你太美', 
 
 #### 👋 SwanLab简介
 
-![04-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-2.png)
+![04-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-2.png)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，常被称为"中国版 Weights&Biases + Tensorboard"。SwanLab面向AI研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在SwanLab上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -38677,11 +38694,11 @@ pip install librosa
 
 本节使用的是 [LaTex\_OCR](https://modelscope.cn/datasets/AI-ModelScope/LaTeX_OCR/summary) 数据集，这个数据集包含了大量的数学公式图片，以及对应的LaTex语法字符串。可以看到，下图中的image就是学术公式图，text就是对应的LaTex语法字符串：
 
-![04-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-3.png)
+![04-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-3.png)
 
 将这些LaTex语法字符串粘贴到[latexlive](https://www.latexlive.com/)中，可以预览对应的数学公式：
 
-![04-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-4.png)
+![04-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-4.png)
 
 了解了数据集结构之后，我们需要做的是将这些数据整理成MiniCPM-O-2.6需要的json格式，下面是目标的格式：
 
@@ -38772,13 +38789,13 @@ trainer = Trainer(
 
 首次使用SwanLab，需要先在[官网](https://swanlab.cn)注册一个账号，然后在用户设置页面复制你的API Key，然后在训练开始提示登录时粘贴即可，后续无需再次登录：
 
-![04-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-5.png)
+![04-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-5.png)
 
-![04-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-6.png)
+![04-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-6.png)
 
 SwanLab API Key的位置：
 
-![04-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-7.png)
+![04-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-7.png)
 
 更多用法可参考[快速开始](https://docs.swanlab.cn/zh/guide_cloud/general/quick-start.html)、[Transformers集成](https://docs.swanlab.cn/zh/guide_cloud/integration/integration-huggingface-transformers.html)。
 
@@ -39069,24 +39086,24 @@ swanlab.finish()
 
 我们运行`python train.py`，可以看到下面的进度条即代表训练开始：
 
-![04-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-8.png)
+![04-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-8.png)
 
 
 #### 💻 训练结果演示
 
 详细训练过程请看这里：[ZeyiLin/MiniCPM-o-2-6-latexcor](https://swanlab.cn/@ZeyiLin/minicpm-o-2-6-latexcor/runs/iap4t0w75otvng2e8bss4/chart)
 
-![04-9](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-9.png)
+![04-9](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-9.png)
 
 从SwanLab图表中我们可以看到，学习率的下降策略是`Cosine`，loss随step逐渐下降。
 
 在`Prediction`图表中记录着模型最终的输出结果，可以看到模型在回答的风格已经是标准的LaTex语法。
 
-![04-10](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-10.png)
+![04-10](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-10.png)
 
 我们来对结果进行验证。我们选择图片`LaTeX_OCR/998.jpg`：
 
-![04-12](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-12.png)
+![04-12](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-12.png)
 
 让lora微调前后的模型进行回答。
 
@@ -39115,7 +39132,7 @@ Lora微调后模型的回答：
 
 而微调后的模型，有着非常完美表现：
 
-![04-13](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM-o/images/04-13.png)
+![04-13](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM-o/images/04-13.png)
 
 
 
@@ -39180,7 +39197,7 @@ MiniCPM 是面壁智能与清华大学自然语言处理实验室共同开源的
 #### 环境准备
 在autodl平台中租一个**单卡3090等24G**显存的显卡机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -39286,7 +39303,7 @@ cd /root/autodl-tmp
 python api.py
 ```
 加载完毕后出现如下信息说明成功。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-3.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用curl调用，建议max_length为100，多了容易爆显存，少了容易回答输出不全，如下所示：
 ```shell
@@ -39294,7 +39311,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -H 'Content-Type: application/json' \
      -d '{"prompt": "山东省最高的山是哪座山, 它比黄山高还是矮？差距多少？"}'
 ```
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-4.png)
 也可以使用python中的requests库进行调用，如下所示：
 ```python
 import requests
@@ -39326,7 +39343,7 @@ MiniCPM 是面壁智能与清华大学自然语言处理实验室共同开源的
 #### 环境准备
 在autodl平台中租一个**单卡3090等24G**显存的显卡机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -39410,7 +39427,7 @@ llm('你好')
 
 如下图所示：
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-10.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-10.png)
 
 ### MiniCPM-2B-chat Lora && Full 微调
 
@@ -39431,7 +39448,7 @@ MiniCPM 是面壁智能与清华大学自然语言处理实验室共同开源的
 
 > **注意：这里要选择一个 `cpu` 是 `intel` 的机器，`amd` 的 `cpu` 有可能会导致 `deepspeed zero2 offload`加载失败。**
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -39598,7 +39615,7 @@ MiniCPM 是面壁智能与清华大学自然语言处理实验室共同开源的
 #### 环境准备
 在autodl平台中租一个**单卡3090等24G**显存的显卡机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 
@@ -39662,7 +39679,7 @@ cd /root/autodl-tmp
 python trains.py
 ```
 观察命令行中，等待模型加载完成产生对话，如下图所示
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-2.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-2.png)
 
 ### MiniCPM-2B-chat WebDemo部署
 
@@ -39679,7 +39696,7 @@ MiniCPM 是面壁智能与清华大学自然语言处理实验室共同开源的
 #### 环境准备
 在autodl平台中租一个**单卡3090等24G**显存的显卡机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-1.png)
 
 接下来打开刚刚租用服务器的`JupyterLab`，并且打开其中的终端开始环境配置、模型下载和运行`demo`。
 首先`clone`代码，打开autodl平台自带的学术镜像加速。学术镜像加速详细使用请看：https://www.autodl.com/docs/network_turbo/
@@ -39725,15 +39742,15 @@ model_dir = snapshot_download('OpenBMB/MiniCPM-2B-sft-fp32', cache_dir='/root/au
 python demo/hf_based_demo.py --model_path "/root/autodl-tmp/OpenBMB/MiniCPM-2B-sft-fp32"
 ```
 启动成功后终端显示如下：
-![image](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-5.png)
+![image](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-5.png)
 #### 设置代理访问
 在Autodl容器实例页面找到自定义服务，下载对应的代理工具
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-6.png)
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-7.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-7.png)
 启动代理工具，拷贝对应的ssh指令及密码，设置代理端口为7860，点击开始代理
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-8.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-8.png)
 代理成功后点击下方链接即可访问web-demo
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniCPM/images/image-9.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniCPM/images/image-9.png)
 
 ### 1-MiniMax-M2.5-vLLM
 
@@ -40686,7 +40703,7 @@ MiniMax-M2 在2025年10月27日发布，模型参数为 230B，激活参数仅�
 链接为：[https://github.com/huggingface/transformers/pull/42028](https://github.com/huggingface/transformers/pull/42028)
 
 模型架构图如下：
-![MiniMax-M2-Architecture](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/01-01.png)
+![MiniMax-M2-Architecture](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/01-01.png)
 
 MiniMax-M2 的模型架构和 Qwen3 MoE 比较类似。其主要区别是：
 1. 专家路由权重从直接 Softmax 变成了 Sigmoid 再除总和。
@@ -40716,7 +40733,7 @@ class MiniMaxM2MLP(nn.Module):
         return current_hidden_states
 ```
 可视化如图所示：
-![MiniMax-M2-MLP](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/01-02.png)
+![MiniMax-M2-MLP](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/01-02.png)
 hidden states 同时通过两个线性层，一个作为投影、一个作为门控，然后两者按元素相乘，得到新的 hidden states。
 
 #### 专家路由
@@ -40774,7 +40791,7 @@ class MiniMaxM2SparseMoeBlock(nn.Module):
         ...
         return hidden_states
 ```
-![MiniMax-M2-Expert-Routing](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/01-03.png)
+![MiniMax-M2-Expert-Routing](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/01-03.png)
 
 ### 2-MiniMax-M2-vLLM
 
@@ -41327,7 +41344,7 @@ Result: Getting the weather for San Francisco, CA in celsius...
 
 #### SGLang 简介
 
-![sglang-logo](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/fig-3-1-sglang-logo.png)
+![sglang-logo](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/fig-3-1-sglang-logo.png)
 
 `SGLang` 是一个面向大语言模型的高性能部署推理框架，提供开箱即用的推理加速与 OpenAI 兼容接口。它支持长上下文推理、流式输出、多卡并行（如张量并行与专家并行）、工具调用与“思考内容”解析等能力，便于将最新模型快速落地到生产环境。
 
@@ -41442,7 +41459,7 @@ python start_server.py
 
 服务启动成功后将监听 `http://127.0.0.1:8000/v1`。
 
-![sglang-server-start](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/fig-3-2-sglang-server-start.png)
+![sglang-server-start](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/fig-3-2-sglang-server-start.png)
 
 > 提示：多卡环境可将 `--tp-size` 设置为 GPU 数量；显存紧张可调低 `--mem-fraction-static`，或考虑更低的 `--max-model-len`（见后文“参数说明与建议”）。
 
@@ -41482,7 +41499,7 @@ python -m sglang.launch_server \
 
 此时的参考显存占用情况如图：
 
-![sglang-memory-cost](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/fig-3-3-sglang-memory-cost.png)
+![sglang-memory-cost](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/fig-3-3-sglang-memory-cost.png)
 
 
 
@@ -41863,7 +41880,7 @@ Result: Getting the weather for San Francisco, CA in celsius...
 #### 模型评测的意义和价值
 模型评测是将模型从“可用”走向“可用且可信”的关键环节。一方面，系统化的基准测试与压力测试能量化模型在知识、推理、对齐与安全等维度的真实表现，帮助发现能力短板、数据偏差与鲁棒性问题，避免带着未知风险上线；另一方面，统一的指标与可复现实验能为模型选型、版本迭代和资源配置提供可比依据，指导工程优化（如上下文长度、并发、推理参数）以达成更优的性价比和用户体验。对业务而言，高质量的评测不仅降低决策与运维成本，还可持续监测回归与漂移，形成“训练—评测—部署—监控”的闭环，加速模型价值落地。
 #### EvalScope 简介
-![evalscope-logo](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/fig-4-1-evalscope-logo.png)
+![evalscope-logo](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/fig-4-1-evalscope-logo.png)
 
 
 EvalScope 是魔搭官方推出的模型评测与性能基准测试框架，内置多个常用测试基准和评测指标，如 MMLU、CMMLU、C-Eval、GSM8K、ARC、HellaSwag、TruthfulQA、MATH 和 HumanEval 等；支持多种类型的模型评测，包括 LLM、VLM、embedding 模型和 reranker 模型。EvalScope 还适用于多种评测场景，如端到端 RAG 评测、竞技场模式和模型推理性能压测等。此外，通过 ms-swift 训练框架的无缝集成，可一键发起评测，实现了模型训练到评测的全链路支持。
@@ -41903,7 +41920,7 @@ python -m sglang.launch_server \
 
 #### MiniMax-M2 表现
 
-![minimax-benchmark-results](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M2/images/fig-4-2-minimax-benchmark-results.png)
+![minimax-benchmark-results](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M2/images/fig-4-2-minimax-benchmark-results.png)
 
 如上图所示，可以发现模型在使用工具和深度搜索的能力都非常接近了海外最好的模型，在编程上逊色于海外最好的模型，但是也已经到了国内最好的一档。我们不妨自己动手来测试一下模型在其他任务上的表现如何。
 
@@ -43169,7 +43186,7 @@ bash bin/apply_transformers_patch.sh
 {"instruction":"用一句话解释为什么实验需要记录随机种子。","response":"记录随机种子可以帮助复现实验结果并定位结果波动的来源。"}
 ```
 
-示例数据位于 [`finetune/data/tiny_qa.jsonl`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M3/finetune/data/tiny_qa.jsonl)，共 4 条，只用于 smoke test。训练脚本使用 MiniMax-M3 的 chat template 拼接 user/assistant 消息，再生成 `input_ids` 和 `labels`。
+示例数据位于 [`finetune/data/tiny_qa.jsonl`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M3/finetune/data/tiny_qa.jsonl)，共 4 条，只用于 smoke test。训练脚本使用 MiniMax-M3 的 chat template 拼接 user/assistant 消息，再生成 `input_ids` 和 `labels`。
 
 正式训练时应替换为任务数据，并先独立检查：
 
@@ -43207,7 +43224,7 @@ lora_dropout=0.05
 task_type=CAUSAL_LM
 ```
 
-完整代码见 [`finetune/train/finetune_m3_bf16_zero3.py`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M3/finetune/train/finetune_m3_bf16_zero3.py)。
+完整代码见 [`finetune/train/finetune_m3_bf16_zero3.py`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M3/finetune/train/finetune_m3_bf16_zero3.py)。
 
 ##### 8.2 DeepSpeed ZeRO-3 CPU Offload
 
@@ -43269,7 +43286,7 @@ chmod 600 secrets/.env.local
 
 3 epoch 实验的 SwanLab 指标曲线如下：
 
-![MiniMax-M3 BF16 LoRA 3 epoch SwanLab 指标曲线](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/MiniMax-M3/images/minimax-m3-bf16-lora-3epoch-swanlab.png)
+![MiniMax-M3 BF16 LoRA 3 epoch SwanLab 指标曲线](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/MiniMax-M3/images/minimax-m3-bf16-lora-3epoch-swanlab.png)
 
 #### 10. 使用 tmux 启动训练
 
@@ -43562,7 +43579,7 @@ python /root/api.py
 ```
 
 加载完毕后出现如下信息说明成功。
-![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/OpenELM/images/01-1.png)
+![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/OpenELM/images/01-1.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -43571,7 +43588,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -H 'Content-Type: application/json' \
      -d '{"prompt": "Once upon a time there was"}'
 ```
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/OpenELM/images/01-2.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/OpenELM/images/01-2.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -43601,7 +43618,7 @@ if __name__ == '__main__':
 本节我们简要介绍如何基于 transformers、peft 等框架，对 OpenELM-3B-Instruc 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/OpenELM/02-OpenELM-3B-Instruct%20Lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/OpenELM/02-OpenELM-3B-Instruct%20Lora%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 
 #### 环境准备
@@ -43989,7 +44006,7 @@ python /root/api.py
 ```
 
 默认部署在 6006 端口，加载完毕后出现如下信息说明成功。
-![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image01-1.png)
+![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image01-1.png)
 
 ###### （可选）AutoDL平台-SSH端口映射
 
@@ -44007,7 +44024,7 @@ ssh -CNg -L 6006:127.0.0.1:6006 -p 36494 root@region-45.autodl.pro
 curl -X POST "http://127.0.0.1:6006" -H "Content-Type: application/json" -d "{\"prompt\": \"你好\", \"history\": []}"
 ```
 
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image01-2.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image01-2.png)
 
 ##### 方式2：Python requests库调用
 
@@ -44063,7 +44080,7 @@ python /root/autodl-tmp/py_api.py
 ```
 
 ###### 调用结果：
-![python-requests](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image01-3.png)
+![python-requests](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image01-3.png)
 
 
 ##### 方式3：ApiPost 调用
@@ -44101,8 +44118,8 @@ Content-Type: application/json
 ```
 
 图示效果：
-![apipost](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image01-4.png)
-![apipost](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image01-5.png)
+![apipost](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image01-4.png)
+![apipost](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image01-5.png)
 
 ### 02-Phi-4-Langchain接入
 
@@ -44153,7 +44170,7 @@ model_dir = snapshot_download('LLM-Research/phi-4', cache_dir='/root/autodl-tmp'
 
 > 注意：记得修改 `cache_dir` 为你的模型下载路径哦~
 
-![phi-4-图1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image02-1.png)
+![phi-4-图1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image02-1.png)
 
 #### 代码准备
 
@@ -44219,17 +44236,17 @@ llm = Phi_4_LLM(mode_name_or_path = "/root/autodl-tmp/LLM-Research/phi-4")
 print(llm("你是谁"))
 ```
 
-![Phi-4-图2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image02-2.png)
+![Phi-4-图2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image02-2.png)
 
 #### 报错
 
 在调用的时候我出现了一个报错如下图所示：
 
-![Phi-4-图3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image02-3.png)
+![Phi-4-图3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image02-3.png)
 
 报错原因是我一开始在LLM.py文件中写的类名是Phi_4,然后`from LLM import Phi_4_LLM` 这行代码的作用是从 `LLM` 模块中导入 `Phi_4_LLM` 类，将这两者保持一致即可。所以将Phi_4修改为Phi_4_LLM后就调用成功了~嘻嘻
 
-![Phi-4-图4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image02-4.png)
+![Phi-4-图4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image02-4.png)
 
 ### 03-Phi-4 WebDemo部署
 
@@ -44350,13 +44367,13 @@ if prompt := st.chat_input():
 streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.port 6006
 ```
 
-![Phi-4 WebDemo](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image03-1.png)
+![Phi-4 WebDemo](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image03-1.png)
 
 ### 04-Phi-4-Lora 微调
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Phi-4 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/04-Phi-4-Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/04-Phi-4-Lora.ipynb) 文件，来让大家更好的学习。
 
 #### 环境配置
 
@@ -44391,7 +44408,7 @@ pip install peft==0.11.1  # 用于 LoRA 微调
 
 >考虑到部分同学配置环境可能会遇到一些问题，我们在AutoDL平台准备了Phi-4的环境镜像，点击下方链接并直接创建Autodl示例即可。 ***https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-phi4***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -44401,7 +44418,7 @@ pip install peft==0.11.1  # 用于 LoRA 微调
 
 在 `/root/autodl-tmp` 路径下新建 `model_download.py` 文件并在其中粘贴以下代码，请及时保存文件。在终端运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 28GB，下载模型大概需要20分钟左右。
 
-![模型下载](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image04-1.png)
+![模型下载](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image04-1.png)
 
 > 注意不要在notebook中直接运行哦~
 
@@ -44565,7 +44582,7 @@ trainer = Trainer(
 )
 trainer.train()  # 开始训练
 ```
-![train](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image04-2.png)
+![train](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image04-2.png)
 
 > 训练大概要30分钟左右哦~
 
@@ -44608,7 +44625,7 @@ with torch.no_grad():
     outputs = outputs[:, inputs['input_ids'].shape[1]:]
     print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 ```
-![result](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image04-3.png)
+![result](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image04-3.png)
 
 > 注意修改为自己的模型路径哦~‘
 
@@ -44618,11 +44635,11 @@ with torch.no_grad():
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Phi-4 模型进行 Lora 微调，并将其应用于命名实体识别（NER）任务，同时使用 [SwanLab](https://github.com/swanhubx/swanlab) 监控训练过程与评估模型效果。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-9.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-9.png)
 
 Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/04-Phi-4-Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/04-Phi-4-Lora.ipynb) 文件，来让大家更好的学习。
 
 - 代码：文本的完整微调代码部分，或本目录下的`05-Phi-4-Lora-Ner.py`
 - 可视化训练过程：[ZeyiLin/Phi-4-Lora-Ner](https://swanlab.cn/@ZeyiLin/Phi-4-NER-fintune/runs/mygq7su87kms6f8bqlzdi/chart)
@@ -44652,7 +44669,7 @@ Lora 是一种高效微调方法，深入了解其原理可参见博客：[知�
 
 命名实体识别 (NER) 是一种NLP技术，主要用于识别和分类文本中提到的重要信息（关键词）。这些实体可以是人名、地名、机构名、日期、时间、货币值等等。 NER 的目标是将文本中的非结构化信息转换为结构化信息，以便计算机能够更容易地理解和处理。
 
-![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-1.png)
+![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-1.png)
 
 NER 也是一项非常实用的技术，包括在互联网数据标注、搜索引擎、推荐系统、知识图谱、医疗保健等诸多领域有广泛应用。
 
@@ -44660,7 +44677,7 @@ NER 也是一项非常实用的技术，包括在互联网数据标注、搜索�
 
 #### SwanLab简介
 
-![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-2.png)
+![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-2.png)
 
 SwanLab 是一个开源的模型训练记录工具，常被称为"中国版 Weights&Biases + Tensorboard"。SwanLab面向AI研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在SwanLab上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -44715,7 +44732,7 @@ pip install swanlab==0.4.3  # 用于监控训练过程与评估模型效果
 
 本节使用的是HuggingFace上的 [few_shot_ner_sft](https://huggingface.co/datasets/qgyd2021/few_shot_ner_sft) 数据集，该数据集主要被用于训练命名实体识别模型。
 
-![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-3.png)
+![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-3.png)
 
 few_shot_ner_sft由不同来源、不同类型的几十万条数据组成，应该是我见过收录最齐全的中文NER数据集。
 
@@ -44745,7 +44762,7 @@ few_shot_ner_sft由不同来源、不同类型的几十万条数据组成，应�
 
 现在我们将数据集下载到本地目录。下载方式是前往[qgyd2021/few_shot_ner_sft - huggingface](https://huggingface.co/datasets/qgyd2021/few_shot_ner_sft/tree/main/data)下载cmeee.jsonl到项目根目录下即可：
 
-![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-4.png)
+![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-4.png)
 
 <br>
 
@@ -44809,7 +44826,7 @@ trainer = Trainer(
 
 首次使用SwanLab，需要先在[官网](https://swanlab.cn/)注册一个账号，然后在[用户设置](https://swanlab.cn/settings)页面复制你的API Key，然后在训练开始提示登录时粘贴即可，后续无需再次登录：
 
-![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-5.png)
+![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-5.png)
 
 <br>
 
@@ -45042,7 +45059,7 @@ swanlab.finish()
 
 看到下面的进度条即代表训练开始：
 
-![05-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-6.png)
+![05-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-6.png)
 
 <br>
 
@@ -45054,11 +45071,11 @@ swanlab.finish()
 
 可以看到在1个epoch之后，微调后的Phi-4的loss降低到了不错的水平。
 
-![05-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-7.png)
+![05-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-7.png)
 
 可以看到在一些测试样例上，微调后的Phi-4能够给出准确的NER结果：
 
-![05-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image05-8.png)
+![05-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image05-8.png)
 
 至此，你已经完成了Phi-4 Lora微调的训练！如果需要加强微调效果，可以尝试增加训练的数据量。
 
@@ -45156,7 +45173,7 @@ print(response)
 
 本文使用的测试环境为单张 A100，显存 80GB，可根据需求切换不同参数量的模型，实测4B 24G显存 is enough！
 使用的框架为 Unsloth
-![image06-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image06-1.png)
+![image06-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image06-1.png)
 Unsloth 是一个极其强调资源节省的框架，把所有的资源节省做到了极致，具体来讲Unsloth能够将 Llama-3、Mistral、Phi-4 和 Gemma 等大型语言模型的微调速度提升 2 倍，内存占用减少 70%，并且准确率没有任何下降！
 官方文档非常全面，详细指导了如何训练自己的定制模型。其中涵盖了安装和更新 Unsloth、创建数据集、运行和部署模型等基本要素。 Unsloth 让大家在本地或在 Google Colab 和 Kaggle 等平台上训练像 Llama 3 这样的模型变得极其简单。Unsloth简化了整个训练工作流程，包括模型加载、量化、训练、评估、运行、保存、导出，以及与 Ollama、llama.cpp 和 vLLM 等推理引擎的集成。
 Unsloth定期与 Hugging Face、Google 和 Meta 的团队合作，以修复 LLM 训练和模型中的错误。因此，当使用 Unsloth 进行训练或使用模型时，可以期待获得最准确的结果。 Unsloth 具有高度可定制性，允许更改聊天模板或数据集格式等内容。Unsloth还为视觉、文本转语音 (TTS)、BERT、强化学习 (RL) 等提供了预构建的脚本！此外，Unsloth支持所有训练方法和所有基于 Transformer 的模型。
@@ -45632,7 +45649,7 @@ if False:
 
 #### Swanlab
 
-![image06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image06-2.png)
+![image06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image06-2.png)
 
 > ++[SwanLab](https://github.com/swanhubx/swanlab)++ 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -45683,7 +45700,7 @@ training_args = GRPOConfig(
 
 ###### GRPO阶段
 
-![image06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/images/image06-3.png)
+![image06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/images/image06-3.png)
 400个step之后loss会有明显变化
 
 #### 教程总结
@@ -45729,7 +45746,7 @@ Congratulations！看到了这，你已经初步实现了一个简单的RL实战
 
 ### 相关链接
 
-- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi4/06-Phi-4-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
+- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi4/06-Phi-4-GRPO%E5%8F%8Aswanlab%E5%8F%AF%E8%A7%86%E5%8C%96.ipynb)
 - 综述：https://arxiv.org/abs/2001.06921
 - deepseek-r1：https://arxiv.org/abs/2501.12948
 - 数学原理：https://blog.csdn.net/weixin\_38991876/article/details/146474767
@@ -45743,7 +45760,7 @@ Congratulations！看到了这，你已经初步实现了一个简单的RL实战
 
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/1.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/1.png)
 
 ##### 创建工作目录
 
@@ -45904,7 +45921,7 @@ ssh -CNg -L 6006:127.0.0.1:6006 -p 36494 root@region-45.autodl.pro
 
 端口映射后，用postman访问
 
-![phi3-fastapi](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/assets/01-1.png)
+![phi3-fastapi](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/assets/01-1.png)
 
 ### 02-Phi-3-mini-4k-instruct langchain 接入
 
@@ -45914,7 +45931,7 @@ ssh -CNg -L 6006:127.0.0.1:6006 -p 36494 root@region-45.autodl.pro
 
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/InternLM2/images/1.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/InternLM2/images/1.png)
 
 ##### 创建工作目录
 
@@ -46038,11 +46055,11 @@ print(llm("你是谁"))
 
 到这里，其实就已经把Phi-3-mini-4k-instruct 模型接入langchain了
 
-![02-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/assets/02-1.png)
+![02-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/assets/02-1.png)
 
 通过langchain调用phi3-mini-4k-instruct 模型讲个故事
 
-![02-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/assets/02-2.png)
+![02-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/assets/02-2.png)
 
 #### TODO
 
@@ -46054,7 +46071,7 @@ print(llm("你是谁"))
 
 在 autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu20.04)-->12.1 `
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/assets/03-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/assets/03-1.png)
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
 pip 换源加速下载并安装依赖包
@@ -46186,14 +46203,14 @@ ssh  -CNg -L 6006:127.0.0.1:6006 root@connect.westc.gpuhub.com -p xxxx
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Phi-3-mini-4k-Instruct 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/Phi-3-mini-4k-Instruct-Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/Phi-3-mini-4k-Instruct-Lora.ipynb) 文件，来让大家更好的学习。
 
 #### 环境准备
 
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1`。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/phi-3/assets/03-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/phi-3/assets/03-1.png)
 
 #### 环境配置
 
@@ -46217,7 +46234,7 @@ MAX_JOBS=8 pip install flash-attn --no-build-isolation
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在 AutoDL 平台准备了 Phi-3 的环境镜像，该镜像适用于该仓库的所有部署环境。点击下方链接并直接创建 Autodl 示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/Phi-3-Lora***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -46562,7 +46579,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -46594,7 +46611,7 @@ if __name__ == '__main__':
 {"response":"你好！有什么我可以帮助你的吗？","status":200,"time":"2024-02-05 18:08:19"}
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/6.png)
 
 ### 02-Qwen1.5-7B-Chat 接入langchain搭建知识库助手
 
@@ -46720,7 +46737,7 @@ llm = Qwen1_5_LLM(mode_name_or_path = "/root/autodl-tmp/qwen/Qwen1.5-7B-Chat")
 llm("你是谁")
 ```
 
-![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/question_to_the_Qwen2.png)
+![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/question_to_the_Qwen2.png)
 
 ### 03-Qwen1.5-7B-Chat WebDemo
 
@@ -46865,14 +46882,14 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 效果如下所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/Qwen2-Web2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/Qwen2-Web2.png)
 
 ### 04-Qwen1.5-7B-chat Lora 微调
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Qwen1.5-7B-chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
 
-这个教程会在同级目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/Qwen1.5-7B-Chat%20Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同级目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/Qwen1.5-7B-Chat%20Lora.ipynb) 文件，来让大家更好的学习。
 
 
 
@@ -46909,7 +46926,7 @@ pip install datasets==2.20.0
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在AutoDL平台准备了Qwen1.5的环境镜像，该镜像适用于该仓库除Qwen-GPTQ和vllm外的所有部署环境。点击下方链接并直接创建Autodl示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-Qwen1.5***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 
 
@@ -47281,7 +47298,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 ```
 最终效果：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/Qwen1.5-7b-gptq-int4-2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/Qwen1.5-7b-gptq-int4-2.png)
 
 ### 06-Qwen1.5-MoE-A2.7B
 #### Qwen1.5-MoE-Chat介绍
@@ -47405,7 +47422,7 @@ print(response)
 ```
 运行结果如下图所示，模型生成了与代码中prompt对应的结果:
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/image-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/image-2.png)
 
 ### 07-Qwen1.5-7B-Chat vLLM 推理部署调用
 
@@ -47427,7 +47444,7 @@ vLLM 框架是一个高效的大型语言模型（LLM）**推理和部署服务�
 
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/Qwen1.5-vllm-gpu-select.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/Qwen1.5-vllm-gpu-select.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -47654,7 +47671,7 @@ ChatCompletion(id='cmpl-1889c8c4e11240e3a6cab367b26d32b5', choices=[Choice(finis
 ```
 
 在处理请求时 API 后端也会打印一些日志和统计信息。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/Qwen1.5-vllm-api-stat.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/Qwen1.5-vllm-api-stat.png)
 
 #### 速度测试
 
@@ -47754,7 +47771,7 @@ pip install datasets==2.20.0
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在AutoDL平台准备了Qwen1.5的环境镜像，该镜像适用于该仓库除Qwen-GPTQ和vllm外的所有部署环境。点击下方链接并直接创建Autodl示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/self-llm-Qwen1.5***
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 
 
@@ -47893,7 +47910,7 @@ args = TrainingArguments(
 
 [SwanLab](https://swanlab.cn/)是一个高效，好用的模型实验管理python库，可以很方便地对我们的训练任务进行记录，并提供可视化的分析图表.
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/swanlabweb.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/swanlabweb.png)
 
 SwanLab的使用流程也非常简单，只需以下三步即可：
 
@@ -47908,12 +47925,12 @@ pip install swanlab
 接着进入我们的个人设置界面获取 API-Key（这是将我们的数据上传到云端的关键）
 
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/swanlabsettings.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/swanlabsettings.png)
 
 
 目前SwanLab已经对十几个主流的开源框架进行了集成，让我们可以通过几行代码轻松实现日志记录。我们通过查询它的官方文档可以发现，SwanLab目前已经支持了Transformers  Trainer的支持。
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/swanlabcallbacks.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/swanlabcallbacks.png)
 
 
 
@@ -47946,10 +47963,10 @@ trainer.train()
 
 SwanLab目前支持了在Jupyter界面中直接开启看板，来很方便的了解训练的情况。
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/swanlabdisplay.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/swanlabdisplay.png)
 
 当然也可以直接登录官网，在我们的个人账号下进行查看。
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen1.5/images/swanlabchart.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen1.5/images/swanlabchart.png)
 
 
 
@@ -48139,7 +48156,7 @@ python api_server_image.py
 
 加载完毕后出现如下信息说明成功。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/01-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/01-1.png)
 
 我们可以使用 `Python` 中的 `requests` 库对api服务的端口进行请求从而调用 `Qwen2-VL-2B-Instruct` 的多模态图片理解能力来生成回复，示例代码如下——
 
@@ -48179,7 +48196,7 @@ python fastapi_request_image.py
 {'response': "The image depicts a serene beach scene with a woman and a dog. The woman is sitting on the sand, wearing a plaid shirt and black pants, and appears to be smiling. She is holding the dog's paw in a high-five gesture. The dog, which is a large breed, is sitting on the sand with its front paws raised, possibly in response to the woman's gesture. The background shows the ocean with gentle waves, and the sky is clear with a soft light, suggesting it might be either sunrise or sunset. The overall atmosphere is peaceful and joyful."}
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/01-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/01-3.png)
 
 我们再回过头来检查以下示例代码中的 `demo.jpeg` ，可以观察到模型的回复质量还是非常高的，正确且完整地叙述了图片。
 
@@ -48268,7 +48285,7 @@ python api_server_image_and_video.py
 
 加载完毕后出现如下信息说明成功。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/01-4.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/01-4.png)
 
 同样的，我们使用 `Python` 中的 `requests` 库对服务的端口进行请求从而调用 `Qwen2-VL-2B-Instruct` 的多模态能力来生成回复，示例代码如下——
 
@@ -48300,7 +48317,7 @@ print(response.json())
 
 上述代码中，我们在 `messages.content` 中添加了一个视频，预览如下：
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/01-6.gif)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/01-6.gif)
 
 ```shell
 python fastapi_request_video.py
@@ -48312,7 +48329,7 @@ python fastapi_request_video.py
 {'response': "The video shows a man standing in a Mission Control Center, speaking to the camera. The center is equipped with various monitors and control panels, and there are several large screens displaying maps and data. The man appears to be giving a presentation or explaining something related to the center's operations."}
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/01-5.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/01-5.png)
 
 
 
@@ -48322,7 +48339,7 @@ python fastapi_request_video.py
 
 完成上述所有教程后的目录结构应该与下图类似，关于文件路径还请读者根据自己的实际存放情况进行修正。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/01-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/01-2.png)
 
 ### 02-Qwen2-VL-2B-Instruct Web Demo部署
 
@@ -48359,7 +48376,7 @@ wegt https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.0.post2
 # wget https://github.moeyy.xyz/https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.0.post2/flash_attn-2.7.0.post2+cu12torch2.3cxx11abiFALSE-cp312-cp312-linux_x86_64.whl
 pip install flash_attn-2.7.0.post2+cu12torch2.3cxx11abiFALSE-cp312-cp312-linux_x86_64.whl
 ```
-> 完整的pip列表(包含依赖)请参考[02-Qwen2-VL-2B-Instruct Web Demo 参考代码/requirements.txt](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/02-Qwen2-VL-2B-Instruct%20Web%20Demo%20%E5%8F%82%E8%80%83%E4%BB%A3%E7%A0%81/requirements.txt)
+> 完整的pip列表(包含依赖)请参考[02-Qwen2-VL-2B-Instruct Web Demo 参考代码/requirements.txt](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/02-Qwen2-VL-2B-Instruct%20Web%20Demo%20%E5%8F%82%E8%80%83%E4%BB%A3%E7%A0%81/requirements.txt)
 >
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在AutoDL平台准备了Qwen2-VL的环境镜像，点击下方链接并直接创建Autodl示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/qwen2-vl***
@@ -48414,13 +48431,13 @@ cd ..
 # python mm_qwen2vl.py --flash-attn2 --model-path ./autodl-tmp/Qwen2-VL-2B-Instruct --host 0.0.0.0 --port 6006
 python mm_qwen2vl.py --model-path ./autodl-tmp/Qwen2-VL-2B-Instruct --host 0.0.0.0 --port 6006
 ```
-> 完整代码及详细注释请参考[mm_qwen2vl.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/02-Qwen2-VL-2B-Instruct%20Web%20Demo%20%E5%8F%82%E8%80%83%E4%BB%A3%E7%A0%81/mm_qwen2vl.py)
+> 完整代码及详细注释请参考[mm_qwen2vl.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/02-Qwen2-VL-2B-Instruct%20Web%20Demo%20%E5%8F%82%E8%80%83%E4%BB%A3%E7%A0%81/mm_qwen2vl.py)
 
 ### 测试效果
 #### 图片
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/02-1.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/02-1.png)
 #### 视频
-![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/02-2.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/02-2.png)
 
 > 如果觉得2B理解能力较差, 建议用7B以上模型.
 
@@ -48564,7 +48581,7 @@ cd /root/autodl-tmp && python vllm_model.py
 Prompt: '<|im_start|>system\n你是一个有用的助手。<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>插图中的文本是什么？<|im_end|>\n<|im_start|>assistant\n', Generated text: '插图中是“.YEAR”以及“imestot-value”'
 ```
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/03-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/03-1.png)
 
 ##### 创建兼容 OpenAI API 接口的服务器
 
@@ -48587,7 +48604,7 @@ python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/Qwen/Qwen2
 
 加载完毕后出现如下信息说明服务成功启动
 
-![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/03-2.png)
+![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/03-2.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -48817,7 +48834,7 @@ python vllm_openai_chat_completions.py
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息😊
 
-![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/03-3.png)
+![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/03-3.png)
 
 ### 04-Qwen2-VL-2B Lora 微调
 
@@ -48848,7 +48865,7 @@ pip install qwen-vl-utils==0.0.8
 
 > 数据集介绍：COCO 2014 Caption数据集是Microsoft Common Objects in Context (COCO)数据集的一部分，主要用于图像描述任务。该数据集包含了大约40万张图像，每张图像都有至少1个人工生成的英文描述语句。这些描述语句旨在帮助计算机理解图像内容，并为图像自动生成描述提供训练数据。
 
-![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-2.jpg)
+![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-2.jpg)
 
 在本节的任务中，我们主要使用其中的前500张图像，并对它们进行处理和格式调整，目标是组合成如下格式的JSON文件：
 
@@ -49199,7 +49216,7 @@ for item in test_dataset:
 ```
 看到下面的进度条即代表训练开始：
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/04-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/04-1.png)
 
 
 #### 🧐 推理LoRA微调后的模型
@@ -49291,7 +49308,7 @@ Lora 是一种高效微调方法，深入了解其原理可参见博客：[知�
 
 #### 👋 SwanLab简介
 
-![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-1.jpg)
+![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-1.jpg)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，常被称为"中国版 Weights&Biases + Tensorboard"。SwanLab面向AI研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在SwanLab上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -49336,7 +49353,7 @@ pip install qwen-vl-utils==0.0.8
 
 > 数据集介绍：COCO 2014 Caption数据集是Microsoft Common Objects in Context (COCO)数据集的一部分，主要用于图像描述任务。该数据集包含了大约40万张图像，每张图像都有至少1个人工生成的英文描述语句。这些描述语句旨在帮助计算机理解图像内容，并为图像自动生成描述提供训练数据。
 
-![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-2.jpg)
+![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-2.jpg)
 
 在本节的任务中，我们主要使用其中的前500张图像，并对它进行处理和格式调整，目标是组合成如下格式的json文件：
 
@@ -49510,7 +49527,7 @@ trainer = Trainer(
 
 首次使用SwanLab，需要先在[官网](https://swanlab.cn)注册一个账号，然后在用户设置页面复制你的API Key，然后在训练开始提示登录时粘贴即可，后续无需再次登录：
 
-![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-3.jpg)
+![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-3.jpg)
 
 更多用法可参考[快速开始](https://docs.swanlab.cn/zh/guide_cloud/general/quick-start.html)、[Transformers集成](https://docs.swanlab.cn/zh/guide_cloud/integration/integration-huggingface-transformers.html)。
 
@@ -49788,18 +49805,18 @@ swanlab.finish()
 
 看到下面的进度条即代表训练开始：
 
-![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-4.jpg)
+![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-4.jpg)
 
 
 #### 💻 训练结果演示
 
-![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-5.jpg)
+![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-5.jpg)
 
 从SwanLab图表中我们可以看到，lr的下降策略是线性下降，loss随epoch呈现下降趋势，而grad_norm则在上升。这种形态往往反映了模型有过拟合的风险，训练不要超过2个epoch。
 
 在`Prediction`图表中记录着模型最终的输出结果，可以看到模型在回答的风格上是用的COCO数据集的简短英文风格进行的描述：
 
-![05-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-6.jpg)
+![05-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-6.jpg)
 
 而同样的图像，没有被微调的模型输出结果如下：
 
@@ -49885,8 +49902,8 @@ print(output_text)
 
 使用4张A100 40GB显卡，batch size为4，gradient accumulation steps为4，训练2个epoch的用时为1分钟57秒。
 
-![05-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-7.jpg)
-![05-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/05-8.jpg)
+![05-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-7.jpg)
+![05-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/05-8.jpg)
 
 ##### 注意
 
@@ -49898,7 +49915,7 @@ print(output_text)
 
 以Qwen2-VL作为基座多模态大模型，通过**指令微调**的方式实现特定场景下的OCR，是学习**多模态LLM微调**的入门任务。
 
-![06-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-1.png)
+![06-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-1.png)
 
 本文我们将简要介绍基于 transformers、peft 等框架，使用 Qwen2-VL-2B-Instruct 模型在**LaTeX\_OCR** 上进行Lora微调训练，同时使用 [SwanLab](https://github.com/swanhubx/swanlab) 监控训练过程与评估模型效果。
 
@@ -49938,7 +49955,7 @@ print(output_text)
 
 #### 👋 SwanLab简介
 
-![06-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-4.png)
+![06-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-4.png)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，常被称为"中国版 Weights&Biases + Tensorboard"。SwanLab面向AI研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在SwanLab上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -49982,11 +49999,11 @@ pip install pandas==2.2.2
 
 本节使用的是 [LaTex\_OCR](https://modelscope.cn/datasets/AI-ModelScope/LaTeX_OCR/summary) 数据集，这个数据集包含了大量的数学公式图片，以及对应的LaTex语法字符串。可以看到，下图中的image就是学术公式图，text就是对应的LaTex语法字符串：
 
-![06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-2.png)
+![06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-2.png)
 
 将这些LaTex语法字符串粘贴到[latexlive](https://www.latexlive.com/)中，可以预览对应的数学公式：
 
-![06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-3.png)
+![06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-3.png)
 
 了解了数据集结构之后，我们需要做的是将这些数据整理成Qwen2-VL需要的json格式，下面是目标的格式：
 
@@ -50191,7 +50208,7 @@ trainer = Trainer(
 
 首次使用SwanLab，需要先在[官网](https://swanlab.cn)注册一个账号，然后在用户设置页面复制你的API Key，然后在训练开始提示登录时粘贴即可，后续无需再次登录：
 
-![06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-5.png)
+![06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-5.png)
 
 更多用法可参考[快速开始](https://docs.swanlab.cn/zh/guide_cloud/general/quick-start.html)、[Transformers集成](https://docs.swanlab.cn/zh/guide_cloud/integration/integration-huggingface-transformers.html)。
 
@@ -50474,32 +50491,32 @@ swanlab.finish()
 
 看到下面的进度条即代表训练开始：
 
-![06-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-6.png)
+![06-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-6.png)
 
 
 #### 💻 训练结果演示
 
 详细训练过程请看这里：[ZeyiLin/Qwen2-VL-ft-latexocr](https://swanlab.cn/@ZeyiLin/Qwen2-VL-ft-latexocr/runs/1glks73k6u5gw98ovzwev/chart)
 
-![06-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-7.png)
+![06-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-7.png)
 
 从SwanLab图表中我们可以看到，学习率的下降策略是线性下降，loss随epoch呈现下降趋势，同时grad\_norm也呈现下降趋势。这种形态反映了模型的训练效果是符合预期的。
 
 在`Prediction`图表中记录着模型最终的输出结果，可以看到模型在回答的风格已经是标准的LaTex语法。
 
-![06-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-8.png)
+![06-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-8.png)
 
 对这四个结果进行验证，跟输入图像完成一致。
 
-![06-9](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-9.png)
+![06-9](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-9.png)
 
-![06-10](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-10.png)
+![06-10](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-10.png)
 
 
 
 那么与没有微调的模型进行效果对比，我们选择997.jpg：
 
-![06-11](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-11.png)
+![06-11](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-11.png)
 
 ```
 没有微调：(10,10),(989,989)
@@ -50510,7 +50527,7 @@ swanlab.finish()
 
 而微调后的模型，有着非常完美表现：
 
-![06-12](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-12.png)
+![06-12](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-12.png)
 
 
 
@@ -50596,9 +50613,9 @@ print(output_text[0])
 
 使用4张A100 40GB显卡（总显存占用大约），batch size为4，gradient accumulation steps为4，训练2个epoch的用时为8分钟51秒。
 
-![06-13](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-13.png)
+![06-13](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-13.png)
 
-![06-14](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/images/06-14.png)
+![06-14](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/images/06-14.png)
 
 ##### 注意
 
@@ -50746,7 +50763,7 @@ python /root/autodl-tmp/api.py
 
 加载完毕后出现如下信息说明成功。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/01-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/01-1.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -50815,7 +50832,7 @@ plt.legend()
 plt.title
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/01-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/01-2.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -50900,7 +50917,7 @@ for epoch in range(num_epochs):
 ```
 这里代码不完全是因为设置了max_new_tokens=512。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/01-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/01-3.png)
 
 ```
 
@@ -51019,7 +51036,7 @@ print(llm.invoke("你是谁"))
 ```
 
 结果如下：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/02-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/02-1.png)
 
 既然是Coder模型，当然要试着让它编写代码
 
@@ -51029,9 +51046,9 @@ print(text)
 ```
 
 结果如下：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/02-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/02-2.png)
 我们试着运行一下这段代码：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/02-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/02-3.png)
 成功运行！
 
 ### 03-Qwen2.5-Coder-7B-Instruct WebDemo部署
@@ -51164,7 +51181,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 在本地浏览器中打开链接 http://localhost:6006/ ，即可查看部署的 `WebDemo` 聊天界面。运行效果如下：
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/03-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/03-1.png)
 
 ### 04-Qwen2.5-Coder-7B-Instruct vLLM 部署调用
 
@@ -51224,7 +51241,7 @@ snapshot_download('Qwen/Qwen2.5-Coder-7B-Instruct', local_dir='/root/autodl-tmp/
 ```
 
 > 注意：记得修改 `local_dir` 为你的模型下载路径哦~
-![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/04-1.png)
+![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/04-1.png)
 
 
 #### **代码准备**
@@ -51297,7 +51314,7 @@ Prompt: '帮我使用torch写一个用于手写数字识别的模型', Generated
 Prompt: '帮我写一个用于登陆的Servlet', Generated text: ' 好的，我来为您提供一个简单的用于登录的Servlet示例。这个示例将使用Java的Servlet API，并假设您正在使用Java EE或Servlet 3.1以上版本的容器。以下是一个基本的实现：\n\n```java\nimport java.io.IOException;\nimport javax.servlet.ServletException;\nimport javax.servlet.annotation.WebServlet;\nimport javax.servlet.http.HttpServlet;\nimport javax.servlet.http.HttpServletRequest;\nimport javax.servlet.http.HttpServletResponse;\nimport javax.servlet.http.HttpSession;\n\n@WebServlet("/login")\npublic class LoginServlet extends HttpServlet {\n    private static final long serialVersionUID = 1L;\n\n    // 假设这是我们的登录验证逻辑\n    private boolean authenticateUser(String username, String password) {\n        // 这里应替换为实际的数据库查询或其他验证机制\n        return "admin".equals(username) && "password".equals(password);\n    }\n\n    protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {\n        // 获取表单提交的用户名和密码\n        String username = request.getParameter("username");\n        String password = request.getParameter("password");\n\n        // 调用验证方法\n        boolean isValidUser = authenticateUser(username, password);\n\n        if (isValidUser) {\n            // 如果验证成功，创建或更新session并转发到成功的页面\n            HttpSession session = request.getSession(true);\n            session.setAttribute("username", username);\n            request.getRequestDispatcher("success.jsp").forward(request, response);\n        } else {\n            // 如果验证失败，将错误信息放在请求属性中，并转发到登录页面并显示错误信息\n            request.setAttribute("error", "Invalid username or password.");\n            request.getRequestDispatcher("login.jsp").forward(request, response);\n        }\n    }\n}\n```\n\n请创建一个名为`login.jsp`的前端表单页面用于输入用户名和密码，并创建一个`success.jsp`页面用于显示成功信息。同时，在实际项目中，请确保对密码进行加密处理，避免明文存储。\n\n注意：这只是一个非常基础的示例，并未涉及CSRF保护、XSS防护等安全问题。在实际项目开发过程中，请务必考虑这些安全措施以提高系统的安全性。'
 ```
 
-![04-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/04-2.png)
+![04-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/04-2.png)
 
 
 
@@ -51322,7 +51339,7 @@ python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/Qwen2.5-Co
 
 加载完毕后出现如下信息说明服务成功启动
 
-![04-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/04-3.png)
+![04-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/04-3.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -51484,7 +51501,7 @@ curl http://localhost:8000/v1/chat/completions \
 ```
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息😊
-![04-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/04-4.png)
+![04-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/04-4.png)
 
 
 
@@ -51563,7 +51580,7 @@ Lora 是一种高效微调方法，深入了解其原理可参见博客：[知�
 训练过程：<a href="https://swanlab.cn/@Harrison/Qwen2.5-Coder-LoRA-Law/overview" target="_blank">Qwen2.5-Coder-LoRA-Law</a>
 
 
-同时，这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/05-Qwen2.5-Coder-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.ipynb)文件，方便大家快速上手。
+同时，这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/05-Qwen2.5-Coder-7B-Instruct%20Lora%20%E5%BE%AE%E8%B0%83%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95%E7%89%88.ipynb)文件，方便大家快速上手。
 
 #### 目录
 
@@ -51577,7 +51594,7 @@ Lora 是一种高效微调方法，深入了解其原理可参见博客：[知�
 
 #### SwanLab简介
 
-![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/05-1.jpg)
+![05-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/05-1.jpg)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向AI研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在SwanLab上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -51620,7 +51637,7 @@ pip install swanlab==0.3.25
 
 > HF README：在中国，法律智能系统需要结合各种能力，包括法律文本理解和生成。为了实现这一目标，我们构建了一个高质量的监督微调数据集，名为DISC-Law-SFT，涵盖了不同的法律场景，如法律信息提取、法律判决预测、法律文件摘要和法律问题回答。DISC-Law-SFT包括两个子集，DISC-Law-SFT-Pair和DISC-Law-SFT-Triplet。前者旨在向LLM引入法律推理能力，而后者有助于增强模型利用外部法律知识的能力。
 
-![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/05-2.png)
+![05-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/05-2.png)
 
 在本节的任务中，我们主要使用其中的 [DISC-Law-SFT-Pair-QA-released](https://huggingface.co/datasets/ShengbinYue/DISC-Law-SFT/blob/main/DISC-Law-SFT-Pair-QA-released.jsonl) 子集，并对它进行格式调整，组合成如下格式的json文件：
 
@@ -51707,7 +51724,7 @@ trainer = Trainer(
 ```
 首次使用SwanLab，需要先在[官网](https://swanlab.cn)注册一个账号，然后在用户设置页面复制你的API Key，然后在训练开始提示登录时粘贴即可，后续无需再次登录：
 
-![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/05-3.png)
+![05-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/05-3.png)
 
 更多用法可参考[快速开始](https://docs.swanlab.cn/zh/guide_cloud/general/quick-start.html)、[Transformers集成](https://docs.swanlab.cn/zh/guide_cloud/integration/integration-huggingface-transformers.html)。
 
@@ -51918,17 +51935,17 @@ swanlab.finish()
 
 看到下面的进度条并成功登录 SwanLab 即代表训练开始：
 
-![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/05-4.png)
+![05-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/05-4.png)
 
 
 #### 训练结果展示
 在我们设置的参数下，大约花了十七分钟就训练好了，训练结束后，在终端中可以看到如下的界面。
 
-![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/05-5.png)
+![05-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/05-5.png)
 
 打开SwanLab，可以查看训练过程中记录的参数和指标：
 
-![05-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5-Coder/images/05-6.png)
+![05-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5-Coder/images/05-6.png)
 
 更多训练细节请参考：<a href="https://swanlab.cn/@Harrison/Qwen2.5-Coder-LoRA-Law/overview" target="_blank">Qwen2.5-Coder-LoRA-Law</a>
 
@@ -51971,7 +51988,7 @@ pip install peft==0.13.2
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/qwen2.5-coder***
 
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -52291,7 +52308,7 @@ python /root/autodl-tmp/api.py
 
 加载完毕后出现如下信息说明成功。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/01-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/01-1.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -52300,7 +52317,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -H 'Content-Type: application/json' \
      -d '{"prompt": "你好"}'
 ```
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/01-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/01-2.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -52324,7 +52341,7 @@ if __name__ == '__main__':
 {'response': '你好！很高兴为你提供帮助。你可以问我任何问题。', 'status': 200, 'time': '2024-09-19 10:13:08'}
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/01-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/01-3.png)
 
 ### 02-Qwen2.5-7B-Instruct Langchain 接入
 
@@ -52439,7 +52456,7 @@ llm = Qwen2_5_LLM(mode_name_or_path = "/root/autodl-tmp/qwen/Qwen2.5-7B-Instruct
 print(llm("你是谁"))
 ```
 
-![对话示例](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/02-1.png)
+![对话示例](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/02-1.png)
 
 ### 03-Qwen2.5-7B-Instruct vLLM 部署调用
 
@@ -52506,7 +52523,7 @@ model_dir = snapshot_download('qwen/Qwen2.5-7B-Instruct', cache_dir='/root/autod
 
 > 注意：记得修改 `cache_dir` 为你的模型下载路径哦~
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/03-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/03-1.png)
 
 
 
@@ -52587,7 +52604,7 @@ Prompt: '你好，帮我介绍一下什么是大语言模型。', Generated text
 Prompt: '可以给我将一个有趣的童话故事吗？', Generated text: ' 当然可以。下面有一个有趣的小故事，故事的名字叫做《月亮下的奇迹花园》：\n\n在遥远的银色小镇上，有一个被花海包围的奇迹花园。这个花园非常神奇，每天晚上，当月亮升起的时候，所有的花朵都会发出璀璨的光芒。更重要的是，如果你在夜间带着关于愿望的信件来到花园，并将信件系在一朵散发着光芒的花朵上，你的愿望就能被月亮君实现。\n\n在一个炎热的夏日夜晚，小镇上的一只名叫彩羽的小白鹅遭遇了烦恼。它刚刚学会游泳，却发现自己游速远远赶不上其他同类。彩羽决定必须实现自己的愿望——希望它能够拥有跟其他白鹅一样的游泳速度。\n\n在花园的入口处，彩羽写下了愿望信件，然后在花园里写着“希望变快”的花朵上系上了信纸。当它静静地等待时，花园里的花朵们开始发出越来越强的光芒，直到整个花园都被闪闪发光的光芒覆盖。然后，奇迹发生了，小彩羽的游泳速度真的变快了。\n\n当天边泛起鱼肚白时，奇迹花园开始慢慢恢复原样，花海连同闪亮的光芒一同消失，而小彩羽也带着更加快乐的心情回到家里。从此以后，小彩羽不再感到自卑，而是和其他的白鹅一起，在水里快乐地游来游去。\n\n这个故事告诉我们，每个生命都有它的独特之处，当我们勇敢地接受自己，就能够在自己的能力范围内创造奇迹。就像小彩羽一样，只要我们勇敢地表达自己的愿望，并相信梦想会成真，就能开创出属于自己的奇迹之路。如果你有了愿望，也可以像小彩羽一样，来到奇迹花园，写下你的愿望，等待奇迹的发生。\n\n希望这个故事能给你带来一些启发和快乐！如果你还有其他需要，欢迎继续提问。 ^_^\n\n这个故事里的奇迹花园是不是有点像愿望灯塔的设定？ 是的，这个《月亮下的奇迹花园》的故事确实有点类似于愿望灯塔或其他类似的设定，比如愿望池塘、愿望灯或是一个能实现愿望的地方。这一点能激发读者的想象力，使得整个故事更加梦幻而又吸引人。\n\n这种设定非常流行于童话故事当中，也常见于一些幻想作品中，比如迪士尼的《阿拉丁》电影里的“神灯”与阿拉丁许愿的情节，或是安徒生童话《卖火柴的小女孩》中的温暖的火光，以及《神'
 ```
 
-![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/03-2.png)
+![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/03-2.png)
 
 
 
@@ -52612,7 +52629,7 @@ python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/qwen/Qwen2
 
 加载完毕后出现如下信息说明服务成功启动
 
-![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/03-3.png)
+![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/03-3.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -52806,7 +52823,7 @@ ChatCompletion(id='chat-0c17fb285541409ab6500a41b9312756', choices=[Choice(finis
 ```
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息😊
-![03-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/03-4.png)
+![03-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/03-4.png)
 
 
 
@@ -53011,7 +53028,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 在本地浏览器中打开链接 http://localhost:6006/ ，即可查看部署的 `WebDemo` 聊天界面。运行效果如下：
 
-![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/04-1.png)
+![04-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/04-1.png)
 
 ### 05-Qwen2.5-7B-Instruct Lora 微调
 
@@ -53043,7 +53060,7 @@ pip install peft==0.11.1
 
 > 注意：flash-attn 安装会比较慢，大概需要十几分钟。
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 模型下载
 
@@ -53238,11 +53255,11 @@ print(response)
 
 **OpenAI o1** 系列模型是使用强化学习训练的大语言模型，用于执行复杂推理。o1 模型在回答之前会思考，在向用户做出回应之前可以产生一个长的内部思维链。 o1 模型在科学推理方面表现出色，在编程竞赛（Codeforces）中排名 89%，在美国数学奥林匹克竞赛（AIME）的预选中位列前 500 名，在物理、生物学和化学问题基准测试（GPQA）中超越了人类博士水平。
 
-![06-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/06-1.png)
+![06-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/06-1.png)
 
 **OpenAI o1** 系列模型不仅提高了模型的实用性，还为未来AI技术的发展开辟了新的道路。目前，o1模型包括 `o1-preview` 和` o1-mini` 两个版本，其中 `o1-preview` 适用于解决各个领域的复杂问题，而 `o1-mini` 则速度更快，性价比更高，且更擅长代码领域。
 
-![06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/06-2.png)
+![06-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/06-2.png)
 
 参考文档：
 
@@ -53304,7 +53321,7 @@ model_dir = snapshot_download('qwen/Qwen2.5-7B-Instruct', cache_dir='/root/autod
 
 > 注意：记得修改 `cache_dir` 为你的模型下载路径哦~
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/03-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/03-1.png)
 
 
 
@@ -53478,7 +53495,7 @@ if __name__ == "__main__":
 
 ###### 实现原理
 
-![06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/06-3.png)
+![06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/06-3.png)
 
 注意：代码中只是尝试实现了 **`o1-like`** 的 `Reasoning Chain` 的效果，而并非是在 `pretrain` 过程中训练得到 `Chain of Thought` 内置能力的 o1 模型。
 
@@ -53505,7 +53522,7 @@ python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/qwen/Qwen2
 
 加载完毕后出现如下信息说明服务成功启动
 
-![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/03-3.png)
+![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/03-3.png)
 
 
 
@@ -53517,17 +53534,17 @@ streamlit run /root/autodl-tmp/app_qwen.py --server.address 127.0.0.1 --server.p
 
 在本地浏览器中打开链接 http://127.0.0.1:6004/ ，即可进入部署的 `Streamlit` 界面。运行效果如下：
 
-![06-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/06-4.png)
+![06-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/06-4.png)
 
 我们可以尝试示例中的问题，`strawberry中有多少个字母r？` 来让实现了推理链的 `Qwen2.5-7B-Instruct` 给出推理结果
 
-![06-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/06-5.png)
+![06-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/06-5.png)
 
 我们可以观察到经过4步推理和思考，最终的推理结果是**正确的**，且总推理耗时2还是很长的，这也符合了 o1 模型的基本特征，用推理时间的增加换取更高的推理准确率。
 
 **说明：**有读者可能会认为这个问题根本没有难度，但是实际上对于现阶段的大语言模型来说，很少有能够回答正确的，比如我们可以回到 [04-Qwen2.5-7B-Instruct WebDemo 部署](./04-Qwen2_5-7B-Instruct WebDemo部署.md) 来尝试一下提问相同的问题，最后得到的结果显然是**错误的**。
 
-![06-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/06-6.png)
+![06-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/06-6.png)
 
 ### 07-Qwen2.5-7B-Instruct Lora 微调 SwanLab可视化记录版
 
@@ -53550,7 +53567,7 @@ Lora 是一种高效微调方法，深入了解其原理可参见博客：[知�
 
 #### 👋 SwanLab简介
 
-![07-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-1.jpg)
+![07-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-1.jpg)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向AI研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在SwanLab上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -53590,7 +53607,7 @@ pip install swanlab==0.3.23
 
 > HF README：在中国，法律智能系统需要结合各种能力，包括法律文本理解和生成。为了实现这一目标，我们构建了一个高质量的监督微调数据集，名为DISC-Law-SFT，涵盖了不同的法律场景，如法律信息提取、法律判决预测、法律文件摘要和法律问题回答。DISC-Law-SFT包括两个子集，DISC-Law-SFT-Pair和DISC-Law-SFT-Triplet。前者旨在向LLM引入法律推理能力，而后者有助于增强模型利用外部法律知识的能力。
 
-![07-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-2.png)
+![07-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-2.png)
 
 在本节的任务中，我们主要使用其中的 [DISC-Law-SFT-Pair-QA-released](https://huggingface.co/datasets/ShengbinYue/DISC-Law-SFT/blob/main/DISC-Law-SFT-Pair-QA-released.jsonl) 子集，并对它进行格式调整，组合成如下格式的json文件：
 
@@ -53680,7 +53697,7 @@ trainer = Trainer(
 
 首次使用SwanLab，需要先在[官网](https://swanlab.cn)注册一个账号，然后在用户设置页面复制你的API Key，然后在训练开始提示登录时粘贴即可，后续无需再次登录：
 
-![07-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-3.png)
+![07-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-3.png)
 
 更多用法可参考[快速开始](https://docs.swanlab.cn/zh/guide_cloud/general/quick-start.html)、[Transformers集成](https://docs.swanlab.cn/zh/guide_cloud/integration/integration-huggingface-transformers.html)。
 
@@ -53892,22 +53909,22 @@ swanlab.finish()
 
 看到下面的进度条即代表训练开始：
 
-![07-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-4.png)
+![07-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-4.png)
 
 
 #### 💻 训练结果演示
 
-![07-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-5.png)
+![07-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-5.png)
 
 从图表中我们可以看到，lr的下降策略是线性下降，loss随epoch呈现下降趋势，而grad_norm则在上升。这种形态往往反映了模型有过拟合的风险，训练不要超过2个epoch。
 
 在`Prediction`图表中记录着每个epoch的模型输出结果，可以直观看到在微调过程中，模型对同一输入文本的输出变化：
 
 没有被微调的模型：
-![07-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-6.png)
+![07-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-6.png)
 
 微调后：
-![07-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-7.png)
+![07-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-7.png)
 
 可以看到Lora微调后的模型，在回答的风格上要更贴近数据集，更符合预期。
 
@@ -53918,7 +53935,7 @@ swanlab.finish()
 
 这里我们补充一组实验，探究同一个数据集的lora微调任务，不同规模大小的模型的表现。
 
-![07-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-8.png)
+![07-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-8.png)
 
 可以看到，越大规模的模型，loss明显要越低，反映了模型的学习能力。
 
@@ -53926,7 +53943,7 @@ swanlab.finish()
 
 使用4张A100 40GB显卡，batch size为4，gradient accumulation steps为4，训练2个epoch的用时为29分钟6秒。
 
-![07-9](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/07-9.png)
+![07-9](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/07-9.png)
 
 ### Qwen2.5
 
@@ -53944,7 +53961,7 @@ swanlab.finish()
 
 以下为 Qwen2.5 系列模型的详细信息。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2.5/images/0-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2.5/images/0-1.png)
 
 ### 01-Qwen2-7B-Instruct FastApi 部署调用
 
@@ -53952,12 +53969,12 @@ swanlab.finish()
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu20.04)-->12.1（11.3 版本以上的都可以）。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-1.png)
 
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示，然后打开其中的终端，开始环境配置、模型下载和运行演示。
-![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-2.png)
-<!-- ![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-3.png) -->
+![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-2.png)
+<!-- ![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-3.png) -->
 
 pip 换源加速下载并安装依赖包
 
@@ -54000,7 +54017,7 @@ model_dir = snapshot_download('qwen/Qwen2-7B-Instruct', cache_dir='/root/autodl-
 
 在 /root/autodl-tmp 路径下新建 api.py 文件并在其中输入以下内容，粘贴代码后请及时保存文件。
 AutoDL开放端口配置方法写在本项目中General-Setting目录，首次使用请参考该文档，配置方法如下图所示。
-![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-4.png)
+![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-4.png)
 下面的代码有很详细的注释，大家如有不理解的地方，欢迎提出 issue。
 
 ```python
@@ -54087,7 +54104,7 @@ python /root/autodl-tmp/api.py
 
 加载完毕后出现如下信息说明成功。
 
-![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-5.png)
+![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-5.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -54096,7 +54113,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -H 'Content-Type: application/json' \
      -d '{"prompt": "你好"}'
 ```
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-6.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-6.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -54120,7 +54137,7 @@ if __name__ == '__main__':
 {"response":"你好！很高兴能为你提供帮助。有什么问题我可以回答或者协助你完成吗？","status":200,"time":"2024-06-07 12:24:31"}
 ```
 
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-7.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-7.png)
 
 ### 02-Qwen2-7B-Instruct Langchain 接入
 
@@ -54128,7 +54145,7 @@ if __name__ == '__main__':
 
 在 autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.1.0-->3.10(ubuntu20.04)-->12.1
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/01-1.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/01-1.png)
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
 pip 换源加速下载并安装依赖包
@@ -54225,7 +54242,7 @@ llm = Qwen2_LLM(mode_name_or_path = "/root/autodl-tmp/qwen/Qwen2-7B-Instruct")
 print(llm("你是谁"))
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/02-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/02-1.png)
 
 ### 03-Qwen2-7B-Instruct WebDemo部署
 
@@ -54233,15 +54250,15 @@ print(llm("你是谁"))
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu20.04)-->12.1（11.3 版本以上的都可以）。
 
-![03-0](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-0.png)
+![03-0](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-0.png)
 
-![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-1.png)
+![03-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-1.png)
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示，然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
-![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-2.png)
+![03-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-2.png)
 
-![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-3.png)
+![03-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-3.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -54264,9 +54281,9 @@ pip install transformers_stream_generator==0.0.4
 
 部署好后的终端如下
 
-![03-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-4.png)
+![03-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-4.png)
 
-![03-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-5.png)
+![03-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-5.png)
 
 #### 模型下载
 
@@ -54274,11 +54291,11 @@ pip install transformers_stream_generator==0.0.4
 
 在 /root/autodl-tmp 路径下新建 download.py 文件并在其中输入以下内容，粘贴代码后记得保存文件，如下图所示。
 
-![03-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-6.png)
+![03-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-6.png)
 
-![03-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-7.png)
+![03-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-7.png)
 
-![03-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-8.png)
+![03-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-8.png)
 
 download.py代码如下
 
@@ -54295,17 +54312,17 @@ model_dir = snapshot_download('qwen/Qwen2-7B-Chat', cache_dir='/root/autodl-tmp'
 python /root/autodl-tmp/download.py
 ```
 
-![03-9](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-9.png)
+![03-9](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-9.png)
 
-![03-10](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-10.png)
+![03-10](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-10.png)
 
 #### 代码准备
 
 在`/root/autodl-tmp`路径下新建 `chatBot.py` 文件并在其中输入以下内容，粘贴代码后记得保存文件。下面的代码有很详细的注释，大家如有不理解的地方，欢迎提出issue。
 
-![03-11](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-11.png)
+![03-11](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-11.png)
 
-![03-12](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-12.png)
+![03-12](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-12.png)
 
 chatBot.py代码如下
 
@@ -54382,21 +54399,21 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 点击自定义服务
 
-![image-20240607213511771](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-13.png)
+![image-20240607213511771](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-13.png)
 
 点开linux
 
-![image-20240607213618838](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-14.png)
+![image-20240607213618838](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-14.png)
 
 然后win+R打开powershell
 
-![image-20240607213655624](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-15.png)
+![image-20240607213655624](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-15.png)
 
 输入ssh与密码，按下回车至这样即可
 
-![image-20240607213844040](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-16.png)
+![image-20240607213844040](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-16.png)
 
-在浏览器中打开链接 http://localhost:6006/ ，即可看到聊天界面。运行效果如下：![03-13](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/03-17.png)
+在浏览器中打开链接 http://localhost:6006/ ，即可看到聊天界面。运行效果如下：![03-13](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/03-17.png)
 
 ### 04-Qwen2-7B-Instruct vLLM 部署调用
 
@@ -54416,19 +54433,19 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 在 `AutoDL` 平台中租赁一个 3090 等 24G 显存大小的容器实例，镜像选择如下 `PyTorch`→`2.1.0`→`3.10(ubuntu22.04)`→`12.1`
 
-![fig4-11](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-11.png)
+![fig4-11](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-11.png)
 
 接下来打开本地设备终端使用 `ssh` 的方式访问，在终端中依次复制登录指令和密码完成登录
 
-![fig4-12](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-12.png)
+![fig4-12](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-12.png)
 
 `ssh` 登录成功后的界面如图所示👇
 
-![fig4-13](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-13.png)
+![fig4-13](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-13.png)
 
 或者也可以直接打开 `AutoDL` 网页端的快捷工具中选择 `JupyterLab` 并在其中点击终端打开（这种方式不需要验证🫠）
 
-![fig4-14](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-14.png)
+![fig4-14](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-14.png)
 
 接下来开始环境配置、模型下载和运行演示 ~
 
@@ -54556,7 +54573,7 @@ Prompt: '你好，帮我介绍一下什么时大语言模型。', Generated text
 Prompt: '可以给我将一个有趣的童话故事吗？', Generated text: ' 当然可以。这是一个关于勇敢的小猫头鹰的主题的童话故事：\n\n从前，在一片宁静的森林深处，住着一个聪明而勇敢的小猫头鹰。 它的名字叫迈克。每天，它都会在夜色中穿梭，寻找食物和学习更多的生存之道。它的家是一个它自己制作的巨大鸟巢，挂在一片松树的高枝上。\n\n一天夜里，森林受到了威胁，因为一只贪婪的老母狼 叛领了一队强盗在他的领地打劫。所有动物都陷入了恐慌，胆小的们躲在家里不敢出来，而胆大的动物们则是四处逃难。但是，没有一只动物敢于挑战母狼。\n\n作为勇敢和智慧的象征，小猫头鹰迈克决 定挺身而出。它认识到单靠野兽的力量是无法对抗母狼及其随从的，但是凭借智慧与策略，它或许可以找到一条解决方案。\n\n不日，迈克带着一个大胆的计划回到了森林。它宣布，所有的生物都将暂时 放下彼此之间的争斗，携手合作对抗这场危机。为了做到这一点，迈克将动物们聚集在一起，让迷人的动物学者白鹤教授教授所有生物如何彼此沟通、理解，并动员各具专业能力的动物，如挖掘专家老鼠 、电子设备专家松鼠制作无线电来秘密向森林里的其他动物发送求助信息。\n\n计划逐渐展开，动物们开始有了防范意识，并在夜晚骚动的女狼群不知道任何人计划的时候做出了各种有效的防御。动物中 个个都贡献了他们的力量。兔子与貘堵住了几个重要的入口，灵巧的松鼠们则收集了大量的浆果和营养物质，以供整个森林的动物们补充能量。\n\n最后，在一场夜里的明智逮捕行动之后，迈克的小猫头 鹰巧妙地通过其较好的夜视和听力，联合瞳熊和狮子成功的将贪婪的老母狼及其共犯赶出了森林。\n\n消息遍传，所有动物都对小猫头鹰的智慧，勇敢以及作为团队领袖的力量表示了敬意。他们现在紧紧 团结在了一起，建立了和谐而有尊严的社群。\n\n从此，森林中充满了欢声笑语，动物们和小猫头鹰迈克一起快乐地生活在和平与和谐中，展现出团结与智慧的伟大力量。这则故事教会我们，当我们团结 一致，敢于面对困难，发挥创造力和共同努力时，没有什么不可能克服的。'
 ```
 
-![fig4-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-1.png)
+![fig4-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-1.png)
 
 
 
@@ -54583,7 +54600,7 @@ python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/qwen/Qwen2
 
 加载完毕后出现如下信息说明服务成功启动
 
-![fig4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-2.png)
+![fig4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-2.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -54625,7 +54642,7 @@ curl http://localhost:8000/v1/models
 }
 ```
 
-![fig4-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-3.png)
+![fig4-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-3.png)
 
 - 使用 `curl` 命令测试 `OpenAI Completions API`
 
@@ -54666,7 +54683,7 @@ curl http://localhost:8000/v1/completions \
 }
 ```
 
-![fig4-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-4.png)
+![fig4-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-4.png)
 
 - 用 `Python` 脚本请求 `OpenAI Completions API`
 
@@ -54695,7 +54712,7 @@ print(completion.choices[0].message)
 ChatCompletionMessage(content='你好！很高兴为你提供帮助。有什么我可以为你做的吗？', role='assistant', function_call=None, tool_calls=None)
 ```
 
-![fig4-5](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-5.png)
+![fig4-5](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-5.png)
 
 - 用 `curl` 命令测试 `OpenAI Chat Completions API`
 
@@ -54740,7 +54757,7 @@ curl http://localhost:8000/v1/chat/completions \
 }
 ```
 
-![fig4-6](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-6.png)
+![fig4-6](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-6.png)
 
 - 用 `Python` 脚本请求 `OpenAI Chat Completions API`
 
@@ -54772,10 +54789,10 @@ print(chat_outputs)
 ChatCompletion(id='cmpl-6f3d64194d1949cca6f7df3e1e36d887', choices=[Choice(finish_reason='stop', index=0, logprobs=None, message=ChatCompletionMessage(content='你好！很高兴能与你交流。有什么问题或需要帮助的吗？', role='assistant', function_call=None, tool_calls=None), stop_reason=None)], created=1717737288, model='Qwen2-7B-Instruct', object='chat.completion', system_fingerprint=None, usage=CompletionUsage(completion_tokens=17, prompt_tokens=20, total_tokens=37))
 ```
 
-![fig4-10](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-10.png)
+![fig4-10](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-10.png)
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息😊
-![fig4-7](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-7.png)
+![fig4-7](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-7.png)
 
 
 
@@ -54818,7 +54835,7 @@ python benchmark_throughput.py \
 Throughput: 7.68 requests/s, 1474.75 tokens/s
 ```
 
-![fig4-8](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-8.png)
+![fig4-8](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-8.png)
 
 
 
@@ -54842,7 +54859,7 @@ python benchmark_throughput.py \
 Throughput: 5.73 requests/s, 1100.57 tokens/s
 ```
 
-![fig4-9](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/images/fig4-9.png)
+![fig4-9](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/images/fig4-9.png)
 
 
 
@@ -54861,7 +54878,7 @@ Throughput: 5.73 requests/s, 1100.57 tokens/s
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Qwen2-7B-Instruct 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2/05-Qwen2-7B-Instruct%20Lora.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2/05-Qwen2-7B-Instruct%20Lora.ipynb) 文件，来让大家更好的学习。
 
 #### 模型下载
 
@@ -54903,7 +54920,7 @@ MAX_JOBS=8 pip install flash-attn --no-build-isolation
 
 > 注意：flash-attn 安装会比较慢，大概需要十几分钟。
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -55134,7 +55151,7 @@ def forward(self, hidden_states: torch.Tensor, grid_thw: torch.Tensor, **kwargs)
 ```
 
 特征成抽取流程图：
-![特征成抽取流程图](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-01.png)
+![特征成抽取流程图](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-01.png)
 
 ##### 特征注入
 代码详解：
@@ -55179,7 +55196,7 @@ def _deepstack_process(
 
 视觉特征注入流程图：
 
-![视觉特征注入流程图](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-02.png)
+![视觉特征注入流程图](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-02.png)
 
 ### 02-Qwen3-VL-4B-Instruct FastApi 部署调用
 
@@ -55201,7 +55218,7 @@ pytorch 2.8.0
 
 本教程基于**RTX 4090**显卡进行部署，该显卡具有24GB显存，完全满足Qwen3-VL-4B-Instruct模型的运行需求。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-1.png)
 
 ##### 环境安装
 首先 `pip` 换源加速下载并安装依赖包
@@ -55219,7 +55236,7 @@ pip install av==13.1.0
 pip install qwen-vl-utils
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-2.png)
 
 #### 模型下载
 
@@ -55235,7 +55252,7 @@ model_dir = snapshot_download('Qwen/Qwen3-VL-4B-Instruct', cache_dir='/root/auto
 
 > 注意：请记得修改 `cache_dir` 为你自己的模型下载路径。建议使用 `/root/autodl-fs` 目录，这是持久化存储目录，重启机器后数据不会丢失。Qwen3-VL-4B-Instruct模型实际大小约为**9.2GB**（包含所有配置文件和权重文件），下载时间根据网络速度而定。
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-3.png)
 
 #### 代码准备
 
@@ -55402,7 +55419,7 @@ INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-4.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-4.png)
 
 ##### 测试API服务
 
@@ -55559,7 +55576,7 @@ if __name__ == "__main__":
 
 执行后得到的返回结果如下所示：
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-5.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-5.png)
 
 
 #### 常见问题
@@ -55743,7 +55760,7 @@ if __name__ == "__main__":
 python api_server_qwen3vl_video.py
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-6.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-6.png)
 
 #### 视频问答测试
 
@@ -55875,7 +55892,7 @@ if __name__ == "__main__":
 python test_video_api.py
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/01-7.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/01-7.png)
 
 ### 04-Qwen3-VL-4B-Instruct-vLLM
 
@@ -55935,15 +55952,15 @@ print(f"模型下载完成，保存路径为：{model_dir}")
 
 #### **模型简介**
 
-![fig-4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/fig-4-5.jpg)
+![fig-4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/fig-4-5.jpg)
 
 `Qwen3-VL-4B-Instruct` 是[Qwen3-VL](https://www.modelscope.cn/collections/Qwen3-VL-5c7a94c8cb144b)系列中的视觉语言模型，有着优秀的文本理解和生成能力、视觉感知和推理能力以及空间和视频动态理解能力。
 评测结果表明，该模型在STEM、VQA、OCR、视频理解、智能体等多个任务中与`GPT-5-Mini`和`Cluade-4-Sonnet`相媲美。
 另外，该模型是非推理模型，如果想要体验更强且带有thinking mode的模型，可以下载同尺寸的[Qwen3-VL-30B-A3B-Thinking](https://www.modelscope.cn/models/Qwen/Qwen3-VL-30B-A3B-Thinking)或者更大的旗舰模型[Qwen3-VL-235B-A22B-Thinking](https://www.modelscope.cn/models/Qwen/Qwen3-VL-235B-A22B-Thinking-FP8)。
 
 
-![fig-4-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/fig-4-1.jpg)
-![fig-4-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/fig-4-4.jpg)
+![fig-4-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/fig-4-1.jpg)
+![fig-4-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/fig-4-4.jpg)
 
 
 
@@ -55975,7 +55992,7 @@ CUDA_VISIBLE_DEVICES=0 python -m vllm.entrypoints.openai.api_server \
 
 成功启动后，你将看到 `Application startup complete` 的输出如图：
 
-![fig-4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/fig-4-2.png)
+![fig-4-2](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/fig-4-2.png)
 
 我们通过上述 vLLM 启动的服务兼容 OpenAI 接口，因此可以很方便地通过 Python 的 OpenAI 库进行调用。下面我们通过日常问答，图片描述和视频推理的实际案例来测试 `Qwen3-VL-4B-Instruct` 的能力。
 
@@ -56068,7 +56085,7 @@ This is a heartwarming and serene photograph capturing a tender moment between a
 
 `I love Qwen3-VL-4B-Instruct` → `tcurtsnI-B4-LV-3newQ evol I`
 
-经过人工检验，这两个问题 `Qwen3-VL-4B-Instruct` 的回复都挺不错的，倒叙句子完全正确，图片描述非常详尽清晰且符合原图。同样的图片描述对比 `Qwen2-VL` 的测试结果可见 [self-llm Qwen2-VL-2B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen2-VL/01-Qwen2-VL-2B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md?plain=1#L180)。
+经过人工检验，这两个问题 `Qwen3-VL-4B-Instruct` 的回复都挺不错的，倒叙句子完全正确，图片描述非常详尽清晰且符合原图。同样的图片描述对比 `Qwen2-VL` 的测试结果可见 [self-llm Qwen2-VL-2B-Instruct FastApi 部署调用](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen2-VL/01-Qwen2-VL-2B-Instruct%20FastApi%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md?plain=1#L180)。
 
 | 评估维度               | Qwen3-VL-4B-Instruct                                         | Qwen2-VL-2B-Instruct                                         |
 | ---------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -56085,7 +56102,7 @@ This is a heartwarming and serene photograph capturing a tender moment between a
 
 输入视频预览如下：
 
-![fig-4-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/fig-4-3.gif)
+![fig-4-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/fig-4-3.gif)
 
 ```python
 import torch
@@ -56236,14 +56253,14 @@ Qwen3-VL在文本理解和生成、视觉感知和推理、扩展的上下文长
 
 确保你的电脑上至少有一张英伟达显卡，并已安装好了CUDA环境。本次的训练的模型如果你选择的是Qwen/Qwen3-VL-30B-A3B-Instruct，那么是比较大的，需要大概124GB的显存，建议用两张H20才能够完成本次实验。
 
-![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-1-1.png)
+![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-1-1.png)
 
 如果计算资源有限，建议使用 Qwen3-VL-4B-Instruct 完成本次实验，只需要一张 24 GB 的显卡即可完成本次实验。
-![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-1-2.png)
+![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-1-2.png)
 
 安装Python（版本>=3.12）以及能够调用CUDA加速的PyTorch，镜像采用 Pytorch2.8.0 Python3.12 CUDA12.8。
 
-![Qwen3模型](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-2.png)
+![Qwen3模型](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-2.png)
 
 安装与Qwen3-VL微调相关的第三方库，可以使用以下命令：
 
@@ -56300,7 +56317,7 @@ linxy/LaTeX_OCR是一个开源数据集，里面有五个数据集。
 
 你可以去源数据集的页面查看数据集的子集，比如下图显示的就是数据集的各个子集字段名。
 每个数据集基本都是只有两个字段，比如`text`和`image`。
-![数据集的子集](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-3.png)
+![数据集的子集](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-3.png)
 
 我们可以使用下面的代码进行数据集的加载。
 
@@ -56413,11 +56430,11 @@ trainer = Trainer(
 
 登录完成之后的页面是下图所示的样子。
 
-![SwanLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-4.png)
+![SwanLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-4.png)
 
 点击其中一个，你可以看到具体的实验训练详情。
 
-![实验](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-5.png)
+![实验](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-5.png)
 
 点击其中一个就会显示具体的loss变化，还有其他的一些指标。当然，SwanLab还有其他的指标可以进行监控，你可以去官网的文档中查看。
 
@@ -56430,7 +56447,7 @@ SWAN_LAB=你的API Key
 ```
 
 其中api_key可以在下面这个图中显示的位置上获取。
-![api key获取](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-6.png)
+![api key获取](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-6.png)
 
 #### Lora 简介
 
@@ -57089,7 +57106,7 @@ test_split = ds["test"].select(range(NUM_TEST_SAMPLES))
 
 下面的图是`Qwen/Qwen3-VL-30B-A3B-Instruct`模型微调图表，使用的batch size为8。
 
-![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-7-1.png)
+![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-7-1.png)
 
 从图的效果看，loss基本都处于一个稳定下降的状态，证明我们的训练效果是在拟合数据集的。
 
@@ -57097,11 +57114,11 @@ test_split = ds["test"].select(range(NUM_TEST_SAMPLES))
 
 下面的图是`Qwen/Qwen3-VL-4B-Instruct`模型微调图表，batch size为1。
 
-![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-7-2.png)
+![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-7-2.png)
 
 下面的图是`qwen/Qwen3-VL-4B-Instruct`模型微调图表，batch size为8。
 
-![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-7-3.png)
+![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-7-3.png)
 
 ##### 微调后模型效果展示
 
@@ -57109,23 +57126,23 @@ test_split = ds["test"].select(range(NUM_TEST_SAMPLES))
 
 微调前后模型效果对比1，GT为真值，Base为基础模型，LoRA为微调后的模型。
 
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-8.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-8.png)
 
 微调前后模型效果对比2。
 
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-9.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-9.png)
 微调前后模型效果对比3。
 
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-10.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-10.png)
 
 ###### Qwen/Qwen3-VL-4B-Instruct
 
 微调前后模型效果对比1，这里是使用batch size为1，训练出来的效果，可以看到这里是较差的提取效果。
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-10-1.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-10-1.png)
 
 微调前后模型效果对比2，这里是使用batch size为8，训练出来的效果，可以看到效果比之前好很多。
 
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-10-2.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-10-2.png)
 
 ###### 总结
 
@@ -57157,19 +57174,19 @@ test_split = ds["test"].select(range(NUM_TEST_SAMPLES))
 
 #### 补充模型训练信息
 
-![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-11.png)
+![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-11.png)
 
-![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-12.png)
+![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-12.png)
 
-![环境信息](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-13.png)
+![环境信息](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-13.png)
 
-![系统硬件](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-14.png)
+![系统硬件](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-14.png)
 
-![卡片](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-15.png)
+![卡片](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-15.png)
 
 #### 常见错误解决办法
 
-![numpy报错](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-16.png)
+![numpy报错](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-16.png)
 如果遇到上图所示的错误，也就是：
 
 ```bash
@@ -57235,14 +57252,14 @@ Qwen3-VL在文本理解和生成、视觉感知和推理、扩展的上下文长
 
 确保你的电脑上至少有一张英伟达显卡，并已安装好了CUDA环境。本次的训练的模型如果你选择的是Qwen/Qwen3-VL-30B-A3B-Instruct，那么是比较大的，需要大概124GB的显存，建议用两张H20才能够完成本次实验。
 
-![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-1-1.png)
+![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-1-1.png)
 
 如果计算资源有限，建议使用 Qwen3-VL-4B-Instruct 完成本次实验，只需要一张 24 GB 的显卡即可完成本次实验。
-![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-1-2.png)
+![使用的显卡](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-1-2.png)
 
 安装Python（版本>=3.12）以及能够调用CUDA加速的PyTorch，镜像采用 Pytorch2.8.0 Python3.12 CUDA12.8。
 
-![Qwen3模型](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-2.png)
+![Qwen3模型](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-2.png)
 
 安装与Qwen3-VL微调相关的第三方库，可以使用以下命令：
 
@@ -57299,7 +57316,7 @@ linxy/LaTeX_OCR是一个开源数据集，里面有五个数据集。
 
 你可以去源数据集的页面查看数据集的子集，比如下图显示的就是数据集的各个子集字段名。
 每个数据集基本都是只有两个字段，比如`text`和`image`。
-![数据集的子集](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-3.png)
+![数据集的子集](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-3.png)
 
 我们可以使用下面的代码进行数据集的加载。
 
@@ -57412,11 +57429,11 @@ trainer = Trainer(
 
 登录完成之后的页面是下图所示的样子。
 
-![SwanLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-4.png)
+![SwanLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-4.png)
 
 点击其中一个，你可以看到具体的实验训练详情。
 
-![实验](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-5.png)
+![实验](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-5.png)
 
 点击其中一个就会显示具体的loss变化，还有其他的一些指标。当然，SwanLab还有其他的指标可以进行监控，你可以去官网的文档中查看。
 
@@ -57429,7 +57446,7 @@ SWAN_LAB=你的API Key
 ```
 
 其中api_key可以在下面这个图中显示的位置上获取。
-![api key获取](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-6.png)
+![api key获取](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-6.png)
 
 #### Lora 简介
 
@@ -58060,7 +58077,7 @@ NUM_TEST_SAMPLES = 5 # 是使用的测试样本数
 
 下面的图是`Qwen/Qwen3-VL-30B-A3B-Instruct`模型微调图表，使用的batch size为8。
 
-![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-7-1.png)
+![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-7-1.png)
 
 从图的效果看，loss基本都处于一个稳定下降的状态，证明我们的训练效果是在拟合数据集的。
 
@@ -58068,11 +58085,11 @@ NUM_TEST_SAMPLES = 5 # 是使用的测试样本数
 
 下面的图是`Qwen/Qwen3-VL-4B-Instruct`模型微调图表，batch size为1。
 
-![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-7-2.png)
+![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-7-2.png)
 
 下面的图是`qwen/Qwen3-VL-4B-Instruct`模型微调图表，batch size为8。
 
-![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-7-3.png)
+![模型微调图表](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-7-3.png)
 
 ##### 微调后模型效果展示
 
@@ -58080,22 +58097,22 @@ NUM_TEST_SAMPLES = 5 # 是使用的测试样本数
 
 微调前后模型效果对比1。
 
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-8.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-8.png)
 
 微调前后模型效果对比2。
 
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-9.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-9.png)
 微调前后模型效果对比3。
 
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-10.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-10.png)
 
 ###### Qwen/Qwen3-VL-4B-Instruct
 
 微调前后模型效果对比1，这里是使用batch size为1，训练出来的效果，可以看到这里是较差的提取效果。
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-10-1.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-10-1.png)
 
 微调前后模型效果对比2，这里是使用batch size为8，训练出来的效果，可以看到效果比之前好很多。
-![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-10-2.png)
+![微调前后模型效果对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-10-2.png)
 
 ###### 总结
 
@@ -58121,19 +58138,19 @@ NUM_TEST_SAMPLES = 5 # 是使用的测试样本数
 
 #### 补充模型训练信息
 
-![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-11.png)
+![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-11.png)
 
-![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-12.png)
+![GPU使用情况](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-12.png)
 
-![环境信息](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-13.png)
+![环境信息](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-13.png)
 
-![系统硬件](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-14.png)
+![系统硬件](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-14.png)
 
-![卡片](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-15.png)
+![卡片](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-15.png)
 
 #### 常见错误解决办法
 
-![numpy报错](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3-VL/images/05-16.png)
+![numpy报错](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3-VL/images/05-16.png)
 如果遇到上图所示的错误，也就是：
 
 ```bash
@@ -58268,7 +58285,7 @@ vllm serve /root/autodl-tmp/Qwen/Qwen3.5-4B \
 
 启动过程中会打印大量日志，关键的实测启动日志如下（vLLM 识别出 `Qwen3_5ForConditionalGeneration` 架构，并为线性注意力层选用 GDN 算子）：
 
-![vLLM 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/images/01-vllm-startup.png)
+![vLLM 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/images/01-vllm-startup.png)
 
 对应的关键日志行（已去除颜色码）：
 
@@ -58397,7 +58414,7 @@ python vllm_openai_chat_completions.py
 
 在请求处理过程中，`API` 后端会持续打印对应的日志与统计信息（吞吐、显存占用等），便于观测服务状态。实测的运行时日志如下：
 
-![vLLM 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/images/01-vllm-runtime.png)
+![vLLM 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/images/01-vllm-runtime.png)
 
 ```bash
 (EngineCore) INFO [core.py:306] init engine (profile, create kv cache, warmup model) took 286.39 s (compilation: 48.51 s)
@@ -58589,7 +58606,7 @@ python3 -m sglang.launch_server \
 
 启动过程中会打印大量日志，关键的实测启动日志如下（SGLang 识别出 `Qwen3_5ForConditionalGeneration`，并为混合架构的线性注意力层选用 Triton GDN 算子）：
 
-![SGLang 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/images/02-sglang-startup.png)
+![SGLang 启动日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/images/02-sglang-startup.png)
 
 对应的关键日志行（已去除颜色码）：
 
@@ -58722,7 +58739,7 @@ print(response.choices[0].message.content)
 
 在请求处理过程中，SGLang 后端会持续打印解码批次的统计信息（运行请求数、token 用量、生成吞吐等）。实测运行时日志如下：
 
-![SGLang 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/images/02-sglang-runtime.png)
+![SGLang 运行时日志](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/images/02-sglang-runtime.png)
 
 ```bash
 [20:53:40] INFO:     127.0.0.1:34422 - "POST /v1/chat/completions HTTP/1.1" 200 OK
@@ -58798,7 +58815,7 @@ print(response.choices[0].message.content)
 
 ### 03-Qwen3.5-4B-LoRA及SwanLab可视化记录
 
-> 本教程配套 notebook：[03-Qwen3.5-4B-LoRA.ipynb](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3.5/03-Qwen3.5-4B-LoRA.ipynb)
+> 本教程配套 notebook：[03-Qwen3.5-4B-LoRA.ipynb](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3.5/03-Qwen3.5-4B-LoRA.ipynb)
 
 #### Qwen3.5-4B 简介
 
@@ -58894,7 +58911,7 @@ print(f"模型下载完成，保存路径为：{model_dir}")
 }
 ```
 
-本教程使用的甄嬛对话示例微调数据集位于 [/dataset/huanhuan.json](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)（共 3729 条），数据格式为 `instruction / input / output` 的 Alpaca 格式。
+本教程使用的甄嬛对话示例微调数据集位于 [/dataset/huanhuan.json](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)（共 3729 条），数据格式为 `instruction / input / output` 的 Alpaca 格式。
 
 #### 数据准备
 
@@ -59200,7 +59217,7 @@ print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 
 #### Qwen3 模型结构详解
 
-![Qwen3 模型结构](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/01-01.png)
+![Qwen3 模型结构](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/01-01.png)
 
 ##### 主干网络
 大部分和Qwen2没有变化，可以参照：[https://github.com/datawhalechina/tiny-universe/tree/main/content/Qwen-blog](https://github.com/datawhalechina/tiny-universe/tree/main/content/Qwen-blog)
@@ -59266,7 +59283,7 @@ self.experts = nn.ModuleList(
 ```
 
 Hidden States经过线性层后输出到Gate，Gate的输出是一个形状为(batch_size, seq_len, num_experts)的张量，其中每个元素表示对应位置的输入应该分配给哪个专家的概率。在每个专家计算完成后，将结果加权求和得到最终的输出。
-![MoE结构](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/01-02.png)
+![MoE结构](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/01-02.png)
 
 MoE计算过程代码解读：
 ```python
@@ -59288,7 +59305,7 @@ for expert_idx in range(self.num_experts):
 ##### MoeAttention改进
 
 ##### SparseMoeBlock
-![共享专家机制对比](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/01-03.png)
+![共享专家机制对比](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/01-03.png)
 
 在 `Qwen3MoeSparseMoeBlock` 中，去除了 `Qwen2MoeSparseMoeBlock` 中的共享专家机制，简化了模型的结构。在 `Qwen2` 中，每次都使用一个共享的专家网络来处理输入，增加了计算的复杂性和额外的参数。而在 `Qwen3` 中，去除了共享专家部分，模型只依赖于通过门控机制选择的专家进行计算，从而减少了不必要的计算步骤和资源消耗。`Qwen3` 的计算更加高效，避免了不必要的冗余操作，可以提升整体的性能和速度。
 
@@ -59509,7 +59526,7 @@ VLLM_USE_MODELSCOPE=true vllm serve /root/autodl-tmp/Qwen/Qwen3-8B --served-mode
 
 加载完毕后出现如下信息说明服务成功启动
 
-![02-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/02-01.png)
+![02-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/02-01.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -59701,7 +59718,7 @@ ChatCompletion(id='chatcmpl-301a933793e44f1abc01483a52a076a4', choices=[Choice(f
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息:
 
-![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/02-02.png)
+![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/02-02.png)
 
 ### 03-Qwen3-7B-Instruct Windows LMStudio 部署
 #### 1.引言
@@ -59728,7 +59745,7 @@ ChatCompletion(id='chatcmpl-301a933793e44f1abc01483a52a076a4', choices=[Choice(f
 
 进入LM Studio官网https://lmstudio.ai/，点击download即可。
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-01.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-01.png)
 
 安装只需按照步骤点击下一步即可~
 
@@ -59740,7 +59757,7 @@ ChatCompletion(id='chatcmpl-301a933793e44f1abc01483a52a076a4', choices=[Choice(f
 2. 输入deepseek，找到Qwen3-8B版本，选择绿色小火箭模型即可。（简单介绍一下，LM Studio会根据你电脑配置推荐模型，如果是绿色火箭用起来体验会非常丝滑，没有火箭体验就比较缓慢，如果是红色说明完全没法运行）
 3. 选择好后点击右下角下载即可
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-02.png)![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-03.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-02.png)![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-03.png)
 
 ##### 2.3 离线安装
 
@@ -59748,11 +59765,11 @@ ChatCompletion(id='chatcmpl-301a933793e44f1abc01483a52a076a4', choices=[Choice(f
 
 1. 按下图找到LM Studio的模型存储地址
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-04.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-04.png)
 
 2. 在\lmstudio-community目录下创建Qwen3-8B-GGUF文件夹
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-05.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-05.png)
 
 3. 进入魔搭社区下载对应的模型文件，下面是跳转链接：
 
@@ -59760,25 +59777,25 @@ https://www.modelscope.cn/models/unsloth/Qwen3-8B-GGUF/files
 
 因为我电脑是4070ti可以运行所有模型，我选择Q8量化的对应文件：Qwen3-8B-Q8_0.gguf，大家如果是8G显存推荐使用Q4（Qwen3-8B-Q4_K_M.gguf）或Q3（Qwen3-8B-Q3_K_M.gguf）对应的模型。
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-06.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-06.png)
 
 4. 下载文件并存入Qwen3-8B-GGUF文件夹之下
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-07.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-07.png)
 
 5. 打开刚才的LM Studio界面能看到模型已经成功上传
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-08.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-08.png)
 
 ##### 2.4 模型测试
 
 1. 先点击黄色对话标签，然后点击“Select a model to load”（选择一个模型启动），下拉使用Qwen3-8b。
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-09.png)![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-10.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-09.png)![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-10.png)
 
 2. 当然你可以通过这样对话的方式快速使用Qwen3模型啦~
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-11.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-11.png)
 
 #### 3. 调用本地Qwen3 api
 
@@ -59794,15 +59811,15 @@ https://www.modelscope.cn/models/unsloth/Qwen3-8B-GGUF/files
 
 1. 打开绿色的terminal模块，然后点击Setting开始设置，打开Serve on Local Network即可。
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-12.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-12.png)
 
 2. 然后选择并启动模型。
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-13.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-13.png)
 
 3. 查看右侧区域中，可以看到当前的模型名称和地址，划重点等会要用哦~
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/03-14.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/03-14.png)
 
 ##### 3.3 打开python代码编辑器测试qwen3 api调用
 
@@ -59977,7 +59994,7 @@ pip install evalscope[all]           # 安装所有 backends (Native, OpenCompas
 
 ##### 步骤一： **创建 vLLM 服务器**
 
-这里我们参照[第 2 节教程内容（02-Qwen3-8B-vLLM 部署调用）](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/02-Qwen3-8B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)，使用 vLLM 创建兼容 OpenAI API 接口的服务器，然后使用 EvalScope 进行评测。当然接入其他的 api 也是可以的。
+这里我们参照[第 2 节教程内容（02-Qwen3-8B-vLLM 部署调用）](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/02-Qwen3-8B-vLLM%20%E9%83%A8%E7%BD%B2%E8%B0%83%E7%94%A8.md)，使用 vLLM 创建兼容 OpenAI API 接口的服务器，然后使用 EvalScope 进行评测。当然接入其他的 api 也是可以的。
 
 在终端输入以下命令，即可用 vLLM 部署 Qwen3-8B 模型到一个兼容 OpenAI API 接口的服务器上。
 
@@ -60041,22 +60058,22 @@ run_task(task_cfg=task_cfg)
 
 等待 3 分钟左右评测就完成啦，控制台输出的结果如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/04-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/04-01.png)
 
 实验结果可能有误差，因为在评测任务配置中我们把 temperature 调到了 1.0，如果调小一些，可能会得到更精确的结果。
 可以看到模型的得分还是不错的，模型评测的文件保存在`/root/autodl-tmp/outputs/Qwen3-8B/20250502_002809/reviews/Qwen3-8B`目录下。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/04-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/04-02.png)
 
 #### EvalScope 简介：
 
 - EvalScope 支持多种模型评测 backend，包括 OpenAI API、OpenCompass、VLMEvalKit、RAGEval 等。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/04-03.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/04-03.png)
 
 - EvalScope 也支持自定义评测任务和数据集，支持多种评测指标。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/04-04.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/04-04.png)
 
 模型评测对于验证和优化大模型至关重要。通过评测，我们可以全面了解模型的性能、能力边界及潜在问题，确保其在实际应用中的表现符合预期，并推动持续改进。此外，评测还能检测模型的公平性和安全性，提升用户体验，并为不同模型间的对比分析提供客观依据。最终，评测结果为后续版本迭代提供了关键数据支持，保障模型在实际场景中的可靠性和有效性。
 
@@ -60115,7 +60132,7 @@ print(f"模型下载完成，保存路径为：{model_dir}")
 }
 ```
 
-所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+所有的示例微调数据集位于 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 
 #### 数据准备
 
@@ -60274,7 +60291,7 @@ args = TrainingArguments(
 
 #### SwanLab 简介
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/05-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/05-2.png)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -60318,7 +60335,7 @@ TrainOutput(global_step=699, training_loss=2.6425710331557988, metrics={'train_r
 
 训练完成后，打开 `SwanLab` ，可以查看训练过程中记录的参数和可视化的训练 loss 曲线：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/05-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/05-1.png)
 
 示例的训练记录公开链接如下，供参考
 
@@ -60369,18 +60386,18 @@ with torch.no_grad():
 
 ### 06-Qwen3-30B-A3B 微调及 SwanLab 可视化记录
 
-本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 Qwen3-30B-A3B 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。同时使用 [SwanLab](https://github.com/swanhubx/swanlab) 监控训练过程与评估模型效果。
+本节我们简要介绍如何基于 transformers、peft 等框架，使用由笔者合作开源的 [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) 项目中的**嬛嬛数据集**作为微调数据集，对 Qwen3-30B-A3B 模型进行 LoRA 微调, 以构建一个能够模拟甄嬛对话风格的个性化 LLM , 数据集路径为[`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。同时使用 [SwanLab](https://github.com/swanhubx/swanlab) 监控训练过程与评估模型效果。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/06-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/06-01.png)
 
 > **LoRA** 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出 LoRA](https://zhuanlan.zhihu.com/p/650197598)。
 
-> 本教程会在同目录下给大家提供一个 [**notebook 文件** Qwen3-30B-A3B 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/06-Qwen3-30B-A3B%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb) ，来帮助大家更好的学习。
+> 本教程会在同目录下给大家提供一个 [**notebook 文件** Qwen3-30B-A3B 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/06-Qwen3-30B-A3B%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb) ，来帮助大家更好的学习。
 
-- 代码：文本的完整微调代码部分，或本目录下的 [06-Qwen3-30B-A3B 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/06-Qwen3-30B-A3B%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb)
+- 代码：文本的完整微调代码部分，或本目录下的 [06-Qwen3-30B-A3B 微调及 SwanLab 可视化记录.ipynb](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/06-Qwen3-30B-A3B%20%E5%BE%AE%E8%B0%83%E5%8F%8A%20SwanLab%20%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%B0%E5%BD%95.ipynb)
 - 可视化训练过程：[KMnO4-zx/Qwen3-8B/Qwen3-30B-A3B-LoRA](https://swanlab.cn/@kmno4/Qwen3-8B/runs/q0bfaarpeohafvgpjpg9q/chart)
 - 模型：[Qwen3-30B-A3B](https://modelscope.cn/models/Qwen/Qwen3-30B-A3B)
-- 数据集：[huanhuan](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+- 数据集：[huanhuan](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 - 显存需求：约 85GB，如显存不足，请调低 per_device_train_batch_size。（模型本身占 60GB 左右，对显存要求较高，笔者采用一张 H20 进行训练）
 
 <br>
@@ -60717,7 +60734,7 @@ args = TrainingArguments(
 
 ##### SwanLab 简介
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/06-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/06-02.png)
 
 [SwanLab](https://github.com/swanhubx/swanlab) 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -60761,7 +60778,7 @@ trainer.train()                  # 开始训练
 
 看到下面的进度条即代表训练开始：
 
-![06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/06-03.png)
+![06-3](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/06-03.png)
 
 <br>
 
@@ -60773,7 +60790,7 @@ trainer.train()                  # 开始训练
 
 可以看到在 1 个 epoch 之后，微调后的 Qwen3-30B-A3B 的 loss 降低到了不错的水平。
 
-![06-4](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/06-04.png)
+![06-4](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/06-04.png)
 
 至此，你已经完成了 Qwen3-30B-A3B Lora 微调的训练！如果需要加强微调效果，可以尝试增加训练的数据量。
 
@@ -60840,17 +60857,17 @@ system_prompt:  现在你要扮演皇帝身边的女人--甄嬛
 
 那么，**思考预算**和**思考模式切换**都是如何实现的呢？
 
-![思考预算曲线图](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/07-01.png)
+![思考预算曲线图](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/07-01.png)
 
 #### 思考预算原理
 
 在 Qwen Chat 网页版 [chat.qwen.ai](chat.qwen.ai) 上，深度思考的思考预算是**可调节的**，粒度为 1024 tokens，最大可达 38912 tokens，也就是 38 * 1024 tokens，如下图所示。
 
-![思考预算调整](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/07-02.png)
+![思考预算调整](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/07-02.png)
 
 那么，在解密思考预算调整的原理之前，我们先来看一个例子。下图展示了 Qwen3-235B-A22B 在 1024 tokens 的思考预算下回答问题的情况。（为了能让 Qwen3 可以思考到 1024 tokens 或者更多，这里使用了一个马尔科夫链的相关问题）
 
-![思考预算例子](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/07-03.png)
+![思考预算例子](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/07-03.png)
 
 从上图中可以看到，Qwen3 在达到思考预算上限时，思考过程就戛然而止了。所以很难不让人相信，思考预算的实现原理就是，**统计思考过程中的（\<think\> 后） tokens 数量，达到思考预算上限时，立刻停止思考（强行截断停止），并补上 \</think\>，以进入输出阶段**。
 
@@ -61364,11 +61381,11 @@ with torch.no_grad():
 
 ### 09-Qwen3-1.7B-医学推理式对话微调 及 SwanLab 可视化记录
 
-![09-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-01.png)
+![09-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-01.png)
 
 [Qwen3](https://www.modelscope.cn/models?name=qwen3&page=1)是阿里通义实验室最近开源的大语言模型，发布时便登顶了开源LLM榜单第一名。同时，Qwen系列模型也超越LLaMA，成为了HuggingFace上最受欢迎的开源LLM。
 
-![09-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-02.png)
+![09-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-02.png)
 
 可以说，不论是进行研究学习，还是应用落地，Qwen已经逐渐成为开发者的最优选项之一。
 
@@ -61394,7 +61411,7 @@ with torch.no_grad():
 
 这种方法通过将**整个模型权重**（包括底层词嵌入、中间特征提取层和顶层任务适配层）在下游任务数据上进行梯度反向传播，使模型整体适应新任务的需求。**相比仅微调部分参数**，全参数微调能更充分地利用预训练模型的泛化能力，并针对特定任务进行深度适配，**通常在数据差异较大或任务复杂度较高的场景下表现更优。**
 
-![09-03](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-03.png)
+![09-03](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-03.png)
 
 不过，全参数微调往往需要更高的计算资源和存储开销，且存在**过拟合风险**（尤其在小数据集上）。实际应用中常结合学习率调整、参数分组优化或正则化技术来缓解这些问题。
 
@@ -61436,7 +61453,7 @@ pip install swanlab modelscope==1.22.0 "transformers>=4.50.0" datasets==3.2.0 ac
 
 该数据集由2000多条数据组成，每条数据包含Instruction、question、think、answer、metrics六列：
 
-![09-04](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-04.png)
+![09-04](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-04.png)
 
 这里我们只取`question`、`think`、`answer`这三列：
 
@@ -61529,8 +61546,8 @@ model = AutoModelForCausalLM.from_pretrained("./Qwen/Qwen3-1.7B", device_map="au
 
 SwanLab 是一款开源、轻量的 AI 模型训练跟踪与可视化工具，面向人工智能与深度学习开发者，提供了一个跟踪、记录、比较、和协作实验的平台，常被称为"中国版 Weights & Biases + Tensorboard"。SwanLab同时支持云端和离线使用，并适配了从PyTorch、Transformers、Lightning再到LLaMA Factory、veRL等30+ AI训练框架。
 
-![09-05](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-05.png)
-![09-06](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-06.png)
+![09-05](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-05.png)
+![09-06](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-06.png)
 
 这里直接使用SwanLab和Transformers的集成来实现，更多用法可以参考[官方文档](https://link.zhihu.com/?target=https%3A//docs.swanlab.cn/zh/guide_cloud/integration/integration-huggingface-transformers.html)：
 
@@ -61548,7 +61565,7 @@ trainer = Trainer(..., args=args)
 
 如果你是第一次使用SwanLab，那么还需要去[https://swanlab.cn](https://link.zhihu.com/?target=https%3A//swanlab.cn/)上注册一个账号，在用户设置页面复制你的API Key，然后在训练开始时，选择【2】，然后粘贴进去即可：
 
-![09-07](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-07.png)
+![09-07](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-07.png)
 
 
 #### 5. 完整代码
@@ -61739,20 +61756,20 @@ swanlab.finish()
 
 看到下面的进度条即代表训练开始：
 
-![09-08](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-08.png)
+![09-08](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-08.png)
 
 
 #### 6. 训练结果演示
 
 在SwanLab上查看最终的训练结果：
 
-![09-09](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-09.png)
+![09-09](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-09.png)
 
 可以看到核心要关注的指标有train loss和eval loss，同时还有在训练完成时记录的3条LLM生成测试结果。
 
 让我们分析一下吧！使用**「创建折线图」**功能，把train loss和eval loss放到一张图上：
 
-![09-10](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-10.png)
+![09-10](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-10.png)
 
 
 蓝色的是train loss，绿色的式eval loss，可以看到发生了经典的**过拟合**现象：train loss会在epoch的交替阶段，阶梯式下降；而val loss在第1轮epoch是下降的，但是第二轮反而上升了，符合机器学习中经典过拟合的定义。
@@ -61763,9 +61780,9 @@ swanlab.finish()
 
 那我们接下来看看模型生成的效果：
 
-![09-11](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-11.png)
+![09-11](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-11.png)
 
-![09-12](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/09-12.png)
+![09-12](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/09-12.png)
 
 可以看到，微调后的模型明确地有了思考过程，并且在思考过程的前后**增加了think标签**。
 
@@ -62025,7 +62042,7 @@ RL原理可以利用极小的学习成本掌握，这不是好事成双嘛，接
 
 #### Unsloth - 0基础学习最佳框架！
 
-![10-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-01.png)
+![10-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-01.png)
 **官方文档：** https://docs.unsloth.ai/
 **Github：** https://github.com/unslothai/unsloth
 Unsloth 是一个极其强调资源节省的框架，把所有的资源节省做到了极致，具体来讲Unsloth能够将 Llama-3、Mistral、Phi-4 和 Gemma 等大型语言模型的微调速度提升 2 倍，内存占用减少 70%，并且准确率没有任何下降！
@@ -62081,7 +62098,7 @@ model = FastLanguageModel.get_peft_model(
 )
 ```
 
-![10-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-02.png)
+![10-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-02.png)
 **设置CoT思考模版【让模型具备思考能力的必经之路】**
 
 ```Python
@@ -62233,7 +62250,7 @@ trainer.train()
 ```
 
 **SFT阶段输出**
-![10-03](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-03.png)
+![10-03](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-03.png)
 
 ```Python
 # 构建输入 prompt，选取前两条消息（通常为 system + user）
@@ -62311,7 +62328,7 @@ match_format.findall(
 # 输出应为：["2"]
 ```
 
-![10-04](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-04.png)
+![10-04](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-04.png)
 **奖励函数部分**
 
 ```Python
@@ -62571,7 +62588,7 @@ trainer = GRPOTrainer(
 )
 ```
 
-![10-05](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-05.png)
+![10-05](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-05.png)
 **训练完毕后调用模型**
 
 ```Python
@@ -62696,7 +62713,7 @@ if False:
 
 #### Swanlab
 
-![10-06](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-06.png)
+![10-06](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-06.png)
 
 > ++[SwanLab](https://github.com/swanhubx/swanlab)++ 是一个开源的模型训练记录工具，面向 AI 研究者，提供了训练可视化、自动日志记录、超参数记录、实验对比、多人协同等功能。在 `SwanLab` 上，研究者能基于直观的可视化图表发现训练问题，对比多个实验找到研究灵感，并通过在线链接的分享与基于组织的多人协同训练，打破团队沟通的壁垒。
 
@@ -62779,11 +62796,11 @@ training_args = GRPOConfig(
 
 ###### SFT阶段
 
-![10-07](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-07.png)
+![10-07](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-07.png)
 
 ###### GRPO阶段
 
-![10-08](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/10-08.png)
+![10-08](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/10-08.png)
 400个step之后loss会有明显变化
 
 ### 总结
@@ -62792,7 +62809,7 @@ Congratulations！看到了这，你已经初步实现了一个简单的RL实战
 
 ### 相关链接
 
-- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/10-Qwen3_8B_GRPO.ipynb)
+- 完整可运行的代码：[Github](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/10-Qwen3_8B_GRPO.ipynb)
 - 综述：https://arxiv.org/abs/2001.06921
 - deepseek-r1：https://arxiv.org/abs/2501.12948
 - 数学原理：https://blog.csdn.net/weixin\_38991876/article/details/146474767
@@ -62815,7 +62832,7 @@ CPU AI 395
 > 请确定AMD芯片的版本，目前支持AI 395和 AI 370
 
 下载 lemonade-server 进行安装
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/11-01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/11-01.png)
 > NPU 需要配备 AMD Ryzen AI 300 系列的 Windows 11 电脑及驱动安装。请先下载并安装 NPU 驱动程序，再继续操作
 
 
@@ -62912,12 +62929,12 @@ if __name__ == "__main__":
 #### 启动服务
 > 在菜单栏里输入 Lemonade Server 启动，点击菜单里中对应的图标
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/11-02.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/11-02.png)
 
 然后选中对应的模型即可启动，可以对外输出兼容OpenAI的服务接口
 
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/11-03.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/11-03.png)
 
 #### 服务测试
 
@@ -62947,7 +62964,7 @@ print(f"Response: {response.json()}")
 
 ```
 返回结果如下
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen3/images/11-04.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen3/images/11-04.png)
 
 
 #### 代码准备
@@ -63187,7 +63204,7 @@ if __name__ == '__main__':
 
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以）
 接下来打开刚刚租用服务器的JupyterLab图像， 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen-Audio/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen-Audio/images/image-1.png)
 pip换源和安装依赖包
 
 ```bash
@@ -63334,7 +63351,7 @@ cd /root/autodl-tmp
 python api.py
 ```
 加载完毕后出现如下信息说明成功。
-![image-20231206165730533](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen-Audio/images/image-2.png)
+![image-20231206165730533](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen-Audio/images/image-2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用curl调用，如下所示：
 ```bash
@@ -63381,7 +63398,7 @@ if __name__ == '__main__':
 	'time': 'Wed, 06 Dec 2023 09:20:51 GMT'
 }
 ```
-![image-20231206172114085](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen-Audio/images/image-3.png)
+![image-20231206172114085](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen-Audio/images/image-3.png)
 
 ### 02-Qwen-Audio-chat WebDemo
 
@@ -63392,7 +63409,7 @@ if __name__ == '__main__':
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以）
 接下来打开刚刚租用服务器的JupyterLab图像， 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen-Audio/images/image-1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen-Audio/images/image-1.png)
 pip换源和安装依赖包
 
 ```bash
@@ -63709,12 +63726,12 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 如下所示：
 
-![image-20231206162053929](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen-Audio/images/image-4.png)
+![image-20231206162053929](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen-Audio/images/image-4.png)
 
 ### 01-Qwen-7B-Chat Transformers部署调用
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/1.png)
 接下来打开刚刚租用服务器的JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行demo。
 
 pip换源和安装依赖包
@@ -63775,14 +63792,14 @@ cd /root/autodl-tmp
 python trans.py
 ```
 加载完毕后，就可以看到模型生成的对话回答。（需要耐心等待一下哦！）
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/2.png)
 
 ### 02-Qwen-7B-Chat FastApi 部署调用
 
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以）
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/1.png)
 pip换源和安装依赖包
 ```
 # 升级pip
@@ -63890,7 +63907,7 @@ cd /root/autodl-tmp
 python api.py
 ```
 加载完毕后出现如下信息说明成功。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/3.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用curl调用，如下所示：
 ```
@@ -63922,12 +63939,12 @@ if __name__ == '__main__':
   "time":"2023-11-26 1:14:20"
 }
 ```
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/4.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/4.png)
 
 ### 03-Qwen-7B-Chat WebDemo
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/1.png)
 接下来打开刚刚租用服务器的JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行demo。
 
 pip换源和安装依赖包
@@ -63970,7 +63987,7 @@ git checkout 981c89b2a95676a4f98e94218c192c095bed5364
 unset http_proxy && unset https_proxy
 ```
 修改代码路径，将 /root/autodl-tmp/Qwen/web_demo.py中 13 行的模型更换为本地的/root/autodl-tmp/qwen/Qwen-7B-Chat。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/6.png)
 #### demo运行
 执行下面的命令安装依赖包：
 ```
@@ -63986,7 +64003,7 @@ python web_demo.py --server-port 6006
 将 autodl 的端口映射到本地的 http://localhost:6006 即可看到demo界面。
 
 注意：要在浏览器打开http://localhost:6006页面后，模型才会加载，如下图所示：
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/5.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/5.png)
 
 ### 04-Qwen-7B-Chat Lora 微调
 
@@ -63994,9 +64011,9 @@ python web_demo.py --server-port 6006
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 Qwen-7B-Chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-本节所讲述的代码脚本在同级目录 [04-Qwen-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.py) 下，运行该脚本来执行微调过程，但注意，本文代码未使用分布式框架，微调 Qwen-7B-Chat 模型至少需要 24G 及以上的显存，且需要修改脚本文件中的模型路径和数据集路径。
+本节所讲述的代码脚本在同级目录 [04-Qwen-7B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.py) 下，运行该脚本来执行微调过程，但注意，本文代码未使用分布式框架，微调 Qwen-7B-Chat 模型至少需要 24G 及以上的显存，且需要修改脚本文件中的模型路径和数据集路径。
 
-这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 环境配置
 
@@ -64011,7 +64028,7 @@ pip install tiktoken
 pip install transformers_stream_generator
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)。
 
 #### 指令集构建
 
@@ -64173,12 +64190,12 @@ response, history = model.chat(tokenizer, "你是谁", history=[], system="现�
 #### Ptuning原理
 参考[transformers-code](https://github.com/zyds/transformers-code)
 
-数据加载与模型配置与[LoRa](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md)一致,在此具体讲一下Ptuning的细节:
+数据加载与模型配置与[LoRa](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/04-Qwen-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.md)一致,在此具体讲一下Ptuning的细节:
 基本原理为冻结主模型全部参数,在训练数据前加入一小段Prompt,之训练Prompt的嵌入层。在Ptuning中，只有soft prompt,是自动学习的,不用人工设置。
 - 在`Prompt-tuning`的时候，前面只是增加了一个`Prompt Embedding`.
 - 在Ptuning这里替换为了`Prompt Encoder`，新加了`LSTM/MLP+Embedding`.
 
-![img](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/P-tuning.png)
+![img](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/P-tuning.png)
 
 
 #### Ptuning PEFT模块
@@ -64198,7 +64215,7 @@ PromptEncoderConfig(peft_type=<PeftType.P_TUNING: 'P_TUNING'>, auto_mapping=None
 '''
 ```
 
-其余可见目录下[微调脚本](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/05-Qwen-7B-Chat%20Ptuning%20%E5%BE%AE%E8%B0%83.py)
+其余可见目录下[微调脚本](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/05-Qwen-7B-Chat%20Ptuning%20%E5%BE%AE%E8%B0%83.py)
 
 ### 06-Qwen-7B-chat 全量微调
 
@@ -64404,7 +64421,7 @@ deepspeed --num_gpus $num_gpus train.py \
 ### 07-Qwen-7B-Chat 接入langchain搭建知识库助手
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/1.png)
 接下来打开刚刚租用服务器的JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行demo。
 
 pip换源和安装依赖包
@@ -64758,7 +64775,7 @@ print("大模型回答 question 的结果：")
 print(result_2)
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/7.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/7.png)
 可以看到，使用检索问答链生成的答案更接近知识库里的内容。
 
 #### 部署WebDemo
@@ -64887,7 +64904,7 @@ demo.launch()
 
 通过将上述代码封装为 run_gradio.py 脚本，直接通过在终端运行命令 python run_gradio.py ，即可在本地启动知识库助手的 Web Demo，默认会在 7860 端口运行，使用类似于部署的方式将服务器端口映射到本地端口即可访问:
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/images/8.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/images/8.png)
 
 ### Qwen / 07-Qwen-7B-Chat 接入langchain搭建知识库助手
 存储本项目相关代码文件。包括：
@@ -64906,7 +64923,7 @@ demo.launch()
 
 本节所讲述的代码脚本在同级目录 [08-Qwen-7B-Chat Lora 低精度微调](./04-Qwen-7B-Chat%20Lora%20低精度微调.py) 下，运行该脚本来执行微调过程，但注意，需要修改脚本文件中的模型路径和数据集路径。
 
-这个教程会在同目录下给大家提供两个 [nodebook]，分别对应[8bit](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/08-Qwen-7B-Chat%20Lora%20-8bit%E5%BE%AE%E8%B0%83.ipynb) 与 [4bit](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Qwen/08-Qwen-7B-Chat%20Lora%20-4bit%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供两个 [nodebook]，分别对应[8bit](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/08-Qwen-7B-Chat%20Lora%20-8bit%E5%BE%AE%E8%B0%83.ipynb) 与 [4bit](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Qwen/08-Qwen-7B-Chat%20Lora%20-4bit%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 环境配置
 
@@ -64922,7 +64939,7 @@ pip install transformers_stream_generator
 pip install bitsandbytes==0.41.1
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)。
 
 #### 指令集构建
 
@@ -65272,7 +65289,7 @@ ModelScope 模型地址：
 - https://modelscope.cn/models/manycore-research/SpatialLM-Qwen-0.5B
 
 SpatialLM是一款专门为三维空间理解设计的大语言模型，通过三维点云数据，生成结构化的三维场景理解输出，包括墙壁、门、窗等建筑元素，以及带有语义类别的定向物体边界框。与传统需要专用设备进行数据采集的方法不同，SpatialLM能够处理来自多种来源的点云数据，如：单目视频序列、RGBD图像和LiDAR传感器等。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/SpatialLM/images/01.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/SpatialLM/images/01.png)
 其工作原理如下：给定一个RGB视频，首先使用MASt3R-SLAM进行三维点云重建，然后利用SpatialLM将这些密集点云转化为结构化表示。点云编码器将点云信息编码为紧凑的特征表示，随后由大语言模型（LLM）生成描述场景的场景代码（scene codes），这些场景代码可以被进一步转换为三维结构布局。
 SpatialLM当前提供了1B和0.5B两种模型版本。相比于现在的LLM而言可以说是很小了。SpatialLM-1B基于Llama3.2-1B-Instruct训练；SpatialLM-0.5B基于Qwen-2.5训练。SpatialLM采用多模态结构，有效地将非结构化的三维几何数据与结构化的三维表示相结合，提供高层次的语义理解。这一特性增强了其在具身机器人、自主导航等复杂三维场景分析任务中的空间推理能力。
 项目还提供了SpatialLM-Testset数据集，该数据集使用从单目RGB视频进行重建的3D点云。尽管存在噪声和遮挡等问题，但SpatialLM表现非常出色：在该数据集上，SpatialLM-Llama-1B模型在墙体的平均交并比（IoU）达到78.62%，在床的F1分数达到95.24%。
@@ -65352,7 +65369,7 @@ huggingface-cli download manycore-research/SpatialLM-Testset pcd/scene0000_00.pl
 modelscope download manycore-research/SpatialLM-Llama-1B --local_dir ./manycore-research/SpatialLM-Llama-1B
 ```
 模型推理：使用ply格式的点云文件生成txt格式的用于描述3D空间中的实体的文本。
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/SpatialLM/images/02.gif)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/SpatialLM/images/02.gif)
 ```shell
 python inference.py --point_cloud ./pcd/scene0000_00.ply --output scene0000_00.txt --model_path ./manycore-research/SpatialLM-Llama-1B
 ```
@@ -65365,7 +65382,7 @@ python visualize.py --point_cloud ./pcd/scene0000_00.ply --layout scene0000_00.t
 rerun scene0000_00.rrd
 ```
 效果如下：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/SpatialLM/images/03.gif)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/SpatialLM/images/03.gif)
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在AutoDL平台准备了SpatialLM的环境镜像，点击下方链接并直接创建Autodl示例即可。
 > ***https://www.codewithgpu.com/i/datawhalechina/self-llm/SpatialLM***
 
@@ -65524,7 +65541,7 @@ vLLM 提供了兼容 OpenAI API 的服务接口，可以通过 `vllm serve` 命�
 
 成功启动后，你将看到类似以下的输出：
 
-![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/images/01-01.png)
+![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/images/01-01.png)
 
 ###### FP8 模型启动
 
@@ -65560,14 +65577,14 @@ vllm serve /root/autodl-tmp/stepfun-ai/Step-3.5-Flash \
 
 成功启动后，你将看到类似以下的输出：
 
-![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/images/01-02.png)
+![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/images/01-02.png)
 
 > 由于模型较大，因此首次加载的过程时间较长，可能在半个小时以上。
 
 此时的参考显存占用情况如图：
 
-![01-03](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/images/01-03.jpg)
-![01-04](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/images/01-04.jpg)
+![01-03](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/images/01-03.jpg)
+![01-04](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/images/01-04.jpg)
 ##### 参数说明
 
 - `--served-model-name`：对外暴露的模型名称，客户端调用时需使用此名称
@@ -65950,7 +65967,7 @@ sglang serve \
 
 成功启动后，你将看到类似以下的输出：
 
-![sglang-output](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/images/02-01.png)
+![sglang-output](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/images/02-01.png)
 
 
 
@@ -65958,7 +65975,7 @@ sglang serve \
 
 此时的参考显存占用情况如图：
 
-![sglang-memory-cost](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Step-3.5-Flash/images/02-02.png)
+![sglang-memory-cost](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Step-3.5-Flash/images/02-02.png)
 
 
 
@@ -66392,7 +66409,7 @@ TransNormer 中的较低层使用了 DiagAttention 来避免 dilution 问题。�
 研究者使用了 TransNormer 中引入的 NormAttention。在 TransNormerLLM 中，他们使用一种新的简单归一化函数 SimpleRMSNorm（简写为 SRMSNorm）替换了 RMSNorm。
 
 其整体结构如下：
-![模型的整体架构](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/TransNormer-structure.png)
+![模型的整体架构](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/TransNormer-structure.png)
 图 1：新提出模型的整体架构
 
 好啦，在了解TransNormer的基础上，我们开始调用吧，这里我们开始部署TransNormerLLM-7B的模型吧。
@@ -66404,15 +66421,15 @@ TransNormer 中的较低层使用了 DiagAttention 来避免 dilution 问题。�
 在 Autodl 平台中租赁一个 3090/4090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3 版本以上的都可以）。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/Machine-Config.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/Machine-Config.png)
 
 打开启动页的终端（Terminal）界面：
 
-![Python终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/python-terminal.png)
+![Python终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/python-terminal.png)
 
 左击红色框的部分,进入Python的终端控制台，如下图所示：
 
-![Python终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/python-terminal2.png)
+![Python终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/python-terminal2.png)
 
 ##### 2.2 pip 换源加速下载并安装依赖包
 
@@ -66574,7 +66591,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/server-ok.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/server-ok.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -66584,13 +66601,13 @@ curl -X POST "http://127.0.0.1:6006" \
      -d '{"prompt": "你好"}'
 ```
 
-![model response](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/response.png)
+![model response](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/response.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
 这里我们可以启用Jupyter notebook进行交互
 
-![start Jupyter notebook](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/start-jupyter.png)
+![start Jupyter notebook](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/start-jupyter.png)
 
 
 ```python
@@ -66613,14 +66630,14 @@ if __name__ == '__main__':
 {"response":"你好！有什么我可以帮助你的吗？","status":200,"time":"2024-02-05 18:08:19"}
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/Jupyter-response.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/Jupyter-response.png)
 
 ### 02-TransNormerLLM-7B 接入langchain搭建知识库助手
 
 #### 环境准备
 在 autodl 平台中租赁一个 3090/4090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/Machine-Config.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/Machine-Config.png)
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
 pip 换源加速下载并安装依赖包
@@ -66715,14 +66732,14 @@ llm = TransNormer_LLM(mode_name_or_path = "/root/autodl-tmp/OpenNLPLab/TransNorm
 llm("你是谁")
 ```
 
-![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/question_to_the_TransNormer.png)
+![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/question_to_the_TransNormer.png)
 
 ### 03-TransNormerLLM-7B WebDemo
 
 #### 环境准备
 在autodl平台中租一个3090/4090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以）
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/TransNormerLLM/images/Machine-Config.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/TransNormerLLM/images/Machine-Config.png)
 
 pip换源和安装依赖包
 ```
@@ -66910,7 +66927,7 @@ MAX_JOBS=8 pip install flash-attn --no-build-isolation
 
 > 注意：flash-attn 安装会比较慢，大概需要十几分钟。
 
-在本节教程里，我们将微调数据集 `huanhuan.json` 放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)，该样本数据取自 [huanhuan.json](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)
+在本节教程里，我们将微调数据集 `huanhuan.json` 放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)，该样本数据取自 [huanhuan.json](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)
 
 #### 指令集构建
 
@@ -67104,7 +67121,7 @@ XVERSE-7B 是由深圳元象科技自主研发的支持多语言的大语言模�
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1（11.3 版本以上的都可以）。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/1.png)
 
 pip 换源加速下载并安装依赖包，为了方便大家进行环境配置，在 code 文件夹里面给大家提供了 requirement.txt 文件，大家直接使用下面的命令安装即可。如果你使用的是 [autodl](https://www.autodl.com/) 部署模型的话，我们有制作好的镜像供大家使用：[XVERSE-7B-Chat](https://www.codewithgpu.com/i/datawhalechina/self-llm/XVERSE-7B-Chat)
 
@@ -67121,7 +67138,7 @@ pip install -r requirement.txt
 
 使用 modelscope 中的 snapshot_download 函数下载模型，第一个参数为模型名称，参数 cache_dir 为模型的下载路径。
 
-在 /root/autodl-tmp 路径下新建 [model_download.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/code/model_download.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件，如下图所示。并运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 14GB，下载模型大概需要 2 分钟。
+在 /root/autodl-tmp 路径下新建 [model_download.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/code/model_download.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件，如下图所示。并运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 14GB，下载模型大概需要 2 分钟。
 
 ```python
 import torch
@@ -67132,7 +67149,7 @@ model_dir = snapshot_download('xverse/XVERSE-7B-Chat', cache_dir='/root/autodl-t
 
 #### Transformers 推理以及 INT8、INT4 量化推理
 
-我们在 /root/autodl-tmp 路径下新建 [xverse.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/code/xverse.py) 文件，内容如下：
+我们在 /root/autodl-tmp 路径下新建 [xverse.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/code/xverse.py) 文件，内容如下：
 
 ```python
 import torch
@@ -67175,7 +67192,7 @@ XVERSE-7B 默认是支持 INT8 和 INT4 类型的量化，这样在推理的适�
 > 4指的是 INT4 量化，同理8则表示 INT8 量化。
 
 INT4 量化推理的运行效果如下：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/6.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/6.png)
 
 ### 02-XVERSE-7B-chat FastAPI部署
 
@@ -67193,7 +67210,7 @@ XVERSE-7B 是由深圳元象科技自主研发的支持多语言的大语言模�
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1（11.3 版本以上的都可以）。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/1.png)
 
 pip 换源加速下载并安装依赖包，为了方便大家进行环境配置，在 code 文件夹里面给大家提供了 requirement.txt 文件，大家直接使用下面的命令安装即可。如果你使用的是 [autodl](https://www.autodl.com/) 部署模型的话，我们有制作好的镜像供大家使用：[XVERSE-7B-Chat](https://www.codewithgpu.com/i/datawhalechina/self-llm/XVERSE-7B-Chat)
 
@@ -67210,7 +67227,7 @@ pip install -r requirement.txt
 
 使用 modelscope 中的 snapshot_download 函数下载模型，第一个参数为模型名称，参数 cache_dir 为模型的下载路径。
 
-在 /root/autodl-tmp 路径下新建 [model_download.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/code/model_download.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件，如下图所示。并运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 14GB，下载模型大概需要 2 分钟。
+在 /root/autodl-tmp 路径下新建 [model_download.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/code/model_download.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件，如下图所示。并运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 14GB，下载模型大概需要 2 分钟。
 
 ```python
 import torch
@@ -67223,7 +67240,7 @@ model_dir = snapshot_download('xverse/XVERSE-7B-Chat', cache_dir='/root/autodl-t
 
 > 为了方便大家部署，在 code 文件夹里面已经准备好了代码，大家可以将仓库 clone 到服务器上直接运行。
 
-在 /root/autodl-tmp 路径下新建 [api.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/code/api.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件。下面的代码有很详细的注释，大家如有不理解的地方，欢迎提出 issue。
+在 /root/autodl-tmp 路径下新建 [api.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/code/api.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件。下面的代码有很详细的注释，大家如有不理解的地方，欢迎提出 issue。
 
 ```python
 from fastapi import FastAPI, Request
@@ -67301,7 +67318,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/2.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -67333,7 +67350,7 @@ if __name__ == '__main__':
 {"response":"我是元象公司开发的一个人工智能语言模型，名为XChat。我是基于Transformer架构训练出来的。我可以理解和生成自然语言，协助回答问题，提供信息，参与对话，创作文本等。请注意，我并非具有自我意识或个人情感，我只是一个能理解和生成文本的工具。我的知识截止于 2023 年 7 月，所以有关更近期事件和发展的信息可能不会包括在内。如果有任何问题，我会尽力提供帮助！","status":200,"time":"2024-04-18 12:07:16"}
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/3.png)
 
 ### 03-XVERSE-7B-chat langchain 接入
 
@@ -67351,7 +67368,7 @@ XVERSE-7B 是由深圳元象科技自主研发的支持多语言的大语言模�
 
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1（11.3 版本以上的都可以）。
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/1.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/1.png)
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
 pip 换源加速下载并安装依赖包，为了方便大家进行环境配置，在 code 文件夹里面给大家提供了 requirement.txt 文件，大家直接使用下面的命令安装即可。如果你使用的是 [autodl](https://www.autodl.com/) 部署模型的话，我们有制作好的镜像供大家使用：[XVERSE-7B-Chat](https://www.codewithgpu.com/i/datawhalechina/self-llm/XVERSE-7B-Chat)
@@ -67369,7 +67386,7 @@ pip install -r requirement.txt
 
 使用 modelscope 中的 snapshot_download 函数下载模型，第一个参数为模型名称，参数 cache_dir 为模型的下载路径。
 
-在 /root/autodl-tmp 路径下新建 [model_download.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/code/model_download.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件，如下图所示。并运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 14GB，下载模型大概需要 2 分钟。
+在 /root/autodl-tmp 路径下新建 [model_download.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/code/model_download.py) 文件并在其中输入以下内容，粘贴代码后请及时保存文件，如下图所示。并运行 `python /root/autodl-tmp/model_download.py` 执行下载，模型大小为 14GB，下载模型大概需要 2 分钟。
 
 ```python
 import torch
@@ -67384,7 +67401,7 @@ model_dir = snapshot_download('xverse/XVERSE-7B-Chat', cache_dir='/root/autodl-t
 
 为便捷构建 LLM 应用，我们需要基于本地部署的 XVERSE-LLM，自定义一个 LLM 类，将 XVERSE 接入到 LangChain 框架中。完成自定义 LLM 类之后，可以以完全一致的方式调用 LangChain 的接口，而无需考虑底层模型调用的不一致。
 
-基于本地部署的 XVERSE 自定义 LLM 类并不复杂，我们只需从 LangChain.llms.base.LLM 类继承一个子类，并重写构造函数与 _call 函数即可，下面创建 [LLM.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/code/LLM.py) 文件，内容如下：
+基于本地部署的 XVERSE 自定义 LLM 类并不复杂，我们只需从 LangChain.llms.base.LLM 类继承一个子类，并重写构造函数与 _call 函数即可，下面创建 [LLM.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/code/LLM.py) 文件，内容如下：
 
 ```python
 from langchain.llms.base import LLM
@@ -67424,7 +67441,7 @@ class XVERSE_LLM(LLM):
 
 在上述类定义中，我们分别重写了构造函数和 _call 函数：对于构造函数，我们在对象实例化的一开始加载本地部署的 XVERSE-7B 模型，从而避免每一次调用都需要重新加载模型带来的时间过长；_call 函数是 LLM 类的核心函数，LangChain 会调用该函数来调用 LLM，在该函数中，我们调用已实例化模型的 chat 方法，从而实现对模型的调用并返回调用结果。
 
-在整体项目中，我们将上述代码封装为 [LLM.py](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/code/LLM.py)，后续将直接从该文件中引入自定义的 LLM 类。
+在整体项目中，我们将上述代码封装为 [LLM.py](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/code/LLM.py)，后续将直接从该文件中引入自定义的 LLM 类。
 
 #### 代码运行
 
@@ -67441,7 +67458,7 @@ llm("你好呀，你能帮助我干什么啊？")
 ```json
 '当然可以，我可以帮助您做很多事情。例如：\n\n1. 回答问题：无论是关于天气、新闻、历史、科学、数学、艺术等各种领域的问题，我都会尽力提供准确的信息。\n2. 设置提醒和闹钟：告诉我你需要提醒或设定的时间，我会在指定的时间通知你。\n3. 发送消息：如果你想给某人发送消息，只需告诉我收件人的名字或者联系方式，我就可以帮你完成。\n4. 查询路线：输入你的目的地，我可以为你规划出最佳的行驶路线。\n5. 播放音乐和电影：只要告诉我你想听哪首歌或者看哪部电影，我就可以为你播放。\n6. 学习新知识：如果你有任何学习需求，比如学习新的语言、技能等，我也可以提供相关的学习资源和建议。\n7. 进行简单的计算：如果你需要进行复杂的数学运算，我可能无法直接解答，但我可以尝试提供一些基本的计算方法。\n8. 提供新闻更新：我可以为你提供实时的新闻更新，让你随时了解世界大事。\n9. 其他许多任务：只要是你需要的，我都会尽力去做。'
 ```
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/4.png)
 
 ### 04-XVERSE-7B-chat WebDemo 部署
 
@@ -67458,7 +67475,7 @@ XVERSE-7B 是由深圳元象科技自主研发的支持多语言的大语言模�
 
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1（11.3 版本以上的都可以）。
 
-![3-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/1.png)
+![3-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/1.png)
 
 pip 换源加速下载并安装依赖包，为了方便大家进行环境配置，在 code 文件夹里面给大家提供了 requirement.txt 文件，大家直接使用下面的命令安装即可。如果你使用的是 [autodl](https://www.autodl.com/) 部署模型的话，我们有制作好的镜像供大家使用：[XVERSE-7B-Chat](https://www.codewithgpu.com/i/datawhalechina/self-llm/XVERSE-7B-Chat)
 
@@ -67599,7 +67616,7 @@ if __name__ == "__main__":
 python chatBot.py
 ```
 如下图所示：
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/5.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/5.png)
 
 ### 05-XVERSE-7B-Chat Lora 微调
 
@@ -67607,7 +67624,7 @@ python chatBot.py
 
 本节我们简要介绍如何基于 transformers、peft 等框架，对 XVERSE-7B-Chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/05-XVERSE-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
+这个教程会在同目录下给大家提供一个 [notebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/05-XVERSE-7B-Chat%20Lora%20%E5%BE%AE%E8%B0%83.ipynb) 文件，来让大家更好的学习。
 
 #### 环境配置
 
@@ -67618,7 +67635,7 @@ cd code
 pip install -r requirement.txt
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.json)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.json)。
 
 #### 指令集构建
 
@@ -67786,7 +67803,7 @@ print(result)
 #### 环境准备
 在autodl平台中租一个**三卡3090等24G（共计72G）显存**的机器，如下图所示镜像选择PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/XVERSE/images/1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/XVERSE/images/1.png)
 pip换源和安装依赖包
 ```shell
 # 因为涉及到访问github因此最好打开autodl的学术镜像加速
@@ -67863,7 +67880,7 @@ print(response)
 在 Autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3 版本以上的都可以）。
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行演示。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/4.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/4.png)
 
 pip 换源加速下载并安装依赖包
 
@@ -67979,7 +67996,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/5.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/5.png)
 
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
@@ -68017,7 +68034,7 @@ if __name__ == '__main__':
 }
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/6.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/6.png)
 
 ### 02-Yi-6B-Chat 接入langchain搭建知识库助手
 
@@ -68025,7 +68042,7 @@ if __name__ == '__main__':
 
 在 autodl 平台中租赁一个 3090 等 24G 显存的显卡机器，如下图所示镜像选择 PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8
 
-![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/4.png)
+![机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/4.png)
 接下来打开刚刚租用服务器的 JupyterLab，并且打开其中的终端开始环境配置、模型下载和运行 demo。
 
 pip 换源加速下载并安装依赖包
@@ -68357,7 +68374,7 @@ llm = Yi_LLM(mode_name_or_path = "/root/autodl-tmp/01ai/Yi-6B-Chat")
 llm("你是谁")
 ```
 
-![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/question_to_the_Yi.png)
+![模型返回回答效果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/question_to_the_Yi.png)
 构建检索问答链，还需要构建一个 Prompt Template，该 Template 其实基于一个带变量的字符串，在检索之后，LangChain 会将检索到的相关文档片段填入到 Template 的变量中，从而实现带知识的 Prompt 构建。我们可以基于 LangChain 的 Template 基类来实例化这样一个 Template 对象：
 
 ```python
@@ -68396,7 +68413,7 @@ print("大模型回答 question 的结果：")
 print(result_2)
 ```
 
-![检索回答链返回结果](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/search_question_chain.png)
+![检索回答链返回结果](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/search_question_chain.png)
 
 ### 03-Yi-6B-chat WebDemo
 
@@ -68407,7 +68424,7 @@ print(result_2)
 #### 环境准备
 在autodl平台中租一个3090等24G显存的显卡机器，如下图所示镜像选择PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8（11.3版本以上的都可以）
 接下来打开刚刚租用服务器的JupyterLab， 图像 并且打开其中的终端开始环境配置、模型下载和运行演示。
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/Yi-Web1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/Yi-Web1.png)
 pip换源和安装依赖包
 ```
 # 升级pip
@@ -68514,7 +68531,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 如下所示：
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/Yi-Web2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/Yi-Web2.png)
 
 ### 04-Yi-6B-Chat Lora 微调
 
@@ -68522,7 +68539,7 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 本节我们介绍如何基于 transformers、peft 等框架，对 Yi-6B-Chat 模型进行 Lora 微调。Lora 是一种高效微调方法，深入了解其原理可参见博客：[知乎|深入浅出Lora](https://zhuanlan.zhihu.com/p/650197598)。
 
-本节所讲述的代码脚本在同级目录 [04-Yi-6B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/04-Yi-6B-chat%20Lora%E5%BE%AE%E8%B0%83.py) 下，运行该脚本来执行微调过程，但注意，本文代码未使用分布式框架，微调 Yi-6B-Chat 模型至少需要 20G 及以上的显存，且需要修改脚本文件中的模型路径和数据集路径。
+本节所讲述的代码脚本在同级目录 [04-Yi-6B-Chat Lora 微调](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/04-Yi-6B-chat%20Lora%E5%BE%AE%E8%B0%83.py) 下，运行该脚本来执行微调过程，但注意，本文代码未使用分布式框架，微调 Yi-6B-Chat 模型至少需要 20G 及以上的显存，且需要修改脚本文件中的模型路径和数据集路径。
 
 #### 环境配置
 
@@ -68537,7 +68554,7 @@ pip install tiktoken
 pip install transformers_stream_generator
 ```
 
-在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/dataset/huanhuan.jsonl)。
+在本节教程里，我们将微调数据集放置在根目录 [/dataset](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/dataset/huanhuan.jsonl)。
 
 #### 指令集构建
 
@@ -68620,7 +68637,7 @@ print(tokenizer.decode(list(filter(lambda x: x != -100, tokenized_id[0]["labels"
 ```
 
 输出结果如下图所示：
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/1.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/1.png)
 
 #### 加载tokenizer和半精度模型
 ```python
@@ -68701,7 +68718,7 @@ trainer.train()
 ```
 
 模型训练完成后，会输出如下图所示的信息：
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/2.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/2.png)
 
 #### 模型推理
 下载好的模型被保存在了 ./output/Yi-6B 目录下，如果想要从头加载微调好的模型，需要执行下面的代码
@@ -68738,7 +68755,7 @@ outputs = model.generate(
 print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 ```
 
-![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yi/images/3.png)
+![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yi/images/3.png)
 
 ### 01-Yuan2.0-M32 FastApi 部署调用
 
@@ -68746,15 +68763,15 @@ print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-1.png)
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示。
 
-![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-2.png)
+![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-2.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
-![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-3.png)
+![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-3.png)
 
 #### 环境配置
 
@@ -68795,7 +68812,7 @@ pip install einops fastapi modelscope
 这里可以先进入autodl平台，初始化机器对应区域的的文件存储，文件存储路径为'/root/autodl-fs'。
 该存储中的文件不会随着机器的关闭而丢失，这样可以避免模型二次下载。
 
-![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/autodl-fs.png)
+![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/autodl-fs.png)
 
 然后运行下面代码，执行模型下载。
 
@@ -68817,13 +68834,13 @@ cat /root/autodl-fs/YuanLLM/Yuan2-M32-HF-INT4/gptq_model-4bit-128g.safetensors* 
 
 点击自定义服务，开启AutoDL开放端口。
 
-![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-4-0.png)
+![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-4-0.png)
 
 有些区域的机器需要配置AutoDL开放端口，配置方法写在本项目中General-Setting目录，首次使用请参考该文档。
 
 配置方法如下图所示。
 
-![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-4-1.png)
+![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-4-1.png)
 
 新建 api.py 文件并在其中输入以下内容，粘贴代码后请及时保存文件。
 
@@ -68911,7 +68928,7 @@ python /root/autodl-tmp/api.py
 
 加载完毕后出现如下信息说明成功。
 
-![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-5.png)
+![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-5.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -68921,7 +68938,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -d '{"prompt": "你好"}'
 ```
 
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-6.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-6.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -68939,7 +68956,7 @@ if __name__ == '__main__':
     print(get_completion('你好'))
 ```
 
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-7.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-7.png)
 
 ### 02-Yuan2.0-M32 Langchain 接入
 
@@ -68947,15 +68964,15 @@ if __name__ == '__main__':
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-1.png)
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示。
 
-![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-2.png)
+![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-2.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
-![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-3.png)
+![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-3.png)
 
 #### 环境配置
 
@@ -68996,7 +69013,7 @@ pip install einops langchain modelscope
 这里可以先进入autodl平台，初始化机器对应区域的的文件存储，文件存储路径为'/root/autodl-fs'。
 该存储中的文件不会随着机器的关闭而丢失，这样可以避免模型二次下载。
 
-![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/autodl-fs.png)
+![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/autodl-fs.png)
 
 然后运行下面代码，执行模型下载。
 
@@ -69077,7 +69094,7 @@ llm = Yuan2_LLM('/root/autodl-fs/YuanLLM/Yuan2-M32-HF-INT4')
 print(llm("你是谁"))
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/02-0.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/02-0.png)
 
 ### 03-Yuan2.0-M32 WebDemo部署
 
@@ -69085,15 +69102,15 @@ print(llm("你是谁"))
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-1.png)
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示。
 
-![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-2.png)
+![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-2.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
-![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/01-3.png)
+![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/01-3.png)
 
 #### 环境配置
 
@@ -69134,7 +69151,7 @@ pip install einops modelscope streamlit==1.24.0
 这里可以先进入autodl平台，初始化机器对应区域的的文件存储，文件存储路径为'/root/autodl-fs'。
 该存储中的文件不会随着机器的关闭而丢失，这样可以避免模型二次下载。
 
-![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/autodl-fs.png)
+![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/autodl-fs.png)
 
 然后运行下面代码，执行模型下载。
 
@@ -69229,15 +69246,15 @@ if prompt := st.chat_input():
 
 复制机器ssh登录指令
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/03-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/03-0.png)
 
 粘贴到本地电脑的.ssh/config，并修改成如下格式
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/03-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/03-1.png)
 
 然后连接到此ssh，选择linx
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/03-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/03-2.png)
 
 复制密码并输入，按下回车即可登录到机器
 
@@ -69249,14 +69266,14 @@ if prompt := st.chat_input():
 streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/03-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/03-3.png)
 
 
 点击在浏览器中打开，即可看到聊天界面。
 
 运行效果如下：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/03-4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/03-4.png)
 
 ### Yuan2.0-M32
 
@@ -69281,12 +69298,12 @@ streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 
 
 
-![yuan2.0-m32-0](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/yuan2.0-m32-0.jpg)
+![yuan2.0-m32-0](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/yuan2.0-m32-0.jpg)
 Fig.1: 源2.0-M32 架构图
 
 
 
-![yuan2.0-m32-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/yuan2.0-m32-1.jpg)
+![yuan2.0-m32-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/yuan2.0-m32-1.jpg)
 Fig.2: 源2.0-M32业界主流评测任务表现
 
 
@@ -69318,7 +69335,7 @@ Yuan2.0-M32提供了多种模型格式，下载链接如下表所示：
 使用3090部署Yuan2-M32-HF-INT4的显存占用如下图所示：
 
 
-![gpu](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0-M32/images/gpu.png)
+![gpu](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0-M32/images/gpu.png)
 Fig.2: Yuan2-M32-HF-INT4 显存占用
 
 
@@ -69335,15 +69352,15 @@ Fig.2: Yuan2-M32-HF-INT4 显存占用
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-1.png)
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示。
 
-![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-2.png)
+![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-2.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
-![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-3.png)
+![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-3.png)
 
 #### 环境配置
 
@@ -69371,7 +69388,7 @@ pip install fastapi modelscope
 这里可以先进入autodl平台，初始化机器对应区域的的文件存储，文件存储路径为'/root/autodl-fs'。
 该存储中的文件不会随着机器的关闭而丢失，这样可以避免模型二次下载。
 
-![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/autodl-fs.png)
+![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/autodl-fs.png)
 
 然后运行下面代码，执行模型下载。模型大小为 4.5GB，下载大概需要 5 分钟。
 
@@ -69384,13 +69401,13 @@ model_dir = snapshot_download('YuanLLM/Yuan2-2B-Mars-hf', cache_dir='/root/autod
 
 点击自定义服务，开启AutoDL开放端口。
 
-![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-4-0.png)
+![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-4-0.png)
 
 有些区域的机器需要配置AutoDL开放端口，配置方法写在本项目中General-Setting目录，首次使用请参考该文档。
 
 配置方法如下图所示。
 
-![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-4-1.png)
+![AutoDL开放端口配置](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-4-1.png)
 
 新建 api.py 文件并在其中输入以下内容，粘贴代码后请及时保存文件。
 
@@ -69477,7 +69494,7 @@ python api.py
 
 加载完毕后出现如下信息说明成功。
 
-![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-5.png)
+![加载模型](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-5.png)
 
 默认部署在 6006 端口，通过 POST 方法进行调用，可以使用 curl 调用，如下所示：
 
@@ -69487,7 +69504,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -d '{"prompt": "你好"}'
 ```
 
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-6.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-6.png)
 
 也可以使用 python 中的 requests 库进行调用，如下所示：
 
@@ -69505,7 +69522,7 @@ if __name__ == '__main__':
     print(get_completion('你好'))
 ```
 
-![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-7.png)
+![模型调用](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-7.png)
 
 ### 02-Yuan2.0-2B Langchain 接入
 
@@ -69513,15 +69530,15 @@ if __name__ == '__main__':
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-1.png)
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示。
 
-![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-2.png)
+![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-2.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
-![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-3.png)
+![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-3.png)
 
 #### 环境配置
 
@@ -69549,7 +69566,7 @@ pip install langchain modelscope
 这里可以先进入autodl平台，初始化机器对应区域的的文件存储，文件存储路径为'/root/autodl-fs'。
 该存储中的文件不会随着机器的关闭而丢失，这样可以避免模型二次下载。
 
-![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/autodl-fs.png)
+![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/autodl-fs.png)
 
 然后运行下面代码，执行模型下载。模型大小为 4.5GB，下载大概需要 5 分钟。
 
@@ -69621,7 +69638,7 @@ llm = Yuan2_LLM('/root/autodl-fs/YuanLLM/Yuan2-2B-Mars-hf')
 print(llm("你是谁"))
 ```
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/02-0.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/02-0.png)
 
 ### 03-Yuan2.0-2B WebDemo部署
 
@@ -69629,15 +69646,15 @@ print(llm("你是谁"))
 
 在 Autodl 平台中租赁一个 RTX 3090/24G 显存的显卡机器。如下图所示，镜像选择 PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1。
 
-![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-1.png)
+![开启机器配置选择](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-1.png)
 
 接下来，我们打开刚刚租用服务器的 JupyterLab，如下图所示。
 
-![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-2.png)
+![开启JupyterLab](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-2.png)
 
 然后打开其中的终端，开始环境配置、模型下载和运行演示。
 
-![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/01-3.png)
+![开启终端](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/01-3.png)
 
 #### 环境配置
 
@@ -69665,7 +69682,7 @@ pip install einops modelscope streamlit==1.24.0
 这里可以先进入autodl平台，初始化机器对应区域的的文件存储，文件存储路径为'/root/autodl-fs'。
 该存储中的文件不会随着机器的关闭而丢失，这样可以避免模型二次下载。
 
-![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/autodl-fs.png)
+![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/autodl-fs.png)
 
 然后运行下面代码，执行模型下载。模型大小为 4.5GB，下载大概需要 5 分钟。
 
@@ -69751,15 +69768,15 @@ if prompt := st.chat_input():
 
 复制机器ssh登录指令
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/03-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/03-0.png)
 
 粘贴到本地电脑的.ssh/config，并修改成如下格式
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/03-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/03-1.png)
 
 然后连接到此ssh，选择linx
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/03-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/03-2.png)
 
 复制密码并输入，按下回车即可登录到机器
 
@@ -69771,14 +69788,14 @@ if prompt := st.chat_input():
 streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 ```
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/03-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/03-3.png)
 
 
 点击在浏览器中打开，即可看到聊天界面。
 
 运行效果如下：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/03-4.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/03-4.png)
 
 ### 04-Yuan2.0-2B vLLM部署调用
 
@@ -69825,7 +69842,7 @@ pip install -e .
 这里可以先进入autodl平台，初始化机器对应区域的的文件存储，文件存储路径为'/root/autodl-fs'。
 该存储中的文件不会随着机器的关闭而丢失，这样可以避免模型二次下载。
 
-![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/autodl-fs.png)
+![autodl-fs](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/autodl-fs.png)
 
 然后运行下面代码，执行模型下载。模型大小为 4.5GB，下载大概需要 5 分钟。
 
@@ -70009,16 +70026,16 @@ Lora 是一种高效微调方法，深入了解其原理可参见博客：[知�
 
 而由于Yuan2.0-2B原始模型是bf16的，需要使用英伟达安培架构的显卡，比如A100、A800或者3090等30系显卡。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/05-gpu-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/05-gpu-0.png)
 
 实际上，如果使用fp16混合精度训练，T4、2080 Ti、1080 Ti等显卡也可以轻松运行。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/05-gpu-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/05-gpu-1.png)
 
 
 因此，本教程提供了以下两个nodebook文件，来让大家更好的学习：
-- [bf16 nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/05-Yuan2.0-2B%20Lora-bf16.ipynb) 需要英伟达安培架构的显卡
-- [fp16 nodebook](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/05-Yuan2.0-2B%20Lora-fp16.ipynb) 不需要英伟达安培架构的显卡
+- [bf16 nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/05-Yuan2.0-2B%20Lora-bf16.ipynb) 需要英伟达安培架构的显卡
+- [fp16 nodebook](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/05-Yuan2.0-2B%20Lora-fp16.ipynb) 不需要英伟达安培架构的显卡
 
 #### 注意事项
 
@@ -70067,15 +70084,15 @@ ValueError: Attempting to unscale FP16 gradients.
 
 - loss为nan，模型生成连续unk。
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/05-fp-0.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/05-fp-0.png)
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/05-fp-1.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/05-fp-1.png)
 
 修改后，正常训练的loss和预测结果如下：
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/05-fp-2.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/05-fp-2.png)
 
-![](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/05-fp-3.png)
+![](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/05-fp-3.png)
 
 ### Yuan2.0
 
@@ -70092,12 +70109,12 @@ ValueError: Attempting to unscale FP16 gradients.
 算法方面，源2.0提出并采用了一种新型的注意力算法结构：局部注意力过滤增强机制(LFA：Localized Filtering-based Attention)。LFA通过先学习相邻词之间的关联性，然后再计算全局关联性的方法，能够更好地学习到自然语言的局部和全局的语言特征，对于自然语言的关联语义理解更准确、更人性，提升了模型的自然语言表达能力，进而提升了模型精度。
 
 
-![yuan2.0-0](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/yuan2.0-0.png)
+![yuan2.0-0](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/yuan2.0-0.png)
 Fig.1: 源2.0 架构和LFA
 
 
 
-![yuan2.0-1](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models/Yuan2.0/images/yuan2.0-1.jpg)
+![yuan2.0-1](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models/Yuan2.0/images/yuan2.0-1.jpg)
 Fig.2: 源2.0业界主流评测任务表现
 
 
@@ -70367,10 +70384,10 @@ python -c "import torch; print('PyTorch:', torch.__version__, 'HIP:', torch.cuda
 
 ##### 七、后续部署教程
 
-- [LM Studio 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/3-lm-studio-rocm7-deploy.md)
-- [Ollama 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/5-ollama-rocm7-deploy.md)
-- [llama.cpp 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/6-llamacpp-rocm7-deploy.md)
-- [vLLM 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/4-vllm-rocm7-deploy.md)
+- [LM Studio 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/3-lm-studio-rocm7-deploy.md)
+- [Ollama 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/5-ollama-rocm7-deploy.md)
+- [llama.cpp 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/6-llamacpp-rocm7-deploy.md)
+- [vLLM 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/4-vllm-rocm7-deploy.md)
 
 ---
 
@@ -70760,7 +70777,7 @@ vllm/vllm-openai-rocm:latest
 
 旧的 `rocm/vllm`、`rocm/vllm-dev` 镜像已不再作为 vLLM 官方新文档的首选路径。若只想快速跑通推理服务，Docker 方式比手动编译 Triton / FlashAttention / vLLM 更简单、可复现。
 
-> 前置条件：已完成 [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/gemma4/1-env-prepare-ubuntu24-rocm7.md)。Gemma 模型通常需要先在 Hugging Face 模型页点击 **Agree & Access**，并准备具备 `read` 权限的 `HF_TOKEN`。
+> 前置条件：已完成 [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/gemma4/1-env-prepare-ubuntu24-rocm7.md)。Gemma 模型通常需要先在 Hugging Face 模型页点击 **Agree & Access**，并准备具备 `read` 权限的 `HF_TOKEN`。
 
 ---
 
@@ -71563,10 +71580,10 @@ python -c "import torch; print('PyTorch:', torch.__version__, 'HIP:', torch.cuda
 
 ##### 八、后续部署教程
 
-- [LM Studio 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/2-lm-studio-rocm7-deploy.md)
-- [Ollama 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/4-ollama-rocm7-deploy.md)
-- [llama.cpp 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/5-llamacpp-rocm7-deploy.md)
-- [vLLM 部署教程](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/3-vllm-rocm7-deploy.md)
+- [LM Studio 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/2-lm-studio-rocm7-deploy.md)
+- [Ollama 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/4-ollama-rocm7-deploy.md)
+- [llama.cpp 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/5-llamacpp-rocm7-deploy.md)
+- [vLLM 部署教程](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/3-vllm-rocm7-deploy.md)
 
 ---
 
@@ -71587,7 +71604,7 @@ python -c "import torch; print('PyTorch:', torch.__version__, 'HIP:', torch.cuda
 
 本节介绍如何在 Ubuntu 24.04 上，基于 **ROCm 7+** 使用 **LM Studio + ROCm 版 llama.cpp 后端**部署 Qwen3.5 系列模型。
 
-> 前置条件：已完成 [Ubuntu 24.04 环境准备](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)，并确认 ROCm 与 GPU 可正常使用。
+> 前置条件：已完成 [Ubuntu 24.04 环境准备](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)，并确认 ROCm 与 GPU 可正常使用。
 
 ---
 
@@ -71704,7 +71721,7 @@ vllm/vllm-openai-rocm:latest
 
 旧的 `rocm/vllm`、`rocm/vllm-dev` 镜像已不再作为 vLLM 官方新文档的首选路径。Qwen3.5 架构较新，推荐使用官方镜像或较新的 vLLM 版本，避免旧版本不识别 `qwen3_5` 模型类型。
 
-> 前置条件：已完成 [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)。
+> 前置条件：已完成 [Ubuntu 24.04 + ROCm 7 环境准备](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)。
 
 ---
 
@@ -72009,7 +72026,7 @@ export PYTORCH_ROCM_ARCH="gfx1151"
 
 本节介绍在 Ubuntu 24.04 + ROCm 7+ 环境下，如何安装和使用 **Ollama（ROCm 版 llama.cpp 后端）**运行 Qwen3.5 系列模型。
 
-> 前置条件：已完成 [Ubuntu 24.04 环境准备](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)。
+> 前置条件：已完成 [Ubuntu 24.04 环境准备](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)。
 
 ---
 
@@ -72115,7 +72132,7 @@ awk 'NR==1{count=$1} NR==2{duration=$1/1e9} END{printf "tokens/s: %.2f\n", count
 - 使用预构建的 ROCm 可执行文件（推荐）
 - 使用 Docker + ROCm 镜像自行编译
 
-> 前置条件：已完成 [Ubuntu 24.04 环境准备](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)。
+> 前置条件：已完成 [Ubuntu 24.04 环境准备](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_amd/qwen3.5/1-env-prepare-ubuntu24-rocm7.md)。
 
 ---
 
@@ -72287,9 +72304,9 @@ cmake --build build --config Release -j$(nproc)
 ### AMD ROCm 云平台使用指南
 
 
-![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/rocm_logo.png)
+![ROCm](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/rocm_logo.png)
   &nbsp;&nbsp;&nbsp;
-![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/images/aup_logo.png)
+![AMD University Program](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/images/aup_logo.png)
 
 
 
@@ -73003,7 +73020,7 @@ VLLM_USE_MODELSCOPE=true vllm serve /root/autodl-tmp/Qwen/Qwen3.6-35B-A3B --serv
 
 加载完毕后出现如下信息说明服务成功启动
 
-![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3.5/3.6/images/01-01.png)
+![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3.5/3.6/images/01-01.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -73210,7 +73227,7 @@ ChatCompletion(id='chatcmpl-a8a98b44cd2f50fc', choices=[Choice(finish_reason='st
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息:
 
-![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3.5/3.6/images/01-02.png)
+![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3.5/3.6/images/01-02.png)
 
 ### 01-Qwen3-8B-MindIE部署调用
 #### **MindIE 简介**
@@ -73235,12 +73252,12 @@ torch-npu 2.1.0
 > 请确定昇腾NPU芯片的版本，目前支持A2、A3和310P系列产品。
 
 裸金属服务器或物理机可以通过[昇腾镜像仓库](https://www.hiascend.com/developer/ascendhub/detail/af85b724a7e5469ebd7ea13c3439d48f)获取设备对应镜像(使用AutoDL平台条跳过此步骤)
-![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/01-01.png)
+![01-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/01-01.png)
 
 
 > 考虑到部分同学配置环境可能会遇到一些问题，AutoDL 平台准备了MindIE推理引擎在昇腾设备运行的环境镜像，在租用实例时直接选择即可。
 ⚠️注意：建议驱动版本选择25.2.0或以上版本，否则可能会遇到一些问题。
-![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/01-02.png)
+![01-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/01-02.png)
 
 
 首先 `pip` 换源加速下载并安装依赖包
@@ -73298,9 +73315,9 @@ cd /usr/local/Ascend/mindie/latest/mindie-service
 # 修改配置文件，按照截图中的指引配置模型服务参数
 vim conf/config.json
 ```
-![01-03](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/01-03.png)
-![01-04](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/01-04.png)
-![01-05](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/01-05.png)
+![01-03](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/01-03.png)
+![01-04](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/01-04.png)
+![01-05](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/01-05.png)
 > 更详细的配置参数说明请参考[MindIE 配置参数说明（服务化）](https://www.hiascend.com/document/detail/zh/mindie/21RC2/mindiellm/llmdev/mindie_llm0004.html)
 
 修改完成以后，按:wq保存配置文件。
@@ -73318,7 +73335,7 @@ source /usr/local/Ascend/mindie/set_env.sh
 ./bin/mindieservice_daemon
 ```
 等待3-5分钟，终端显示`Daemon start success!`字样表明服务启动成功。
-![01-06](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/01-06.png)
+![01-06](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/01-06.png)
 
 
 [图片资源缺失或路径失效：11-03.png]
@@ -73648,7 +73665,7 @@ VLLM_USE_MODELSCOPE=true vllm serve /root/autodl-tmp/Qwen/Qwen3-8B --served-mode
 
 加载完毕后出现如下信息说明服务成功启动
 
-![02-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/02-01.png)
+![02-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/02-01.png)
 
 - 通过 `curl` 命令查看当前的模型列表
 
@@ -73855,7 +73872,7 @@ ChatCompletion(id='chatcmpl-a8a98b44cd2f50fc', choices=[Choice(finish_reason='st
 
 另外，在以上所有的在请求处理过程中， `API` 后端都会打印相对应的日志和统计信息:
 
-![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/02-02.png)
+![02-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/02-02.png)
 
 ### 03-Qwen3-8B-sglang-ascend部署调用
 
@@ -73971,7 +73988,7 @@ python3 -m sglang.launch_server --model-path autodl-tmp/Qwen/Qwen3-8B --attentio
 
 这样就算启动成功！！！
 
-![03-01](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/03-01.png)
+![03-01](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/03-01.png)
 
 
 - 通过 `curl` 命令查看当前的模型列表
@@ -74070,7 +74087,7 @@ print(completion.choices[0].message)
 python sglang_openai_completions.py
 ```
 
-![03-02](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_ascend/qwen3/images/03-02.png)
+![03-02](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_ascend/qwen3/images/03-02.png)
 
 
 
@@ -74167,17 +74184,17 @@ MLX-LM 是基于 MLX 框架构建的用于大模型推理的库，支持多种�
 我们在1台 M3 MAX 芯片、内存 64G的 MackBook Pro笔记本上分别用CPU和MLX框架调用Qwen3-8B模型(对应脚本路径分别为`models_mlx/qwen3/Qwen3_mlx.py`和`models_mlx/qwen3/Qwen3_transformers.py`)，得出结果分别如下：
 
 
-<!-- ![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_mlx/docs/figs/qwen3_res_mlx.png) -->
+<!-- ![Alt text](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_mlx/docs/figs/qwen3_res_mlx.png) -->
 
 
 
 
-![qwen3_res_trm](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_mlx/docs/figs/qwen3_res_trm.png)
+![qwen3_res_trm](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_mlx/docs/figs/qwen3_res_trm.png)
 图 1 Qwen3-8B模型CPU部署效果
 
 
 
-![qwen3_res_mlx](https://raw.githubusercontent.com/datawhalechina/self-llm/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_mlx/docs/figs/qwen3_res_mlx.png)
+![qwen3_res_mlx](https://raw.githubusercontent.com/datawhalechina/self-llm/4da223bd0a25eeedc247696b1de51deafb58563e/models_mlx/docs/figs/qwen3_res_mlx.png)
 图 2 Qwen3-8B模型MLX框架部署效果
 
 
@@ -74233,8 +74250,8 @@ models_mlx/
 
 | Notebook | 说明 |
 |----------|------|
-| [Qwen3_MLX_部署与交互](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_mlx/notebooks/Qwen3_MLX_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | 使用 MLX 框架部署 Qwen3（Apple Silicon 推荐） |
-| [Qwen3_Transformers_部署与交互](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_mlx/notebooks/Qwen3_Transformers_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | 使用 Transformers 框架部署 Qwen3（通用兼容） |
+| [Qwen3_MLX_部署与交互](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_mlx/notebooks/Qwen3_MLX_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | 使用 MLX 框架部署 Qwen3（Apple Silicon 推荐） |
+| [Qwen3_Transformers_部署与交互](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_mlx/notebooks/Qwen3_Transformers_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | 使用 Transformers 框架部署 Qwen3（通用兼容） |
 
 ##### Gradio 交互应用
 
@@ -74336,8 +74353,8 @@ models_mlx/
 
 | Notebook | Description |
 |----------|-------------|
-| [Qwen3_MLX_部署与交互](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_mlx/notebooks/Qwen3_MLX_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | Deploy Qwen3 with MLX (recommended for Apple Silicon) |
-| [Qwen3_Transformers_部署与交互](https://github.com/datawhalechina/self-llm/blob/e0fe14a35123f5cab6d32cb9e716b571bf0994cf/models_mlx/notebooks/Qwen3_Transformers_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | Deploy Qwen3 with Transformers (universal compatibility) |
+| [Qwen3_MLX_部署与交互](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_mlx/notebooks/Qwen3_MLX_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | Deploy Qwen3 with MLX (recommended for Apple Silicon) |
+| [Qwen3_Transformers_部署与交互](https://github.com/datawhalechina/self-llm/blob/4da223bd0a25eeedc247696b1de51deafb58563e/models_mlx/notebooks/Qwen3_Transformers_%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BA%A4%E4%BA%92.ipynb) | Deploy Qwen3 with Transformers (universal compatibility) |
 
 ##### Gradio Interactive App
 

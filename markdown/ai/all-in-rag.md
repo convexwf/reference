@@ -10,7 +10,7 @@ tags:
   - "knowledge-graph"
   - "tutorial"
 published_at: "2025-06-05"
-updated_at: "2026-09-04"
+updated_at: "2026-11-16"
 ---
 
 # All-in-RAG | 大模型应用开发实战一：RAG技术全栈指南
@@ -22,8 +22,8 @@ updated_at: "2026-09-04"
 | 文档标题 | All-in-RAG | 大模型应用开发实战一：RAG技术全栈指南 |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [datawhalechina/all-in-rag](https://github.com/datawhalechina/all-in-rag) |
-| 锁定提交 | [cec956e80ae2](https://github.com/datawhalechina/all-in-rag/commit/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd) |
-| 提交时间 | 2026-10-01T05:49:14+08:00 |
+| 锁定提交 | [df20779771ce](https://github.com/datawhalechina/all-in-rag/commit/df20779771cedf72f74f2c2d83a8a706fe23a605) |
+| 提交时间 | 2026-11-16T04:47:34-07:00 |
 | 生成器版本 | `generic@1;engine@12` |
 
 ## 目录
@@ -91,7 +91,7 @@ updated_at: "2026-09-04"
 -   **指令引导生成**：该模块会遵循预设的 **Prompt** 指令，将上下文与问题有效整合，并引导 LLM（如 DeepSeek）进行可控的、有理有据的文本生成。
 
 
-![RAG 双阶段架构示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_1_1.svg)
+![RAG 双阶段架构示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_1_1.svg)
 图 1-1 RAG 双阶段架构示意图
 
 
@@ -100,7 +100,7 @@ updated_at: "2026-09-04"
 RAG 的技术架构经历了从简单到复杂的演进，如图 1-2 大致可分为三个阶段 [^4]。
 
 
-![RAG 技术演进分类](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_1_2.png)
+![RAG 技术演进分类](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_1_2.png)
 图 1-2 RAG 技术演进分类
 
 
@@ -153,7 +153,7 @@ RAG 的技术架构经历了从简单到复杂的演进，如图 1-2 大致可�
 我们可以从两个维度来理解这些技术的区别。如图 1-3 所示，**横轴代表“LLM 优化”**，即对模型本身进行多大程度的修改。从左到右，优化的程度越来越深，其中提示工程和 RAG 完全不改变模型权重，而微调则直接修改模型参数。**纵轴代表“上下文优化”**，是对输入给模型的信息进行多大程度的增强。从下到上，增强的程度越来越高，其中提示工程只是优化提问方式，而 RAG 则通过引入外部知识库，极大地丰富了上下文信息。
 
 
-![技术选型路径](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_1_3.svg)
+![技术选型路径](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_1_3.svg)
 图 1-3 选型路径图
 
 
@@ -317,7 +317,7 @@ AIHubmix 是一个美国平台，公司注册在美国的特拉华州，一站�
 
     打开浏览器，访问 [AIHubmix](https://aihubmix.com/?aff=anNj)。
 
-    ![AIHubmix](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1.png)
+    ![AIHubmix](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1.png)
 
 2.  **登录或注册账号**
 
@@ -327,13 +327,13 @@ AIHubmix 是一个美国平台，公司注册在美国的特拉华州，一站�
 
     注册完成后，来到[模型页面](https://aihubmix.com/models)。标签选择`免费`，可以看到官方提供了一定数量的免费模型。而且 AIHubmix 还提供了很多嵌入和重排序的国内外模型选择，这些在 RAG 领域都很常用。
 
-    ![模型页面](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/2.png)
+    ![模型页面](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/2.png)
 
 4.  **管理 API 密钥**
 
     接着进入[密钥管理页面](https://console.aihubmix.com/token)，如下图所示，默认已经有了一个密钥可以直接复制使用。当然也可以点击 `创建 Key` 填写名称后重新创建一个。
 
-    ![密钥管理](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/3.png)
+    ![密钥管理](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/3.png)
 
 ##### 1.2 DeepSeek API 申请
 
@@ -343,7 +343,7 @@ AIHubmix 是一个美国平台，公司注册在美国的特拉华州，一站�
 
     打开浏览器，访问 [Deepseek 开放平台](https://platform.deepseek.com/)。
 
-    ![Deepseek 平台首页](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_1.webp)
+    ![Deepseek 平台首页](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_1.webp)
 
 2.  **登录或注册账号**
 
@@ -353,7 +353,7 @@ AIHubmix 是一个美国平台，公司注册在美国的特拉华州，一站�
 
     登录成功后，在页面左侧的导航栏中找到并点击 `API Keys`。在 API 管理页面，点击 `创建 API key` 按钮。输入一个跟其他api key不重复的名称后点击创建。
 
-    ![创建新密钥按钮](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_2.webp)
+    ![创建新密钥按钮](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_2.webp)
 
 4.  **保存 API Key**
 
@@ -361,7 +361,7 @@ AIHubmix 是一个美国平台，公司注册在美国的特拉华州，一站�
 
     > 注意：出于安全原因，这个密钥只会完整显示一次，关闭弹窗后就没法再看到了。
 
-    ![复制并保存密钥](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_3.webp)
+    ![复制并保存密钥](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_3.webp)
 
 #### 二、GitHub Codespaces 环境配置（推荐）
 
@@ -378,30 +378,30 @@ GitHub Codespaces 是 GitHub 提供的一项服务，允许开发者在云端创
 2.  **创建新分支**
     在项目页面的右上角，点击 `Fork` 按钮，创建一个新的分支。稍等一会儿即可创建成功。
 
-    ![创建新分支1](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_4.webp)
+    ![创建新分支1](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_4.webp)
 
-    ![创建新分支2](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_5.webp)
+    ![创建新分支2](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_5.webp)
 
 3.  **创建Codespaces**
     在项目页面的右上角，点击 `Code` 按钮，然后选择 `Codespaces` 选项卡。点击 `New codespace` 按钮，等待新的 Codespaces 环境创建成功。
 
-    ![创建Codespaces](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_6.webp)
+    ![创建Codespaces](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_6.webp)
 
 4.  **再次进入Codespaces**
     网页关闭后，找到刚才新建的存储库，点击红框框选内容即可重新进入 codespace 环境。
 
-    ![再次进入Codespaces](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_7.webp)
+    ![再次进入Codespaces](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_7.webp)
 
 5.  **额度设置**
     找到 GitHub 的账户设置中的 codespace 设置，挂起时间建议根据自己情况调整（时间过长会浪费额度，免费账号提供了单核120小时的额度）
 
-    ![额度设置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_8.webp)
+    ![额度设置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_8.webp)
 
 ##### 2.2 python环境配置
 
 进入 IDE 后先选择下方终端
 
-![进入终端](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_9.webp)
+![进入终端](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_9.webp)
 
 1.  **更新系统软件包**
 
@@ -506,20 +506,20 @@ Cloud Studio 是腾讯云推出的一款基于浏览器的集成开发环境（I
 3.  **创建应用**
     在页面上方的导航栏中找到并点击 `创建应用`。选择 `从 Git 仓库导入` ，在项目地址栏输入 `https://github.com/datawhalechina/all-in-rag.git` 后回车，将会自动为你创建标题和描述。
 
-    ![创建应用](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_10.webp)
+    ![创建应用](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_10.webp)
 
     > 注意描述中不要包含网址
 
 4.  **再次进入**
     后续在[应用管理页面](https://cloudstudio.net/my-app)找到之前创建的应用，点击后选择右上角编写代码即可再次进入。
 
-    ![再次进入应用](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_11.webp)
+    ![再次进入应用](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_11.webp)
 
 ##### 3.2 python环境配置
 
 进入 IDE 后先选择右侧终端
 
-![进入终端](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_12.webp)
+![进入终端](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_12.webp)
 
 1.  **更新系统软件包**
 
@@ -629,13 +629,13 @@ Cloud Studio 是腾讯云推出的一款基于浏览器的集成开发环境（I
 
 3.  在 “系统属性” 对话框中，点击 “高级” 选项卡，然后点击下方的 “环境变量” 按钮。
 
-    ![高级系统设置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_13.webp)
+    ![高级系统设置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_13.webp)
 
 4.  在 “环境变量” 对话框中，点击 “新建”（在 “用户变量” 部分下），然后输入以下信息：
     - 变量名：DEEPSEEK_API_KEY
     - 变量值：[你的 Deepseek API 密钥]
 
-    ![高级系统设置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_14.webp)
+    ![高级系统设置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_14.webp)
 
 ##### 4.2 安装Miniconda
 
@@ -643,7 +643,7 @@ Cloud Studio 是腾讯云推出的一款基于浏览器的集成开发环境（I
 
     优先推荐访问[清华大学开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/anaconda/miniconda/)，以获得更快的下载速度。根据你的系统选择最新的 `.exe` 版本下载。
 
-    ![选择Miniconda版本](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_15.webp)
+    ![选择Miniconda版本](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_15.webp)
 
     你也可以从 [Miniconda 官方网站](https://docs.conda.io/en/latest/miniconda.html)下载。
 
@@ -653,23 +653,23 @@ Cloud Studio 是腾讯云推出的一款基于浏览器的集成开发环境（I
 
     *   **Welcome**: 点击 `Next`。
 
-        ![Welcome](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_16.webp)
+        ![Welcome](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_16.webp)
 
     *   **License Agreement**: 点击 `I Agree`。
 
-        ![License Agreement](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_17.webp)
+        ![License Agreement](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_17.webp)
 
     *   **Installation Type**: 选择 `Just Me`，点击 `Next`。
 
-        ![Installation Type](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_18.webp)
+        ![Installation Type](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_18.webp)
 
     *   **Choose Install Location**: 建议保持默认路径，或选择一个不含中文和空格的路径。点击 `Next`。
 
-        ![Install Location](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_19.webp)
+        ![Install Location](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_19.webp)
 
     *   **Advanced Installation Options**: **请不要勾选** “Add Miniconda3 to my PATH environment variable”。我们将稍后手动配置环境变量。点击 `Install`。
 
-        ![Advanced Options](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_20.webp)
+        ![Advanced Options](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_20.webp)
 
     *   **Installation Complete**: 安装完成后，点击 `Next`，然后取消勾选 “Learn more” 并点击 `Finish` 完成安装。
 
@@ -679,15 +679,15 @@ Cloud Studio 是腾讯云推出的一款基于浏览器的集成开发环境（I
 
     *   在Windows搜索栏中搜索“编辑系统环境变量”并打开。
 
-        ![编辑系统环境变量](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_21.webp)
+        ![编辑系统环境变量](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_21.webp)
 
     *   在“系统属性”窗口中，点击“环境变量”。
 
-        ![环境变量按钮](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_22.webp)
+        ![环境变量按钮](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_22.webp)
 
     *   在“环境变量”窗口中，找到“系统变量”下的 `Path` 变量，选中并点击“编辑”。
 
-        ![编辑Path变量](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_23.webp)
+        ![编辑Path变量](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_23.webp)
 
     *   在“编辑环境变量”窗口中，新建三个路径，将它们指向你 Miniconda 的安装目录下的相应文件夹。如果你的安装路径是 `D:\Miniconda3`，则需要添加：
         ```
@@ -695,7 +695,7 @@ Cloud Studio 是腾讯云推出的一款基于浏览器的集成开发环境（I
         D:\Miniconda3\Scripts
         D:\Miniconda3\Library\bin
         ```
-        ![添加路径](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_2_24.webp)
+        ![添加路径](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_2_24.webp)
 
     *   完成后，一路点击“确定”保存更改。
 
@@ -824,7 +824,7 @@ cd code/C1
 python 01_langchain_example.py
 ```
 
-> 若出现nltk相关报错，尝试运行代码路径下[fix_nltk.py](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C1/fix_nltk.py)
+> 若出现nltk相关报错，尝试运行代码路径下[fix_nltk.py](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C1/fix_nltk.py)
 
 代码运行后，可以看到类似下面的输出（格式化后）：
 
@@ -888,7 +888,7 @@ usage_metadata={
 
 在第一节中，我们提到四步构建最小可行系统分别是数据准备、索引构建、检索优化和生成集成。下面将围绕这四个方面来实现一个基于 LangChain 框架的 RAG 应用。
 
-> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C1/01_langchain_example.py)
+> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C1/01_langchain_example.py)
 
 ##### 3.1 初始化设置
 
@@ -1063,12 +1063,12 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 $env:Path = "C:\Users\michaelbradley\.local\bin;$env:Path"
 ```
 
-![安装成功的提示](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_4_1.webp)
+![安装成功的提示](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_4_1.webp)
 
 
 **输入 uv 命令，如果出现以下提示，说明安装成功**
 
-![成功安装uv](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_4_2.webp)
+![成功安装uv](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_4_2.webp)
 
 ##### 1.1.2 Linux / MacOS 系统
 
@@ -1086,7 +1086,7 @@ wget -qO- https://astral.sh/uv/install.sh | sh
 
 **输入 uv 命令，如果出现以下提示，说明安装成功**
 
-![成功安装uv](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/images/1_4_3.webp)
+![成功安装uv](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/images/1_4_3.webp)
 
 
 #### 1.2 创建并激活虚拟环境
@@ -1221,7 +1221,7 @@ RAG 系统中，**数据加载**是整个流水线的第一步，也是不可或
 **Unstructured** [^1]是一个专业的文档处理库，专门设计用于RAG和AI微调场景的非结构化数据预处理。提供了统一的接口来处理多种文档格式，是目前应用较广泛的文档加载解决方案之一。Unstructured 在格式支持和内容解析方面具有明显优势，它一方面支持 PDF、Word、Excel、HTML、Markdown 等多种文档格式，并通过统一的 API 接口避免为不同格式分别编写代码，另一方面可以自动识别标题、段落、表格、列表等文档结构，同时保留相应的元数据信息。
 
 
-![Unstructured 官网界面](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter2/images/2_1_1.png)
+![Unstructured 官网界面](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter2/images/2_1_1.png)
 图 2-1 Unstructured 官网界面
 
 
@@ -1309,7 +1309,7 @@ Unstructured 能够识别和分类以下文档元素 [^2]：
 
 在第一章的示例中，我们使用了LangChain的`UnstructuredMarkdownLoader`，它是 LangChain 对 Unstructured 库的封装。接下来展示如何直接使用 Unstructured 库，这样可以获得更大的灵活性和控制力。
 
-> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C2/01_unstructured_example.py)
+> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C2/01_unstructured_example.py)
 
 ##### 3.1 代码示例
 
@@ -1375,7 +1375,7 @@ for i, element in enumerate(elements, 1):
 
 文本分块（Text Chunking）是构建 RAG 流程的关键步骤。它的原理是将加载后的长篇文档，切分成更小、更易于处理的单元。这些被切分出的文本块，是后续向量检索和模型处理的**基本单位**。
 
-![文本分块示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter2/images/2_2_1.webp)
+![文本分块示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter2/images/2_2_1.webp)
 
 #### 二、文本分块重要性
 
@@ -1686,7 +1686,7 @@ LlamaIndex 的分块体系有以下特点：
 - **Embedding 模型**：一个深度学习模型，负责接收数据对象并进行转换。
 - **输出向量**：一个固定长度的一维数组，例如 `[0.16, 0.29, -0.88, ...]`。这个向量的维度（长度）通常在几百到几千之间。
 
-![Embedding 过程示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_1_1.webp)
+![Embedding 过程示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_1_1.webp)
 
 ###### 1.1.2 向量空间的语义表示
 
@@ -1789,7 +1789,7 @@ BERT 的成功很大程度上归功于 **自监督学习** 策略，它允许模
 
 [**MTEB (Massive Text Embedding Benchmark)**](https://huggingface.co/spaces/mteb/leaderboard) 是一个由 Hugging Face 维护的、全面的文本嵌入模型评测基准。它涵盖了分类、聚类、检索、排序等多种任务，并提供了公开的排行榜，为评估和选择嵌入模型提供了重要的参考依据。
 
-![MTEB 排行榜](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_1_2.webp)
+![MTEB 排行榜](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_1_2.webp)
 
 下面这张图是网站中的模型评估图像，直观地展示了在选择开源嵌入模型时需要权衡的四个核心维度：
 
@@ -1798,7 +1798,7 @@ BERT 的成功很大程度上归功于 **自监督学习** 策略，它允许模
 - **气泡大小 - 嵌入维度 (Embedding Size)** ：代表了模型输出向量的维度。气泡越大，维度越高，理论上能编码更丰富的语义细节，但同时也会占用更多的存储和计算资源。
 - **气泡颜色 - 最大处理长度 (Max Tokens)** ：代表了模型能处理的文本长度上限。颜色越深，表示模型能处理的 Token 数量越多，对长文本的适应性越好。
 
-![MTEB 排行榜多维度评估示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_1_3.webp)
+![MTEB 排行榜多维度评估示意图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_1_3.webp)
 
 MTEB 榜单可以帮助我们快速筛选掉大量不合适的模型。但需要注意，榜单上的得分是在通用数据集上评测的，可能无法完全反映模型在你特定业务场景下的表现。
 
@@ -1852,7 +1852,7 @@ MTEB 榜单可以帮助我们快速筛选掉大量不合适的模型。但需要
 
 CLIP 的架构清晰简洁。它采用**双编码器架构 (Dual-Encoder Architecture)**，包含一个图像编码器和一个文本编码器，分别将图像和文本映射到同一个共享的向量空间中。
 
-![CLIP Architecture](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_2_1.webp)
+![CLIP Architecture](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_2_1.webp)
 *图：CLIP 的工作流程。(1) 通过对比学习训练双编码器，对齐图文向量空间。(2)和(3) 展示了如何利用该空间，通过图文相似度匹配实现零样本预测。*
 
 为了让这两个编码器学会“对齐”不同模态的语义，CLIP 在训练时采用了**对比学习 (Contrastive Learning)** 策略。在处理一批图文数据时，模型的目标是：最大化正确图文对的向量相似度，同时最小化所有错误配对的相似度。通过这种“拉近正例，推远负例”的方式，模型从海量数据中学会了将语义相关的图像和文本在向量空间中拉近。
@@ -1953,7 +1953,7 @@ print(f"图文结合1 vs 图文结合2: {sim_4}")
 图文结合1 vs 图文结合2: tensor([[0.9058]])
 ```
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C3/01_bge_visualized.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C3/01_bge_visualized.py)
 
 #### 练习
 
@@ -2009,7 +2009,7 @@ print(f"图文结合1 vs 图文结合2: {sim_4}")
 
 #### 三、主流向量数据库介绍
 
-![向量数据库分类图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_3_1.webp)
+![向量数据库分类图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_3_1.webp)
 
 当前主流的向量数据库产品包括：
 
@@ -2119,7 +2119,7 @@ FAISS index has been saved to ./faiss_index_store
 
 #### 练习
 
-1. LlamaIndex默认会将数据存储为透明可读的JSON格式，运行[03_llamaindex_vector.py](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C3/03_llamaindex_vector.py)文件，查看保存的json文件内容。
+1. LlamaIndex默认会将数据存储为透明可读的JSON格式，运行[03_llamaindex_vector.py](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C3/03_llamaindex_vector.py)文件，查看保存的json文件内容。
 2. 新建一个代码文件实现对LlamaIndex存储数据的加载和相似性搜索。
 
 ### 3.4 Milvus
@@ -2219,7 +2219,7 @@ Schema 通常包含以下几类字段：
 - **向量字段 (Vector Field)**: 用于存储核心的向量数据。一个 Collection 可以有一个或多个向量字段，以满足多模态等复杂场景的需求。
 - **标量字段 (Scalar Field)**: 用于存储除向量之外的元数据，如字符串、数字、布尔值、JSON 等。这些字段可以用于过滤查询，实现更精确的检索。
 
-![Schema 设计剖析](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_4_1.webp)
+![Schema 设计剖析](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_4_1.webp)
 
 上图以一篇新闻文章为例，展示了一个典型的多模态、混合向量 Schema 设计。它将一篇文章拆解为：唯一的 `Article (ID)`、文本元数据（如 `Title`、`Author Info`）、图像信息（`Image URL`），并为图像和摘要内容分别生成了密集向量（`Image Embedding`, `Summary Embedding`）和稀疏向量（`Summary Sparse Embedding`）。
 
@@ -2249,7 +2249,7 @@ Schema 通常包含以下几类字段：
 
 如果说 Collection 是 Milvus 的骨架，那么**索引 (Index)** 就是其加速检索的神经系统。从宏观上看，索引本身就是一种**为了加速查询而设计的复杂数据结构**。对向量数据创建索引后，Milvus 可以极大地提升向量相似性搜索的速度，代价是会占用额外的存储和内存资源。
 
-![Milvus 索引结构与工作原理](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_4_2.webp)
+![Milvus 索引结构与工作原理](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_4_2.webp)
 
 上图清晰地展示了 Milvus 向量索引的内部组件及其工作流程：
 - **数据结构**：这是索引的骨架，定义了向量的组织方式（如 HNSW 中的图结构）。
@@ -2634,11 +2634,11 @@ milvus_client.drop_collection(COLLECTION_NAME)
 print(f"已删除 Collection: '{COLLECTION_NAME}'")
 ```
 
-![检索结果可视化](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_4_3.png)
+![检索结果可视化](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_4_3.png)
 
 通过上图可以看出，这个多模态检索引擎成功地理解了“一条龙”这个图文组合查询的意图，并从图库中找到了最相关的几张图片并进行排序。
 
-> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C3/04_multi_milvus.py)
+> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C3/04_multi_milvus.py)
 
 ### 3.5 索引优化
 
@@ -2761,7 +2761,7 @@ print(f"回答: {base_response}\n")
 
 这种差异正是句子窗口检索策略优势的体现。它通过“精确检索小文本块（单个句子），再扩展上下文（句子窗口）”的方式，为大语言模型提供了高度相关且信息丰富的上下文，从而生成了质量更高的答案。
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C3/05_sentence_window_retrieval.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C3/05_sentence_window_retrieval.py)
 
 #### 二、结构化索引
 
@@ -2775,7 +2775,7 @@ print(f"回答: {base_response}\n")
 *   作者
 *   任何自定义的分类标签
 
-![结构化索引](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/images/3_5_1.webp)
+![结构化索引](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/images/3_5_1.webp)
 
 实际上，在第二章“文本分块”中介绍的**基于文档结构的分块**方法，就是实现结构化索引的一种前置步骤。例如，在使用 `MarkdownHeaderTextSplitter` 时，分块器会自动将Markdown文档的各级标题（如 `Header 1`, `Header 2` 等）提取并存入每个文本块的元数据中。这些标题信息就是非常有价值的结构化数据，可以直接用于后续的元数据过滤。
 
@@ -2867,7 +2867,7 @@ df[df['年份'] == 1994].nsmallest(1, '评分人数')['电影名称'].iloc[0]
 
 （4）**代码生成与执行**：LLM 生成了 `df[df['年份'] == 1994].nsmallest(1, '评分人数')['电影名称'].iloc[0]`，引擎执行后得到输出 `燃情岁月`。
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C3/06_recursive_retrieval.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C3/06_recursive_retrieval.py)
 
 > ⚠️ **重要安全警告**：实际上在 LlamaIndex 的官网有提到，`PandasQueryEngine` 是一个实验性功能，具有潜在的安全风险。它的工作原理是让 LLM 生成 Python 代码，然后使用 `eval()` 函数在本地执行。这意味着，在没有严格沙箱隔离的环境下，理论上可能执行任意代码。**因此，强烈不建议在生产环境中使用此工具**。
 
@@ -2889,7 +2889,7 @@ df[df['年份'] == 1994].nsmallest(1, '评分人数')['电影名称'].iloc[0]
 
 通过这种“先路由，后用元数据过滤检索”的方式，既实现了跨多个数据源的查询能力，又避免了执行代码的安全隐患。LlamaIndex 官方也提供了类似的结构化分层检索[^4]可以参考。
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C3/07_recursive_retrieval_v2.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C3/07_recursive_retrieval_v2.py)
 
 #### 题外话：关于框架
 
@@ -3333,12 +3333,12 @@ for i, hit in enumerate(results):
     描述: 在电影《驯龙高手》中，主角小嗝嗝骑着他的龙伙伴无牙仔在高空飞翔。他们飞向灿烂的太阳，下方是岛屿和海洋，画面充满了冒险与友谊。...
 ```
 
-> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/01_hybrid_search.py)
+> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/01_hybrid_search.py)
 
 #### 练习
 
 - 分析代码为什么在密集向量检索和稀疏向量检索中，排名第三的驯龙高手在混合检索中反而排在了第五？
-- 基于上一节的多模态检索代码 `04_multi_milvus.py` ，结合本节的检索代码加入多模态信息融合的功能并尝试使用混合检索。（[参考代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C3/work_multimodal_dragon_search.py)）
+- 基于上一节的多模态检索代码 `04_multi_milvus.py` ，结合本节的检索代码加入多模态信息融合的功能并尝试使用混合检索。（[参考代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C3/work_multimodal_dragon_search.py)）
 
 ### 4.2 查询构造
 
@@ -3348,7 +3348,7 @@ for i, hit in enumerate(results):
 
 下图展示了查询构建在一个高级RAG流程中所处的位置：
 
-![Advanced RAG Pipeline](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_2_1.webp)
+![Advanced RAG Pipeline](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_2_1.webp)
 
 #### 一、文本到元数据过滤器
 
@@ -3557,7 +3557,7 @@ Cypher 是图数据库（如 Neo4j）中最常用的查询语言，其地位类�
 
 继上一节探讨了如何为元数据和图数据构建查询后，本节将聚焦于结构化数据领域中一个常见的应用。在数据世界中，除了向量数据库能够处理的非结构化数据，关系型数据库（如 MySQL, PostgreSQL, SQLite）同样是存储和管理结构化数据的重点。**文本到SQL（Text-to-SQL）**[^1] 正是为了打破人与结构化数据之间的语言障碍而生。它利用大语言模型（LLM）将用户的自然语言问题，直接翻译成可以在数据库上执行的SQL查询语句。
 
-![](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_3_1.webp)
+![](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_3_1.webp)
 
 #### 一、业务挑战
 
@@ -3583,7 +3583,7 @@ Cypher 是图数据库（如 Neo4j）中最常用的查询语言，其地位类�
 
 本节基于RAGFlow方案实现了一个简单的Text2SQL框架。该框架使用Milvus向量数据库作为知识库，BGE-M3模型进行语义检索，DeepSeek作为大语言模型，专门针对SQLite数据库进行了优化。
 
-![Text2SQL框架工作流程](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_3_2.webp)
+![Text2SQL框架工作流程](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_3_2.webp)
 
 ##### 3.1 知识库模块 (`knowledge_base.py`)
 
@@ -3941,21 +3941,21 @@ SQLite引擎逐行检查users表中的数据：
 ```bash
 python code/C4/03_text2sql_demo.py
 ```
-> 完整演示代码：[03_text2sql_demo.py](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/03_text2sql_demo.py)
+> 完整演示代码：[03_text2sql_demo.py](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/03_text2sql_demo.py)
 
 **核心代码获取**：三个核心模块的完整实现
 - `knowledge_base.py` - 知识库模块
 - `sql_generator.py` - SQL生成模块
 - `text2sql_agent.py` - 代理协调模块
 
-> 源码地址：[code/C4/text2sql/](https://github.com/datawhalechina/all-in-rag/tree/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/text2sql)
+> 源码地址：[code/C4/text2sql/](https://github.com/datawhalechina/all-in-rag/tree/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/text2sql)
 
 **数据资源**：框架使用的JSON知识数据
 - `ddl_examples.json` - DDL结构示例
 - `qsql_examples.json` - 问题-SQL对示例
 - `db_descriptions.json` - 表和字段描述
 
-> 数据文件：[code/C4/text2sql/data/](https://github.com/datawhalechina/all-in-rag/tree/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/text2sql/data)
+> 数据文件：[code/C4/text2sql/data/](https://github.com/datawhalechina/all-in-rag/tree/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/text2sql/data)
 
 ##### 3.6 为什么不直接使用封装好的框架？
 
@@ -4064,7 +4064,7 @@ except (json.JSONDecodeError, KeyError) as e:
 
 通过这种方式，成功地将 LLM 从一个简单的“文本改写员”提升为了一个能够理解复杂意图并生成可执行计划的“智能代理”，从而优雅地解决了“最值”查询的难题。
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/tree/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/04_text_to_metadata_filter_v2.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/tree/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/04_text_to_metadata_filter_v2.py)
 
 ##### 1.2 多查询分解 (Multi-query)
 
@@ -4089,7 +4089,7 @@ LangChain 提供了 `MultiQueryRetriever` 来完成这一过程[^1]。它在内�
 
 （2）**推理**：接着，系统会先获取“退步问题”的答案（例如，一个物理定律、一段历史背景等），然后将这个通用原理作为上下文，再结合原始的具体问题，进行推理并生成最终答案。
 
-![“退步提示”与“思维链”对比图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_4_1.webp)
+![“退步提示”与“思维链”对比图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_4_1.webp)
 
 **示例**：
 - **原始问题**：“如果理想气体的温度增加2倍，体积增加8倍，其压力会如何变化？”
@@ -4102,7 +4102,7 @@ LangChain 提供了 `MultiQueryRetriever` 来完成这一过程[^1]。它在内�
 
 假设性文档嵌入（Hypothetical Document Embeddings, HyDE）是一种无需微调即可显著提升向量检索质量的查询改写技术，由 Luyu Gao 等人在其论文中首次提出[^3]。其核心是解决一个普遍存在于检索任务中的难题：用户的查询（Query）通常简短、关键词有限，而数据库中存储的文档则内容详实、上下文丰富，两者在语义向量空间中可能存在“鸿沟”，导致直接用查询向量进行搜索效果不佳。Zilliz 的一篇技术博客[^4]也对该技术进行了深入浅出的解读。
 
-![HyDE](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_4_2.webp)
+![HyDE](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_4_2.webp)
 
 HyDE 通过一种巧妙的方式来“绕过”这个问题：它不直接使用用户的原始查询，而是先利用一个生成式大语言模型（LLM）来生成一个“假设性”的、能够完美回答该查询的文档。然后，HyDE 将这个内容详实的假设性文档进行向量化，用其生成的向量去数据库中寻找与之最相似的真实文档。HyDE 的工作流程可以分为三个步骤：
 
@@ -4143,7 +4143,7 @@ HyDE 通过一种巧妙的方式来“绕过”这个问题：它不直接使用
 
 这是最灵活的方法。通过设计一个包含路由选项的提示词，让大语言模型（LLM）直接对用户的查询进行分类，并输出一个代表路由选择的标签。
 
-![逻辑路由](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_4_3.webp)
+![逻辑路由](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_4_3.webp)
 
 *   **实现流程**：
     1.  定义清晰的路由选项（例如，数据源名称、功能分类）。
@@ -4191,13 +4191,13 @@ full_router_chain = {"topic": classifier_chain, "question": lambda x: x["questio
 # result = full_router_chain.invoke({"question": "麻婆豆腐怎么做？"})
 ```
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/05_llm_based_routing.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/05_llm_based_routing.py)
 
 ###### 2.2.2 嵌入相似性路由
 
 这种方法不依赖 LLM 进行分类，延迟更低。它通过计算用户查询与预设的“路由示例语句”之间的向量嵌入相似度来做出决策。
 
-![语义路由](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_4_4.webp)
+![语义路由](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_4_4.webp)
 
 **第一步：定义路由描述并向量化**
 
@@ -4265,7 +4265,7 @@ full_chain = RunnableLambda(route)
 # result = full_chain.invoke({"question": "如何做一碗清淡的云吞面？"})
 ```
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/06_embedding_based_routing.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/06_embedding_based_routing.py)
 
 ##### 2.3 LlamaIndex 拓展
 
@@ -4295,19 +4295,19 @@ full_chain = RunnableLambda(route)
 
 在基础的 RAG 流程中，依赖向量相似度从知识库中检索信息。不过，这种方法存在一些固有的局限性，例如最相关的文档不总是在检索结果的顶端，以及语义理解的偏差等。为了构建更强大、更精准的生产级 RAG 应用，需要引入更高级的检索技术。
 
-![retrieval](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_5_1.webp)
+![retrieval](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_5_1.webp)
 
 #### 一、重排序 (Re-ranking)
 
 ##### 1.1 RRF (Reciprocal Rank Fusion)
 
-我们在 [**混合检索章节**](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/11_hybrid_search.md) 中已经接触过 RRF。它是一种简单而有效的**零样本**重排方法，不依赖于任何模型训练，而是纯粹基于文档在多个不同检索器（例如，一个稀疏检索器和一个密集检索器）结果列表中的**排名**来计算最终分数。
+我们在 [**混合检索章节**](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/11_hybrid_search.md) 中已经接触过 RRF。它是一种简单而有效的**零样本**重排方法，不依赖于任何模型训练，而是纯粹基于文档在多个不同检索器（例如，一个稀疏检索器和一个密集检索器）结果列表中的**排名**来计算最终分数。
 
 一个文档如果在多个检索结果中都排名靠前，那么它很可能更重要。RRF 通过计算排名的倒数来为文档打分，有效融合了不同检索策略的优势。但是如果只考虑排名信息，会忽略原始的相似度分数，可能丢失部分有用信息。
 
 ##### 1.2 RankLLM / LLM-based Reranker
 
-![rankllm](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_5_2.webp)
+![rankllm](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_5_2.webp)
 
 RankLLM 代表了一类直接利用大型语言模型本身来进行重排的方法[^1]。其基本逻辑非常直观：既然 LLM 最终要负责根据上下文来生成答案，那么为什么不直接让它来判断哪些上下文最相关呢？
 
@@ -4339,7 +4339,7 @@ Cross-Encoder（交叉编码器）能提供出色的重排精度[^2]。它的工
 > 注：**[SEP]** 是在 BERT 这类基于 Transformer 架构的模型中，用于分隔不同文本片段（如查询和文档）的特殊标记。
 
 
-![cross-encoder](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_5_3.svg)
+![cross-encoder](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_5_3.svg)
 
 
 上图清晰地展示了 Cross-Encoder 的工作流程：
@@ -4593,7 +4593,7 @@ for i, doc in enumerate(final_results):
 3.  **构建处理管道 (`DocumentCompressorPipeline`)**：这是整个流程的核心。创建一个 `DocumentCompressorPipeline` 实例，并将 `reranker` 和 `compressor` 按顺序放入 `transformers` 列表中。根据 `DocumentCompressorPipeline` 的源码，它会依次调用列表中的每个处理器。因此，文档会先经过 `ColBERTReranker` 重排，重排后的结果再被送入 `LLMChainExtractor` 进行压缩。
 4.  **组装最终检索器**：最后，用 `ContextualCompressionRetriever` 将 `base_retriever` 和我们创建的 `pipeline_compressor` 包装在一起。当调用 `final_retriever` 时，它会自动执行“基础检索 -> 管道处理（重排 -> 压缩）”的完整流程。
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/07_rerank_and_refine.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/07_rerank_and_refine.py)
 
 ##### 2.3 LlamaIndex 中的检索压缩
 
@@ -4609,7 +4609,7 @@ LlamaIndex 同样提供了封装好的压缩功能，其代表是 `SentenceEmbed
 
 C-RAG 的工作流程可以概括为 **“检索-评估-行动”** 三个阶段：
 
-![C-RAG](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/images/4_5_4.webp)
+![C-RAG](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/images/4_5_4.webp)
 
 1.  **检索 (Retrieve)** ：与标准 RAG 一样，首先根据用户查询从知识库中检索一组文档。
 
@@ -4626,7 +4626,7 @@ C-RAG 的工作流程可以概括为 **“检索-评估-行动”** 三个阶段
 
 #### 练习
 
-- 本节“自定义重排器与压缩管道”部分的代码运行后的输出会出现重复的情况，思考为什么会出现这个问题并尝试修改代码解决。（[参考代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C4/work_rerank_and_refine.py)）
+- 本节“自定义重排器与压缩管道”部分的代码运行后的输出会出现重复的情况，思考为什么会出现这个问题并尝试修改代码解决。（[参考代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C4/work_rerank_and_refine.py)）
 
 #### 参考文献
 
@@ -4666,7 +4666,7 @@ C-RAG 的工作流程可以概括为 **“检索-评估-行动”** 三个阶段
 
 #### 二、格式化生成的实现方法
 
-> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C5/01_pydantic.py)
+> [完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C5/01_pydantic.py)
 
 ##### 2.1 Output Parsers
 
@@ -4753,7 +4753,7 @@ LlamaIndex 的输出解析与生成过程紧密结合，主要体现在两大核
 
 Function Calling（或称 Tool Calling）是近年来 LLM 领域的一个重要进展，提升了模型与外部世界交互和生成结构化数据的能力。
 
-> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C5/02_function_calling_example.py)
+> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C5/02_function_calling_example.py)
 
 ##### 3.1 概念与工作流程
 
@@ -4832,7 +4832,7 @@ if message.tool_calls:
 
 本节将探讨RAG评估的理念与方法：先用 **“RAG三元组（RAG Triad）”** 理解核心质量维度，再给出一套可以持续迭代的工程化评估工作流。
 
-![RAG Triad](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter6/images/6_1_1.webp)
+![RAG Triad](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter6/images/6_1_1.webp)
 
 #### 一、RAG评估三元组
 
@@ -5111,7 +5111,7 @@ Ragas当前使用的标准字段与早期教程中的命名有所不同：
 
 Phoenix (现由Arize维护) 是一个**开源的LLM可观测性与评估平台**。在RAG评估生态中，它主要扮演**生产环境中的可视化分析与故障诊断引擎**的角色。它通过捕获LLM应用的轨迹（Traces），提供强大的可视化、切片和聚类分析能力，帮助开发者理解线上真实数据的表现。Phoenix 的核心价值在于**从海量生产数据中发现问题、监控性能漂移并进行深度诊断**，是连接线下评估与线上运维的关键桥梁。它不仅提供评估指标，更强调对LLM应用进行追踪（Tracing）和可视化分析，从而快速定位问题[^3]。
 
-![phoenix](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter6/images/6_2_1.webp)
+![phoenix](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter6/images/6_2_1.webp)
 
 ##### 3.1 核心理念
 
@@ -5156,7 +5156,7 @@ Phoenix (现由Arize维护) 是一个**开源的LLM可观测性与评估平台**
 #### 一、从传统RAG到知识图谱增强RAG的演进
 
 
-![GraphRAG](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter7/images/7_1_1.svg)
+![GraphRAG](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter7/images/7_1_1.svg)
 
 
 ##### 1.1 传统RAG框架的固有局限性
@@ -5409,7 +5409,7 @@ Agentic RAG的四个核心能力：
 
 ##### 2.1 架构总览
 
-![Agentic RAG 架构全景图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter7/images/7_2_1.svg)
+![Agentic RAG 架构全景图](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter7/images/7_2_1.svg)
 
 一个完整的Agentic RAG系统由三层构成：
 
@@ -5552,7 +5552,7 @@ def _refine_query(self, state):
 ```python
 def _should_continue(self, state):
     if state["iteration"] >= state["max_iterations"]:
-        return "max_iter"    # 强制结束
+        return "max_iter"    # 强制生成（路由到 generate，而不是直接 END）
     if state["critique_result"]["is_sufficient"]:
         return "generate"     # 信息充分，生成答案
     return "refine"           # 不足，改写重试
@@ -5710,9 +5710,9 @@ Kimi2 发布第八天来尝尝咸淡，申请地址：[Kimi API官网](https://p
 
 ##### 2.4 API配置
 
-参考前面章节 [**环境准备**](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter1/02_preparation.md) 中关于api_key的配置方法。在windows下，配置完成后应该如下图所示：
+参考前面章节 [**环境准备**](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter1/02_preparation.md) 中关于api_key的配置方法。在windows下，配置完成后应该如下图所示：
 
-![API配置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter8/images/8_1_1.webp)
+![API配置](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter8/images/8_1_1.webp)
 
 #### 三、项目架构
 
@@ -5756,7 +5756,7 @@ HowToCook项目包含了大约300多个Markdown格式的菜谱文件。这些菜
 这道菜根据不同的口味偏好，存在诸多版本...
 ```
 
-从数据上来看，这种高度结构化的数据不需要过多处理就可以直接用于RAG系统构建。还记得我们在第2章学过的[**Markdown结构分块**](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter2/05_text_chunking.md#34-基于文档结构的分块)吗？这个数据完全契合那种按标题层级分块的思路。更重要的是，每个菜谱文件的内容都不算太长，单个章节的内容通常在几百字左右，这意味着可以直接按照标题进行分块，而不用担心第2章提到的那个问题——某个章节内容过长超出模型上下文窗口，需要与常规分块方法（如`RecursiveCharacterTextSplitter`）组合使用。
+从数据上来看，这种高度结构化的数据不需要过多处理就可以直接用于RAG系统构建。还记得我们在第2章学过的[**Markdown结构分块**](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter2/05_text_chunking.md#34-基于文档结构的分块)吗？这个数据完全契合那种按标题层级分块的思路。更重要的是，每个菜谱文件的内容都不算太长，单个章节的内容通常在几百字左右，这意味着可以直接按照标题进行分块，而不用担心第2章提到的那个问题——某个章节内容过长超出模型上下文窗口，需要与常规分块方法（如`RecursiveCharacterTextSplitter`）组合使用。
 
 ###### 3.2.2 结构分块局限
 
@@ -5994,7 +5994,7 @@ flowchart LR
 
 #### 二、模块实现详解
 
-> [data_preparation.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C8/rag_modules/data_preparation.py)
+> [data_preparation.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C8/rag_modules/data_preparation.py)
 
 ##### 2.1 类结构设计
 
@@ -6313,7 +6313,7 @@ flowchart LR
 
 #### 二、索引构建模块
 
-> [index_construction.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C8/rag_modules/index_construction.py)
+> [index_construction.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C8/rag_modules/index_construction.py)
 
 ##### 2.1 类结构设计
 
@@ -6405,7 +6405,7 @@ def load_index(self):
 
 #### 三、检索优化模块
 
-> [retrieval_optimization.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C8/rag_modules/retrieval_optimization.py)
+> [retrieval_optimization.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C8/rag_modules/retrieval_optimization.py)
 
 ##### 3.1 类结构设计
 
@@ -6433,10 +6433,11 @@ def setup_retrievers(self):
         search_kwargs={"k": 5}
     )
 
-    # BM25检索器
+    # BM25检索器（用jieba对中文分词，默认的空格分词对中文无效）
     self.bm25_retriever = BM25Retriever.from_documents(
         self.chunks,
-        k=5
+        k=5,
+        preprocess_func=jieba.lcut
     )
 ```
 
@@ -6608,7 +6609,7 @@ flowchart LR
 
 生成集成模块是整个RAG系统的"大脑"，负责理解用户意图、路由查询类型，并生成高质量的回答。
 
-> [generation_integration.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C8/rag_modules/generation_integration.py)
+> [generation_integration.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C8/rag_modules/generation_integration.py)
 
 ##### 1.1 设计思路
 
@@ -6621,7 +6622,7 @@ flowchart LR
 - **详细模式**：适用于制作类查询，提供分步骤的详细指导
 - **基础模式**：适用于一般性问题，提供常规回答
 
-> 上面说到的两种主要方法可以回顾 [**查询重构与分发**](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter4/14_query_rewriting.md)
+> 上面说到的两种主要方法可以回顾 [**查询重构与分发**](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter4/14_query_rewriting.md)
 
 ##### 1.2 类结构设计
 
@@ -6725,7 +6726,7 @@ def generate_step_by_step_answer(self, query: str, context_docs: List[Document])
 
 主程序负责协调各个模块，实现完整的RAG流程：数据准备 → 索引构建 → 检索优化 → 生成集成。同时提供了索引缓存、交互式问答等实用功能。
 
-> [main.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C8/main.py)
+> [main.py完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C8/main.py)
 
 ##### 2.1 主系统类设计
 
@@ -6933,7 +6934,7 @@ def run_interactive(self):
 
 > 在前面章节的基础上，接下来构建一个更先进的图RAG系统。通过引入Neo4j图数据库和智能查询路由机制，实现真正的知识图谱增强检索，解决传统RAG在复杂查询和关系推理方面的局限性。
 
-![neo4j](https://raw.githubusercontent.com/datawhalechina/all-in-rag/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter9/images/9_1_1.svg)
+![neo4j](https://raw.githubusercontent.com/datawhalechina/all-in-rag/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter9/images/9_1_1.svg)
 
 #### 一、项目背景与目标
 
@@ -6975,7 +6976,7 @@ pip install -r requirements.txt
 
 ##### 2.3 Neo4j数据库配置
 
-使用Docker Compose方式安装Neo4j，配置文件位于 [`data/C9/docker-compose.yml`](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/data/C9/docker-compose.yml)：
+使用Docker Compose方式安装Neo4j，配置文件位于 [`data/C9/docker-compose.yml`](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/data/C9/docker-compose.yml)：
 
 ###### 2.3.1 启动Neo4j服务
 
@@ -7362,13 +7363,13 @@ python main.py
 
 ### 6.8 图数据建模
 
-> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C9/rag_modules/graph_data_preparation.py)
+> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C9/rag_modules/graph_data_preparation.py)
 
 #### 一、数据来源与转换
 
 ##### 1.1 从Markdown到图数据的转换
 
-本章的图数据来源于第八章中使用的Markdown格式菜谱数据。为了构建知识图谱，笔者用AI开发了一个简单的[Agent](https://github.com/datawhalechina/all-in-rag/tree/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C9/agent(%E4%BB%A3%E7%A0%81%E7%B3%BBai%E7%94%9F%E6%88%90))，通过LLM将结构化的Markdown菜谱数据转换为CSV格式的图数据。
+本章的图数据来源于第八章中使用的Markdown格式菜谱数据。为了构建知识图谱，笔者用AI开发了一个简单的[Agent](https://github.com/datawhalechina/all-in-rag/tree/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C9/agent(%E4%BB%A3%E7%A0%81%E7%B3%BBai%E7%94%9F%E6%88%90))，通过LLM将结构化的Markdown菜谱数据转换为CSV格式的图数据。
 
 **转换流程**：
 1. **读取Markdown菜谱**：从第八章的数据源加载菜谱文件
@@ -7809,9 +7810,9 @@ def chunk_documents(self, chunk_size: int = 500, chunk_overlap: int = 50) -> Lis
 
 在图RAG系统中，索引构建是连接图数据和向量检索的关键环节。本节介绍如何将图数据转换为可检索的向量索引。
 
-在第三章中，我们已经详细介绍了Milvus的基本概念、部署方式和基础操作。本节将在此基础上，专门针对图RAG场景进行深度应用。如果你对Milvus还不熟悉，建议先阅读[Milvus介绍及多模态检索实践](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/docs/chapter3/09_milvus.md)。
+在第三章中，我们已经详细介绍了Milvus的基本概念、部署方式和基础操作。本节将在此基础上，专门针对图RAG场景进行深度应用。如果你对Milvus还不熟悉，建议先阅读[Milvus介绍及多模态检索实践](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/docs/chapter3/09_milvus.md)。
 
-> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C9/rag_modules/milvus_index_construction.py)
+> [本节完整代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C9/rag_modules/milvus_index_construction.py)
 
 #### 一、索引构建概述
 
@@ -8311,7 +8312,7 @@ def _combined_search(self, query: str, top_k: int) -> List[Document]:
 
 ##### 2.1 传统混合检索策略
 
-> [混合检索模块代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C9/rag_modules/hybrid_retrieval.py)
+> [混合检索模块代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C9/rag_modules/hybrid_retrieval.py)
 
 适用于简单查询，结合双层检索、向量检索和BM25关键词检索，通过RRF融合三路结果：
 
@@ -8364,7 +8365,7 @@ class HybridRetrievalModule:
 
 ##### 2.2 图RAG检索策略
 
-> [图RAG检索模块代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C9/rag_modules/graph_rag_retrieval.py)
+> [图RAG检索模块代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C9/rag_modules/graph_rag_retrieval.py)
 
 适用于复杂推理查询，基于图结构进行多跳推理：
 
@@ -8472,7 +8473,7 @@ flowchart TD
 
 ##### 2.3 组合检索策略
 
-> [智能查询路由器代码](https://github.com/datawhalechina/all-in-rag/blob/cec956e80ae28d6c0ca84c9d39dddcf61ad633fd/code/C9/rag_modules/intelligent_query_router.py)
+> [智能查询路由器代码](https://github.com/datawhalechina/all-in-rag/blob/df20779771cedf72f74f2c2d83a8a706fe23a605/code/C9/rag_modules/intelligent_query_router.py)
 
 适用于中等复杂查询，结合传统检索和图RAG的优势：
 
