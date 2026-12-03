@@ -24,7 +24,7 @@ updated_at: "2026-11-22"
 | 上游仓库 | [datawhalechina/whale-quant](https://github.com/datawhalechina/whale-quant) |
 | 锁定提交 | [919b98a7b21d](https://github.com/datawhalechina/whale-quant/commit/919b98a7b21dbe3b9f2eef5dad48a2e6a32cbc77) |
 | 提交时间 | 2026-11-22T11:08:32+08:00 |
-| 生成器版本 | `whale_quant@1;engine@12` |
+| 生成器版本 | `whale_quant@1;engine@13` |
 
 ## 目录
 

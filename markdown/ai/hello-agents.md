@@ -29,7 +29,7 @@ updated_at: "2026-09-22"
 | 上游仓库 | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) |
 | 锁定提交 | [2eb1c7547018](https://github.com/datawhalechina/hello-agents/commit/2eb1c7547018b519b85cb57acf5533f12d65bf8e) |
 | 提交时间 | 2026-11-13T20:20:01+08:00 |
-| 生成器版本 | `hello_agents@1;engine@12` |
+| 生成器版本 | `hello_agents@1;engine@13` |
 
 ## 目录
 

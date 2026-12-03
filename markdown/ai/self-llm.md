@@ -25,7 +25,7 @@ updated_at: "2026-10-29"
 | 上游仓库 | [datawhalechina/self-llm](https://github.com/datawhalechina/self-llm) |
 | 锁定提交 | [4da223bd0a25](https://github.com/datawhalechina/self-llm/commit/4da223bd0a25eeedc247696b1de51deafb58563e) |
 | 提交时间 | 2026-11-17T18:52:53+08:00 |
-| 生成器版本 | `self_llm@1;engine@12` |
+| 生成器版本 | `self_llm@1;engine@13` |
 
 ## 目录
 
@@ -20914,7 +20914,7 @@ pip config set global.index-url https://mirrors.cernet.edu.cn/pypi/web/simple
 python -m pip install -i https://mirrors.cernet.edu.cn/pypi/web/simple --upgrade pip
 ```
 
-###### conda 换源
+##### conda 换源
 
 镜像站提供了 Anaconda 仓库与第三方源（conda-forge、msys2、pytorch 等，各系统都可以通过修改用户目录下的 .condarc 文件来使用镜像站。
 
@@ -20975,7 +20975,7 @@ import os
 os.system('huggingface-cli download --resume-download internlm/internlm-chat-7b --local-dir your_path')
 ```
 
-###### hugging face 镜像下载
+##### hugging face 镜像下载
 
 与使用hugginge face下载相同，只需要填入镜像地址即可。使用`huggingface`官方提供的`huggingface-cli`命令行工具。安装依赖:
 
@@ -21000,7 +21000,7 @@ os.system('huggingface-cli download --resume-download internlm/internlm-chat-7b 
 
 更多关于镜像使用可以移步至 [HF Mirror](https://hf-mirror.com/) 查看。
 
-###### modelscope
+##### modelscope
 
 使用`modelscope`中的`snapshot_download`函数下载模型，第一个参数为模型名称，参数`cache_dir`为模型的下载路径。
 
@@ -21023,7 +21023,7 @@ model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm-chat-7b', cache_d
 ```
 
 
-###### git-lfs
+##### git-lfs
 
 来到[git-lfs](https://git-lfs.com/)网站下载安装包，然后安装`git-lfs`。安装好之后在终端输入`git lfs install`，然后就可以使用`git-lfs`下载模型了。当然这种方法需要你有一点点 **Magic** 。
 
@@ -21032,7 +21032,7 @@ model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm-chat-7b', cache_d
 git clone https://huggingface.co/internlm/internlm-7b
 ```
 
-###### Openxlab
+##### Openxlab
 
 Openxlab 可以通过指定模型仓库的地址，以及需要下载的文件的名称，文件所需下载的位置等，直接下载模型权重文件。
 

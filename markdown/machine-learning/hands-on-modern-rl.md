@@ -24,7 +24,7 @@ updated_at: "2026-10-22"
 | 上游仓库 | [walkinglabs/hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) |
 | 锁定提交 | [69a00af3e219](https://github.com/walkinglabs/hands-on-modern-rl/commit/69a00af3e21980e2d1adec3d7a9e25ab7a66539d) |
 | 提交时间 | 2026-11-26T09:23:27+08:00 |
-| 生成器版本 | `hands_on_modern_rl@4;engine@12` |
+| 生成器版本 | `hands_on_modern_rl@4;engine@13` |
 
 > 本文档基于 [Hands-On Modern RL](https://github.com/walkinglabs/hands-on-modern-rl) 的中文课程文档整理并转换格式，原作由 WalkingLabs 及贡献者维护，采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可；本改编文档也按 CC BY-NC-SA 4.0 发布。分享或改编时请署名并沿用相同许可，且不得用于商业目的。
 

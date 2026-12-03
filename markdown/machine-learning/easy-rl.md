@@ -23,7 +23,7 @@ updated_at: "2026-11-22"
 | 上游仓库 | [datawhalechina/easy-rl](https://github.com/datawhalechina/easy-rl) |
 | 锁定提交 | [ca58c98d2f3d](https://github.com/datawhalechina/easy-rl/commit/ca58c98d2f3da61e310e1e79fa55d7349356e0bb) |
 | 提交时间 | 2026-11-22T18:33:29+08:00 |
-| 生成器版本 | `easy_rl@1;engine@12` |
+| 生成器版本 | `easy_rl@1;engine@13` |
 
 ## 目录
 

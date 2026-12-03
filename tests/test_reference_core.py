@@ -119,6 +119,28 @@ class ReferenceCoreTest(unittest.TestCase):
         self.assertNotIn("<strong", document)
         self.assertNotIn("<p", document)
 
+    def test_leading_level_two_heading_matching_part_title_is_not_duplicated(self) -> None:
+        (self.root / "docs" / "first.md").write_text(
+            "## 第一章\n\n正文。\n\n### 小节一\n\n内容。\n\n### 小节二\n\n内容。\n",
+            encoding="utf-8",
+        )
+        (self.root / "docs" / "next.md").write_text(
+            "## 另一标题\n\n正文。\n\n### 子节\n\n内容。\n",
+            encoding="utf-8",
+        )
+
+        document = build_document(self.snapshot)
+
+        self.assertIn("### 第一章\n\n正文。", document)
+        self.assertNotIn("#### 第一章", document)
+        self.assertIn("#### 小节一", document)
+        self.assertIn("#### 小节二", document)
+        # A leading heading that does not repeat the part title stays as
+        # content, one level below the generated part heading.
+        self.assertIn("### 第二章", document)
+        self.assertIn("#### 另一标题", document)
+        self.assertIn("##### 子节", document)
+
     def test_build_rewrites_entries_not_materialized_in_sparse_checkout(self) -> None:
         sparse_snapshot = replace(
             self.snapshot,

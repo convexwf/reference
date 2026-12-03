@@ -23,7 +23,7 @@ updated_at: "2026-09-16"
 | 上游仓库 | [presmihaylov/booknotes](https://github.com/presmihaylov/booknotes) |
 | 锁定提交 | [4b8c25f0125d](https://github.com/presmihaylov/booknotes/commit/4b8c25f0125dc32190cd4106d9f5767659214acd) |
 | 提交时间 | 2026-09-19T13:55:16+03:00 |
-| 生成器版本 | `booknotes@1;engine@12` |
+| 生成器版本 | `booknotes@1;engine@13` |
 
 > 本文件是 Preslav Mihaylov 编写的英文学习笔记，按上游 MIT 许可发布；许可副本见 [MIT License](../../licenses/booknotes-MIT-LICENSE.txt)。
 

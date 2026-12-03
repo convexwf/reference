@@ -23,7 +23,7 @@ updated_at: "2025-03-09"
 | 上游仓库 | [zh-google-styleguide/zh-google-styleguide](https://github.com/zh-google-styleguide/zh-google-styleguide) |
 | 锁定提交 | [c1f8ac9138bc](https://github.com/zh-google-styleguide/zh-google-styleguide/commit/c1f8ac9138bce1b829fdffcfa03e8df44584ef22) |
 | 提交时间 | 2025-03-15T12:29:23+08:00 |
-| 生成器版本 | `google_styleguide@1;engine@12;pandoc@3.1.8` |
+| 生成器版本 | `google_styleguide@1;engine@13;pandoc@3.1.8` |
 
 > 本指南为 zh-google-styleguide 社区维护的非官方中文译本，内容据 Google Style Guides 原版翻译并转换为 Markdown；原指南文本采用 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 许可；原作者、译者及来源信息见各指南前言。
 

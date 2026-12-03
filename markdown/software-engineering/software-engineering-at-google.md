@@ -27,7 +27,7 @@ updated_at: "2024-10-26"
 | 上游仓库 | [qiangmzsx/Software-Engineering-at-Google](https://github.com/qiangmzsx/Software-Engineering-at-Google) |
 | 锁定提交 | [679725c08143](https://github.com/qiangmzsx/Software-Engineering-at-Google/commit/679725c08143c724598a2b89b94b8c8e4fa47688) |
 | 提交时间 | 2024-10-27T17:15:10+08:00 |
-| 生成器版本 | `software_engineering_at_google@2;engine@12` |
+| 生成器版本 | `software_engineering_at_google@2;engine@13` |
 
 > 本文档基于 [Software Engineering at Google](https://github.com/qiangmzsx/Software-Engineering-at-Google) 的中英文对照译本整合；原著作者为 Titus Winters、Tom Manshreck 和 Hyrum Wright，中文译本由 qiangmzsx 及贡献者维护。上游声明图书内容采用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 许可；本整合稿按相同许可提供。再使用或改编时请保留原著及译本署名，并遵守署名-相同方式共享条款。
 

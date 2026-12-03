@@ -25,7 +25,7 @@ updated_at: "2026-08-09"
 | 上游仓库 | [datawhalechina/happy-llm](https://github.com/datawhalechina/happy-llm) |
 | 锁定提交 | [1e0b3a1e6f89](https://github.com/datawhalechina/happy-llm/commit/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96) |
 | 提交时间 | 2026-08-09T01:17:26+08:00 |
-| 生成器版本 | `generic@1;engine@12` |
+| 生成器版本 | `generic@1;engine@13` |
 
 ## 目录
 

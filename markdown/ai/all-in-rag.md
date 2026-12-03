@@ -24,7 +24,7 @@ updated_at: "2026-11-16"
 | 上游仓库 | [datawhalechina/all-in-rag](https://github.com/datawhalechina/all-in-rag) |
 | 锁定提交 | [df20779771ce](https://github.com/datawhalechina/all-in-rag/commit/df20779771cedf72f74f2c2d83a8a706fe23a605) |
 | 提交时间 | 2026-11-16T04:47:34-07:00 |
-| 生成器版本 | `generic@1;engine@12` |
+| 生成器版本 | `generic@1;engine@13` |
 
 ## 目录
 

@@ -3,7 +3,7 @@
     "ai-agent-book": {
       "commit": "cb6d9dffae26d8bfb1e0a5205adeabb123295db7",
       "commit_date": "2026-11-29T18:04:54+08:00",
-      "generator_version": "ai_agent_book@1;engine@12",
+      "generator_version": "ai_agent_book@1;engine@13",
       "manifest_sha256": "4f87499fdb349c7a4946540b791bb220b662e73d6ea30fa2d9000f967916234a",
       "ref": "main",
       "repository": "https://github.com/bojieli/ai-agent-book.git"
@@ -11,7 +11,7 @@
     "ai-infra-book": {
       "commit": "f639c779a2881165e236c1243bd3279fa3a152b4",
       "commit_date": "2026-11-27T21:56:44+08:00",
-      "generator_version": "ai_infra_book@1;engine@12",
+      "generator_version": "ai_infra_book@1;engine@13",
       "manifest_sha256": "c0a55c6e4ec3a95f9a6be02150f649c7136a8102804acd357b636515a783fc4f",
       "ref": "main",
       "repository": "https://github.com/bojieli/ai-infra-book.git"
@@ -19,7 +19,7 @@
     "all-in-rag": {
       "commit": "df20779771cedf72f74f2c2d83a8a706fe23a605",
       "commit_date": "2026-11-16T04:47:34-07:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "fb6d6abdeeed8e6c65d2cd3159731b5927f2cc90c62c4c5d68590f500d13b952",
       "ref": "main",
       "repository": "https://github.com/datawhalechina/all-in-rag.git"
@@ -27,7 +27,7 @@
     "blockchain-guide": {
       "commit": "5e5d259d22ce61ce61cf2172e2252f9addd508e3",
       "commit_date": "2026-11-28T23:04:31-08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "974feb23567fce7a211066e8c357f98551383c1f37ecb2c77a72dc7f3974c364",
       "ref": "master",
       "repository": "https://github.com/yeasy/blockchain_guide.git"
@@ -35,7 +35,7 @@
     "easy-rl": {
       "commit": "ca58c98d2f3da61e310e1e79fa55d7349356e0bb",
       "commit_date": "2026-11-22T18:33:29+08:00",
-      "generator_version": "easy_rl@1;engine@12",
+      "generator_version": "easy_rl@1;engine@13",
       "manifest_sha256": "7923bda14a03bf28c8b17a5f29cf29bec8f6e11d35c496033f7cfb9a55503d28",
       "ref": "master",
       "repository": "https://github.com/datawhalechina/easy-rl.git"
@@ -43,7 +43,7 @@
     "easy-vibe": {
       "commit": "3488e2538a78fff49ebcab46bbd2dae117976077",
       "commit_date": "2026-11-26T09:47:41+08:00",
-      "generator_version": "easy_vibe@4;engine@12",
+      "generator_version": "easy_vibe@4;engine@13",
       "manifest_sha256": "6d90c37bdad21d85e9d75781a3fa04fa56fbf8f242accb60b0c3a803ec5a924e",
       "ref": "main",
       "repository": "https://github.com/datawhalechina/easy-vibe.git"
@@ -51,7 +51,7 @@
     "google-cpp-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "8bb091f61d5412935fcd0c910175525b1e598f8696bc6a883001b647d8f4150e",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -59,7 +59,7 @@
     "google-html-css-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "a6fa0706537784122876dbdd1175472a6b6232bb78dd94325579ce35fae6b63d",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -67,7 +67,7 @@
     "google-java-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "6260bdbb1765b1a535812af10c048d5f38103c0ddc6fa414d5ab095c3627ca72",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -75,7 +75,7 @@
     "google-javascript-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "337550bdf70be08fb2c981b0ed1390fa85e3d44cf39f8b1b5608b76b7e3e621f",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -83,7 +83,7 @@
     "google-objc-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "68250c6debbf50fcf63fac56c3cff00dabb30b76896d893a22c21d8e290a314d",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -91,7 +91,7 @@
     "google-python-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_python_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_python_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "8be8eb4e3406393cb402191e4150b44513b1caacd70b88523288cc85436bcd35",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -99,7 +99,7 @@
     "google-shell-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "4c09eb41f88665c3445532abb9808c3ba7b0e56f3e7c7127ec79f4aaffd67f05",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -107,7 +107,7 @@
     "google-typescript-styleguide": {
       "commit": "c1f8ac9138bce1b829fdffcfa03e8df44584ef22",
       "commit_date": "2025-03-15T12:29:23+08:00",
-      "generator_version": "google_styleguide@1;engine@12;pandoc@3.1.8",
+      "generator_version": "google_styleguide@1;engine@13;pandoc@3.1.8",
       "manifest_sha256": "1c302c319e2384b4fd712d55832ca5db99a0af0617bf747c5528fd42d4db0df6",
       "ref": "master",
       "repository": "https://github.com/zh-google-styleguide/zh-google-styleguide.git"
@@ -115,7 +115,7 @@
     "hands-on-modern-rl": {
       "commit": "69a00af3e21980e2d1adec3d7a9e25ab7a66539d",
       "commit_date": "2026-11-26T09:23:27+08:00",
-      "generator_version": "hands_on_modern_rl@4;engine@12",
+      "generator_version": "hands_on_modern_rl@4;engine@13",
       "manifest_sha256": "5a46c9266ff2c39d74a00bc9b9baf59b8ad16af8e7ba3fc697d4f64a4ec1a73c",
       "ref": "main",
       "repository": "https://github.com/walkinglabs/hands-on-modern-rl.git"
@@ -123,7 +123,7 @@
     "happy-llm": {
       "commit": "1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96",
       "commit_date": "2026-08-09T01:17:26+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "9ac922fe18f2053c707c67026f0d969433991b73b18c932b086ad7fdc8f4ed02",
       "ref": "main",
       "repository": "https://github.com/datawhalechina/happy-llm.git"
@@ -131,7 +131,7 @@
     "healthart-hubermanlab": {
       "commit": "5959893aac013d80b9a192a97c66b50a4d6d5bec",
       "commit_date": "2026-11-16T12:47:33+08:00",
-      "generator_version": "healthart_hubermanlab@1;engine@12",
+      "generator_version": "healthart_hubermanlab@1;engine@13",
       "manifest_sha256": "163e208f4155562def1081fac1b0aba5e6872879dd4eef9d07a720a24e334a09",
       "ref": "main",
       "repository": "https://github.com/healthart/website.git"
@@ -139,7 +139,7 @@
     "hello-agents": {
       "commit": "2eb1c7547018b519b85cb57acf5533f12d65bf8e",
       "commit_date": "2026-11-13T20:20:01+08:00",
-      "generator_version": "hello_agents@1;engine@12",
+      "generator_version": "hello_agents@1;engine@13",
       "manifest_sha256": "37bbc08463b2225ab2bc43b2113ec0e57739187cfe88a4ffde1a950707d67c33",
       "ref": "main",
       "repository": "https://github.com/datawhalechina/hello-agents.git"
@@ -147,7 +147,7 @@
     "lianglianglee-ai-tech-insider": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "4c7dd117cea99297bf83a706487800d068dc5e260aa6de1be28ef3237a8f9094",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -155,7 +155,7 @@
     "lianglianglee-architecture": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "fb703acc851d9eeeebf61f096ab86e82615f6420a0da3bf2137e49426f6f6a8a",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -163,7 +163,7 @@
     "lianglianglee-blockchain-intro": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "ab2876d3ce4d091fcf530e064e83126b3099eed059a3c0cc13f3e6994ee1ff69",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -171,7 +171,7 @@
     "lianglianglee-continuous-delivery": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "5b895fff09a7970827e50c963c21743b417a8437c63b32fbd65e092af595d1bd",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -179,7 +179,7 @@
     "lianglianglee-distributed-finance": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "3cb679db6c1ff85c8a5ad7e23c936e98cf5d94af074928183f1880be78f7b7bd",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -187,7 +187,7 @@
     "lianglianglee-flutter": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "77cb1763a2bff4046938fcf8ea7f1b37ec34d429b059c01e880d4810c8264682",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -195,7 +195,7 @@
     "lianglianglee-high-concurrency": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "ed3c07cddbd26d32c8b6b534c42c7516fb91e220145044ef703503c4ac5a3259",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -203,7 +203,7 @@
     "lianglianglee-http": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "fc0d9f67892ddd0afaa74e1b10cb7db450b72ac059ce0808bcd3cf3b4859e683",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -211,7 +211,7 @@
     "lianglianglee-instant-messaging": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "e88ffe2e724e75efc0a87fbe9367f581063772ce4642f60c1cba4e37c9a320d9",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -219,7 +219,7 @@
     "lianglianglee-kafka": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "42a441b493476ca531d4f02ea5457a10b67503c55901ee1935780a78fbaa0c81",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -227,7 +227,7 @@
     "lianglianglee-left-ear": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "7d9fab1cd30fed7077bf338cefd2d54bf5cab6f23e703c53900a0d0c898e8877",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -235,7 +235,7 @@
     "lianglianglee-linux-performance": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "717f3d35767074421745b6e6b19922e8c1544a751342b23366a7ed55defa7cb0",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -243,7 +243,7 @@
     "lianglianglee-mysql": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "3344d79e68aede9356676373fcae28cc6dcd22735131f0eb9d0f5fde9a587b79",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -251,7 +251,7 @@
     "lianglianglee-observability": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "ddd92ed57713b9afc5373e29ec70f361ba0735f6ace64ddfb38b3ba481b34c4d",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -259,7 +259,7 @@
     "lianglianglee-product-practice": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "012d74cc35dacd0dec08a85a332fbef3301dd24c2f5c3b5cfee73aaa90ec414b",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -267,7 +267,7 @@
     "lianglianglee-recommendation-system": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "82ff6830e903c13def7759ee9e915cff6225f92488b7680e8d9df85c68121647",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -275,7 +275,7 @@
     "lianglianglee-retrospective-review": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "57ddbdac842d1edb51aad0c1780dcf0d52eedfa29447962750bb59fb8ac75db9",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -283,7 +283,7 @@
     "lianglianglee-technology-leadership": {
       "commit": "4afe4a62c4e105a59d41319a29e523eee3bd82c4",
       "commit_date": "2024-12-14T17:33:19+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "d9a5a3aa970fbc38d554b0199b86364075d28dcf0731586f03169c729cfb75a3",
       "ref": "main",
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
@@ -291,7 +291,7 @@
     "llm-cookbook": {
       "commit": "92440ede735a6c450228cb924a5ee488a6ae6415",
       "commit_date": "2025-06-12T22:47:44+08:00",
-      "generator_version": "llm_cookbook@2;engine@12",
+      "generator_version": "llm_cookbook@2;engine@13",
       "manifest_sha256": "35ec601b4ecb1d23976574d30394121cac51cdc74babcffd848f98e478b33d7e",
       "ref": "main",
       "repository": "https://github.com/datawhalechina/llm-cookbook.git"
@@ -299,7 +299,7 @@
     "pumpkin-book": {
       "commit": "58add39800dfbef65c93b2226d9a514f4cc9da0e",
       "commit_date": "2026-01-21T20:59:15+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "afa0d8909ec1b7c07f59fe2a2d0c11996eb097cbbacad51c3dff5ab89491af8c",
       "ref": "master",
       "repository": "https://github.com/datawhalechina/pumpkin-book.git"
@@ -307,7 +307,7 @@
     "refactoring2-zh": {
       "commit": "a87ae8e4cdb2b69073b1deac26424c02bbc0f2e5",
       "commit_date": "2020-07-19T23:37:21+08:00",
-      "generator_version": "generic@1;engine@12",
+      "generator_version": "generic@1;engine@13",
       "manifest_sha256": "8f06124266c398df17204a29135b527b5528a51a30538eb683b01d36a7e126ff",
       "ref": "master",
       "repository": "https://github.com/NxeedGoto/Refactoring2-zh.git"
@@ -315,7 +315,7 @@
     "self-llm": {
       "commit": "4da223bd0a25eeedc247696b1de51deafb58563e",
       "commit_date": "2026-11-17T18:52:53+08:00",
-      "generator_version": "self_llm@1;engine@12",
+      "generator_version": "self_llm@1;engine@13",
       "manifest_sha256": "b8b98cd19a7b4799e557501618e3b2184abe06be301f3fb6f907663ba702b454",
       "ref": "master",
       "repository": "https://github.com/datawhalechina/self-llm.git"
@@ -323,7 +323,7 @@
     "software-engineering-at-google": {
       "commit": "679725c08143c724598a2b89b94b8c8e4fa47688",
       "commit_date": "2024-10-27T17:15:10+08:00",
-      "generator_version": "software_engineering_at_google@2;engine@12",
+      "generator_version": "software_engineering_at_google@2;engine@13",
       "manifest_sha256": "6933de65efc4c919177b24bd5ddaaaadacabd8d673e7c803896cd81438acdd53",
       "ref": "main",
       "repository": "https://github.com/qiangmzsx/Software-Engineering-at-Google.git"
@@ -331,7 +331,7 @@
     "system-design-interview-notes": {
       "commit": "4b8c25f0125dc32190cd4106d9f5767659214acd",
       "commit_date": "2026-09-19T13:55:16+03:00",
-      "generator_version": "booknotes@1;engine@12",
+      "generator_version": "booknotes@1;engine@13",
       "manifest_sha256": "41800b28f04ce01afc4c14e42a2d548e1a91d39fd866f5e6a9cbed54bfa19bf7",
       "ref": "master",
       "repository": "https://github.com/presmihaylov/booknotes.git"
@@ -339,7 +339,7 @@
     "whale-quant": {
       "commit": "919b98a7b21dbe3b9f2eef5dad48a2e6a32cbc77",
       "commit_date": "2026-11-22T11:08:32+08:00",
-      "generator_version": "whale_quant@1;engine@12",
+      "generator_version": "whale_quant@1;engine@13",
       "manifest_sha256": "d4c22c574a0103a08f00a936ad3b3c1a5bc2a7b0faec149dde93d8d5c7528f1e",
       "ref": "master",
       "repository": "https://github.com/datawhalechina/whale-quant.git"

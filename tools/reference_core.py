@@ -35,7 +35,7 @@ LOCK_VERSION = 1
 # Bump this whenever a generic rendering rule changes.  Source pins alone are
 # insufficient because a renderer upgrade can legitimately change output even
 # when upstream content remains at the same commit.
-ENGINE_VERSION = "12"
+ENGINE_VERSION = "13"
 PANDOC_VERSION = "3.1.8"
 
 
@@ -1466,7 +1466,21 @@ def transform_part(part: PartSpec, snapshot: SourceSnapshot) -> str:
         source_text = restructuredtext_to_markdown(source_text, snapshot.manifest.identifier)
     lines = source_text.splitlines()
     first_nonempty = next((line for line in lines if line.strip()), "")
-    source_h1_is_leading = bool(HEADING.match(first_nonempty) and first_nonempty.startswith("# "))
+    leading_heading = HEADING.match(first_nonempty) if first_nonempty else None
+    source_h1_is_leading = bool(leading_heading and first_nonempty.startswith("# "))
+    leading_heading_level = len(leading_heading.group(1)) if leading_heading else None
+    leading_heading_text = (
+        PANDOC_HEADING_ATTRIBUTES.sub("", leading_heading.group(3)).strip() if leading_heading else None
+    )
+    # A leading heading that repeats the manifest part title becomes the part
+    # heading itself (level three).  Other leading headings stay as content and
+    # render one level below it (level four), so their children start at five.
+    consume_leading_heading = (
+        leading_heading is not None
+        and leading_heading_level != 1
+        and leading_heading_text == part.title
+    )
+    leading_target_level = 3 if consume_leading_heading else 4
     result: list[str] = []
     in_fence = False
     fence_state: tuple[str, int] | None = None
@@ -1507,13 +1521,35 @@ def transform_part(part: PartSpec, snapshot: SourceSnapshot) -> str:
                 result.append(f"### {title}")
                 title_written = True
                 previous_heading_level = 3
+            elif (
+                not title_written
+                and consume_leading_heading
+                and level == leading_heading_level
+                and heading_text == leading_heading_text
+            ):
+                # Some sources use a level-two heading as the top of each
+                # included file.  When that leading heading already names the
+                # manifest part, keep it as the part heading instead of
+                # emitting the generated title and repeating it as a child.
+                result.append(f"### {heading_text}")
+                title_written = True
+                previous_heading_level = 3
             else:
                 # Static-site HTML sometimes skips heading levels for visual
                 # styling.  Preserve depth where possible, but fill a gap so
                 # the portable document always has a valid outline.
                 if adapter.promote_repeated_h1 and title_written and level == 1:
                     level = 2
-                rendered_level = min(level + 2, 6, previous_heading_level + 1)
+                if leading_heading_level in (None, 1):
+                    rendered_level = min(level + 2, 6, previous_heading_level + 1)
+                else:
+                    # Shift relative to the source file's own top heading so
+                    # children keep their depth under the part heading.
+                    rendered_level = min(
+                        max(level - leading_heading_level + leading_target_level, 4),
+                        6,
+                        previous_heading_level + 1,
+                    )
                 result.append(f"{'#' * rendered_level} {heading_text}")
                 previous_heading_level = rendered_level
             continue

@@ -23,7 +23,7 @@ updated_at: "2026-11-22"
 | 上游仓库 | [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) |
 | 锁定提交 | [f639c779a288](https://github.com/bojieli/ai-infra-book/commit/f639c779a2881165e236c1243bd3279fa3a152b4) |
 | 提交时间 | 2026-11-27T21:56:44+08:00 |
-| 生成器版本 | `ai_infra_book@1;engine@12` |
+| 生成器版本 | `ai_infra_book@1;engine@13` |
 
 ## 目录
 

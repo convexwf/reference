@@ -23,7 +23,7 @@ updated_at: "2026-11-26"
 | 上游仓库 | [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) |
 | 锁定提交 | [3488e2538a78](https://github.com/datawhalechina/easy-vibe/commit/3488e2538a78fff49ebcab46bbd2dae117976077) |
 | 提交时间 | 2026-11-26T09:47:41+08:00 |
-| 生成器版本 | `easy_vibe@4;engine@12` |
+| 生成器版本 | `easy_vibe@4;engine@13` |
 
 ## 目录
 

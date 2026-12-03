@@ -25,7 +25,7 @@ updated_at: "2025-06-04"
 | 上游仓库 | [datawhalechina/llm-cookbook](https://github.com/datawhalechina/llm-cookbook) |
 | 锁定提交 | [92440ede735a](https://github.com/datawhalechina/llm-cookbook/commit/92440ede735a6c450228cb924a5ee488a6ae6415) |
 | 提交时间 | 2025-06-12T22:47:44+08:00 |
-| 生成器版本 | `llm_cookbook@2;engine@12` |
+| 生成器版本 | `llm_cookbook@2;engine@13` |
 
 ## 目录
 

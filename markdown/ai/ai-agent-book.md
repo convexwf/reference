@@ -22,7 +22,7 @@ updated_at: "2026-11-29"
 | 上游仓库 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) |
 | 锁定提交 | [cb6d9dffae26](https://github.com/bojieli/ai-agent-book/commit/cb6d9dffae26d8bfb1e0a5205adeabb123295db7) |
 | 提交时间 | 2026-11-29T18:04:54+08:00 |
-| 生成器版本 | `ai_agent_book@1;engine@12` |
+| 生成器版本 | `ai_agent_book@1;engine@13` |
 
 ## 目录
 
