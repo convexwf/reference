@@ -20,8 +20,8 @@ updated_at: "2026-11-29"
 | 文档标题 | 深入理解 AI Agent：设计原理与工程实践 |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) |
-| 锁定提交 | [cb6d9dffae26](https://github.com/bojieli/ai-agent-book/commit/cb6d9dffae26d8bfb1e0a5205adeabb123295db7) |
-| 提交时间 | 2026-11-29T18:04:54+08:00 |
+| 锁定提交 | [2290708c011a](https://github.com/bojieli/ai-agent-book/commit/2290708c011a17436af18dd67487747952c240f7) |
+| 提交时间 | 2026-12-05T07:52:03+08:00 |
 | 生成器版本 | `ai_agent_book@1;engine@13` |
 
 ## 目录
@@ -81,7 +81,7 @@ updated_at: "2026-11-29"
 
 用一个直观的比喻，LLM 是“大脑”，上下文是“当前决策视野”，工具是“感官和手脚”。视野中包含环境信息、对话历史、记忆和知识，也包含系统指令、工具定义与任务状态。搜索、读取和截图带回信息，点击、写入和业务接口调用改变外部状态。图0-1 把一次账单查询拆开来看。第一次作决定时，模型只知道用户对收费有疑问，第二次已经能指出要问的是哪一笔钱。
 
-![图0-1 一次账单查询中的 LLM、上下文与工具](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig0-1.svg)
+![图0-1 一次账单查询中的 LLM、上下文与工具](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig0-1.svg)
 
 熟悉强化学习（Reinforcement Learning，RL）的读者，还可以借助策略、观测和动作理解这套分工。LLM 根据上下文选择下一步，其决策功能近似策略（Policy）；上下文承载这次决策使用的具体观测与历史；工具提供观测和动作接口。观测空间（Observation Space）描述可能获得哪些观测，动作空间（Action Space）描述允许采取哪些动作，两者刻画 Agent 与环境交互的范围。[^preface-spaces] 第一章将通过工具调用实例展开这些概念，并介绍 Model 与 Harness 在生产实现中的分工。
 
@@ -95,7 +95,7 @@ updated_at: "2026-11-29"
 
 图0-2 展示了各章的联系。假如用户在电话里临时改口，助手却还按旧要求办事，可以从左栏的第六章读起，看看助手怎样处理用户插话。修过以后，怎样知道它在别的通话里也能听进新要求？这就要用到右栏第七章的评估方法。图中从第七章分出的三条箭头表示，拿到评估结果以后，可以根据失败原因选择不同的改进办法。
 
-![图0-2 全书结构：构建 Agent 与提升 Agent 能力](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig0-2.svg)
+![图0-2 全书结构：构建 Agent 与提升 Agent 能力](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig0-2.svg)
 
 - **第一章（AI Agent 入门）**通过产品与工具调用实例，介绍核心组成、运行循环、Harness 和编排方式，建立理解全书的概念框架。
 - **第二章（上下文工程）**是全书最关键的一章，讨论怎样组织模型当前需要的信息。从提示设计、按需加载讲到历史管理，并结合 KV Cache 解释这些方法如何影响回答质量与运行成本。
@@ -187,7 +187,7 @@ cd ai-agent-book
 
 在这次退货查询中，发起检索是 Agent 的动作，返回的条款是它从环境（Environment）中得到的观测。下一步是答复还是追问，取决于条款写了什么。这就构成了强化学习和控制论所说的闭环，如图1-1 所示。
 
-![图1-1 Agent 与 Environment 的闭环交互，以及 Agent 内部的 Model–Harness 结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig1-1.svg)
+![图1-1 Agent 与 Environment 的闭环交互，以及 Agent 内部的 Model–Harness 结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig1-1.svg)
 
 图的外层划分了 Agent 与环境的边界。文件、数据库、网页、用户、其他 Agent，以及物理或仿真世界，都可以成为它交互的环境。图的内层展示了生产实现的分工：**Model 负责理解、推理和决策；Harness 位于 Agent 边界内、Model 之外，负责组织上下文、工具接口、运行循环和状态，并实施约束、验证与纠正。** Harness 可以创建、隔离或代理环境；文件内容、进程状态等则随行动在环境中发生变化。[^ch1-harness]
 
@@ -322,7 +322,7 @@ LLM 是 Agent 的决策核心。收到请求后，它先从用户的表述中识
 
 工具报错后，Agent 这一次学会了换个路径找文件。明天换一个新会话，它还记得这个教训吗？沿图1-2 看这条经验存放在哪里，就能分清三种不同的更新。
 
-![图1-2 Agent 能力更新的三个层次](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig1-2.svg)
+![图1-2 Agent 能力更新的三个层次](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig1-2.svg)
 
 **上下文适应**发生在任务执行中。模型读到示例、任务状态或检索结果后，就能调整后续行为。例如，工具返回文件不存在，模型可以重新查找路径，再继续操作。这条路径响应快、成本低，效果取决于上下文窗口容量和信息组织方式。要让经验用于后续任务，还需要把相关信息保存并再次提供给模型。第二章将介绍上下文的组织方法。
 
@@ -352,7 +352,7 @@ LLM 是 Agent 的决策核心。收到请求后，它先从用户的表述中识
 >
 > 实验设置完整基线和四组消融，每组最多运行五轮。移除历史推理信息时，每轮仍允许模型重新推理；移除工具定义时，请求不再提供可用工具；移除工具结果时，保留调用记录，隐藏返回内容；移除历史消息时，只保留系统提示词、工具定义和当前用户任务。先试着预测：只知道“已经查过日元汇率”和知道“3.8 亿日元换回多少美元”，分别能支持哪一步计算？图1-3 展示五组结果。
 >
-> ![图1-3 实验 1-1 的完整基线与四组消融结果](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig1-3.svg)
+> ![图1-3 实验 1-1 的完整基线与四组消融结果](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig1-3.svg)
 >
 > 在 2026 年 8 月 25 日的 Kimi K3 运行中，**完整基线**用三轮、四次工具调用完成任务，得到年度总收入 9,602,895.73 美元、季度平均收入 2,400,723.93 美元。**移除历史推理信息**后，也以相同轮数和调用次数得到正确结果：工具记录已经保存了换汇结果，模型可以据此重建下一步计算所需的信息。
 >
@@ -374,7 +374,7 @@ LLM 是 Agent 的决策核心。收到请求后，它先从用户的表述中识
 
 在本节的基础实现中，**每轮上下文 = 相对稳定的前缀 + 累积的消息历史**。前缀包含系统提示词与工具定义，消息历史则随交互增加。图1-4 摘出了实验 1-1 的三轮消息。看第一轮的三笔换汇请求：哪一个结果对应第二季度的 210 万欧元？
 
-![图1-4 Agent 轨迹——多币种汇总任务的 ReAct 循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig1-4.svg)
+![图1-4 Agent 轨迹——多币种汇总任务的 ReAct 循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig1-4.svg)
 
 欧元请求的 ID 是 `convert_currency_0`。Harness 校验参数并执行工具，再把同一 ID 写入工具消息的 `tool_call_id`。这样就能找到 2,282,608.70 美元这笔结果，再看第二轮求和时有没有用对。这笔金额可以复算：实验的固定汇率表中，1 美元兑 0.92 欧元，2,100,000 除以 0.92，保留两位小数就得到这个数。工具返回的反向汇率 1.087 已经舍入，直接拿它乘以欧元金额会差 91.30 美元。[^ch1-context-runs]
 
@@ -474,7 +474,7 @@ repeat:
 >
 > 在这两项任务中，搜索和代码执行都由服务端托管，模型根据返回结果决定后续行动，服务端 Harness 负责衔接各次调用。客户端发送任务并接收结果；遇到澄清问题时，再提交用户补充信息，接续已有上下文。图1-5 对比了这一结构与实验 1-2 的客户端循环，并用具体搜索、计算步骤展示两种分工。
 >
-> ![图1-5 模型主导的工具调用：客户端循环与服务端托管循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig1-5.svg)
+> ![图1-5 模型主导的工具调用：客户端循环与服务端托管循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig1-5.svg)
 
 [^ch1-hosted]: 托管工具的接入方式参见百炼代码解释器文档。本实验的模型、调用次序与结果以配套运行记录为依据。
 
@@ -675,7 +675,7 @@ Anthropic 将构建有效 Agent 的经验归纳为三个原则：保持简单、
 
 图1-6 的两条回路都经过预算检查。左边是工具返回了结果，右边是模型准备结束，验收时却发现缺了东西。模型调用 `final_answer` 等最终输出工具，或返回不含工具调用的回复时，Harness 就检查所需的结果是否齐全。验证通过才交付；缺少必要产物时，Harness 告诉模型还缺什么，让它继续执行。遇到不可恢复的错误、错误次数超限或达到最大轮数时，则保存进度，报告未完成部分或转人工。
 
-![图1-6 自主 Agent 的执行循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig1-6.svg)
+![图1-6 自主 Agent 的执行循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig1-6.svg)
 
 自主循环适合步骤数量随任务变化的场景，例如 Coding Agent 修复真实代码问题、Computer Use Agent 操作界面，以及反复搜索和分析的研究任务。SWE-bench 就以真实软件仓库中的问题衡量代码修复能力。此类任务的下一步常取决于刚刚得到的测试输出、界面状态或搜索结果。
 
@@ -683,7 +683,7 @@ Anthropic 将构建有效 Agent 的经验归纳为三个原则：保持简单、
 
 工作流和自主 Agent 可以组合使用：程序规定关键流程、验证条件和权限，在需要灵活判断的节点内运行自主 Agent。沿图1-7 上方的实线看，Telegram 消息先经过类型判断，语音消息要先转成文字，最后由 Telegram 节点发回回复。再看 AI Agent 下方的虚线：Gmail 和 Google Calendar 等工具都接在这个节点上，具体调用哪一个，由模型根据消息内容决定[^ch1-n8n]。
 
-![图1-7 n8n 工作流编辑器界面](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/n8n-workflow-grayscale.svg)
+![图1-7 n8n 工作流编辑器界面](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/n8n-workflow-grayscale.svg)
 
 另一种方式是**先让自主 Agent 生成工作流，再执行经过检查的工作流**。Agent 根据任务设计拓扑并生成编排代码，运行系统验证代码、权限与输入后，再沿生成的路径执行。对于重复处理的数据或步骤，这能减少每次调度都调用模型的开销，同时保留任务开始时动态设计流程的灵活性。第十章将进一步讨论这种形态。
 
@@ -819,7 +819,7 @@ Anthropic 的长时运行 Agent 案例展示了五项功能的配合：**初始�
 
 第一章把上下文比作 Agent 的“当前决策视野”：模型每次作出判断，都要依据此刻收到的信息。**上下文工程**（Context Engineering）负责选择、组织和更新这些信息，包括系统指令、工具定义、用户请求、历史消息和任务状态。Harness 每次调用模型前，都要把任务背景和最新进展整理成输入。图2-1 用具体内容展示了上下文窗口的构成。
 
-![图2-1 上下文窗口的构成概览](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-1.svg)
+![图2-1 上下文窗口的构成概览](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-1.svg)
 
 #### 上下文：让模型能力用于具体任务
 
@@ -878,7 +878,7 @@ $$
 
 先看一次问答。用户问“Hello, who are you?”，Harness 把系统指令与用户问题一起发给模型，再读取回复。图2-2 展示了请求和响应的对应关系。
 
-![图2-2 单轮 API 调用的请求与响应结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-2.svg)
+![图2-2 单轮 API 调用的请求与响应结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-2.svg)
 
 下面按本地模型的接口形式写出请求与示例回复，代码中的注释标出了各部分的来源：
 
@@ -917,7 +917,7 @@ $$
 
 再看一个需要工具的问题：“What's the current time and weather in Vancouver?” 要回答它，得先查到当地的时间和天气。图2-3 中，Harness 第一次调用模型，得到的是两项工具请求。它分别向时间服务和天气服务查询，把两项结果补进消息历史，再第二次调用模型，才得到给用户的答复。
 
-![图2-3 两次模型 API 调用的完整交互序列](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-3.svg)
+![图2-3 两次模型 API 调用的完整交互序列](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-3.svg)
 
 这两个工具谁先执行？时间工具需要时区，天气工具需要城市和温标。用户只说了温哥华，示例中的模型据此填入 `America/Vancouver` 和 `Vancouver`，温标选了摄氏度。查天气用不着等时间工具返回，两项查询可以同时发出。
 
@@ -1223,7 +1223,7 @@ messages = [
 
 图2-4 把一次请求分为前缀和消息历史两部分。前面的温哥华查询刚发出时，历史里只有用户的提问和此前的对话。等两项查询完成，历史里就多了模型提出的工具调用和两项工具结果。
 
-![图2-4 Agent 每次调用模型时的上下文构成](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-4.svg)
+![图2-4 Agent 每次调用模型时的上下文构成](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-4.svg)
 
 因此，连续两次请求开头相同的一段，可以一直延伸到消息历史里。下一轮调用能复用多少旧计算，取决于这段前缀有多长。
 
@@ -1252,7 +1252,7 @@ response = call_model(request)
 >
 > 本实验在本地运行 Qwen3-0.6B，沿着“查询温哥华时间和天气”这一任务，观察消息如何经过模型、解析器和工具执行器。图2-5 展示了本地服务与客户端的分工：服务端加载模型、处理输入并生成回复，客户端维护消息历史，调度工具并回传结果。
 >
-> ![图2-5 本地 LLM 工具调用架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-5.svg)
+> ![图2-5 本地 LLM 工具调用架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-5.svg)
 >
 > **先跟踪一次完整任务。** 模型在同一轮输出中请求查询时间和气温，分别填写 `America/Vancouver`、`Vancouver` 和 `celsius` 等参数。客户端并行执行两个工具。第一份回执给出当地时间 11:11:28，第二份回执给出气温 17.9 °C。两份结果送回模型后，它把时间报到分钟，回答气温为 17.9 °C，随后结束本次循环。这次运行说明，六亿参数的模型已经能为这个任务选对两个工具、填好参数，并用返回值回答用户。
 >
@@ -1300,7 +1300,7 @@ Agent 的相邻请求通常共享大量信息：系统指令、工具定义，�
 >
 > 沿图2-6 的最后一行横着读：“怎么样”这个位置给“天气”的权重是 0.55。这个数要乘上“天气”所在位置的 Value，再加上另外三个位置的贡献，才得到该注意力头在“怎么样”处的输出。换到“天气”那一行时，右边为什么多了一个叉？因为计算这个位置时，序列还没走到“怎么样”。
 >
-> ![图2-6 注意力机制的直观理解](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-6.svg)
+> ![图2-6 注意力机制的直观理解](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-6.svg)
 >
 > 把每个位置的权重排成矩阵，就得到**注意力热力图**。每行对应一个 Query，每列对应一个 Key，颜色深浅表示权重大小。因果掩码允许当前位置读取自己和前面的位置，图中用 × 标出被屏蔽的位置，它们经过 softmax 后的权重为零。这一结构适用于输入处理和后续生成。
 >
@@ -1308,7 +1308,7 @@ Agent 的相邻请求通常共享大量信息：系统指令、工具定义，�
 >
 > 理解了这组示意权重，再用 Qwen3-0.6B 查看模型实际计算出的注意力分布。实验分别记录短句和一段包含推理、最终回答的生成序列，比较不同层的注意力矩阵。图2-7 分别展示第 0、13、27 层：左列是九个 token 的短句，右列是计算 17 × 23 的生成序列，按输入、推理和回答标出位置范围。灰度采用对数刻度，便于同时看清较强与较弱的注意力权重。
 >
-> ![图2-7 注意力热力图可视化](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-7.png)
+> ![图2-7 注意力热力图可视化](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-7.png)
 >
 > 阅读时可以沿着四条线索分析：
 >
@@ -1325,13 +1325,13 @@ Agent 的相邻请求通常共享大量信息：系统指令、工具定义，�
 
 前面的 API 示例是一组带角色的消息，注意力图中的输入则是一串 token。**Chat Template（聊天模板）**负责完成这次转换：为消息加入角色与边界标记，按约定组织工具说明和返回值，再交给分词器编码。对照图2-8 两栏：左边只提交了系统指令和用户提问，右边怎么又多出一个 `assistant`？那是模板为下一条回复加上的起始标记。后面讨论工具调用、推理信息的保留和缓存命中时，还会用到这些标记。
 
-![图2-8 Chat Template 的 Token 结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-8.svg)
+![图2-8 Chat Template 的 Token 结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-8.svg)
 
 Qwen、Llama、Gemma 等模型家族各有自己的聊天模板。同一组 API 消息交给不同模型，转换出的角色和边界标记也可能不同。托管 API 通常由服务端完成转换，自行部署时则要为推理服务配置与模型匹配的模板。
 
 假设用户发来一句“温哥华 17.9 °C”，天气工具也恰好返回相同的文字。把这两条消息分别交给 Qwen3-0.6B 的模板，会得到图2-9 中的两段输入。它们都以 `<|im_start|>user` 开头，哪一处标记表明文字来自工具？
 
-![图2-9 Qwen3 模板中的用户消息与工具结果](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-9.svg)
+![图2-9 Qwen3 模板中的用户消息与工具结果](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-9.svg)
 
 右栏多了一对 `<tool_response>` 标签。模板还按消息角色定位用户最近一次提问：在这次提问之前的轮次，只保留回答内容；在此之后，工具交互还可以带上模型的推理信息[^ch2-qwen-template]。
 
@@ -1366,7 +1366,7 @@ Qwen、Llama、Gemma 等模型家族各有自己的聊天模板。同一组 API 
 
 例如，Agent 到第六轮时已经累积了 2,000 个输入 token。如果服务只使用本次请求内的 KV Cache，就需要先处理这 2,000 个 token，再利用缓存继续生成。如果跨请求缓存中已有其中一段相同前缀，prefill 就能从尚未缓存的位置接续。图2-10 展示了这种跨请求复用。
 
-![图2-10 Prompt Cache：跨请求复用前缀的 KV Cache](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-10.svg)
+![图2-10 Prompt Cache：跨请求复用前缀的 KV Cache](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-10.svg)
 
 **用四个 token 跟踪缓存的增长。** 假设输入为 `[A, B, C, D]`。模型处理位置 D 时，用 D 的 Query 与 A、B、C、D 的 Key 匹配，再对它们的 Value 加权聚合。经过各层计算，D 位置的最终表示用于预测下一个 token E。此时，A 至 D 在各层的 K、V 都已保存。
 
@@ -1608,7 +1608,7 @@ Skills 与运行时状态同样需要管理来源。安装第三方 Skill 时，
 
 办理退款时，模型可以先从目录里找到退款手册，读完这一本，再决定要不要查它引用的特殊票价表。图2-11 把同一种做法用于制作演示文稿：模型从目录里选中 PPTX，读到新建文稿的流程后，才去查 HTML 转换指南。若任务是编辑已有的文稿，则可以沿另一条路径查 XML 参考。
 
-![图2-11 Skills 渐进式披露机制](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-11.svg)
+![图2-11 Skills 渐进式披露机制](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-11.svg)
 
 ##### Skills：领域能力的可组合单元
 
@@ -1658,13 +1658,13 @@ Skills 的上下文成本分为目录和正文两部分。目录让模型发现�
 
 Claude Code 在调用位置将 Skill 指令作为 `user` 消息加入会话[^ch2-cc-skill-inject]。图2-12 展示模型自主触发的一种消息排列：先发出 `Skill(skill: "pptx")` 调用，接收工具响应，再读取追加的 Skill 正文。使用专用激活工具时，工具响应可以承担调用确认，正文由 Harness 单独注入；使用普通文件读取工具时，正文也可以直接包含在工具结果中。用户显式输入 `/pptx` 时，客户端可直接展开指令，省去模型发起激活调用的步骤。
 
-![图2-12 启用 Skills 后 Agent Trajectory 的完整结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-12.svg)
+![图2-12 启用 Skills 后 Agent Trajectory 的完整结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-12.svg)
 
 Codex 的 Skills 实现也分别组织能力目录和选中的指令。公开源码中，一部分目录进入 `developer` 上下文，另一些随当前轮次及执行环境提供；显式选中的 Skill 则通过用户上下文片段加入。目录的来源和可用执行环境会影响具体排列[^ch2-codex-skills]。
 
 图2-13 展示按需加载时的缓存增长，以尚未建立可复用缓存的请求作为起点。目录首次进入请求需要处理，正文首次加载也会增加计算；当后续请求保留相同前缀时，这些内容便有机会从缓存读取。将新内容追加在调用位置，可以保持此前的消息稳定。已经加载的说明继续留在历史中，需要更新时再按运行时的上下文策略处理。
 
-![图2-13 KV Cache 随 Agent Trajectory 增长的演化](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-13.svg)
+![图2-13 KV Cache 随 Agent Trajectory 增长的演化](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-13.svg)
 
 ##### Skills 与工具的关系
 
@@ -1692,7 +1692,7 @@ Skill 提供任务知识与操作流程，工具负责读取、执行和获取�
 
 用户催问：“能不能再打一次？”图2-14 左侧记录了三次拨号。第一次等了 45 分钟也没接通，第三次才谈到每月 59 美元。按本例的规则，每次拨号都占用一次额度；即使只接通两次，三次额度也已用完。Harness 可以把这类计数、办理进度和待确认事项整理成一份随消息更新的摘要，称为 **Agent 状态栏（Agent Status Bar）**。
 
-![图2-14 Agent 状态栏架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-14.svg)
+![图2-14 Agent 状态栏架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-14.svg)
 
 手机把时间、电量和信号放在屏幕顶端，人扫一眼就知道当前状态。图中右侧的摘要也有类似作用：助手读到“已达上限”和“等待用户确认”，就能向用户转述已谈妥的价格，请用户决定是否接受。Harness 可以在返回工具结果时附上摘要，也可以单独追加一条状态消息。
 
@@ -1748,7 +1748,7 @@ Skill 提供任务知识与操作流程，工具负责读取、执行和获取�
 
 沿图2-15 找到用户最初的委托，再看最新状态写在了哪一轮。保留原请求，才能在电话打完后同时核对两件事：用户要办什么，眼下办到了哪一步。
 
-![图2-15 Agent 状态栏在 API 消息列表中的插入位置](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-15.svg)
+![图2-15 Agent 状态栏在 API 消息列表中的插入位置](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-15.svg)
 
 把图中的次序写成消息列表如下。为方便对照，这里略去重复轮次和部分调用字段。
 
@@ -1856,7 +1856,7 @@ messages: [
 
 先看图2-16 中的个体摘要：处理后的字符数只有原来的 10.9%，主 Agent 累计用掉的 token 却是六组里最多的。要解释这两个数字为什么能同时成立，得追踪压缩了哪些材料，以及这些材料又随多少轮请求送进模型。
 
-![图2-16 上下文压缩策略对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-16.svg)
+![图2-16 上下文压缩策略对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-16.svg)
 
 > **实验 2-10 ★★★：上下文压缩策略对比**
 >
@@ -1876,7 +1876,7 @@ messages: [
 >
 > 图2-17 对照六种策略的输入与输出。
 >
-> ![图2-17 六种压缩策略的处理流程](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig2-17.svg)
+> ![图2-17 六种压缩策略的处理流程](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig2-17.svg)
 >
 > 比较图2-16 的数字时，需要区分三个量：单次请求输入决定是否达到窗口预算，累计 token 反映多轮调用用量，字符压缩率描述被统计材料的处理后长度与原始长度之比。这里的累计用量来自主 Agent 各轮请求的输入和输出，生成摘要的独立模型请求未并入这个字段。
 >
@@ -1947,7 +1947,7 @@ messages: [
 
 两者都要解决怎样保存信息、需要时怎样找到信息的问题，也会遇到事实冲突、内容过期和检索遗漏。向量检索、结构化索引和知识压缩等技术可以同时用于这两类系统。图3-1 展示了本章的安排：先讨论用户记忆的表示与管理，再介绍检索增强生成（RAG），最后把检索方法用于跨会话记忆和更复杂的知识组织。
 
-![图3-1 本章知识脉络](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-1.svg)
+![图3-1 本章知识脉络](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-1.svg)
 
 #### 用户记忆系统
 
@@ -2036,7 +2036,7 @@ Extracted memories:
 
 如果只要改一个邮箱地址，最好能直接找到那一项；如果要弄清当初为什么改地址，还得读到事情的经过。图3-2 左上把邮箱、公司和职位分条保存，右上则把职位、团队和项目写在一起。再看下面两张卡片：今后要更新职位，或者要分清是谁去看的心脏科，各该查哪个字段？
 
-![图3-2 四种记忆策略对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-2.svg)
+![图3-2 四种记忆策略对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-2.svg)
 
 **Simple Notes** 将每条记忆写成一个简短事实，例如“用户邮箱：john@example.com”。单条记录容易读写；用哈希表按稳定键定位时，查找和更新的平均时间复杂度通常为 O(1)。按语义搜索大量笔记时，还要建立检索索引。拆分过细还会丢失关系：“在 TechCorp 担任高级工程师，负责推荐系统开发”若拆成公司、职位、项目三条互不关联的记录，后续就需要重新判断它们是否属于同一份工作。
 
@@ -2169,7 +2169,7 @@ alerts = passport_alerts(state, required_days=180)
 
 **Mem0：调整冲突处理的位置。** 2025 年论文与 v2 的流程在写入时比较新旧事实，后续 v3 则采用追加事实与混合检索。图3-3 对照这两种安排。
 
-![图3-3 Mem0 记忆管理架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-3.svg)
+![图3-3 Mem0 记忆管理架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-3.svg)
 
 在早期流程中，LLM 先从对话提取候选事实，再检索相近的已有记忆，决定执行 **ADD**、**UPDATE**、**DELETE** 或 **NOOP**。用户先说“我住在北京”，后来又说“我搬到了上海”，系统可以把当前居住地更新为上海。这样，查询时容易取到整理后的事实；维护时则要正确识别更正、时间变化与不同对象，保存更新依据，以便发现错误后回查。论文还提出图记忆变体 **Mem0-g**，用实体与关系表达关联知识[^ch3-mem0-paper]。
 
@@ -2189,7 +2189,7 @@ Memobase 先把新对话放入缓冲区，在缓冲区积累到指定规模，�
 
 如果助手既要记得上次订票的经过，又要掌握用户的座位偏好和办理退票的流程，可以像图3-4 那样分别保存事件、事实和流程。每次接到任务，再把用得上的部分放进工作记忆。
 
-![图3-4 多类型记忆协同的参考架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-4.svg)
+![图3-4 多类型记忆协同的参考架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-4.svg)
 
 情景记忆保留事件序列及时间戳、情感标记、任务标识等元数据，可以组合时间与主题检索。例如，“上次讨论预算”同时需要主题匹配和时间排序。语义记忆保存从事件中提取的事实与偏好，程序记忆保存反复使用的流程。
 
@@ -2242,7 +2242,7 @@ answer = llm.generate(system="你是客服助手。", context=results, question=
 
 对照图3-5 和代码中的两条检索结果：申请退款的步骤来自“退款操作”，到账要等 3–5 个工作日则来自“退款政策”。如果检索结果只剩下操作步骤，模型还有依据告诉用户钱什么时候到账吗？这个问题关系到手册该怎样分块。
 
-![图3-5 RAG 查询流程：检索、增强与生成](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-5.svg)
+![图3-5 RAG 查询流程：检索、增强与生成](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-5.svg)
 
 ##### 文档分块（Chunking）
 
@@ -2288,7 +2288,7 @@ $$
 
 **GloVe** 从整份语料统计词与词的共现次数，再通过加权最小二乘目标学习词向量。Word2Vec 侧重局部窗口中的预测任务，GloVe 将全局共现统计直接纳入训练；两者都为词汇学习固定表示[^ch3-glove]。
 
-![图3-6 稠密嵌入技术演进](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-6.svg)
+![图3-6 稠密嵌入技术演进](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-6.svg)
 
 到了 **BERT** 这类上下文模型，同一个词元的表示会随句子改变。借助自注意力，模型可以根据“发布新产品”和“买了两斤”这些线索，给两句话里的“苹果”算出不同的表示。用于检索的嵌入模型还需要把词元表示汇集为查询或文档向量，并通过相应训练使两者可比较。
 
@@ -2304,7 +2304,7 @@ $$
 >
 > ANNOY 使用多棵随机投影树缩小候选范围；HNSW 使用分层近邻图，先在稀疏的高层快速接近目标区域，再进入更密集的低层搜索。图3-7 展示 HNSW 的分层结构。
 >
-> ![图3-7 HNSW 索引结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-7.svg)
+> ![图3-7 HNSW 索引结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-7.svg)
 >
 > 表3-2 ANNOY 与 HNSW 的实现取舍
 >
@@ -2347,7 +2347,7 @@ $$\operatorname{Score}(Q,D)=\sum_i\operatorname{IDF}_{\mathrm{BM25}}(q_i)\cdot\f
 
 其中，$q_i$ 为查询词，$|D|$ 为文档长度，$\operatorname{avgdl}$ 为平均文档长度。$k_1$ 控制词频的饱和程度；$b$ 控制长度归一化强度，取 0 时关闭这一校正。图3-8 把这几项分开计算。先固定文档长度，让查询词从出现一次增加到三次，看看每多出现一次能多得多少分；再固定词频，只把文档长度加倍。最下面一行比较两个词在文档集合中有多常见。
 
-![图3-8 BM25 评分机制](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-8.svg)
+![图3-8 BM25 评分机制](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-8.svg)
 
 图中第一行，第二次出现让词频因子增加了约 0.43，第三次只增加了约 0.24，这就是词频饱和。第二行里，同一个词都只出现一次，在较长的文档里更不突出，长度校正就把它的词频因子调低了。还要乘上 IDF，才是这个词对总分的贡献。
 
@@ -2381,7 +2381,7 @@ $$\operatorname{IDF}_{\mathrm{BM25}}(t)=\ln\frac{N-\operatorname{DF}(t)+0.5}{\op
 
 **混合检索**先用关键词和向量分别查找相关段落，再决定哪些段落值得交给模型。知识库同时包含精确标识和自然语言描述时，笔者建议以此为起点。沿图3-9 追踪 XR-7003：两路都把它排在第一，融合时它就得到了两份排名贡献。重排换掉了第二名，用户首先看到的型号仍然正确。
 
-![图3-9 混合检索与重排序流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-9.svg)
+![图3-9 混合检索与重排序流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-9.svg)
 
 第一阶段是**并行检索**：将查询发送给稠密和稀疏引擎，各自取回一批可能相关的文档。两路可以使用相同的原始文本，也可以按各自模型的要求进行预处理。
 
@@ -2449,7 +2449,7 @@ $R_j$ 是第 $j$ 路结果，名次从 1 开始，文档未出现在某一路时
 
 **RAPTOR**（Recursive Abstractive Processing for Tree-Organized Retrieval）从文本块开始，先把每个块编码成向量，按相似程度聚成若干组，再为每组生成摘要。把摘要当作新的一批文本块，重复这些步骤，就得到了图3-10 中的树。沿箭头从文本块 3、4、5 往上看，它们共同生成摘要 B；再往上，A、B、C 三组的摘要汇成全局摘要。[^ch3-raptor]
 
-![图3-10 RAPTOR 树状层次索引](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-10.svg)
+![图3-10 RAPTOR 树状层次索引](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-10.svg)
 
 例如，“SSE2 支持在 128 位 XMM 寄存器中执行整数 SIMD 运算”和“SSE4.2 新增字符串比较指令”可以纳入“x86 SIMD 指令集演进”的摘要。细节问题可以匹配底层块，概览问题可以匹配高层摘要。查询既可以沿层次逐步深入，也可以把各层节点放在一起检索，选出最相关的一组。
 
@@ -2457,7 +2457,7 @@ $R_j$ 是第 $j$ 路结果，名次从 1 开始，文档未出现在某一路时
 
 **GraphRAG** 利用实体、关系和社区摘要组织知识。它用“主体—关系—对象”这样的三元组记录一条关系，例如（中国，首都是，北京）或（张三，就职于，腾讯）。两条记录只要提到同一个实体，就可以在图中连起来。图3-11 里的两位医生都姓张。用户问“我的牙医所在医院的地址”时，系统该沿哪条关系查下去？
 
-![图3-11 GraphRAG 实体—关系知识图谱](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-11.svg)
+![图3-11 GraphRAG 实体—关系知识图谱](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-11.svg)
 
 1. **建图时区分同名实体。** 一位张医生在仁爱口腔医院给用户看牙，另一位在华山医院给用户的父亲看心脏病。系统提取实体、归并记录时，可以根据这些线索给两位医生分配不同的标识。前面的 `person`、`relationship` 字段也有类似的作用。判断 `bank` 在句中表示河岸还是银行，是词义消歧；判断一条记录说的是哪位张医生，是实体消歧。
 2. **查询时沿关系链检索。** 从用户出发，沿“用户→医生→医院→地址”逐步查找，就能把分散在几条记录里的信息连成一个答案。
@@ -2553,13 +2553,13 @@ OpenViking 将内容分为 **L0、L1、L2** 三个层次：L0 是简短摘要，
 
 先问一次检索是否已经足够。例如“售后电话是多少”，一份现行服务手册往往就能给出答案，笔者建议沿用单次检索再生成的简单路径。若用户问“我买的这一型号能否按上月的保修条款换货”，第一次只查到产品系列，还无法判断上月的换货条件。把检索开放成工具，Agent 就能用上一次返回的线索构造下一次查询。这种由 Agent 决定是否补查、接下来查什么的做法，称为**智能体化 RAG（Agentic RAG）**。对照图3-12，第一次返回的产品资料完全相同。右侧路径多用到什么线索，才能查到当时适用的条款？
 
-![图3-12 智能体化 RAG 与非智能体化 RAG 对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-12.svg)
+![图3-12 智能体化 RAG 与非智能体化 RAG 对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-12.svg)
 
 以 ReAct 为例，模型先分析问题并选择查询，调用 `knowledge_base_search`；工具返回观测后，模型判断证据是否足够。若缺少条件或相关对象，就改写查询继续检索；若材料已经充分，就结合来源生成回答。Harness 维护历史、工具调用和预算，在达到限制时结束搜索或转入澄清。
 
 再看图3-13。即使把知识库后端从向量索引换成关系图，模型也可以继续通过同一个工具接口请求搜索。如果返回的文档里恰好有一段指令，模型可以照着执行吗？
 
-![图3-13 智能体化 RAG 系统架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-13.svg)
+![图3-13 智能体化 RAG 系统架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-13.svg)
 
 **检索内容的信任边界。** 外部文档可能包含试图改变模型行为的文本，也可能在入库前被加入错误事实。前者涉及间接提示注入，后者属于知识库投毒。处理时，需要同时管理内容来源与执行权限：检索结果带上来源、版本和引用位置，作为回答证据；转账、删除、对外发信等行动，则由 Harness 和执行环境依据用户授权校验。入库审核、来源追溯和事实核查进一步控制错误知识的传播。第二章介绍的来源标记与第四章的工具约束在这里共同发挥作用。
 
@@ -2591,7 +2591,7 @@ OpenViking 将内容分为 **L0、L1、L2** 三个层次：L0 是简短摘要，
 
 回到那份财报。要查 ACME 公司 2025 年第二季度的业绩，查询里有公司名和年份，可是写着“该公司收入增长了 3%”的片段偏偏没有这两个词。除了扩大分块，还可以保留这段短文，把缺少的背景补在它前面。**上下文感知检索（Contextual Retrieval）**在建索引时，为片段生成简短的背景前缀，再将前缀与原文一起用于检索[^ch3-1]。图3-14 展示这一处理过程。
 
-![图3-14 上下文感知检索](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-14.svg)
+![图3-14 上下文感知检索](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-14.svg)
 
 例如，前缀可以说明“本段来自 ACME 公司 2025 年第二季度报告的关键业绩指标部分”。生成时同时提供原文和目标块，让模型补充确有依据的指代、时间和章节信息。BM25 因此获得公司名、季度等可匹配词项，稠密嵌入也能结合这些背景表示片段。
 
@@ -2633,7 +2633,7 @@ OpenViking 将内容分为 **L0、L1、L2** 三个层次：L0 是简短摘要，
 
 这个过程可以分为两步。**知识提取**将原始描述转换为结构化记录，明确字段含义、取值和来源；**模式分析**再利用统计与聚类，寻找相似案例及其共同特征。图3-15 展示了从案例提取、特征编码到原型检索的流程。
 
-![图3-15 结构化知识提取流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig3-15.svg)
+![图3-15 结构化知识提取流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig3-15.svg)
 
 > **实验 3-12 ★★★：从司法案例中提取因素与原型**
 >
@@ -2830,7 +2830,7 @@ Agent 频繁选错工具时，笔者建议**优先检查工具描述**：几个�
 
 图4-1 中，客户端拿到天气工具的名称和参数后，还要发起一次调用才能查到北京的天气。配套实现采用 MCP 2026-07-28，每次请求携带协议版本、客户端信息与能力，客户端也可以先调用 `server/discover` 了解服务器支持的版本及能力。早期版本采用 `initialize` 握手建立会话，连接时需要按双方支持的版本选择交互方式[^ch4-mcp-versioning]。
 
-![图4-1 MCP 协议交互时序](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig4-1.svg)
+![图4-1 MCP 协议交互时序](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig4-1.svg)
 
 同样是查不到天气，图4-1 中有两个不同的排查起点。宿主连上了服务器，调用 `tools/list` 却找不到天气工具，应核对服务器发布了哪些工具、客户端是否读完了分页清单。如果模型选对了工具，服务器却报缺少城市名，就从调用记录里找 `arguments`，核对字段名是不是工具定义要求的 `location`。
 
@@ -2905,19 +2905,19 @@ Pi 的早期设计则优先使用附带 README 的 CLI 工具，让 Agent 按需
 
 **先找服务器，再找工具。** MCP 服务器通常围绕一个平台或业务提供一组工具。图4-2 的例子先按能力描述选中 GitHub 服务器，再从它的工具中挑出三个候选。同名操作可能分属不同平台，第一步就可以排除一批无关候选。但如果这一步漏掉了正确的服务器，下一步再仔细比较工具也找不回来。
 
-![图4-2 层次化工具匹配（服务器级→工具级两层语义搜索）](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig4-2.svg)
+![图4-2 层次化工具匹配（服务器级→工具级两层语义搜索）](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig4-2.svg)
 
 采用向量检索时，可以预先计算服务器与工具描述的嵌入，并在目录变化时增量更新。每一层都应检查匹配质量：服务器或工具候选的相似度低于设定阈值时，返回“未找到合适工具”，让 Agent 补充条件、改写需求后重试。对于能够通过通用执行器完成的任务，也可以改用基础工具组合实现；创建和保存新工具的方法将在第九章讨论。
 
 **让动态加载与 KV Cache 配合。** 工具定义的放置位置会影响前缀复用。若每次发现新工具都修改请求开头的工具清单，序列化后的前缀就会改变，缓存只能复用到首个变化位置。比较图4-3 左右两列，差别在于新工具第一次出现在哪里。右侧的系统提示词、基础工具和搜索接口保持稳定，新工具定义随发现结果追加到历史中；后续请求保留已有定义的位置，继续追加消息。
 
-![图4-3 工具动态加载的 KV Cache 优化](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig4-3.svg)
+![图4-3 工具动态加载的 KV Cache 优化](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig4-3.svg)
 
 第二章介绍的 OpenAI `tool_search`、`defer_loading` 与 `tool_search_output`，以及 Anthropic 的 `tool_reference`，都支持按需加载工具定义。状态栏可以另行维护一份简短的可用工具名称列表，帮助模型掌握当前能力。
 
 图4-4 记录了两次工具发现。到模型开始分析 GitHub 贡献者时，先前查询股价用过的工具定义仍在原处。
 
-![图4-4 动态发现后的上下文结构：工具 schema 散落在轨迹各处](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig4-4.svg)
+![图4-4 动态发现后的上下文结构：工具 schema 散落在轨迹各处](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig4-4.svg)
 
 这种设计要求模型能够理解会话中新加载的工具定义，并据此填写参数、发起调用。实验 4-1 把同一批任务交给两套工具加载方式，比较各自送进上下文的定义有多少。
 
@@ -3273,7 +3273,7 @@ Manus、OpenClaw 等通用 Agent 可以在一次任务中查资料、操作电�
 
 **同一项操作已经有可用的 API 或命令行接口时，笔者优先选择代码调用。** 结构化参数省去了反复截图、视觉定位和点击的开销，脚本还能保存、测试和复用。Computer Use 扩大了可操作软件的范围；把其中已经跑通、会反复执行的步骤固化为代码，则能进一步降低成本和延迟。图5-1 里的文件系统让几次调用接得起来。一次调用保存的数据文件，可以成为下一段分析脚本的输入。
 
-![图5-1 OpenClaw 架构中的 Coding Agent 核心](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-1.svg)
+![图5-1 OpenClaw 架构中的 Coding Agent 核心](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-1.svg)
 
 以“分析上季度销售数据并生成总结报告”为例，可以把过程拆成五步：
 
@@ -3305,7 +3305,7 @@ Agent 的写文件能力也支持积累任务经验。例如，某次联系银�
 
 用一个小缺陷走一遍图5-2。用户报告“总价排序时，100 元排在 20 元前面”。先找出一个能重现问题的输入，再顺着数据看金额在哪里成了字符串。改完比较逻辑后，用原来的输入重跑，并看看含小数、相同金额的数据是否仍然正确。
 
-![图5-2 Coding Agent 工作流程](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-2.svg)
+![图5-2 Coding Agent 工作流程](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-2.svg)
 
 **理解项目并补齐文档。**
 
@@ -3507,7 +3507,7 @@ Harness 可以在会改变这些状态的操作后刷新摘要，并在下一次
 
 若错误消息里有“金额字段缺失”，可以先搜原文，再从抛错处追查调用者。若用户只说“排序有问题”，代码却使用英文命名，逐字搜这句话就没有多少价值。可以先定位呈现结果的界面，再沿字段、调用关系与测试数据追到排序逻辑。图5-3 的四类搜索工具各自利用不同线索；第一次搜索返回什么，往往决定下一次该换哪种工具。
 
-![图5-3 Coding Agent 搜索工具对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-3.svg)
+![图5-3 Coding Agent 搜索工具对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-3.svg)
 
 **正则表达式内容匹配。** grep、ripgrep 根据文本模式查找内容，适合已知函数名、变量名和错误消息的任务。例如，`def handle.*` 可以匹配包含相应函数定义形式的文本行。结合文件类型与路径过滤，还可以只搜索 Python 文件、排除测试目录，把结果集中到相关实现上。
 
@@ -3535,7 +3535,7 @@ Harness 可以在会改变这些状态的操作后刷新摘要，并在下一次
 
 设想模型读完一个文件后，别人恰好在它开头添了一行注释。此时“改第 28 行”和“替换这段唯一出现的原文”仍指向同一处吗？如果原文在两个函数里各出现一次呢？图5-4 中的五种编辑方案用不同的方式定位改动，有的依靠行号，有的依靠原文，也有的把合并工作交给另一个模型。
 
-![图5-4 五种文件编辑方案对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-4.svg)
+![图5-4 五种文件编辑方案对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-4.svg)
 
 **差异描述＋Apply Model。** 主模型给出修改意图与代码片段，例如类似 Git diff 的增删描述，或用省略标记跳过未修改部分的代码骨架。专门的应用模型再结合原文件生成修改后的完整内容。Cursor 早期的 Fast Apply 是这一思路的代表[^ch5-apply]。它把“提出修改”和“应用修改”分给两个模型。随着基础模型更擅长生成精确的局部编辑，这套双模型流程逐渐有了更简单的替代方案。
 
@@ -3761,7 +3761,7 @@ def cancel_reservation(
 
 换对了文字和图片，排版仍可能出错。比如给图加了两行说明，编译能通过，文字却可能压住坐标轴。图5-5 中，审核者看到渲染后的截图，才能把这样的意见交回给负责排版的提议者。
 
-![图5-5 PPT 生成的提议者-审核者机制](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-5.svg)
+![图5-5 PPT 生成的提议者-审核者机制](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-5.svg)
 
 - **提议者（Proposer）** 阅读论文，规划讲解结构，编写 Slidev 源码，并根据反馈修改页面。
 - **审核者（Reviewer）** 通过工具渲染页面，使用视觉模型检查内容密度、可读性、布局和图文对应关系，返回包含页码、问题类型、严重程度和修改建议的结构化反馈。
@@ -3792,7 +3792,7 @@ def cancel_reservation(
 >
 > 图5-6 中，幻灯片、讲稿和语音要到最后才合成视频。有些问题得在这一步才能听出来：换页时一句话是否还没说完，越往后声音和画面是否越对不上。
 >
-> ![图5-6 论文到讲解视频的端到端流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-6.svg)
+> ![图5-6 论文到讲解视频的端到端流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-6.svg)
 
 [^ch5-slidev]: Slidev，*Getting Started*，介绍基于 Markdown 和 Web 技术生成、展示与导出演示文稿。
 
@@ -3882,7 +3882,7 @@ Agent 可以先理解“把冲浪部分剪出来”这样的要求，再定位�
 >
 > 图5-7 把一份诊断报告放在轨迹和回归测试之间。报告指出“系统跳过检查，直接退了款”。回到轨迹里找证据：调用记录里少了哪一步？再往下看测试：如果以后又漏掉这一步，测试能发现吗？
 >
-> ![图5-7 生产日志智能诊断流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-7.svg)
+> ![图5-7 生产日志智能诊断流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-7.svg)
 >
 > 三个测试在缺陷版本上全部失败，换成修复版本后全部通过。其中一个测试只判断程序有没有调用过退款检查工具。即使程序先退钱，事后才查这笔订单能不能退，这个测试也会通过。运行记录中还保存了 GitHub MCP 创建工作项的回执，可以据此找到诊断报告交给开发者后对应的工单。
 >
@@ -3927,7 +3927,7 @@ AG-UI（Agent–User Interaction）负责 Agent 与前端之间的事件交互�
 
 图5-8 取自下面实验的一次运行。沿着这笔提交往下看：浏览器返回的四个字段里没有目的地，模型从哪里知道旅客要去北京？
 
-![图5-8 从机票表单到完整行程](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-8.svg)
+![图5-8 从机票表单到完整行程](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-8.svg)
 
 > **实验 5-12 ★★：动态表单生成的意图澄清系统**
 >
@@ -3945,7 +3945,7 @@ AG-UI（Agent–User Interaction）负责 Agent 与前端之间的事件交互�
 
 图5-9 中，用户要看各部门的在职人数，页面可以直接显示数据库返回的统计表。如果用户接着问“市场部比研发部多几人”，模型只需取表中的 9 和 5 就能算出相差 4 人。若追问“上个月也差这么多吗”，眼前这张表就不够用了，得按上个月的统计日期重新查询。
 
-![图5-9 SQL 查询 Agent 流程](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-9.svg)
+![图5-9 SQL 查询 Agent 流程](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-9.svg)
 
 执行服务根据可信身份确定可访问的表、列和行，使用受限数据库账号，并对 SQL 结构和操作类型进行校验。查询场景可以限定为批准的只读查询，控制函数调用、时间预算、返回行数与数据范围；用户输入的值通过参数化绑定传入。
 
@@ -4015,7 +4015,7 @@ Agent 可以从需求开始生成界面和交互逻辑，再根据用户操作�
 
 代码生成能力也可以用于开发 Agent 本身。创建者接收任务需求，生成或修改新 Agent 的提示词、工具和运行循环，再通过测试与实际交互检查产物。图5-10 展示了这一自举循环：已有实现提供起点，任务反馈推动修改，验证结果决定哪些变化可以保留。
 
-![图5-10 Agent 自举循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-10.svg)
+![图5-10 Agent 自举循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-10.svg)
 
 如何分辨一次修改改善了通用能力，还是碰巧适应了刚见过的题？保留一个没有送给创建者的任务。例如，用一家商店的数据开发价格监测 Agent，再交给它另一家商店的样例，同时重跑原来的任务。
 
@@ -4044,7 +4044,7 @@ Agent 可以从需求开始生成界面和交互逻辑，再根据用户操作�
 >
 > 图5-11 中，两条路线汇合在同一套验收条件上。
 >
-> ![图5-11 能创造 Agent 的 Agent 流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig5-11.svg)
+> ![图5-11 能创造 Agent 的 Agent 流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig5-11.svg)
 >
 > 两条路线使用相同的任务要求和验收条件。先检查产物结构、编译与测试，再检查标准消息中的工具调用与结果关联，最后运行真实模型任务和多轮交互，验证上下文裁剪、状态管理和调用次数限制。
 >
@@ -4052,6 +4052,33 @@ Agent 可以从需求开始生成界面和交互逻辑，再根据用户操作�
 >
 
 [^ch5-doctor]: OpenClaw，Doctor，介绍配置与状态检查、迁移和修复功能。
+
+##### 在用户电脑上运行生成的代码
+
+个人 Agent 经常需要处理用户电脑上的文件。假设用户选中 `费用汇总.xlsx` 和报销系统导出的 `报销记录.sqlite`，请助手按员工编号和月份汇总已报销的差旅费和餐费，给每张工作表补一列合计，再另存一份。未查到记录的行也要列出来，留给用户核对。如果现有表格工具不能查询 SQLite，助手便可以像“代码作为系统适配器”一节那样，编写 Python 脚本，从数据库查询金额，再填入工作簿。
+
+如果不加限制，Shell 和它启动的 Python 通常以当前用户的身份运行，可以访问这个账户有权读写的文件。传给脚本的两个文件路径只说明这次要处理什么，并不会限制它访问其他文件。如果脚本把“读取这份工作簿”写成了“读取当前目录里的所有工作簿”，就可能读到其他报销表；如果保存路径拼错，还可能覆盖原件。前面“Coding Agent 的安全”一节介绍的网络、文件和资源限制，在这里同样需要，只是要根据用户这次选定的文件具体设置。
+
+**只允许脚本处理这次选定的文件。** 用户选中了两份文件，并不意味着同意助手读取整个桌面。负责启动脚本的应用应先复制这两份文件，再建一个空的输出目录。沙盒中的脚本只能读取副本和运行所需的程序、依赖库，生成的文件都写入输出目录，不能直接改动原件。在这个范围内，Agent 可以反复查看列名、计算和检查结果，用户无须逐条批准命令。如果要读取其他文件或改为覆盖原件，应用应先请用户确认。
+
+**用操作系统限制脚本的读写。** Linux 上可以使用 Bubblewrap 和 Landlock，两者限制访问的方式不同。Bubblewrap（命令名为 `bwrap`）为脚本提供一套单独的目录视图，把解释器、依赖库和两份输入副本以只读方式挂载进去，输出目录则允许写入。相邻的报销表没有挂进去，脚本即使知道它们在用户电脑上的路径，也无法从这里打开。Landlock 是 Linux 内核的安全模块，不改变目录结构，而是按规则检查文件操作。如果规则只允许读取输入副本和依赖库，那么即使相邻报表对运行账户可读，内核也会拒绝脚本打开它。子进程会继承这些限制，两种机制也可以一起使用。
+
+网络和资源用量还需单独限制。Bubblewrap 可以建立独立的网络环境；Landlock 能限制 TCP 端口的绑定和连接，但不等于禁止了所有通信。CPU、内存和进程数可以通过控制组（cgroup）限制，运行时间和磁盘空间也要另设上限。[^ch5-linux-sandbox]
+
+在 macOS 上，启用 App Sandbox 并配置相应权限后，应用可以通过系统的打开窗口取得用户所选文件的访问权限，保存时再通过保存窗口取得目标位置的权限。应用可以把表格副本交给权限更少的 XPC 服务处理，自己负责打开原件和最终保存。Windows 可以用 AppContainer 启动受限进程，只给它读取输入副本、写入输出目录所需的权限。[^ch5-desktop-sandbox]
+
+**检查生成的表格，再保存。** 脚本退出码为零，不代表表格已经改对。应用要先确认脚本及其子进程都已结束，再打开生成的工作簿，用数据库副本复算合计，检查未找到记录的行是否列出、原有单元格和公式是否保留。另存时，应使用“同名文件已存在就失败”的创建方式，避免覆盖用户已有的文件。如果用户要求覆盖原件，还要确认原件没有在任务期间被修改。用户可能已经在 Excel 中补了一行，这时应保留两份表，由用户决定合并还是重新计算。检查之后也可能有别的程序修改原件；如果应用无法避免同时修改，另存一份比直接覆盖更稳妥。即使另一个 Agent 参与审校，最后保存文件的仍是沙盒外的应用。
+
+> **实验 5-17 ★★：在沙盒中修改表格，再另存一份**
+>
+> 配套实验在临时目录里生成两份 CSV 表格，只允许脚本读取其中一份，计算合计后另存。表格已经包含计算所需的数据，实验不查询 SQLite，也不调用模型。请在 Linux 上完成以下操作。
+>
+> 1. 运行 `python3 chapter5/local-spreadsheet-sandbox/main.py --backend bwrap`。观察合计是否正确，以及读取相邻表格、改写输入文件、连接沙盒外测试端口的尝试是否被拒绝。
+> 2. 换成 `--backend landlock` 再运行一次。对照 `landlock.c` 中的规则，看看脚本为什么能读取输入，却不能读取旁边的表格。
+> 3. 查看程序的保存检查：另存到已有文件名时，原有文件是否保持不变；原件在保存前被改动时，程序是否停止保存，并保留原件的改动。
+
+[^ch5-linux-sandbox]: Bubblewrap [安全模型](https://github.com/containers/bubblewrap#sandbox-security)和 [bwrap(1)，Ubuntu 24.04 手册](https://manpages.ubuntu.com/manpages/noble/man1/bwrap.1.html)。Linux 手册页 [namespaces(7)](https://man7.org/linux/man-pages/man7/namespaces.7.html)、[landlock(7)](https://man7.org/linux/man-pages/man7/landlock.7.html)和 [cgroups(7)](https://man7.org/linux/man-pages/man7/cgroups.7.html)。Linux 内核文档 [Landlock: unprivileged access control](https://docs.kernel.org/userspace-api/landlock.html) 和 [Control Group v2](https://docs.kernel.org/admin-guide/cgroup-v2.html)。
+[^ch5-desktop-sandbox]: Apple，[Accessing files from the macOS App Sandbox](https://developer.apple.com/documentation/security/accessing-files-from-the-macos-app-sandbox) 与 [Creating XPC Services](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatingXPCServices.html)；Microsoft，[AppContainer isolation](https://learn.microsoft.com/en-us/windows/win32/secauthz/appcontainer-isolation)。
 
 #### 本章小结
 
@@ -4126,7 +4153,7 @@ Claude Duet 的研究预览给了一个例子：用户下午两点要开会，�
 
 在图6-1 中，新消息和工具结果都可以进入队列，但它们怎样到达队列，取决于来源。服务支持推送，状态一变就能发来通知；服务只提供查询接口，适配器就要定期去查，发现变化后生成事件。定时器到期也可以产生事件。事件循环再把这些输入交给 Agent。
 
-![图6-1 事件驱动的异步 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-1.svg)
+![图6-1 事件驱动的异步 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-1.svg)
 
 ##### OpenClaw 的事件驱动机制实现
 
@@ -4211,7 +4238,7 @@ Agent 与虚拟环境之间可以通过**共享文件系统**交换数据。例�
 
 一家网店的客服 Agent 处理一笔退款：顾客在 App 的客服对话里提出申请；金额超出 Agent 的权限，它在企业微信售后群里请主管确认；支付服务退款成功后发来 Webhook；订单系统随后在 Kafka 上发布状态变更。四条消息说的是同一笔订单，到达方式各不相同。来源一多，每条链路各自处理重试、去重和顺序，运行时就会被这些差异拆散。**接入层统一事件进入系统之后的形态，保留各来源到达之前的能力差异。** 图6-2 展示了这种分层。
 
-![图6-2 接入层：适配器、统一信封与接入日志](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-2.svg)
+![图6-2 接入层：适配器、统一信封与接入日志](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-2.svg)
 
 常见来源有四类。**对话渠道**包括产品自己的对话界面，企业微信、飞书、Slack 等即时通讯，以及邮件，Agent 可以回到原处答复。**回调**是外部服务在状态变化时调用的 HTTP 接口，通常带签名，只送来通知；投递失败后有的服务自动重试，GitHub 则要手动或通过 API 重新投递。**消息总线**如 SQS、Kafka，承载内部服务的业务事件，有明确的确认与保留语义。**定时器、轮询和内部事件**由系统自己产生，写入同一份日志即可。下表比较前三类。[^ch6-ingress-mq][^ch6-ingress-callback]
 
@@ -4309,7 +4336,7 @@ dsh-superagent 还把“跟人打交道”和“干活”交给了不同的会�
 
 图6-3 比较了新事件到达时的三种选择。让它排队，响应时间取决于何时遇到下一个安全点；取消当前任务，要确认哪些操作已经完成、从哪里可以恢复；另开一个循环，则要检查两项任务会不会争用同一份资源。
 
-![图6-3 异步事件处理的三种策略](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-3.svg)
+![图6-3 异步事件处理的三种策略](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-3.svg)
 
 **取消式处理（Cancellation-Based）**适合用户停止指令或需要立即处理的控制事件。运行时先停止继续派发相关操作，向正在生成的请求和可取消的工具发送停止信号，再保存已完成消息、工具状态与取消回执。新事件随后进入决策上下文。例如，用户说“停！我说错了”，系统先限制后续执行，再结合当前实际状态重新确认任务。尚未处理的队列项保留标识与状态，按关联范围重新排序。
 
@@ -4339,7 +4366,7 @@ dsh-superagent 还把“跟人打交道”和“干活”交给了不同的会�
 >
 > 本实验以测试邮箱为入口，练习事件注册、队列和任务处理。先将新邮件整理为结构化事件，按到达顺序处理；再接入邮件历史、附件读取、知识查询和通知等工具。沿图6-4 追踪一次会议邀请：在事件循环里找出日历冲突检查和拟稿两步，再到持久层找这封邮件的处理记录。
 >
-> ![图6-4 实验 6-1 事件驱动 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-4.svg)
+> ![图6-4 实验 6-1 事件驱动 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-4.svg)
 >
 > 同一队列可以扩展多种来源：邮件到达、IM 或短信消息、GitHub PR 与 Issue 更新、定时器、外部 Webhook，以及用户离线、进程超时和资源告警等内部事件。每个适配器负责验证来源并补充关联信息，处理结果按事件标识回写。
 >
@@ -4408,14 +4435,14 @@ dsh-superagent 还把“跟人打交道”和“干活”交给了不同的会�
 > 3. **取消与恢复。** 演示收到“停止分析”时，会打断仍在生成的模型回合，并要求所有运行中的后台任务停止。这次由脚本发出打断，当时只有一个分析进程 T1。第 0.803 秒，打断事件记下 T1 的进度为 18%；到第 0.806 秒，系统才记下它的退出码 −15。紧接着启动的 T2 是一项新任务。第 4.436 秒收到的是 T2 的结果，T1 没有触发完成回调。
 > 4. **并行任务与进度决策。** 同时启动三个分析进程，每个逻辑时间步分别推进 3%、2%、1%。在本实验的并行进度记录里，最快的 T1 完成时，查询回执显示 T2 已到 68%，T3 到了 34%。沿图6-5 看，进度不超过 50% 的任务会被取消。脚本只取消了 T3，最后收到了 T1 和 T2 的结果。这说明同一个运行时既能响应整批停止，也能保留仍有用的并行工作。
 >
-> ![图6-5 实验 6-2 异步 Agent 打断与恢复](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-5.svg)
+> ![图6-5 实验 6-2 异步 Agent 打断与恢复](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-5.svg)
 >
 
 ##### 模型原生异步：GPT-6 Astra
 
 前面的方案由 Harness 适配同步消息格式。原生异步接口则直接允许模型在工具尚未返回时继续处理独立工作，并在后续接收结果。截至 2026 年 9 月，GPT-6 Astra 已提供异步工具调用（Async tool calling）与回合中途引导（Mid-turn steering），分别处理工具等待和用户更新。图6-6 对照了同步接口适配与原生异步的消息流程。[^ch6-22][^ch6-23]
 
-![图6-6 同步接口兼容与模型原生异步](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-6.svg)
+![图6-6 同步接口兼容与模型原生异步](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-6.svg)
 
 **等待工具时继续独立工作。** 例如，Agent 发起会议场地查询后，可以先整理议程与准备清单；查询返回后，再比较价格和容量。工具定义中的 `async: true` 声明异步能力，应用收到完整调用项后启动执行，并保存调用标识 `call_id`。结果到达时，应用按原标识归还结果，接续最新的响应状态。模型安排后续工作，Harness 管理调用关联与任务生命周期。[^ch6-22]
 
@@ -4479,7 +4506,7 @@ OpenAI 在 GPT-Live 的介绍中回顾了级联、轮次式音频模型和全双
 
 级联系统把语音对话拆成几个模块。语音活动检测（VAD）识别音频中的语音区间，端点逻辑判断何时提交这一段；自动语音识别（ASR）将音频转成文字；LLM 理解请求并生成回复；语音合成（TTS）再把回复变成可播放的音频。图6-7 展示了按顺序执行的基本结构。
 
-![图6-7 语音 Agent 串行流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-7.svg)
+![图6-7 语音 Agent 串行流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-7.svg)
 
 声学 VAD 找出有人说话的区间，后续识别可以跳过长段静音。可是，同样一次停顿，发生在“我想订……”后面和“周四上午有没有票？”后面，含义不同。语义 VAD（语义端点检测）可以在前一种情况下继续收音，到后一种情况才把话交给对话模型。这就是语音观测在时间上的稀疏化：一段连续的声音，只在少数几个时刻触发推理。至于要不要开口，由听到这句话的模型决定；它还可以继续听，或先查航班。
 
@@ -4492,11 +4519,11 @@ OpenAI 在 GPT-Live 的介绍中回顾了级联、轮次式音频模型和全双
 
 在完全串行的实现中，用户说完后还要依次等待端点确认、转录、回复生成和首段音频。图6-8 的例子里，用户听到第一声回复时已经过了 1.4 秒，其中最长的一段是等系统确认用户说完了（500 毫秒）。即使转录从 100 毫秒缩短到 50 毫秒，用户也只少等 50 毫秒。
 
-![图6-8 延迟瀑布：串行累积总响应时间](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-8.svg)
+![图6-8 延迟瀑布：串行累积总响应时间](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-8.svg)
 
 服务负载还会带来排队等待。图6-9 采用 M/M/1 单服务台模型说明这种关系：到达服从泊松过程、服务时间服从指数分布，平均服务时间为 $S$，利用率为 $\rho<1$ 时，包含服务与排队的平均总时间为 $W=S/(1-\rho)$。取 $S=1$ 秒，利用率从 0.5 增至 0.8，平均总时间就从 2 秒增至 5 秒。其中服务本身平均仍占 1 秒，多出的 3 秒都花在排队上。当请求接近处理容量，短时流量波动会形成积压。
 
-![图6-9 单服务台利用率与平均总时间（含排队和服务）](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-9.svg)
+![图6-9 单服务台利用率与平均总时间（含排队和服务）](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-9.svg)
 
 > **实验 6-4 ★：构建传统语音 Agent**
 >
@@ -4553,7 +4580,7 @@ Kyutai 在 2024 年发布的 **Moshi** 分别建模用户和模型的音频流�
 
 Thinking Machines Lab 的交互模型把连续输入和输出切成等长的短块，每块覆盖 200 毫秒，称为一个微轮次（micro-turn）[^ch6-14]。沿图6-10 的时间轴看第二格：助手还在说“四”，耳边已经传来用户纠正日期的“不”。到第三格，助手停下来，仍在听用户把“周五”说完。
 
-![图6-10 全双工语音的输入、输出与 200 毫秒微轮次](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-10.svg)
+![图6-10 全双工语音的输入、输出与 200 毫秒微轮次](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-10.svg)
 
 再读图的下半部。通话双方听到的是两路可以重叠的声音，模型却可以沿一条序列交替处理输入块、生成输出块。静音也占一格，助手因而可以先听一会儿再开口。图中的 200 毫秒是这项实现的分块长度；从用户插话到扬声器真正停下，还要计入处理和播放缓冲的耗时。
 
@@ -4587,7 +4614,7 @@ GPT-Live-1 的前台没有直接调用业务函数的接口，只能委派给后
 
 快模型说一句“我查一下”，可以让客服知道助理听清了要求。什么时候能报出票价，则取决于查询和推理怎样与通话配合。图6-11 展示了三种安排：先回应再深入回答、前台持续交互并接收后台建议，以及构思与表达按片段并行推进。
 
-![图6-11 快/慢思考架构与方案对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-11.svg)
+![图6-11 快/慢思考架构与方案对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-11.svg)
 
 ###### 方案一：快思考回应，慢思考回答
 
@@ -4661,7 +4688,7 @@ Pine AI 的语音 Agent 采用前台快思考与后台慢思考配合的架构�
 
 沿着图6-12 的**感知—思考—行动**循环，看模型准备输入新地址之前要确认什么。它根据截图和任务进度选定点击位置，Harness 检查参数与权限，再交给执行层。点击成功只表示这一击已经发出。下一张截图里，输入焦点落在哪里，才决定接下来能否安全地输入地址。
 
-![图6-12 Computer Use Agent 的感知-思考-行动循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-12.svg)
+![图6-12 Computer Use Agent 的感知-思考-行动循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-12.svg)
 
 助手填好地址后，该怎样告诉执行器它要点哪个“保存”按钮？屏幕坐标和元素编号都可以指认目标，对模型和工具的要求却不同。
 
@@ -4669,7 +4696,7 @@ Pine AI 的语音 Agent 采用前台快思考与后台慢思考配合的架构�
 
 图6-13 中，Anthropic 的 Computer Use 参考实现提供图形界面、命令执行和文件编辑三类工具。仅看图形界面这一类，数据就有两个去向：点击动作发给执行端，点击后的截图送回模型，作为下一轮决策的观测。原生 API 规定了工具格式；若换用其他模型，适配层要把截图、动作请求和执行结果转成相应接口能接收的消息。[^ch6-computer-tools]
 
-![图6-13 Computer Use 动作空间](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-13.svg)
+![图6-13 Computer Use 动作空间](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-13.svg)
 
 **GUI 操作工具。** 鼠标动作包括移动、左键／右键／中键点击、双击、三击和拖拽；更细的接口可以分别表达按下与松开。滚动需要方向和幅度，部分实现还支持修饰键。键盘接口提供文本输入、组合键和按住按键。截图与光标位置用于获取状态，等待接口则给页面加载或动画留出时间。工具版本决定具体动作集合，Harness 根据所用接口校验参数。
 
@@ -4697,7 +4724,7 @@ Set-of-Mark（SoM）在图像上叠加可引用的编号，将视觉区域与模
 
 浏览器还能提供另一类线索。文档对象模型（DOM）描述页面有哪些元素及其层次，布局信息给出元素的显示位置，无障碍树（accessibility tree）则保留辅助技术所需的角色与可访问名称。例如，一个只有放大镜图标的按钮，页面若提供了“搜索”这个可访问名称，Agent 就有机会按角色和名称找到它。以 browser-use 一类方案为例，系统可以通过 Chrome DevTools Protocol（CDP）等浏览器调试接口获取元素信息，识别输入框、按钮和链接，再给当前页面上这些可操作的元素编号。图6-14 中，模型选中了页面右上角的 [2]。这个编号怎样变成对 Submit 按钮的一次点击？
 
-![图6-14 Set-of-Mark 与结构化元素索引（browser-use 实现）](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-14.svg)
+![图6-14 Set-of-Mark 与结构化元素索引（browser-use 实现）](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-14.svg)
 
 处理过程可以分成四步：读取 DOM、布局与可用的无障碍信息；筛选可交互元素；建立当前页面的编号映射；将元素描述与必要的标注截图交给模型。例如，模型可能看到下面四个带编号的元素：
 
@@ -4725,7 +4752,7 @@ $$
 
 图6-15 中两种尺寸的宽高比接近。如果截图为了保持比例而加了黑边，模型给出的坐标就包含留白；换回原屏幕坐标前，要先减去相应的填充偏移，再按缩放系数换算。裁剪、显示缩放与多显示器原点同样会改变映射，工具层应保存实际变换参数。
 
-![图6-15 分辨率匹配与双向坐标缩放](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig6-15.svg)
+![图6-15 分辨率匹配与双向坐标缩放](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig6-15.svg)
 
 参考实现曾使用 XGA（1024×768）、WXGA（1280×800）和 FWXGA（1366×768）等目标尺寸。强行改变宽高比会使控件形状变形；使用错误的反向映射则会把正确预测落到错误位置。[^ch6-computer-tools]
 
@@ -4994,7 +5021,7 @@ VLA 是 Vision-Language-Action 的缩写，即视觉—语言—动作模型。�
 
 怎样把上线要求写成一套评估？读图7-1 时，可以沿着一次测试往下追：要衡量什么，从哪里选任务，用什么证据判定成功，最后怎样记录和比较结果？
 
-![图7-1 Agent 评估体系的四个环节](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-1.svg)
+![图7-1 Agent 评估体系的四个环节](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-1.svg)
 
 #### 从一条任务理解评估：τ²-bench 的 telecom 领域
 
@@ -5035,7 +5062,7 @@ VLA 是 Vision-Language-Action 的缩写，即视觉—语言—动作模型。�
 >
 > 看图7-2 时，先找谁能关掉手机的飞行模式，再找谁能修改运营商的漫游配置。两侧各自能做的事不同，也就解释了为什么客服做完自己的操作，还得请用户在手机上测速。
 >
-> ![图7-2 τ²-bench 的双控环境与分层验证](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-2.svg)
+> ![图7-2 τ²-bench 的双控环境与分层验证](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-2.svg)
 
 处理法国漫游任务时，Agent 先识别账户。它根据号码查到客户 `C1001`，查询了 `L1001`、`L1002`、`L1003` 的流量信息，却根据 `L1001` 的详细信息得出了错误结论：用户提供的 555-123-2002 不在活跃线路中，最接近的号码是 555-123-2001。用户坚持号码无误后，Agent 继续查询 `L1002`，才确认了正确线路。
 
@@ -5126,7 +5153,7 @@ telecom 任务包含一个持续回应并操作设备的用户模拟器。代码
 
 代码任务可以用测试检查输出，数据库任务可以查询改动后的记录，开放式分析则可能要请人或模型评审内容。人机交互任务往往还得拼起两份证据。例如，手机网络是否恢复要看设备状态；客服有没有澄清号码、引导用户操作，要看对话。图7-3 中的退款也一样：订单是否已经取消，数据库中可查；客服有没有告知到账时间，就得在对话里找。
 
-![图7-3 工具调用型与人机交互型评估环境](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-3.svg)
+![图7-3 工具调用型与人机交互型评估环境](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-3.svg)
 
 在 Verifiers 中，这两类任务可以从不同的环境接口入手。表7-1 列出 v0.1.9 中处理单轮回答、多轮工具调用、运行状态注入和沙盒资源管理的接口，方便对照代码。[^ch7-verifiers-env]
 
@@ -5258,13 +5285,13 @@ Terminal-Bench 的任务跨度同样很大：模型注册涉及 MLflow 的使用
 
 **能用程序核验的条件，笔者优先写成程序检查。** 格式、数值、权限和最终状态通常都有明确的判据，输入和环境固定以后可以反复检查，开销也好估算。同一份回答里，两种评分方式可能都用得上。以图7-4 为例，核对退款金额只需比较数字；判断客服有没有把退款条件解释清楚，却得读懂整段话。这一项可以请模型评分，再由人抽样校准。
 
-![图7-4 验证方式的谱系：从确定性验证到模型评判](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-4.svg)
+![图7-4 验证方式的谱系：从确定性验证到模型评判](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-4.svg)
 
 ##### LLM-as-a-Judge：把质量要求转成逐项评分
 
 图7-5 中，客服准确报出了退款金额和预计到账时间，完整性为什么只得了 2 分？评分标准还要求说明退款去向，答复里漏了“原路退回”。评判模型需要同时看到任务、评分标准和参考材料，才能指出漏答了哪一项。
 
-![图7-5 LLM-as-a-Judge 流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-5.svg)
+![图7-5 LLM-as-a-Judge 流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-5.svg)
 
 评判模型需要先经过校准。一个常见问题是**长度偏差**：内容相当时，更长的回答可能获得更高分。可以准备事实与结论相同、表达长短不同的样本，检查评分是否随篇幅变化；把两份回答放在一起评时，可以交换前后顺序，看评判模型会不会改选另一份。任务本身有简洁性要求时，将其写入 Rubric，并给出恰当长度的示例。批量统计中的“高分与长回答相关”可以用来发现线索，随后还要比较信息量、正确性和任务难度，识别具体原因。
 
@@ -5474,7 +5501,7 @@ AndroidWorld 的图片记账任务展示了另一条因果链：错误数据被�
 
 读过同一道开放题的两份回答，人们常常能说出更喜欢哪一份。收集大量这样的**配对比较**，就可以估计各模型的相对评分。看图7-6 中的两份退款答复：一份交代了金额和时间，一份只说退款会处理。投票能告诉我们读者这次更认可哪份答复。要把这一票折成分数，还要知道两位对手原来的评分相差多少。
 
-![图7-6 Elo 评分与配对比较排名](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-6.svg)
+![图7-6 Elo 评分与配对比较排名](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-6.svg)
 
 **Elo 评分**最初用于棋类对局。采用常见的 400 分尺度时，模型 A 面对模型 B 的预期得分为：
 
@@ -5666,7 +5693,7 @@ print(f"{sum(changes.values()) / len(changes):+.0%}")
 
 评估需要知道 Agent 在什么条件下采取了什么动作，以及动作产生了什么结果。**可观测性（Observability）**通过日志、指标和追踪记录这些运行信号，帮助团队诊断问题、分析成本，并持续补充评估用例。图7-7 用一次查天气并发消息的任务举例。用户等了 3.2 秒，要判断该优化哪个环节，先顺着这次请求找耗时最长的那一步。
 
-![图7-7 可观测性技术栈](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-7.svg)
+![图7-7 可观测性技术栈](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-7.svg)
 
 Agent 的执行路径会随模型输出、工具结果和环境状态变化。运行时，应保存当前输入、工具调用及结果、状态转换和最终输出。模型公开的说明可以帮助理解它选择动作的理由；诊断时，将这些说明与实际动作、工具返回和环境状态对照。
 
@@ -5684,7 +5711,7 @@ Agent 的执行路径会随模型输出、工具结果和环境状态变化。�
 
 AndroidWorld 上的 Agent 多次卡在 Wi-Fi 设置页。它是不知道接下来该点哪里，还是根本看不到那个控件？沿图7-8 看团队怎样用一次实验的结果决定下一步查什么。
 
-![图7-8 Benchmark 到改进闭环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-8.svg)
+![图7-8 Benchmark 到改进闭环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-8.svg)
 
 **看到成绩下降，先检查评测系统，再调整 Agent。** 具体检查：任务是否初始化成功，资源是否充足，验证器是否正确，以及测试条件是否发生变化。进程被资源限制终止、正确答案被评分器误判，都可能表现为分数下降。先区分测量链路的问题与模型行为的问题，才能确定接下来该修复哪里。
 
@@ -5800,7 +5827,7 @@ A/B 测试将符合条件的用户、会话或任务分配给不同版本，比�
 
 选评估环境，先问希望哪种错误暴露出来。图7-9 左侧的退款任务，用模拟订单就能查出重复退款；若失误发生在点击退款按钮时，还得让 Agent 操作应用界面。右侧的抓取任务则取决于另一类细节：杯子被夹爪碰到后会怎么动？仿真里可以反复改变杯子的位置，最后在真机上检验这些练习能否迁移。
 
-![图7-9 数字业务与机器人操作的评估环境](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-9.svg)
+![图7-9 数字业务与机器人操作的评估环境](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-9.svg)
 
 **数字环境**可以将工具服务、文件系统和应用状态放入受控执行环境。AWorld 的 GAIA 工具环境案例提供了 26 个 MCP 服务器、126 个工具函数，并采用分布式调度；案例中的执行时间由串行的 7695 秒缩短到 525 秒，约为 14.6 倍加速。
 
@@ -5818,7 +5845,7 @@ OSWorld 的虚拟机快照和 AndroidWorld 的应用状态初始化，也服务�
 
 图7-10 中，策略根据相机图像和机器人状态算出动作，适配层把动作交给仿真器。直到下一帧图像返回，策略才能看到这次动作的后果。换策略时要逐一核对相机数量、状态输入和动作头。即使程序跑得通，动作的含义也可能已经变了。
 
-![图7-10 OpenVLA 与 RoboTwin2 具身智能环境](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig7-10.svg)
+![图7-10 OpenVLA 与 RoboTwin2 具身智能环境](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig7-10.svg)
 
 ##### 保真度权衡与域随机化
 
@@ -5974,7 +6001,7 @@ SFT 对照示范输出，RL 按奖励评价生成行为。GeneralPoints 提供�
 
 图8-1 用一个简化的寻宝游戏说明动作、观测和奖励的关系。玩家从大厅向东走，游戏告诉他到了储藏室，这一步的奖励是 0。接下来他捡起红钥匙，得到 5 点奖励。游戏程序知道整个世界的状态，玩家能看到多少，则取决于游戏规则。如果观测给出了完整状态，称为完全可观测；如果只看得到一部分，玩家往往还得记住先前见过什么、做过什么，才能决定下一步怎么走。
 
-![图8-1 强化学习 Agent-环境交互循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-1.svg)
+![图8-1 强化学习 Agent-环境交互循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-1.svg)
 
 连续交互形成**轨迹**，其中包括各步观测、动作、奖励和终止信息；训练系统能够取得环境状态时，也可以一并记录。策略决定怎样行动，**价值函数（Value Function）**则估计：从当前状态出发，按照某个策略继续执行，预期能得到多少未来回报。
 
@@ -6008,7 +6035,7 @@ Agent 与环境的边界由建模时选定的系统范围决定。本书讨论�
 
 **马尔可夫决策过程（Markov Decision Process，MDP）**用状态、动作、转移和奖励描述决策问题。其马尔可夫性质要求：给定当前状态与动作，预测下一步状态和奖励就无需额外依赖历史；历史中与预测有关的信息已经包含在当前状态里。图8-2 中，只记下玩家所在的房间就会遇到麻烦：即使两次走到同一扇门前，能否开门还取决于玩家是否已经拿到钥匙。
 
-![图8-2 马尔可夫决策过程（MDP）示意图](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-2.svg)
+![图8-2 马尔可夫决策过程（MDP）示意图](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-2.svg)
 
 国际象棋提供了一个状态设计的例子。除了棋子位置，还需要记录轮到哪方、王车易位权、吃过路兵权，以及判定五十步规则和重复局面所需的信息。将这些内容纳入状态后，才能按当前状态判断规则。若 Agent 只能看到其中一部分，就需要利用历史补充信息，或采用部分可观测的建模方式。
 
@@ -6032,11 +6059,11 @@ $\alpha$ 是学习率，方括号内是“一步奖励加上折扣后的后续�
 
 把一个状态下各动作的 Q 值放在一起，就能选出当前估计最好的动作。图8-3 用一张简化的网格图画出了这种策略。每格的数字表示归一化后的状态价值。用手遮住数字，只看箭头，你还能从左上角走到宝藏吗？
 
-![图8-3 Q-learning 网格世界](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-3.svg)
+![图8-3 Q-learning 网格世界](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-3.svg)
 
 下一次探索可能改变箭头的方向。图8-4 把刚才拿红钥匙的计算拆开：这一步得到的奖励会改变“在储藏室拿钥匙”这一项估计，表中其他状态的 Q 值还要等各自的更新。
 
-![图8-4 Q 值更新可视化](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-4.svg)
+![图8-4 Q 值更新可视化](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-4.svg)
 
 Q-learning 的行为策略可以包含随机探索，而更新目标使用下一状态的最大动作价值，因此属于**离轨（Off-Policy）**学习。
 
@@ -6064,7 +6091,7 @@ LLM 可以在调用工具前生成一段中间计算，也可以直接输出调�
 
 图8-5 对比了本节两种设置：表格 Q-learning 从指定状态编码与探索规则出发，LLM Agent 从预训练语言策略出发，并通过上下文组织工具观测与历史经验。
 
-![图8-5 经典 RL 与现代 LLM Agent 对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-5.svg)
+![图8-5 经典 RL 与现代 LLM Agent 对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-5.svg)
 
 预训练还使模型能够解释新指令，利用少量示范调整任务行为。工具把语言输出连接到搜索、代码执行和业务操作。设计这类 Agent 时，既要确定工具接口与执行权限，也要为任务结果、运行成本和关键过程建立反馈。
 
@@ -6078,13 +6105,13 @@ LLM 可以在调用工具前生成一段中间计算，也可以直接输出调�
 >
 > 笔者赞同这里的工程优先级：**先验、环境、算法**。先检查模型具备哪些知识和能力，再构造合适的环境与反馈，最后选择与之匹配的优化方法。图8-6 按研究关注点出现的先后排列，做项目时则可以倒过来，从已有能力出发。
 >
-> ![图8-6 强化学习研究关注点的变化](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-6.svg)
+> ![图8-6 强化学习研究关注点的变化](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-6.svg)
 
 > **实验 8-2 ★★：传统 RL 与 LLM Agent 的对比研究**
 >
 > 在同一寻宝游戏中比较表格 Q-learning 与 LLM Agent。LLM 配置使用 Kimi K3，并在上下文中维护最多 50 条经验。两者每一步都从环境给出的可选动作中选一项。沿图8-7 的两条路径，可以看到 Q 表和语言模型分别怎样做出这个选择。
 >
-> ![图8-7 Q-learning 与 LLM Agent 在寻宝游戏中的架构对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-7.svg)
+> ![图8-7 Q-learning 与 LLM Agent 在寻宝游戏中的架构对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-7.svg)
 >
 > 在配套的 Kimi K3 运行记录中，Agent 第一局用了 17 步。它先拿起生锈的剑，发现北门上锁，转到储藏室取得红钥匙和魔法水晶，第 9 步把剑和水晶合成银剑。第 12 步尝试用钥匙时，环境提示“需要时会自动使用”；第 13 步往北走，门才真正打开。第 14 步用银剑击败守卫后，它又试了一次用剑，环境提示此时无法使用。第 17 步取到宝藏。读这段记录时，可以遮住下一行，先根据当前反馈猜一猜哪一步还有必要。
 >
@@ -6100,7 +6127,7 @@ LLM 可以在调用工具前生成一段中间计算，也可以直接输出调�
 
 文本首先经过**词元化（Tokenization）**，转成离散 token。例如，“我喜欢编程”可以示意为“我”“喜欢”“编程”三个单元，实际划分由分词器决定。训练将前面的 token 作为上下文，预测后续 token，计算损失并更新参数。在图8-8 里，先把训练句遮到“环境”为止，猜下一个词是什么，再揭开原文。把这个位置向后移，就得到下一道预测题。
 
-![图8-8 预训练的下一个 Token 预测](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-8.svg)
+![图8-8 预训练的下一个 Token 预测](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-8.svg)
 
 在基础语言建模之后，可以加入指令示范，训练回答格式和任务行为；也可以使用偏好数据，通过 DPO 等方法提高更受认可回答的概率。
 
@@ -6116,7 +6143,7 @@ LLM 可以在调用工具前生成一段中间计算，也可以直接输出调�
 >
 > 图8-9 展示“视觉编码器—投影层—语言模型”的连接。视觉编码器如 CLIP 提取图像特征，投影层将特征转换到语言模型输入所需的维度与表示，语言模型结合这些输入生成描述或回答。
 >
-> ![图8-9 视觉语言模型（VLM）架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-9.svg)
+> ![图8-9 视觉语言模型（VLM）架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-9.svg)
 >
 > 第一阶段冻结视觉编码器与 LLM，训练新加入的投影层，让图像特征能够参与语言预测；第二阶段按配置解冻 LLM，用高质量图像—描述或问答数据做 SFT。分别观察对象识别、细节描述、关系判断与语言能力的变化。
 >
@@ -6172,7 +6199,7 @@ LLM 可以在调用工具前生成一段中间计算，也可以直接输出调�
 
 领域语料能让模型多见几次某个接口，但要教它在调用失败后改正参数，还可以直接示范一次。SFT 给定任务输入，逐个 token 训练模型生成示范中的回答或动作。看图8-10 时，先想清楚准备教哪一种行为，再决定怎样收集示范。示范中的事实、语气和输出格式也会一同进入训练。
 
-![图8-10 监督微调（SFT）流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-10.svg)
+![图8-10 监督微调（SFT）流水线](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-10.svg)
 
 数据通常来自三条途径：人工专家定义关键行为和边界，教师模型成批编写示范，验证器从模型采样中筛选有效输出。三者可以组合使用。例如，先由专家写出少量工具调用示范，再让教师改变任务条件生成更多样本，最后检查参数、执行结果与业务约束。
 
@@ -6250,7 +6277,7 @@ LLM 可以在调用工具前生成一段中间计算，也可以直接输出调�
 
 如果模型连工具的输入格式都写不对，现在就让它反复试错，会有多少次调用真正跑起来？可以沿图8-11 先找它卡住的步骤，按表8-4 选择训练材料和反馈方式。
 
-![图8-11 Mid-training、SFT 与 RL 的选择与衔接](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-11.svg)
+![图8-11 Mid-training、SFT 与 RL 的选择与衔接](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-11.svg)
 
 表8-4 Mid-training、SFT 与 RL 的选择准则
 
@@ -6335,7 +6362,7 @@ GRPO 的“相对”来自同一问题的多条回答；这里的 PPO 则用价�
 >
 > Chu 等人用类似“24 点”的纸牌游戏 GeneralPoints 检验模型的泛化能力[^ch8-3]。四张牌上的数字各用一次，用加减乘除凑出 24。如果模型学会了解题，更换牌面规则或花色后，它还能算对吗？图8-12 给出了两种题面：GP-L 直接给出文字，GP-VL 则需要模型读出牌面。
 >
-> ![图8-12 GeneralPoints 实验架构（GP-L 与 GP-VL 两个变体的训练与测试设计）](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-12.svg)
+> ![图8-12 GeneralPoints 实验架构（GP-L 与 GP-VL 两个变体的训练与测试设计）](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-12.svg)
 >
 > **规则变体**：训练时 J/Q/K 都计为 10，测试时分别计为 11/12/13。测试集因此包含训练中未见的数字组合，可以检查模型能否按新规则使用 11、12、13 计算。**视觉变体**：训练用黑色花色（♠♣），测试用红色花色（♥♦），检查模型能否适应牌面外观的变化。
 >
@@ -6367,7 +6394,7 @@ GRPO 的“相对”来自同一问题的多条回答；这里的 PPO 则用价�
 
 **第四步：用梯度下降更新策略。** 训练程序把相对优势转成训练损失，计算梯度，再由优化器（如 AdamW、Muon）执行梯度下降，提高正优势轨迹中模型所做选择的概率，降低负优势轨迹中选择的概率。训练在许多任务和 rollout 上反复调整这些选择的概率。优化逐渐奏效后，遇到类似错误时，“先复现问题、检查边界条件、修改实现并运行测试”会更容易出现，“掩盖异常、改测试、没有验证就提交”会更少出现。
 
-![图8-13 代码修复示例：16 次 rollout 的验证与相对优势](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-13.svg)
+![图8-13 代码修复示例：16 次 rollout 的验证与相对优势](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-13.svg)
 
 图8-13 中，同一道题采样 16 次，算几次**训练迭代（step）**？按本节的计数，这 16 条 rollout 属于同一批。第 $k$ 轮用当前策略采样，算出奖励、优势和梯度，更新一次策略；第 $k+1$ 轮才用新参数重新采样。训练 100 steps，说的是这样的迭代约做 100 轮。
 
@@ -6463,11 +6490,11 @@ Agent 的 RL 训练需要反复执行任务。一次代码修复可以在隔离�
 
 图8-14 左边是算 24 点。模型可以在回答里推算好几步，但这几步都用题目给定的四张牌，中途没有新的环境观测。右边是街景导航。走到路口选择左转以后，才看得见转过去的那条街。下一步怎么走，要根据眼前的路牌重新判断。第一章和第四章讲过的 ReAct 就能组织这种交互：模型选择行动，工具或环境执行，新的观测进入下一轮决策。
 
-![图8-14 单轮 RL 与多轮 RL 对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-14.svg)
+![图8-14 单轮 RL 与多轮 RL 对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-14.svg)
 
 图8-15 中，Agent 在第 3 步错过路口，第 4 步发现走偏，掉头返回，第 5 步到达目标。终点奖励肯定了整趟导航，却没有区分走错路和及时掉头。下次遇到这个路口，我们希望它直接走对；万一又走错，仍应鼓励它掉头。训练中要估计先前各步对最终收益的作用，这个问题叫作**信用分配（Credit Assignment）**。价值和优势估计可以利用后来的回报；能够可靠检查中间动作时，还可以加入过程奖励。第 4 步掉头在过程奖励中得 0 分，仍然有助于走到终点。估计这一步的价值时，也要计入后来的回报。
 
-![图8-15 多轮交互中的信用分配](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-15.svg)
+![图8-15 多轮交互中的信用分配](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-15.svg)
 
 同样的问题也会发生在客服通话里。例如，用户在第 10 轮给出了好评。第 2 轮问清争议的是哪笔收费，第 7 轮解释费用，两步都可能有帮助。只凭最后一次好评，还分不出各自起了多大作用。下面两个实验分别讨论训练者能逐步检查导航动作，以及只能从任务结果判断机器人是否成功的情形。
 
@@ -6483,7 +6510,7 @@ Agent 的 RL 训练需要反复执行任务。一次代码修复可以在隔离�
 
 接入外部工具后，模型可以选择搜索、执行代码、修改文件、查询数据库，或按任务需要组合多个 API。Harness 负责校验与调度调用，工具在环境中执行并返回观测。图8-16 把一次任务中的决策与任务结束后的训练分开。沿右边的箭头，工具结果回到当前任务，模型用它决定下一步。往下读，任务结束后训练程序才用整条轨迹计算奖励、更新参数，下一轮采样用上新策略。一次任务要连续调用多个工具时，前一次返回的结果会影响后一次调用的参数。
 
-![图8-16 工具调用 RL 奖励循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-16.svg)
+![图8-16 工具调用 RL 奖励循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-16.svg)
 
 Search-R1[^ch8-25]训练模型决定何时搜索、提交什么查询，并结合结果继续推理。ReTool 将代码解释器接入同一类循环，模型学习安排代码执行、理解返回值，并根据报错修正。AWorld-train 扩展到 MCP 多工具沙盒，模型要选择工具、处理调用之间的依赖，训练系统还得能重置环境、重放轨迹。
 
@@ -6493,7 +6520,7 @@ Search-R1[^ch8-25]训练模型决定何时搜索、提交什么查询，并结�
 >
 > 图8-17 用一元二次方程展示文本推理、代码生成和解释器反馈如何交替进行。
 >
-> ![图8-17 ReTool 交织文本-代码思考与沙盒执行反馈循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-17.svg)
+> ![图8-17 ReTool 交织文本-代码思考与沙盒执行反馈循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-17.svg)
 >
 > ReTool 在 SFT 预热后，用交织的文本思考、代码执行和解释器反馈进行 PPO 训练。模型逐渐学会什么时候值得运行代码，以及报错后该怎样修改。这里用的是 DAPO-Math-17k 的训练数据，更新策略用的仍是标准 PPO[^ch8-26][^ch8-27]。
 >
@@ -6503,7 +6530,7 @@ Search-R1[^ch8-25]训练模型决定何时搜索、提交什么查询，并结�
 >
 > 沿图8-18 的上半部走一圈，模型收到一次工具调用的结果，还可以接着尝试。再沿下半部走一圈：这一批任务已经结束，训练程序拿到带奖励的轨迹，更新参数，下一批任务才会用上新策略。
 >
-> ![图8-18 AWorld-train 的工具调用与训练循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig8-18.svg)
+> ![图8-18 AWorld-train 的工具调用与训练循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig8-18.svg)
 >
 > GAIA 环境有 26 个 MCP 服务器、126 个工具函数，可以用 Playwright 操作网页，提取 PDF、Word 和幻灯片中的内容，转写音频、识别文字，或在 E2B 沙盒中执行代码。Excel 工具提供包括公式、图表和数据透视在内的 29 项操作，知识检索还可访问 Wikipedia、arXiv 和 Wayback。重置沙盒后，可以从同一状态重新尝试，也可以重放先前的轨迹。
 >
@@ -6834,13 +6861,13 @@ Agent 尚未运行测试便宣称完成，只改完三个需求中的两个便�
 
 前面的章节已经介绍了这套系统的主要部件：第二章组织任务状态，第三章存储和检索知识，第五章通过代码创造工具与修改系统，第七章评价结果，第八章更新模型参数。图9-1 把这些部件连在一起。上一次漏订特殊餐食的经历经过评估，变成下一次订票时会用到的规则。
 
-![图9-1 Agent 持续进化的总体闭环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig9-1.svg)
+![图9-1 Agent 持续进化的总体闭环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig9-1.svg)
 
 #### 从运行轨迹中获得学习信号
 
 哪些轨迹值得拿来学？假如客服告诉用户“退款已办好”，需要先查钱退了多少、操作是否合规，再看用户能否从这句答复弄清钱什么时候到账。图9-2 把这三项检查放在一起。三项判断分别用到订单记录、动作日志和客服原话。
 
-![图9-2 从环境结果到 LLM Rubric 的三层轨迹验证](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig9-2.svg)
+![图9-2 从环境结果到 LLM Rubric 的三层轨迹验证](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig9-2.svg)
 
 **结果验证检查环境发生了什么变化。** Coding Agent 可以运行测试、类型检查和性能基准；退款 Agent 可以查询订单状态与实际退款金额。笔者通常先做这一层检查。模型声称退了全款，账上却只退了一部分，有了订单记录，才知道该回头查哪次操作。
 
@@ -6884,7 +6911,7 @@ Agent 尚未运行测试便宣称完成，只改完三个需求中的两个便�
 
 找到问题之后，还要决定改哪里。以图9-3 中的医疗影像 Agent 为例，如果报告引用了旧版指南，可以先查知识库里存的是哪一版。如果指南没错，报告却没有交代引用来源，就要回头查撰写报告的指令。这两份报告即使都被退回，改稿时要查的地方也不同。
 
-![图9-3 医疗影像 Agent 的四处更新](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig9-3.svg)
+![图9-3 医疗影像 Agent 的四处更新](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig9-3.svg)
 
 客服系统也会同时用到这四种方法。经过训练的模型组织语言，知识库保存企业政策，Skill 说明遇到例外怎样处理，服务端代码校验权限和金额。表9-2 列出了选择更新方式时要权衡的成本和限制。
 
@@ -6909,7 +6936,7 @@ Agent 尚未运行测试便宣称完成，只改完三个需求中的两个便�
 
 第三章的 User as Code 先追加事实日志，再定期重建用户模型。这里也把记录和整理分开。回到刚才的查询。假如另一次查询也超时，重试原工具却成功了，“超时就换工具”这条建议还站得住吗？图9-4 展示了怎样用这两条记录拟出一条更有针对性的建议，再用其他查询来检验它。
 
-![图9-4 从已评价轨迹到经验知识文档](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig9-4.svg)
+![图9-4 从已评价轨迹到经验知识文档](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig9-4.svg)
 
 沿用第三章的抽取、聚类与检索方法时，可以把同一条经验的正例和反例放在一起。两次订票用的是同一版工具吗？一次成功、一次失败，是因为少做了一步，还是预订条件本来就不同？从原始记录整理出可用的经验，具体可分五步：
 
@@ -7130,7 +7157,7 @@ Meta Context Engineering（MCE）进一步把内容更新与管理方法更新�
 
 一次委托还没办完，后台恰好从旧案例中归纳出一条新规则，该在什么时候开始用？图9-5 把正在执行任务的在线循环和准备下一版的离线循环分开。这条新规则通过验证并发布后，才能供后续任务使用。版本化经验库和评估集连接两侧，使每项更新都有来源、有结果，也能退回旧版本。
 
-![图9-5 在线执行与离线进化的双循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig9-5.svg)
+![图9-5 在线执行与离线进化的双循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig9-5.svg)
 
 假设用户请 Agent 跟踪一份申请。第一次查询，答复是“处理中”。图9-5 左侧的两条箭头说明，接下来要等到什么时刻才继续办理。服务若提供状态变更订阅，Agent 可以登记订阅，让回执到达时再恢复任务。没有订阅、只能主动查询时，模型可以根据办事时限为自己设一次定时任务，到点携带申请编号和上次状态再查。仍在处理就安排下一次，已有结果就向用户交代并停止追踪。
 
@@ -7373,7 +7400,7 @@ Anthropic 2026 年的安全研究提供了协作搜索的案例：45 个 Agent �
 
 **共享上下文**指后续角色沿用先前的对话或工作历史。**独立上下文**指各角色分别维护历史，通过消息或共享状态取得所需材料。图10-1 左侧的开发者可以回看需求讨论，右侧的审校者先拿到译稿和术语表，再按需回查原文。独立上下文里的多个 Agent 也可以使用同一个公告板。
 
-![图10-1 共享上下文与不共享上下文对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-1.svg)
+![图10-1 共享上下文与不共享上下文对比](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-1.svg)
 
 ##### 共享上下文的多角色协作
 
@@ -7447,7 +7474,7 @@ Anthropic 2026 年的安全研究提供了协作搜索的案例：45 个 Agent �
 
 图10-2 中，译者可以在自己的目录里反复改草稿，准备好交给审校时，再把相应版本放到共享区。用户云盘里的原稿由外部适配器读取，访问它还要看用户授予的权限。
 
-![图10-2 Agent 虚拟文件系统的四类区域挂载结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-2.svg)
+![图10-2 Agent 虚拟文件系统的四类区域挂载结构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-2.svg)
 
 译者退出后，工作区里的临时文件可能随之释放。放进共享区的译稿可以继续保留，审校者凭读取权限接手（表10-3）。
 
@@ -7498,7 +7525,7 @@ Anthropic 2026 年的安全研究提供了协作搜索的案例：45 个 Agent �
 
 提议者—审核者将产物生成与结果检查交给两个角色。第五章的 PPT 生成、视频编辑和日志可视化实验采用了这一设计：Proposer 生成代码，Reviewer 查看渲染结果，借助视觉模型检查质量，并返回结构化修改意见。图10-3 中，修改意见还要回到提议者手里。它能否据此修好下一版，取决于审核者能把问题定位到多细。
 
-![图10-3 提议者—审核者循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-3.svg)
+![图10-3 提议者—审核者循环](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-3.svg)
 
 检查对象换了，审核时要看的证据也要换。审核客服回复，要对照业务规则和事实来源；审核代码变更，要看测试和实际执行结果；审核操作方案，则要核对适用规范和前置条件。
 
@@ -7593,7 +7620,7 @@ Claude Code 的动态 Workflow 工具提供了这样的实现。`agent()` 创建
 
 **顺序协调。** 子任务有先后依赖时，Manager 要等上一步的产物可用，才能分派下一步。图10-4 以撰写报告为例：收集资料的成员先交回来源，分析者据此整理结论，写作者最后拿到有依据的分析。换成下一项翻译任务，译者开工前需要等哪份材料？
 
-![图10-4 Manager 顺序协调](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-4.svg)
+![图10-4 Manager 顺序协调](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-4.svg)
 
 > **实验 10-2 ★★：书籍翻译 Agent**
 >
@@ -7608,7 +7635,7 @@ Claude Code 的动态 Workflow 工具提供了这样的实现。`agent()` 创建
 >
 > 图10-5 中，审校者读各章译文和术语表，Manager 根据报告决定哪些章节需要返修。接到返修任务的译者可以调出本章原文，核对被标记的词在那句话里是什么意思。
 >
-> ![图10-5 书籍翻译 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-5.svg)
+> ![图10-5 书籍翻译 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-5.svg)
 >
 > 把译稿写进文件后，哪一次调用还需要读长文？配套实验把英文版前两章拆成 26 个翻译单元。单 Agent 一路带着先前的原文和译文，最大一次请求输入了 94,355 个 token。分工后，译者最大一次输入只有 2,857 个 token，Manager 做返修决策时用了 2,153 个。管理者组中输入最多的其实是术语整理者：它一次读两章，用了 49,807 个 token。
 >
@@ -7626,7 +7653,7 @@ Claude Code 的动态 Workflow 工具提供了这样的实现。`agent()` 创建
 
 **并行协调。** 相互独立的子任务可以同时执行。Manager 负责分配任务、接收状态，并根据结果决定继续、补充工作或结束。翻译这本书时，术语表一经确认，不同章节就能分给多位译者同时开工。图10-6 换成了研究报告：图表已经完成，分析仍在进行，为什么格式校验还得等？沿成员上报的事件，可以看出最后一步依赖哪两份产物。
 
-![图10-6 Manager 并行协调](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-6.svg)
+![图10-6 Manager 并行协调](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-6.svg)
 
 消息总线适合组织这类异步通信：成员发布进度与结果，管理者订阅相应事件，运行时负责投递、缓冲与重试。
 
@@ -7658,7 +7685,7 @@ Claude Code 的动态 Workflow 工具提供了这样的实现。`agent()` 创建
 >
 > **完成与异常处理。** Phone Agent 收集完字段后发送 `task_completed`，表示信息收集子任务结束。Computer Agent 继续检查必填项、页面校验结果和提交授权，再完成表单操作。超过重试次数、遇到页面异常或用户要求停止时，暂停任务并说明当前进度；结束时取消仍在运行的对端，关闭浏览器会话、音频轨道与通话。真人语音交互和表单提交分别取得用户同意与授权。
 >
-> ![图10-7 Phone 与 Computer 双 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-7.svg)
+> ![图10-7 Phone 与 Computer 双 Agent 架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-7.svg)
 >
 > **实验要求：**
 > 1. 实现两个独立 Agent 与双向结构化通信。
@@ -7682,7 +7709,7 @@ Claude Code 的动态 Workflow 工具提供了这样的实现。`agent()` 创建
 >
 > 图10-8 用一组示意时间串起这些消息。假设成员 3 报告物理学院有一位研究量子计算的张伟教授，Manager 要先看来源网页能否证实姓名、院系、职位和方向。收到同名教师的线索、确认是目标人物、收齐取消回执，是三个不同的时刻。
 >
-> ![图10-8 并行搜索的消息时序](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-8.svg)
+> ![图10-8 并行搜索的消息时序](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-8.svg)
 >
 > 实跑搜索的是 Andrew Ng。成员先查页面文字里有没有这个名字，命中后才请模型提取资料。Stanford HAI 的页面被选中，返回的短引文可以核对姓名和兼职教授的身份。要核对研究方向，还得读页面后面讲深度学习的段落。几个成员即使同时发回 `target_found`，也只有最先拿到锁的成员能登记结果。
 >
@@ -7706,7 +7733,7 @@ Claude Code 的动态 Workflow 工具提供了这样的实现。`agent()` 创建
 
 **MetaGPT：用 SOP 组织产物交接。** MetaGPT 按软件团队的标准作业程序（SOP）分工。产品经理交需求文档（PRD），架构师交设计文档，工程师交代码，测试人员交测试报告。下一位成员拿到约定的材料就能开工，前一位也省去了反复交代任务的工夫。图10-9 中的连线表示这些产物的交接关系。[^metagpt-design]
 
-![图10-9 MetaGPT 多 Agent 协作网络](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-9.svg)
+![图10-9 MetaGPT 多 Agent 协作网络](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-9.svg)
 
 MetaGPT 用共享消息池和订阅推进这些交接。架构师看到需求文档可以开始设计，工程师根据设计和分工实施，测试人员根据需求和代码验收。各角色能否接续，取决于产物有没有按约定交出。遇到测试与需求不一致，还要能从缺陷报告回到具体的验收条目，让相应的负责人回答。
 
@@ -7932,7 +7959,7 @@ CalBench 的一道公开题让五个人安排五场会，每场三人参加。�
 
 2023 年，斯坦福大学与 Google 的研究者提出生成式 Agent，用记忆、反思和规划组织持续的日常行为。图10-10 中，Isabella 请 Maria 帮忙，记忆流多了一条记录，下次规划派对时就有机会想起这位帮手。[^generative-agents]
 
-![图10-10 AI 小镇架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-10.svg)
+![图10-10 AI 小镇架构](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-10.svg)
 
 Smallville 的 25 位居民各有背景和关系设定。它们在咖啡馆等共同场所相遇，通过对话交换各自看到的信息。
 
@@ -8009,7 +8036,7 @@ Andon Labs 的 Vending-Bench 系列将长程任务放入经营环境。**Vending
 >
 > 构建一个由真人或独立模拟用户与多个 AI 玩家组成的语音游戏。图10-11 展示了法官、角色 Agent 和语音输入输出的关系。
 >
-> ![图10-11 语音狼人杀 Agent 系统](https://raw.githubusercontent.com/bojieli/ai-agent-book/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/images/revised/fig10-11.svg)
+> ![图10-11 语音狼人杀 Agent 系统](https://raw.githubusercontent.com/bojieli/ai-agent-book/2290708c011a17436af18dd67487747952c240f7/book/images/revised/fig10-11.svg)
 >
 > **1. 管理全局状态。** 法官由代码实现，维护玩家席位、身份、阵营、生存状态、夜晚／白天／投票／结算阶段及历史事件。它检查行动是否合法，推进阶段并判断胜负。
 >
@@ -8136,18 +8163,18 @@ Andon Labs 的 Vending-Bench 系列将长程任务放入经营环境。**Vending
 
 3.0 版沿用十章框架，主要更新如下，各条后的链接指向正文相应小节。
 
-- **重写大部分小节的行文。** 综述式的罗列改为教学式的讲解：先摆出问题和实际结果，再引出概念。一次预算 1200 元的订票委托贯穿第一、六、九章（[观测空间与动作空间](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter1.md#观测空间与动作空间模型与世界的接口)），第十章则用合译一本书贯穿全章（[上下文经济学](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter10.md#上下文经济学)）。
-- **新增专用判断模型的用法。** 书中主张由主模型想清楚怎样完成任务，把范围明确的判断交给 TypeSafe 的 Jev 这类专用判断模型（[Harness 工程](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter1.md#harness-工程模型之外的竞争力)）。书中用它判断新消息要不要唤醒主模型（[事件处理机制](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter6.md#事件处理机制)），检查工具调用是否超出用户交代的范围（[执行工具](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter4.md#执行工具)），按评分细则批量评分（[LLM-as-a-Judge](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter7.md#llm-as-a-judge把质量要求转成逐项评分)），以及从取回的记忆中挑出本次用得上的几条（[记忆框架案例](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter3.md#记忆框架案例)）。
-- **新增观测空间的稀疏化。** 系统持续观察环境，只把可能改变下一步行动的变化交给主模型。消息由判断模型筛选；语音靠语义 VAD 根据话意判断用户是否说完（[交互时序](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter6.md#交互时序从级联到全双工)）；屏幕画面则按像素差异挑出关键帧（[能看动画、能听声音的 Computer Use Agent](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter6.md#能看动画能听声音的-computer-use-agent)）。
-- **新增个人代办 Agent 的案例。** 前言用 Pine 协商账单说明，客服在电话里答应减免时，助手只能报告“客服答应了”；要说“钱已经退了”，还得等账单上出现这笔退款。DeepSeek Harness 团队的 dsh-superagent 原型让主会话只负责接收请求、答复用户，不读代码；每张工单另有执行会话和工作目录（[事件处理机制](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter6.md#事件处理机制)、[管理者模式](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter10.md#管理者模式集中分派与跨任务决策)）。
-- **新增办公 Agent 案例。** 用户在 Multica 的工单评论中点名某个 Agent，就能请它临时协助，工单的负责人和状态都不变，书中借此区分临时求助与责任移交（[Agent 间的通信与控制](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter10.md#agent-间的通信与控制)）。LobeHub 的群聊把同一个方案同时广播给几位专家；若一位专家要用到另一位的结果，就得等前一轮答复写回后再请他发言（[专家小组模式](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter10.md#专家小组模式)）。
-- **新增科研 Agent 案例。** 数学家 Levent Alpöge 与 Claude 合作，发布了涉及黎曼猜想的 Lean 形式化证明，当天已由独立的证明内核检查通过。书中用它说明怎样审核这类产物：先确认最后的定理确实是原来的猜想，再交给独立的工具检查（[提议者—审核者范式](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter10.md#提议者审核者范式)）。三维 Navier–Stokes 方程是千禧年难题之一。OpenAI 把“证明光滑性”和“构造反例”分给不同小组，其中一组约一万个 Agent 找到了反例：流体在光滑外力作用下会在有限时间内出现奇性。团队报告，这满足克雷数学研究所题面中允许外力的两种表述，评定结果尚待研究所按程序给出。书中用它说明怎样让多支队伍真正走不同的路线（[管理者模式](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter10.md#管理者模式集中分派与跨任务决策)）。
-- **修订语音交互。** 新增“工具由前台还是后台调用”的讨论，对照 GPT-Live-1、GPT-Realtime 和豆包实时语音模型 3.0 的做法，并配套新的实验 6-7（[认知时序](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter6.md#认知时序实时交互与深度思考)）。全双工部分以 Thinking Machines Lab 交互模型的 200 毫秒微轮次为例，配新图逐格说明听和说怎样交错（[交互时序](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/book/chapter6.md#交互时序从级联到全双工)）。
+- **重写大部分小节的行文。** 综述式的罗列改为教学式的讲解：先摆出问题和实际结果，再引出概念。一次预算 1200 元的订票委托贯穿第一、六、九章（[观测空间与动作空间](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter1.md#观测空间与动作空间模型与世界的接口)），第十章则用合译一本书贯穿全章（[上下文经济学](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter10.md#上下文经济学)）。
+- **新增专用判断模型的用法。** 书中主张由主模型想清楚怎样完成任务，把范围明确的判断交给 TypeSafe 的 Jev 这类专用判断模型（[Harness 工程](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter1.md#harness-工程模型之外的竞争力)）。书中用它判断新消息要不要唤醒主模型（[事件处理机制](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter6.md#事件处理机制)），检查工具调用是否超出用户交代的范围（[执行工具](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter4.md#执行工具)），按评分细则批量评分（[LLM-as-a-Judge](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter7.md#llm-as-a-judge把质量要求转成逐项评分)），以及从取回的记忆中挑出本次用得上的几条（[记忆框架案例](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter3.md#记忆框架案例)）。
+- **新增观测空间的稀疏化。** 系统持续观察环境，只把可能改变下一步行动的变化交给主模型。消息由判断模型筛选；语音靠语义 VAD 根据话意判断用户是否说完（[交互时序](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter6.md#交互时序从级联到全双工)）；屏幕画面则按像素差异挑出关键帧（[能看动画、能听声音的 Computer Use Agent](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter6.md#能看动画能听声音的-computer-use-agent)）。
+- **新增个人代办 Agent 的案例。** 前言用 Pine 协商账单说明，客服在电话里答应减免时，助手只能报告“客服答应了”；要说“钱已经退了”，还得等账单上出现这笔退款。DeepSeek Harness 团队的 dsh-superagent 原型让主会话只负责接收请求、答复用户，不读代码；每张工单另有执行会话和工作目录（[事件处理机制](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter6.md#事件处理机制)、[管理者模式](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter10.md#管理者模式集中分派与跨任务决策)）。
+- **新增办公 Agent 案例。** 用户在 Multica 的工单评论中点名某个 Agent，就能请它临时协助，工单的负责人和状态都不变，书中借此区分临时求助与责任移交（[Agent 间的通信与控制](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter10.md#agent-间的通信与控制)）。LobeHub 的群聊把同一个方案同时广播给几位专家；若一位专家要用到另一位的结果，就得等前一轮答复写回后再请他发言（[专家小组模式](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter10.md#专家小组模式)）。
+- **新增科研 Agent 案例。** 数学家 Levent Alpöge 与 Claude 合作，发布了涉及黎曼猜想的 Lean 形式化证明，当天已由独立的证明内核检查通过。书中用它说明怎样审核这类产物：先确认最后的定理确实是原来的猜想，再交给独立的工具检查（[提议者—审核者范式](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter10.md#提议者审核者范式)）。三维 Navier–Stokes 方程是千禧年难题之一。OpenAI 把“证明光滑性”和“构造反例”分给不同小组，其中一组约一万个 Agent 找到了反例：流体在光滑外力作用下会在有限时间内出现奇性。团队报告，这满足克雷数学研究所题面中允许外力的两种表述，评定结果尚待研究所按程序给出。书中用它说明怎样让多支队伍真正走不同的路线（[管理者模式](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter10.md#管理者模式集中分派与跨任务决策)）。
+- **修订语音交互。** 新增“工具由前台还是后台调用”的讨论，对照 GPT-Live-1、GPT-Realtime 和豆包实时语音模型 3.0 的做法，并配套新的实验 6-7（[认知时序](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter6.md#认知时序实时交互与深度思考)）。全双工部分以 Thinking Machines Lab 交互模型的 200 毫秒微轮次为例，配新图逐格说明听和说怎样交错（[交互时序](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/book/chapter6.md#交互时序从级联到全双工)）。
 - **全书插图重绘。** 115 幅插图全部改为适合印刷的灰度矢量图。
 - **新增蒙古语版。** 由社区译者 [@ZERO1zx1](https://github.com/ZERO1zx1) 翻译，可下载 [PDF](https://github.com/bojieli/ai-agent-book/releases/download/latest/AI-Agents-in-Depth-mn.pdf) 和 [EPUB](https://github.com/bojieli/ai-agent-book/releases/download/latest/AI-Agents-in-Depth-mn.epub)。
 - **合并社区贡献。** 共合并 30 多个 PR，解决 20 多个 Issue。
 
-分章的完整变更，以及实验和思考题的编号对照，见[3.0 版变更清单](https://github.com/bojieli/ai-agent-book/blob/cb6d9dffae26d8bfb1e0a5205adeabb123295db7/docs/CHANGELOG-v3.0.md)。
+分章的完整变更，以及实验和思考题的编号对照，见[3.0 版变更清单](https://github.com/bojieli/ai-agent-book/blob/2290708c011a17436af18dd67487747952c240f7/docs/CHANGELOG-v3.0.md)。
 
 [^kelvin]: Lord Kelvin, *Nineteenth Century Clouds over the Dynamical Theory of Heat and Light*, 1901，根据 1900 年 4 月 27 日演讲整理。
 
