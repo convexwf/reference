@@ -1,16 +1,16 @@
 {
   "sources": {
     "ai-agent-book": {
-      "commit": "cb6d9dffae26d8bfb1e0a5205adeabb123295db7",
-      "commit_date": "2026-11-29T18:04:54+08:00",
+      "commit": "2290708c011a17436af18dd67487747952c240f7",
+      "commit_date": "2026-12-05T07:52:03+08:00",
       "generator_version": "ai_agent_book@1;engine@13",
       "manifest_sha256": "4f87499fdb349c7a4946540b791bb220b662e73d6ea30fa2d9000f967916234a",
       "ref": "main",
       "repository": "https://github.com/bojieli/ai-agent-book.git"
     },
     "ai-infra-book": {
-      "commit": "f639c779a2881165e236c1243bd3279fa3a152b4",
-      "commit_date": "2026-11-27T21:56:44+08:00",
+      "commit": "3567eb3750b4f0d37f95e7b24540d4a775d89c54",
+      "commit_date": "2026-12-04T21:16:56+08:00",
       "generator_version": "ai_infra_book@1;engine@13",
       "manifest_sha256": "c0a55c6e4ec3a95f9a6be02150f649c7136a8102804acd357b636515a783fc4f",
       "ref": "main",
@@ -25,8 +25,8 @@
       "repository": "https://github.com/datawhalechina/all-in-rag.git"
     },
     "blockchain-guide": {
-      "commit": "5e5d259d22ce61ce61cf2172e2252f9addd508e3",
-      "commit_date": "2026-11-28T23:04:31-08:00",
+      "commit": "d8c07738ca70105bd7328a10bb59111f406a862e",
+      "commit_date": "2026-12-03T23:21:32-08:00",
       "generator_version": "generic@1;engine@13",
       "manifest_sha256": "974feb23567fce7a211066e8c357f98551383c1f37ecb2c77a72dc7f3974c364",
       "ref": "master",
@@ -137,8 +137,8 @@
       "repository": "https://github.com/healthart/website.git"
     },
     "hello-agents": {
-      "commit": "2eb1c7547018b519b85cb57acf5533f12d65bf8e",
-      "commit_date": "2026-11-13T20:20:01+08:00",
+      "commit": "844cfe2c125990d1b093c8bcba80a52cf398ac2a",
+      "commit_date": "2026-12-03T13:36:25+08:00",
       "generator_version": "hello_agents@1;engine@13",
       "manifest_sha256": "37bbc08463b2225ab2bc43b2113ec0e57739187cfe88a4ffde1a950707d67c33",
       "ref": "main",
