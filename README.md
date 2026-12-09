@@ -26,6 +26,7 @@
 - `lianglianglee-technology-leadership` 的《技术领导力实战笔记》专栏
 - `lianglianglee-observability` 的《深入浅出可观测性》专栏
 - `lianglianglee-distributed-finance` 的《分布式金融架构课》专栏
+- 微信公众号“Python金融风控”的风控模型和风控策略文章合集
 - `lianglianglee-linux-performance` 的《Linux性能优化实战》专栏
 - `lianglianglee-mysql` 的《MySQL实战45讲》专栏
 - `lianglianglee-instant-messaging` 的《即时消息技术剖析与实战》专栏
