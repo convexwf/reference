@@ -23,8 +23,8 @@ updated_at: "2025-06-04"
 | 文档标题 | LLM Cookbook：面向开发者的大模型入门教程 |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [datawhalechina/llm-cookbook](https://github.com/datawhalechina/llm-cookbook) |
-| 锁定提交 | [92440ede735a](https://github.com/datawhalechina/llm-cookbook/commit/92440ede735a6c450228cb924a5ee488a6ae6415) |
-| 提交时间 | 2025-06-12T22:47:44+08:00 |
+| 锁定提交 | [3c336be6dead](https://github.com/datawhalechina/llm-cookbook/commit/3c336be6dead390ce6f9472517663875cc4645d0) |
+| 提交时间 | 2026-12-07T13:10:05+08:00 |
 | 生成器版本 | `llm_cookbook@2;engine@13` |
 
 ## 目录
@@ -82,7 +82,7 @@ updated_at: "2025-06-04"
 
 ## 导读
 
-![figures/C0/readme.jpg](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C0/readme.jpg)
+![figures/C0/readme.jpg](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C0/readme.jpg)
 
 ### 项目概览
 
@@ -220,7 +220,7 @@ Made with [contrib.rocks](https://contrib.rocks).
 
 
 扫描下方二维码关注公众号：Datawhale
-![qrcode](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/figures/qrcode.jpeg)
+![qrcode](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/figures/qrcode.jpeg)
 
 Datawhale 是一个专注于数据科学与 AI 领域的开源组织，汇集了众多领域院校和知名企业的优秀学习者，聚合了一群有开源精神和探索精神的团队成员。微信搜索公众号 Datawhale 可以加入我们。
 
@@ -265,7 +265,7 @@ Datawhale 是一个专注于数据科学与 AI 领域的开源组织，汇集了
 由于官网安装较慢，我们可以通过清华源镜像来安装[Anaconda](https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive)
 
 
-![Anaconda下载](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C0/Anaconda-file-list.png)
+![Anaconda下载](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C0/Anaconda-file-list.png)
 
 
 选择对应的版本下载安装即可。
@@ -322,13 +322,13 @@ conda activate chatgpt
 在获取OpenAI API key之前我们需要[openai官网](https://openai.com/)中注册一个账号。这里假设我们已经有了openai账号，先在[openai官网](https://openai.com/)登录，登录后如下图所示：
 
 
-![openai官网登录后选择API](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C0/openai-choose.png)
+![openai官网登录后选择API](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C0/openai-choose.png)
 
 
 我们选择`API`，然后点击右上角的头像，选择`View API keys`，如下图所示：
 
 
-![openai获取key](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C0/openai-get-key.png)
+![openai获取key](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C0/openai-get-key.png)
 
 
 点击`Create new secret key`按钮创建OpenAI API key，我们将创建好的OpenAI API key复制以此形式`OPENAI_API_KEY="sk-..."`保存到`.env`文件中，并将`.env`文件保存在项目根目录下。# TODO:放到哪个固定位置待确认
@@ -1250,7 +1250,7 @@ print(response)
 
 本章以产品说明书生成营销文案为例，展示 Prompt 迭代优化的思路。这与吴恩达在机器学习课程中演示的机器学习模型开发流程相似：有了想法后，编写代码、获取数据、训练模型、查看结果。通过分析错误找出适用领域，调整方案后再次训练。Prompt 开发也采用类似循环迭代的方式，逐步逼近最优。具体来说，有了任务想法后，可以先编写初版 Prompt，注意清晰明确并给模型充足思考时间。运行后检查结果，如果不理想，则分析 Prompt 不够清楚或思考时间不够等原因，做出改进，再次运行。如此循环多次，终将找到适合应用的 Prompt。
 
-![1](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C1/Iterative-Prompt-Develelopment.png)
+![1](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C1/Iterative-Prompt-Develelopment.png)
 
 图 1.3 Prompt 迭代优化流程
 
@@ -3737,7 +3737,7 @@ print(response)
 
 举个例子，在某一上下文中，语言模型可能认为“比萨”是接下来最可能的词，其次是“寿司”和“塔可”。若 temperature 为0，则每次都会生成“比萨”；而当 temperature 越接近 1 时，生成结果是“寿司”或“塔可”的可能性越大，使文本更加多样。
 
-![1](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C1/Temperature.jpg)
+![1](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C1/Temperature.jpg)
 
 图 1.7 温度系数
 
@@ -4200,7 +4200,7 @@ dashboard
 
 运行如上代码可以得到一个点餐机器人，下图展示了一个点餐的完整流程：
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C1/Chatbot-pizza-cn.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C1/Chatbot-pizza-cn.png)
 
 图1.8 聊天机器人
 
@@ -4599,7 +4599,7 @@ print(response)
 
 ❗❗❗ 对于英文输入，一个 token 一般对应 4 个字符或者四分之三个单词；对于中文输入，一个 token 一般对应一个或半个词。不同模型有不同的 token 限制，需要注意的是，这里的 token 限制是**输入的 Prompt 和输出的 completion 的 token 数之和**，因此输入的 Prompt 越长，能输出的 completion 的上限就越低。 ChatGPT3.5-turbo 的 token 上限是 4096。
 
-![Tokens.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C2/tokens.png)
+![Tokens.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C2/tokens.png)
 
 图 2.2.1 Token 示例
 
@@ -4607,7 +4607,7 @@ print(response)
 
 语言模型提供了专门的“提问格式”，可以更好地发挥其理解和回答问题的能力。本章将详细介绍这种格式的使用方法。
 
-![Chat-format.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C2/chat-format.png)
+![Chat-format.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C2/chat-format.png)
 
 图 2.2.2 Chat 格式
 
@@ -7678,7 +7678,7 @@ dashboard
 
 下图展示了该问答系统的运行实况：
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C2/ch8-example.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C2/ch8-example.png)
 
 通过监控该问答系统在更多输入上的回答效果，您可以修改步骤，提高系统的整体性能。
 
@@ -12180,7 +12180,7 @@ display(Markdown(response))
     - Refine： 用于循环许多文档，实际上它是用迭代实现的，它建立在先前文档的答案之上，非常适合用于合并信息并随时间逐步构建答案，由于依赖于先前调用的结果，因此它通常需要更长的时间，并且基本上需要与Map Reduce一样多的调用
     - Map Re-rank： 对每个文档进行单个语言模型调用，要求它返回一个分数，选择最高分，这依赖于语言模型知道分数应该是什么，需要告诉它，如果它与文档相关，则应该是高分，并在那里精细调整说明，可以批量处理它们相对较快，但是更加昂贵
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C3/3_additional%20methods.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C3/3_additional%20methods.png)
 图 3.5 检索问答链
 
 - `retriever`:检索器
@@ -14688,7 +14688,7 @@ print("Meta Data: ", page.metadata)
 
 需要注意的是，虽然文档分割有其优点，但也可能导致一些上下文信息的丢失，尤其是在分割点附近。因此，如何进行文档分割是一个需要权衡的问题。
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/document-splitting.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/document-splitting.png)
 
  图 4.3.1 文档分割的意义
 
@@ -14697,7 +14697,7 @@ print("Meta Data: ", page.metadata)
 #### 二、文档分割方式
 Langchain 中文本分割器都根据 chunk_size (块大小)和 chunk_overlap (块与块之间的重叠大小)进行分割。
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/example-splitter.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/example-splitter.png)
 
  图 4.3.2 文档分割示例
 
@@ -14705,7 +14705,7 @@ Langchain 中文本分割器都根据 chunk_size (块大小)和 chunk_overlap (�
 
 * chunk_overlap 指两个块之间共享的字符数量，用于保持上下文的连贯性，避免分割丢失上下文信息
 
-![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/types-of-splitters.png)
+![image.png](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/types-of-splitters.png)
 
  图 4.3.3 文档分割工具
 
@@ -15320,7 +15320,7 @@ print(md_header_splits[0])#分割结果
 
 让我们一起回顾一下检索增强生成（RAG）的整体工作流程：
 
-![overview.jpeg](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/overview.png)
+![overview.jpeg](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/overview.png)
 
  图 4.4 检索增强生成整体流程
 
@@ -15888,7 +15888,7 @@ print(docs[4].page_content)
 - 过滤元数据
 - LLM辅助检索
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/Retrieval.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/Retrieval.png)
 
  图 4.5.1 检索技术
 
@@ -15977,7 +15977,7 @@ smalldb_chinese.similarity_search(question_chinese, k=2)
 
 最大边际相关模型 (MMR，Maximal Marginal Relevance) 是实现多样性检索的常用算法。
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/MMR_algorithm.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/MMR_algorithm.png)
 
  图 4.5.2 MMR
 
@@ -16121,7 +16121,7 @@ LangChain提供了SelfQueryRetriever模块，它可以通过语言模型从问�
 
 其原理如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/LLM%20Aided%20Retrieval.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/LLM%20Aided%20Retrieval.png)
 
  图 4.5.3 自抽取查询
 
@@ -16198,7 +16198,7 @@ for d in docs_chinese:
 
 在使用向量检索获取相关文档时，直接返回整个文档片段可能带来资源浪费，因为实际相关的只是文档的一小部分。为改进这一点，LangChain提供了一种“`压缩`”检索机制。其工作原理是，**先使用标准向量检索获得候选文档，然后基于查询语句的语义，使用语言模型压缩这些文档,只保留与问题相关的部分**。例如，对“蘑菇的营养价值”这个查询，检索可能返回整篇有关蘑菇的长文档。经压缩后，只提取文档中与“营养价值”相关的句子。
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/Compression.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/Compression.png)
 
  图 4.5.4 压缩
 
@@ -16612,7 +16612,7 @@ print(docs_tfidf[0])
 
 Langchain 在实现与外部数据对话的功能时需要经历下面的5个阶段，它们分别是：Document Loading->Splitting->Storage->Retrieval->Output，如下图所示：
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/overview.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/overview.png)
 
  图 4.6.1 访问个人数据全流程
 
@@ -16673,7 +16673,7 @@ len(docs)
 
 基于 LangChain，我们可以构造一个使用 GPT3.5 进行问答的检索式问答链，这是一种通过检索步骤进行问答的方法。我们可以通过传入一个语言模型和一个向量数据库来创建它作为检索器。然后，我们可以用问题作为查询调用它，得到一个答案。
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/RetrievalQA_chain.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/RetrievalQA_chain.png)
 
  图 4.6.2 检索式问答链
 
@@ -16710,7 +16710,7 @@ print(result["result"])
 - Refine 让模型主动请求信息
 - MapRerank 则通过问答质量调整文档顺序。
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/3_additional_methods.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/3_additional_methods.png)
 
  图 4.6.3 三种其他策略
 
@@ -17054,7 +17054,7 @@ print("A: ", result["result"])
 
 回想一下检索增强生成 (retrieval augmented generation，RAG) 的整体工作流程：
 
-![overview.jpeg](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/overview.png)
+![overview.jpeg](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/overview.png)
 
  图 4.7.1 RAG
 
@@ -17195,7 +17195,7 @@ memory = ConversationBufferMemory(
 
 4. 用户可在 UI 中查看完整的对话流程。
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/Modular_components.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/Modular_components.png)
 
  图 4.7.2 对话检索链
 
@@ -17430,7 +17430,7 @@ dashboard
 
 以下截图展示了该机器人的运行情况：
 
-![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/92440ede735a6c450228cb924a5ee488a6ae6415/docs/figures/C4/ChatBot.png)
+![](https://raw.githubusercontent.com/datawhalechina/llm-cookbook/3c336be6dead390ce6f9472517663875cc4645d0/docs/figures/C4/ChatBot.png)
 
  图 4.7.3 聊天机器人
 

@@ -21,8 +21,8 @@ updated_at: "2026-11-05"
 | 文档标题 | Huberman Lab |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [healthart/website](https://github.com/healthart/website) |
-| 锁定提交 | [5959893aac01](https://github.com/healthart/website/commit/5959893aac013d80b9a192a97c66b50a4d6d5bec) |
-| 提交时间 | 2026-11-16T12:47:33+08:00 |
+| 锁定提交 | [9ee02a69ebd1](https://github.com/healthart/website/commit/9ee02a69ebd16e4c2d117d9a9832f2c44c495bdb) |
+| 提交时间 | 2026-12-08T10:16:32+08:00 |
 | 生成器版本 | `healthart_hubermanlab@1;engine@13` |
 
 > 内容整理自 Health Art 项目的 Huberman Lab 中文解析页，不是 Huberman Lab 官方原稿或逐字稿。健康信息仅作一般知识素材，不构成个人医疗建议；涉及补剂、药物、筛查或治疗时，请核对原始节目与研究并咨询合格专业人士。

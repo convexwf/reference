@@ -1,8 +1,8 @@
 {
   "sources": {
     "ai-agent-book": {
-      "commit": "2290708c011a17436af18dd67487747952c240f7",
-      "commit_date": "2026-12-05T07:52:03+08:00",
+      "commit": "2531d2b58129fb6d625ddcb6f924e068b8fcd076",
+      "commit_date": "2026-12-10T11:52:43+08:00",
       "generator_version": "ai_agent_book@1;engine@13",
       "manifest_sha256": "4f87499fdb349c7a4946540b791bb220b662e73d6ea30fa2d9000f967916234a",
       "ref": "main",
@@ -25,16 +25,16 @@
       "repository": "https://github.com/datawhalechina/all-in-rag.git"
     },
     "blockchain-guide": {
-      "commit": "d8c07738ca70105bd7328a10bb59111f406a862e",
-      "commit_date": "2026-12-03T23:21:32-08:00",
+      "commit": "440b3d151f18257e3d452c1f7e4ad93833282d17",
+      "commit_date": "2026-12-12T09:36:28-08:00",
       "generator_version": "generic@1;engine@13",
       "manifest_sha256": "974feb23567fce7a211066e8c357f98551383c1f37ecb2c77a72dc7f3974c364",
       "ref": "master",
       "repository": "https://github.com/yeasy/blockchain_guide.git"
     },
     "easy-rl": {
-      "commit": "ca58c98d2f3da61e310e1e79fa55d7349356e0bb",
-      "commit_date": "2026-11-22T18:33:29+08:00",
+      "commit": "e40ddcf777d46a37b67f7cd0dec26c9b5f3d4494",
+      "commit_date": "2026-12-07T21:53:16+08:00",
       "generator_version": "easy_rl@1;engine@13",
       "manifest_sha256": "7923bda14a03bf28c8b17a5f29cf29bec8f6e11d35c496033f7cfb9a55503d28",
       "ref": "master",
@@ -129,16 +129,16 @@
       "repository": "https://github.com/datawhalechina/happy-llm.git"
     },
     "healthart-hubermanlab": {
-      "commit": "5959893aac013d80b9a192a97c66b50a4d6d5bec",
-      "commit_date": "2026-11-16T12:47:33+08:00",
+      "commit": "9ee02a69ebd16e4c2d117d9a9832f2c44c495bdb",
+      "commit_date": "2026-12-08T10:16:32+08:00",
       "generator_version": "healthart_hubermanlab@1;engine@13",
       "manifest_sha256": "163e208f4155562def1081fac1b0aba5e6872879dd4eef9d07a720a24e334a09",
       "ref": "main",
       "repository": "https://github.com/healthart/website.git"
     },
     "hello-agents": {
-      "commit": "844cfe2c125990d1b093c8bcba80a52cf398ac2a",
-      "commit_date": "2026-12-03T13:36:25+08:00",
+      "commit": "c52b39dc875ca67b973dfbb3ffa8b9b675654e77",
+      "commit_date": "2026-12-07T12:14:06+08:00",
       "generator_version": "hello_agents@1;engine@13",
       "manifest_sha256": "37bbc08463b2225ab2bc43b2113ec0e57739187cfe88a4ffde1a950707d67c33",
       "ref": "main",
@@ -289,16 +289,16 @@
       "repository": "https://github.com/Yvan0329/lianglianglee.git"
     },
     "llm-cookbook": {
-      "commit": "92440ede735a6c450228cb924a5ee488a6ae6415",
-      "commit_date": "2025-06-12T22:47:44+08:00",
+      "commit": "3c336be6dead390ce6f9472517663875cc4645d0",
+      "commit_date": "2026-12-07T13:10:05+08:00",
       "generator_version": "llm_cookbook@2;engine@13",
       "manifest_sha256": "35ec601b4ecb1d23976574d30394121cac51cdc74babcffd848f98e478b33d7e",
       "ref": "main",
       "repository": "https://github.com/datawhalechina/llm-cookbook.git"
     },
     "pumpkin-book": {
-      "commit": "58add39800dfbef65c93b2226d9a514f4cc9da0e",
-      "commit_date": "2026-01-21T20:59:15+08:00",
+      "commit": "7592ac1b42d4251e72895018839eef8d034d3c53",
+      "commit_date": "2026-12-09T18:22:33-05:00",
       "generator_version": "generic@1;engine@13",
       "manifest_sha256": "afa0d8909ec1b7c07f59fe2a2d0c11996eb097cbbacad51c3dff5ab89491af8c",
       "ref": "master",
