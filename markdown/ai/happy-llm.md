@@ -11,7 +11,7 @@ tags:
   - "rag"
   - "agent"
 published_at: "2024-05-28"
-updated_at: "2026-08-09"
+updated_at: "2026-12-15"
 ---
 
 # Happy-LLM：从零开始构建大模型
@@ -23,8 +23,8 @@ updated_at: "2026-08-09"
 | 文档标题 | Happy-LLM：从零开始构建大模型 |
 | 文档类型 | zh-CN 整合 Markdown |
 | 上游仓库 | [datawhalechina/happy-llm](https://github.com/datawhalechina/happy-llm) |
-| 锁定提交 | [1e0b3a1e6f89](https://github.com/datawhalechina/happy-llm/commit/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96) |
-| 提交时间 | 2026-08-09T01:17:26+08:00 |
+| 锁定提交 | [86f74179e7c5](https://github.com/datawhalechina/happy-llm/commit/86f74179e7c5e38f5a665497da2c6a3a945a9117) |
+| 提交时间 | 2026-12-15T12:00:47+08:00 |
 | 生成器版本 | `generic@1;engine@13` |
 
 ## 目录
@@ -64,7 +64,7 @@ updated_at: "2026-08-09"
 
 ### 项目概览
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/head.jpg)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/head.jpg)
     <h1>Happy-LLM</h1>
 
 
@@ -107,18 +107,18 @@ updated_at: "2026-08-09"
 
 | 章节 | 关键内容 | 状态 |
 | --- | --- | --- |
-| [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md) | 分章依赖、硬件建议与实践入口 | ✅ |
-| [前言](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/%E5%89%8D%E8%A8%80.md) | 本项目的缘起、背景及读者建议 | ✅ |
-| [第一章 NLP 基础概念](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter1/%E7%AC%AC%E4%B8%80%E7%AB%A0%20NLP%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5.md) | 什么是 NLP、发展历程、任务分类、文本表示演进 | ✅ |
-| [第二章 Transformer 架构](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter2/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20Transformer%E6%9E%B6%E6%9E%84.md) | 注意力机制、Encoder-Decoder、手把手搭建 Transformer | ✅ |
-| [第三章 预训练语言模型](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter3/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E9%A2%84%E8%AE%AD%E7%BB%83%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B.md) | Encoder-only、Encoder-Decoder、Decoder-Only 模型对比 | ✅ |
-| [第四章 大语言模型](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter4/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B.md) | LLM 定义、训练策略、涌现能力分析 | ✅ |
-| [第五章 动手搭建大模型](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter5/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E5%8A%A8%E6%89%8B%E6%90%AD%E5%BB%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B.md) | 实现 LLaMA2、训练 Tokenizer、预训练小型 LLM | ✅ |
-| [第六章 大模型训练实践](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%B5%81%E7%A8%8B%E5%AE%9E%E8%B7%B5.md) | 预训练、有监督微调、LoRA/QLoRA 高效微调 | ✅ |
-| [第七章 大模型应用](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/%E7%AC%AC%E4%B8%83%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8.md) | 模型评测、RAG 检索增强、Agent 智能体 | ✅ |
-| [第八章 大模型强化学习](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md) | GRPO、OPD、Search-R1、ReTool 与 PyTRIO 实践 | ✅ |
+| [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md) | 分章依赖、硬件建议与实践入口 | ✅ |
+| [前言](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/%E5%89%8D%E8%A8%80.md) | 本项目的缘起、背景及读者建议 | ✅ |
+| [第一章 NLP 基础概念](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter1/%E7%AC%AC%E4%B8%80%E7%AB%A0%20NLP%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5.md) | 什么是 NLP、发展历程、任务分类、文本表示演进 | ✅ |
+| [第二章 Transformer 架构](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter2/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20Transformer%E6%9E%B6%E6%9E%84.md) | 注意力机制、Encoder-Decoder、手把手搭建 Transformer | ✅ |
+| [第三章 预训练语言模型](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter3/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E9%A2%84%E8%AE%AD%E7%BB%83%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B.md) | Encoder-only、Encoder-Decoder、Decoder-Only 模型对比 | ✅ |
+| [第四章 大语言模型](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter4/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B.md) | LLM 定义、训练策略、涌现能力分析 | ✅ |
+| [第五章 动手搭建大模型](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter5/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E5%8A%A8%E6%89%8B%E6%90%AD%E5%BB%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B.md) | 实现 LLaMA2、训练 Tokenizer、预训练小型 LLM | ✅ |
+| [第六章 大模型训练实践](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%B5%81%E7%A8%8B%E5%AE%9E%E8%B7%B5.md) | 预训练、有监督微调、LoRA/QLoRA 高效微调 | ✅ |
+| [第七章 大模型应用](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/%E7%AC%AC%E4%B8%83%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8.md) | 模型评测、RAG 检索增强、Agent 智能体 | ✅ |
+| [第八章 大模型强化学习](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md) | GRPO、OPD、Search-R1、ReTool 与 PyTRIO 实践 | ✅ |
 
-> 第六章正文已覆盖 Pretrain、SFT 与 PEFT 等核心训练流程，建议结合 [第六章实践说明](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/readme.md) 与 [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md) 一起阅读；偏好对齐可以继续参考 [第六章补充专题](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/6.4%5BWIP%5D%20%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90.md)。
+> 第六章正文已覆盖 Pretrain、SFT 与 PEFT 等核心训练流程，建议结合 [第六章实践说明](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/readme.md) 与 [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md) 一起阅读；偏好对齐可以继续参考 [第六章补充专题](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/6.4%5BWIP%5D%20%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90.md)。
 
 ##### 模型下载
 
@@ -133,14 +133,15 @@ updated_at: "2026-08-09"
 
 &emsp;&emsp;***本 Happy-LLM PDF 教程完全开源免费。为防止各类营销号加水印后贩卖给大模型初学者，我们特地在 PDF 文件中预先添加了不影响阅读的 Datawhale 开源标志水印，敬请谅解～***
 
-> *Happy-LLM PDF : https://github.com/datawhalechina/happy-llm/releases/tag/PDF*
+> [下载 Happy-LLM 教程（PDF，2026-12-15 修订）](https://github.com/datawhalechina/happy-llm/releases/download/v1.0.2/Happy-LLM-20261215.pdf)
+>
 > *Happy-LLM PDF 国内下载地址 : https://www.datawhale.cn/learn/summary/179*
 
 #### 💡 如何学习
 
 &emsp;&emsp;本项目适合大学生、研究人员、LLM 爱好者。在学习本项目之前，建议具备一定的编程经验，尤其是要对 Python 编程语言有一定的了解。最好具备深度学习的相关知识，并了解 NLP 领域的相关概念和术语，以便更轻松地学习本项目。
 
-&emsp;&emsp;如果你计划复现章节代码，建议先阅读 [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md)。仓库按章节拆分依赖，不同章节建议使用独立的 Python 环境，以减少版本冲突。
+&emsp;&emsp;如果你计划复现章节代码，建议先阅读 [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md)。仓库按章节拆分依赖，不同章节建议使用独立的 Python 环境，以减少版本冲突。
 
 &emsp;&emsp;本项目分为两部分——基础知识与实战应用。第1章～第4章是基础知识部分，从浅入深介绍 LLM 的基本原理。其中，第1章简单介绍 NLP 的基本任务和发展，为非 NLP 领域研究者提供参考；第2章介绍 LLM 的基本架构——Transformer，包括原理介绍及代码实现，作为 LLM 最重要的理论基础；第3章整体介绍经典的 PLM，包括 Encoder-Only、Encoder-Decoder 和 Decoder-Only 三种架构，也同时介绍了当前一些主流 LLM 的架构和思想；第4章则正式进入 LLM 部分，详细介绍 LLM 的特点、能力和整体训练过程。第5章～第8章是实战应用部分，将逐步带领大家深入 LLM 的底层细节。其中，第5章将带领大家基于 PyTorch 亲手搭建一个 LLM，并实现预训练、有监督微调的全流程；第6章将引入目前业界主流的 LLM 训练框架 Transformers，带领学习者基于该框架快速、高效地实现 LLM 训练过程；第7章介绍 LLM 的评测、检索增强生成（Retrieval-Augmented Generation，RAG）和智能体（Agent）；第8章进一步介绍 GRPO、OPD，以及 Search-R1 与 ReTool 两类 Agentic RL 实践。你可以根据个人兴趣和需求，选择性地阅读相关章节。
 
@@ -177,7 +178,7 @@ updated_at: "2026-08-09"
 #### Star History
 
 
-![Datawhale](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/star-history-20251017.png)
+![Datawhale](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/star-history-20251017.png)
 
 
 
@@ -187,7 +188,7 @@ updated_at: "2026-08-09"
 #### 关于 Datawhale
 
 
-![Datawhale](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/datawhale.png)
+![Datawhale](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/datawhale.png)
 扫描二维码关注 Datawhale 公众号，获取更多优质开源内容
 
 
@@ -214,16 +215,16 @@ Happy-LLM 以教程阅读为主、代码实践为辅。为了降低环境冲突�
 
 | 章节 | 主要内容 | 依赖文件 | 硬件建议 |
 | --- | --- | --- | --- |
-| [第二章 Transformer 架构](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter2/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20Transformer%E6%9E%B6%E6%9E%84.md) | Transformer 手写实现 | [`./chapter2/code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter2/code/requirements.txt) | CPU 或单卡 GPU |
-| [第五章 动手搭建大模型](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter5/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E5%8A%A8%E6%89%8B%E6%90%AD%E5%BB%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B.md) | 手写 LLaMA2、Tokenizer、预训练与 SFT | [`./chapter5/code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter5/code/requirements.txt) | 单卡 GPU，部分步骤可先在 CPU 调试 |
-| [第六章 大模型训练流程实践](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%B5%81%E7%A8%8B%E5%AE%9E%E8%B7%B5.md) | Transformers、DeepSpeed、PEFT 训练实践 | [`./chapter6/code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/requirements.txt) | 建议多卡 GPU，最小可从小样本和单卡调试开始 |
-| [第七章 大模型应用 - RAG](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/%E7%AC%AC%E4%B8%83%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8.md) | 检索增强生成 | [`./chapter7/RAG/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/RAG/requirements.txt) | CPU 可体验，向量检索建议预留更多内存 |
-| [第七章 大模型应用 - Agent](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/%E7%AC%AC%E4%B8%83%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8.md) | 智能体与工具调用 | [`./chapter7/Agent/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/Agent/requirements.txt) | CPU 可体验，联网能力按具体工具配置 |
-| [第八章 Agentic-RL](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md) | GRPO、OPD、Search-R1、ReTool | [`./chapter8/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/requirements.txt) | 本地 CPU 与稳定网络即可；需要 TRIO 账号，ReTool 需隔离执行环境 |
+| [第二章 Transformer 架构](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter2/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20Transformer%E6%9E%B6%E6%9E%84.md) | Transformer 手写实现 | [`./chapter2/code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter2/code/requirements.txt) | CPU 或单卡 GPU |
+| [第五章 动手搭建大模型](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter5/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E5%8A%A8%E6%89%8B%E6%90%AD%E5%BB%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B.md) | 手写 LLaMA2、Tokenizer、预训练与 SFT | [`./chapter5/code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter5/code/requirements.txt) | 单卡 GPU，部分步骤可先在 CPU 调试 |
+| [第六章 大模型训练流程实践](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%B5%81%E7%A8%8B%E5%AE%9E%E8%B7%B5.md) | Transformers、DeepSpeed、PEFT 训练实践 | [`./chapter6/code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/requirements.txt) | 建议多卡 GPU，最小可从小样本和单卡调试开始 |
+| [第七章 大模型应用 - RAG](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/%E7%AC%AC%E4%B8%83%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8.md) | 检索增强生成 | [`./chapter7/RAG/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/RAG/requirements.txt) | CPU 可体验，向量检索建议预留更多内存 |
+| [第七章 大模型应用 - Agent](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/%E7%AC%AC%E4%B8%83%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8.md) | 智能体与工具调用 | [`./chapter7/Agent/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/Agent/requirements.txt) | CPU 可体验，联网能力按具体工具配置 |
+| [第八章 Agentic-RL](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md) | GRPO、OPD、Search-R1、ReTool | [`./chapter8/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/requirements.txt) | 本地 CPU 与稳定网络即可；需要 TRIO 账号，ReTool 需隔离执行环境 |
 
 #### 3. 通用准备步骤
 
-第 2 章到第 7 章建议优先使用 Python 3.10 或 3.11；第 8 章配套代码使用 Python 3.13，并通过 [`./chapter8/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/requirements.txt) 固定 PyTRIO 等依赖。请为不同章节创建独立虚拟环境。以第六章为例，可以按如下方式准备：
+第 2 章到第 7 章建议优先使用 Python 3.10 或 3.11；第 8 章配套代码使用 Python 3.13，并通过 [`./chapter8/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/requirements.txt) 固定 PyTRIO 等依赖。请为不同章节创建独立虚拟环境。以第六章为例，可以按如下方式准备：
 
 ```bash
 python -m venv .venv
@@ -236,21 +237,21 @@ pip install -r ./docs/chapter6/code/requirements.txt
 
 #### 4. 第六章快速开始
 
-第六章正文聚焦 Pretrain、SFT 和高效微调三条主线，建议和 [`./chapter6/readme.md`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/readme.md) 一起阅读。代码目录位于 [`./chapter6/code`](https://github.com/datawhalechina/happy-llm/tree/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code)。
+第六章正文聚焦 Pretrain、SFT 和高效微调三条主线，建议和 [`./chapter6/readme.md`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/readme.md) 一起阅读。代码目录位于 [`./chapter6/code`](https://github.com/datawhalechina/happy-llm/tree/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code)。
 
 推荐按以下顺序实践：
 
-1. 先阅读 [`./chapter6/readme.md`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/readme.md)，明确模型、数据和脚本入口。
-2. 使用 [`./chapter6/code/download_model.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/download_model.py) 下载基座模型。
-3. 使用 [`./chapter6/code/download_dataset.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/download_dataset.py) 下载或准备训练数据。
-4. 先用小样本调试 [`./chapter6/code/pretrain.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/pretrain.py) 或 [`./chapter6/code/finetune.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/finetune.py)。
-5. 最后再结合 [`./chapter6/code/pretrain.sh`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/pretrain.sh) 与 [`./chapter6/code/finetune.sh`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/finetune.sh) 进行完整训练。
+1. 先阅读 [`./chapter6/readme.md`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/readme.md)，明确模型、数据和脚本入口。
+2. 使用 [`./chapter6/code/download_model.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/download_model.py) 下载基座模型。
+3. 使用 [`./chapter6/code/download_dataset.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/download_dataset.py) 下载或准备训练数据。
+4. 先用小样本调试 [`./chapter6/code/pretrain.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/pretrain.py) 或 [`./chapter6/code/finetune.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/finetune.py)。
+5. 最后再结合 [`./chapter6/code/pretrain.sh`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/pretrain.sh) 与 [`./chapter6/code/finetune.sh`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/finetune.sh) 进行完整训练。
 
 需要注意的是，脚本中的 `autodl-tmp` 路径、显卡编号和 DeepSpeed 参数都是示例配置，正式运行前请根据本地环境自行调整。
 
 #### 5. 第八章快速开始
 
-第八章正文位于 [`./chapter8/第八章 大模型强化学习.md`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md)，公共依赖位于 [`./chapter8/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/requirements.txt)。以下命令均应从 Happy-LLM 仓库根目录执行。
+第八章正文位于 [`./chapter8/第八章 大模型强化学习.md`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md)，公共依赖位于 [`./chapter8/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/requirements.txt)。以下命令均应从 Happy-LLM 仓库根目录执行。
 
 > **费用提示：** PyTRIO 会在远端执行模型采样与训练，并按照实际使用量产生费用。第一次运行请保留各示例 README 中的单步、小 batch 和短轨迹配置，确认完整链路后再扩大实验规模。
 
@@ -287,10 +288,10 @@ python -c "import pytrio as trio; print(trio.ServiceClient().get_supported_model
 
 | 模块 | 建议入口 | 额外准备 |
 | --- | --- | --- |
-| GRPO | [`./chapter8/grpo/README.md`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/grpo/README.md) | 先运行同步版一步试验；GSM8K 会在首次运行时下载 |
-| OPD | [`./chapter8/opd/README.md`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/opd/README.md) | 先使用一个 DeepMath 分片，并确认 Student 与 Teacher 模型当前可用 |
-| Search-R1 | [`./chapter8/search-r1/README.md`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/search-r1/README.md) | 先准备数据并使用无需 API Key 的 Wikipedia 后端验证多轮搜索链路 |
-| ReTool | [`./chapter8/retool/README.md`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter8/retool/README.md) | 先准备数据和隔离执行环境，再运行一步 PPO 训练 |
+| GRPO | [`./chapter8/grpo/README.md`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/grpo/README.md) | 先运行同步版一步试验；GSM8K 会在首次运行时下载 |
+| OPD | [`./chapter8/opd/README.md`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/opd/README.md) | 先使用一个 DeepMath 分片，并确认 Student 与 Teacher 模型当前可用 |
+| Search-R1 | [`./chapter8/search-r1/README.md`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/search-r1/README.md) | 先准备数据并使用无需 API Key 的 Wikipedia 后端验证多轮搜索链路 |
+| ReTool | [`./chapter8/retool/README.md`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter8/retool/README.md) | 先准备数据和隔离执行环境，再运行一步 PPO 训练 |
 
 正文重点讲解 GRPO 与 OPD 的同步版，异步版保留相同算法和数据对齐方式；Search-R1 与 ReTool 按数据、协议、环境、rollout、训练和评测拆成多文件工程。想继续学习更多 Agentic RL 算法与实验，可以阅读作者持续维护的 [agentic-rl-lab](https://github.com/KMnO4-zx/agentic-rl-lab)；该仓库更新更快，并会持续补充新的训练代码与实践记录。
 
@@ -617,24 +618,26 @@ ELMo模型的主要优势在于其能够捕捉到词汇的多义性和上下文�
 
 随着 NLP 从统计机器学习向深度学习迈进，作为 NLP 核心问题的文本表示方法也逐渐从统计学习向深度学习迈进。正如我们在第一章所介绍的，文本表示从最初的通过统计学习模型进行计算的向量空间模型、语言模型，通过 Word2Vec 的单层神经网络进入到通过神经网络学习文本表示的时代。但是，从 计算机视觉（Computer Vision，CV）为起源发展起来的神经网络，其核心架构有三种：
 
-- 前馈神经网络（Feedforward Neural Network，FNN），即数据从输入层单向流动到输出层，无循环结构，各层之间通过全连接或特定方式传递信息，其中多层感知机（Multi-Layer Perceptron，MLP）是最常见的形式，每一层的神经元都和上下两层的每一个神经元完全连接，如图2.1所示:
+- 前馈神经网络（Feedforward Neural Network，FNN），即数据从输入层单向流动到输出层，无循环结构，各层之间通过全连接或特定方式传递信息，其中多层感知机（Multi-Layer Perceptron，MLP）是最常见的形式。在标准全连接 MLP 中，当前层的每个神经元接收上一层所有神经元的输出，并将计算结果传递给下一层的所有神经元，信息仅沿前向传播，如图2.1所示:
 
 
-![图2.1 全连接神经网络](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/2-figures/1-0.png)
+![图2.1 全连接神经网络](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/1-0.png)
 图2.1 全连接神经网络
 
 
-- 卷积神经网络（Convolutional Neural Network，CNN），即训练参数量远小于全连接神经网络的卷积层来进行特征提取和学习，如图2.2所示:
+- 卷积神经网络（Convolutional Neural Network，CNN）用卷积核提取局部特征。如图2.2所示，我们让一个 $2 \times 2$ 的卷积核在 $4 \times 4$ 的输入上滑动，每次移动一格，边缘不做填充。每个输出值只取决于框内的四个数，这个区域就是该位置的局部感受野。
 
 
-![图2.2 卷积神经网络](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/2-figures/1-1.png)
-图2.2 卷积神经网络
+![同一个卷积核在相邻的两个局部窗口中分别计算出 2 和 5](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/convolution.svg)
+图2.2 卷积层的局部感受野与权重共享
 
+
+图中两行展示了同一次卷积的两个步骤。先看左上角的蓝框，卷积核只有主对角线上的权重为 1，算出的值为 $1 + 1 = 2$。向右移动一格后，绿框里的输入变了，卷积核的四个权重仍然相同，算出的值为 $2 + 3 = 5$。在不同位置重复使用同一组权重，就叫作**权重共享**。遍历所有位置后，我们得到一张 $3 \times 3$ 的特征图。
 
 - 循环神经网络（Recurrent Neural Network，RNN），能够使用历史信息作为输入、包含环和自重复的网络，如图2.3所示:
 
 
-![图2.3 循环神经网络](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/2-figures/1-2.png)
+![图2.3 循环神经网络](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/1-2.png)
 图2.3 循环神经网络
 
 
@@ -688,7 +691,7 @@ $$
 value = 0.6 * 10 + 0.4 * 5 + 0 * 2 = 8
 $$
 
-给不同 Key 所赋予的不同权重，就是我们所说的注意力分数，也就是为了查询到 Query，我们应该赋予给每一个 Key 多少注意力。但是，如何针对每一个 Query，计算出对应的注意力分数呢？从直观上讲，我们可以认为 Key 与 Query 相关性越高，则其所应该赋予的注意力权重就越大。但是，我们如何能够找到一个合理的、能够计算出正确的注意力分数的方法呢？
+上例中的 0.6、0.4 和 0 是我们手动指定的**注意力权重**（attention weights），决定了每个 Value 对最终结果的贡献。模型怎样根据 Query 和 Key 算出这些权重呢？
 
 在第一章中，我们有提到词向量的概念。通过合理的训练拟合，词向量能够表征语义信息，从而让语义相近的词在向量空间中距离更近，语义较远的词在向量空间中距离更远。我们往往用欧式距离来衡量词向量的相似性，但我们同样也可以用点积来进行度量：
 
@@ -696,24 +699,33 @@ $$
 v·w = \sum_{i}v_iw_i
 $$
 
-根据词向量的定义，语义相似的两个词对应的词向量的点积应该大于0，而语义不相似的词向量点积应该小于0。
+对同一个 Query，点积越大，对应的 Key 在后续计算中得到的权重就越大。点积的大小同时受到向量长度和夹角的影响。
 
-那么，我们就可以用点积来计算词之间的相似度。假设我们的 Query 为“fruit”，对应的词向量为 $q$ ；我们的 Key 对应的词向量为 $k = [v_{apple} v_{banana} v_{chair}]$ ,则我们可以计算 Query 和每一个键的相似程度：
-
-$$
-x = qK^T
-$$
-
-此处的 K 即为将所有 Key 对应的词向量堆叠形成的矩阵。基于矩阵乘法的定义，x 即为 q 与每一个 k 值的点积。现在我们得到的 x 即反映了 Query 和每一个 Key 的相似程度，我们再通过一个 Softmax 层将其转化为和为 1 的权重：
+假设查询词“fruit”对应行向量 $q$，三个键“apple”“banana”“chair”分别对应行向量 $k_{\text{apple}}$、$k_{\text{banana}}$、$k_{\text{chair}}$。每个向量都有 $d_k$ 个分量。把三个键向量按行堆叠成矩阵 $K$，再将 $q$ 与 $K$ 的转置相乘，就能一次算出三个点积。
 
 $$
-\text{softmax}(x)_i = \frac{e^{xi}}{\sum_{j}e^{x_j}}
+K = \begin{bmatrix}
+k_{\text{apple}} \\
+k_{\text{banana}} \\
+k_{\text{chair}}
+\end{bmatrix} \in \mathbb{R}^{3\times d_k},
+\qquad
+x = qK^T =
+\begin{bmatrix}
+q k_{\text{apple}}^T & q k_{\text{banana}}^T & q k_{\text{chair}}^T
+\end{bmatrix}
 $$
 
-这样，得到的向量就能够反映 Query 和每一个 Key 的相似程度，同时又相加权重为 1，也就是我们的注意力分数了。最后，我们再将得到的注意力分数和值向量做对应乘积即可。根据上述过程，我们就可以得到注意力机制计算的基本公式：
+向量 $x$ 的第 $i$ 个分量就是 $q$ 与第 $i$ 个键向量的点积。在这个还没有引入缩放的例子中，这些点积就是**注意力分数**（attention scores）。分数可以是负数，也不必加起来等于 1。我们对同一个 Query 的所有分数做 Softmax，得到注意力权重。
 
 $$
-attention(Q,K,V) = softmax(qK^T)v
+\text{softmax}(x)_i = \frac{e^{x_i}}{\sum_{j}e^{x_j}}
+$$
+
+这些权重之和为 1。每个权重乘上对应的 Value，再把结果加起来，就回到了上面用水果字典查询的过程。把三个数值 10、5、2 排成列向量 $v$，单个 Query 的输出可以写成
+
+$$
+\operatorname{attention}(q,K,v) = \operatorname{softmax}(qK^T)v
 $$
 
 不过，此时的值还是一个标量，同时，我们此次只查询了一个 Query。我们可以将值转化为维度为 $d_v$ 的向量，同时一次性查询多个 Query，同样将多个 Query 对应的词向量堆叠在一起形成矩阵 Q，得到公式：
@@ -728,13 +740,16 @@ $$
 attention(Q,K,V) = softmax(\frac{QK^T}{\sqrt{d_k}})V
 $$
 
-这也就是注意力机制的核心计算公式了。
+这就是缩放点积注意力。下一节代码中的 `scores` 存放缩放后的注意力分数 $QK^T/\sqrt{d_k}$，`scores.softmax(dim=-1)` 对每一行分别做归一化，得到对应的注意力权重。
 
 ##### 2.1.3 注意力机制的实现
 
 基于上文，我们可以很简单地使用 Pytorch 来实现注意力机制的代码：
 
 ```python
+import math
+import torch
+
 '''注意力计算函数'''
 def attention(query, key, value, dropout=None):
     '''
@@ -768,12 +783,23 @@ def attention(query, key, value, dropout=None):
 
 ​但在 Transformer 的 Encoder 结构中，使用的是 注意力机制的变种 —— 自注意力（self-attention，自注意力）机制。所谓自注意力，即是计算本身序列中每个元素对其他元素的注意力分布，即在计算过程中，Q、K、V 都由同一个输入通过不同的参数矩阵计算得到。在 Encoder 中，Q、K、V 分别是输入对参数矩阵 $W_q、W_k、W_v$ 做积得到，从而拟合输入语句中每一个 token 对其他所有 token 的关系。
 
-通过自注意力机制，我们可以找到一段文本中每一个 token 与其他所有 token 的相关关系大小，从而建模文本之间的依赖关系。​在代码中的实现，self-attention 机制其实是通过给 Q、K、V 的输入传入同一个参数实现的：
+上节的 `attention` 函数直接接收投影后的 Q、K、V。我们用一段包含 3 个 token 的序列来试一试，每个 token 用一个 8 维向量表示。先把同一个输入 `x` 分别送入三个独立的线性层，再把结果传给 `attention`。
 
 ```python
-# attention 为上文定义的注意力计算函数
-attention(x, x, x)
+from torch import nn
+
+x = torch.randn(1, 3, 8)  # (batch_size, seq_len, embedding_dim)
+wq = nn.Linear(8, 8, bias=False)
+wk = nn.Linear(8, 8, bias=False)
+wv = nn.Linear(8, 8, bias=False)
+
+q, k, v = wq(x), wk(x), wv(x)
+output, weights = attention(q, k, v)
+print(output.shape)   # torch.Size([1, 3, 8])
+print(weights.shape)  # torch.Size([1, 3, 3])
 ```
+
+这里 `weights[0, i, j]` 表示第 $i$ 个 token 分配给第 $j$ 个 token 的注意力权重。后面 2.1.6 节的 `MultiHeadAttention` 把这三个线性层放在了模块内部，所以做自注意力时可以直接给该模块传入三次 `x`。
 
 ##### 2.1.5 掩码自注意力
 
@@ -833,7 +859,7 @@ scores = F.softmax(scores.float(), dim=-1).type_as(xq)
 在原论文中，作者也通过实验证实，多头注意力计算中，每个不同的注意力头能够拟合语句中的不同信息，如图2.4所示：
 
 
-![图2.4 多头注意力机制](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/2-figures/1-3.jpeg)
+![图2.4 多头注意力机制](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/1-3.jpeg)
 图2.4 多头注意力机制
 
 
@@ -849,13 +875,34 @@ $$
 
 其最直观的代码实现并不复杂，即 n 个头就有 n 组3个参数矩阵，每一组进行同样的注意力计算，但由于是不同的参数矩阵从而通过反向传播实现了不同的注意力结果，然后将 n 个结果拼接起来输出即可。
 
-但上述实现时空复杂度均较高，我们可以通过矩阵运算巧妙地实现并行的多头计算，其核心逻辑在于使用三个组合矩阵来代替了n个参数矩阵的组合，也就是矩阵内积再拼接其实等同于拼接矩阵再内积。具体实现可以参考下列代码：
+但上述实现时空复杂度均较高，我们可以通过矩阵运算巧妙地实现并行的多头计算。其核心思路是：多头注意力本可以为每个头分别定义一组 $n_{embd}\times d_{head}$ 的投影矩阵，再将各头结果拼接。设输入向量为 $x$，第 $i$ 个头的权重为 $W_i$，其中 $h$ 为头数，$d_{head}=d_{model}/h$，则根据矩阵乘法的分配律：
+
+$$
+[xW_1, xW_2, \dots, xW_h] = x[W_1 \mid W_2 \mid \dots \mid W_h]
+$$
+
+因此可以把每个头的权重横向拼成一个 $n_{embd}\times d_{model}$ 的大矩阵，只做一次线性变换，再按头数 reshape。具体实现可以参考下列代码：
 
 ```python
-import torch.nn as nn
 import torch
+import math
+from torch import nn
+from dataclasses import dataclass
+import torch.nn.functional as F
 
-'''多头自注意力计算模块'''
+@dataclass
+class ModelArgs:
+    n_embd: int # 嵌入维度
+    n_heads: int # 头数
+    dim: int # 模型维度
+    dropout: float
+    max_seq_len: int
+    vocab_size: int
+    block_size: int
+    n_layer: int
+    bos_token_id: int = 0  # 与词表中的起始符对应
+
+
 class MultiHeadAttention(nn.Module):
 
     def __init__(self, args: ModelArgs, is_causal=False):
@@ -868,14 +915,18 @@ class MultiHeadAttention(nn.Module):
         self.head_dim = args.dim // args.n_heads
         self.n_heads = args.n_heads
 
-        # Wq, Wk, Wv 参数矩阵，每个参数矩阵为 n_embd x dim
-        # 这里通过三个组合矩阵来代替了n个参数矩阵的组合，其逻辑在于矩阵内积再拼接其实等同于拼接矩阵再内积，
-        # 不理解的读者可以自行模拟一下，每一个线性层其实相当于n个参数矩阵的拼接
+        # Wq、Wk、Wv 的权重矩阵形状均为 n_embd x dim。
+        # 多头注意力本可以为每个头分别定义 n_embd x head_dim 的权重矩阵，
+        # 再把各头输出拼接；但由矩阵乘法的分配律：
+        #   [xW_1, xW_2, ..., xW_h] = x[W_1 | W_2 | ... | W_h]
+        # 因此可以把 h 个头的权重横向拼成一个 n_embd x dim 的大矩阵，
+        # 只做一次线性变换，再 reshape 成 h 个头。
+        # 所以这里的每个 Linear 等价于 h 个小权重矩阵的横向拼接。
         self.wq = nn.Linear(args.n_embd, self.n_heads * self.head_dim, bias=False)
         self.wk = nn.Linear(args.n_embd, self.n_heads * self.head_dim, bias=False)
         self.wv = nn.Linear(args.n_embd, self.n_heads * self.head_dim, bias=False)
-        # 输出权重矩阵，维度为 dim x dim（head_dim = dim / n_heads）
-        self.wo = nn.Linear(self.n_heads * self.head_dim, args.dim, bias=False)
+        # 输出权重矩阵，输出与残差流相连，维度需与 n_embd 一致（head_dim = dim / n_heads）
+        self.wo = nn.Linear(self.n_heads * self.head_dim, args.n_embd, bias=False)
         # 注意力的 dropout
         self.attn_dropout = nn.Dropout(args.dropout)
         # 残差连接的 dropout
@@ -892,43 +943,46 @@ class MultiHeadAttention(nn.Module):
 
     def forward(self, q: torch.Tensor, k: torch.Tensor, v: torch.Tensor):
 
-        # 获取批次大小和序列长度，[batch_size, seq_len, dim]
-        bsz, seqlen, _ = q.shape
+        # 交叉注意力中，Q 来自 Decoder，K 和 V 来自 Encoder，长度可以不同。
+        bsz, q_len, _ = q.shape
+        kv_len = k.size(1)
+        if k.size(0) != bsz or v.shape[:2] != k.shape[:2]:
+            raise ValueError("Q、K、V 的批次大小须一致，K 和 V 的序列长度须相同")
 
-        # 计算查询（Q）、键（K）、值（V）,输入通过参数矩阵层，维度为 (B, T, n_embed) x (n_embed, dim) -> (B, T, dim)
+        # 投影保留各自的序列长度 T，Q 的 T 为 q_len，K、V 的 T 为 kv_len。
         xq, xk, xv = self.wq(q), self.wk(k), self.wv(v)
 
         # 将 Q、K、V 拆分成多头，维度为 (B, T, n_head, dim // n_head)，然后交换维度，变成 (B, n_head, T, dim // n_head)
         # 因为在注意力计算中我们是取了后两个维度参与计算
         # 为什么要先按B*T*n_head*C//n_head展开再互换1、2维度而不是直接按注意力输入展开，是因为view的展开方式是直接把输入全部排开，
         # 然后按要求构造，可以发现只有上述操作能够实现我们将每个头对应部分取出来的目标
-        xq = xq.view(bsz, seqlen, self.n_heads, self.head_dim)
-        xk = xk.view(bsz, seqlen, self.n_heads, self.head_dim)
-        xv = xv.view(bsz, seqlen, self.n_heads, self.head_dim)
+        xq = xq.view(bsz, q_len, self.n_heads, self.head_dim)
+        xk = xk.view(bsz, kv_len, self.n_heads, self.head_dim)
+        xv = xv.view(bsz, kv_len, self.n_heads, self.head_dim)
         xq = xq.transpose(1, 2)
         xk = xk.transpose(1, 2)
         xv = xv.transpose(1, 2)
 
         # 注意力计算
-        # 计算 QK^T / sqrt(d_k)，维度为 (B, nh, T, hs) x (B, nh, hs, T) -> (B, nh, T, T)
+        # 每个查询位置都对所有键计算分数，得到 (B, nh, q_len, kv_len)。
         scores = torch.matmul(xq, xk.transpose(2, 3)) / math.sqrt(self.head_dim)
         # 掩码自注意力必须有注意力掩码
         if self.is_causal:
             assert hasattr(self, 'mask')
             # 这里截取到序列长度，因为有些序列可能比 max_seq_len 短
-            scores = scores + self.mask[:, :, :seqlen, :seqlen]
-        # 计算 softmax，维度为 (B, nh, T, T)
+            scores = scores + self.mask[:, :, :q_len, :kv_len]
+        # 沿键所在的最后一维计算 softmax
         scores = F.softmax(scores.float(), dim=-1).type_as(xq)
         # 做 Dropout
         scores = self.attn_dropout(scores)
-        # V * Score，维度为(B, nh, T, T) x (B, nh, T, hs) -> (B, nh, T, hs)
+        # 用注意力权重对 V 加权求和，得到 (B, nh, q_len, hs)。
         output = torch.matmul(scores, xv)
 
         # 恢复时间维度并合并头。
-        # 将多头的结果拼接起来, 先交换维度为 (B, T, n_head, dim // n_head)，再拼接成 (B, T, n_head * dim // n_head)
+        # 将多头的结果拼接成 (B, q_len, dim)，保留查询序列的长度。
         # contiguous 函数用于重新开辟一块新内存存储，因为Pytorch设置先transpose再view会报错，
         # 因为view直接基于底层存储得到，然而transpose并不会改变底层存储，因此需要额外存储
-        output = output.transpose(1, 2).contiguous().view(bsz, seqlen, -1)
+        output = output.transpose(1, 2).contiguous().view(bsz, q_len, -1)
 
         # 最终投影回残差流。
         output = self.wo(output)
@@ -953,7 +1007,7 @@ Seq2Seq，即序列到序列，是一种经典 NLP 任务。具体而言，是�
 Transformer 中的 Encoder，就是用于上述的编码过程；Decoder 则用于上述的解码过程。Transformer 结构，如图2.5所示：
 
 
-![图2.5 编码器-解码器结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/2-figures/2-0.jpg)
+![图2.5 编码器-解码器结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/2-0.jpg)
 图2.5 编码器-解码器结构
 
 
@@ -963,7 +1017,7 @@ Transformer 由 Encoder 和 Decoder 组成，每一个 Encoder（Decoder）又�
 
 ##### 2.2.2 前馈神经网络
 
-前馈神经网络（Feed Forward Neural Network，下简称 FNN），也就是我们在上一节提过的每一层的神经元都和上下两层的每一个神经元完全连接的网络结构。每一个 Encoder Layer 都包含一个上文讲的注意力机制和一个前馈神经网络。前馈神经网络的实现是较为简单的：
+前馈神经网络（Feed Forward Neural Network，下简称 FNN），也就是我们在上一节提过的信息从前一层单向传向后一层的网络结构。在标准全连接结构中，当前层的每个神经元接收上一层所有神经元的输出，并将计算结果传递给下一层的所有神经元。每一个 Encoder Layer 都包含一个上文讲的注意力机制和一个前馈神经网络。前馈神经网络的实现是较为简单的：
 
 ```python
 class MLP(nn.Module):
@@ -993,27 +1047,25 @@ class MLP(nn.Module):
 
 归一化核心是为了让不同层输入的取值范围或者分布能够比较一致。由于深度神经网络中每一层的输入都是上一层的输出，因此多层传递下，对网络中较高的层，之前的所有神经层的参数变化会导致其输入的分布发生较大的改变。也就是说，随着神经网络参数的更新，各层的输出分布是不相同的，且差异会随着网络深度的增大而增大。但是，需要预测的条件分布始终是相同的，从而也就造成了预测的误差。
 
-因此，在深度神经网络中，往往需要归一化操作，将每一层的输入都归一化成标准正态分布。批归一化是指在一个 mini-batch 上进行归一化，相当于对一个 batch 对样本拆分出来一部分，首先计算样本的均值：
+归一化可以帮助我们调整输入的均值和尺度。以训练时的批归一化为例，假设一个 mini-batch 中有 $m$ 个样本，每个样本用一个向量表示。我们先计算第 $j$ 个特征在这 $m$ 个样本上的均值。
 
 $$
 \mu_j = \frac{1}{m}\sum^{m}_{i=1}Z_j^{i}
 $$
 
-其中， $Z_j^{i}$ 是样本 i 在第 j 个维度上的值，m 就是 mini-batch 的大小。
-
-再计算样本的方差：
+其中，$Z_j^i$ 是第 $i$ 个样本在第 $j$ 个维度上的值。接下来计算这个特征的方差。
 
 $$
-\sigma^2 = \frac{1}{m}\sum^{m}_{i=1}(Z_j^i - \mu_j)^2
+\sigma_j^2 = \frac{1}{m}\sum^{m}_{i=1}(Z_j^i - \mu_j)^2
 $$
 
-最后，对每个样本的值减去均值再除以标准差来将这一个 mini-batch 的样本的分布转化为标准正态分布：
+有了均值和方差，我们就可以对每个样本的第 $j$ 个特征做标准化。
 
 $$
-\widetilde{Z_j} = \frac{Z_j - \mu_j}{\sqrt{\sigma^2 + \epsilon}}
+\widetilde{Z}_j^i = \frac{Z_j^i - \mu_j}{\sqrt{\sigma_j^2 + \epsilon}}
 $$
 
-此处加上 $\epsilon$ 这一极小量是为了避免分母为0。
+这里加上一个很小的正数 $\epsilon$ 来避免分母为 0。当方差远大于 $\epsilon$ 时，标准化后的这个特征在当前批次中的均值为 0，方差接近 1。标准化并不能保证数据服从标准正态分布。例如，若一个特征只有两个不同的取值，标准化后它仍然只有两个不同的取值。
 
 但是，批归一化存在一些缺陷，例如：
 
@@ -1022,7 +1074,7 @@ $$
 - 在训练时，Batch Norm 需要保存每个 step 的统计信息（均值和方差）。在测试时，由于变长句子的特性，测试集可能出现比训练集更长的句子，所以对于后面位置的 step，是没有训练的统计量使用的；
 - 应用 Batch Norm，每个 step 都需要去保存和计算 batch 统计量，耗时又耗力
 
-因此，出现了在深度神经网络中更常用、效果更好的层归一化（Layer Norm）。相较于 Batch Norm 在每一层统计所有样本的均值和方差，Layer Norm 在每个样本上计算其所有层的均值和方差，从而使每个样本的分布达到稳定。Layer Norm 的归一化方式其实和 Batch Norm 是完全一样的，只是统计统计量的维度不同。
+Batch Norm 在训练时按特征通道统计 mini-batch 的均值和方差。以 Transformer 的输入形状 `[batch_size, seq_len, hidden_size]` 为例，Layer Norm 独立处理每个样本的每个 token，沿最后一维 `hidden_size` 计算均值和方差。归一化后通常再应用逐特征的可学习缩放和偏置。
 
 基于上述进行归一化的公式，我们可以简单地实现一个 Layer Norm 层：
 
@@ -1037,11 +1089,11 @@ class LayerNorm(nn.Module):
         self.eps = eps
 
     def forward(self, x):
-        # 在统计每个样本所有维度的值，求均值和方差
+        # 对每个 token 沿最后一个特征维度计算均值和方差
         mean = x.mean(-1, keepdim=True) # mean: [bsz, max_len, 1]
-        std = x.std(-1, keepdim=True) # std: [bsz, max_len, 1]
+        variance = x.var(-1, keepdim=True, unbiased=False) # variance: [bsz, max_len, 1]
         # 注意这里也在最后一个维度发生了广播
-        return self.a_2 * (x - mean) / (std + self.eps) + self.b_2
+        return self.a_2 * (x - mean) / torch.sqrt(variance + self.eps) + self.b_2
 ```
 注意，在我们上文实现的 Layer Norm 层中，有两个线性矩阵进行映射。
 
@@ -1077,7 +1129,7 @@ out = h + self.feed_forward.forward(self.fnn_norm(h))
 
 ```python
 class EncoderLayer(nn.Module):
-  '''Encoder层'''
+    '''Encoder层'''
     def __init__(self, args):
         super().__init__()
         # 一个 Layer 中有两个 LayerNorm，分别在 Attention 之前和 MLP 之前
@@ -1085,7 +1137,7 @@ class EncoderLayer(nn.Module):
         # Encoder 不需要掩码，传入 is_causal=False
         self.attention = MultiHeadAttention(args, is_causal=False)
         self.fnn_norm = LayerNorm(args.n_embd)
-        self.feed_forward = MLP(args.dim, args.dim, args.dropout)
+        self.feed_forward = MLP(args.n_embd, args.dim, args.dropout)
 
     def forward(self, x):
         # Layer Norm
@@ -1119,11 +1171,11 @@ class Encoder(nn.Module):
 
 ##### 2.2.6 Decoder
 
-类似的，我们也可以先搭建 Decoder Layer，再将 N 个 Decoder Layer 组装为 Decoder。但是和 Encoder 不同的是，Decoder 由两个注意力层和一个前馈神经网络组成。第一个注意力层是一个掩码自注意力层，即使用 Mask 的注意力计算，保证每一个 token 只能使用该 token 之前的注意力分数；第二个注意力层是一个多头注意力层，该层将使用第一个注意力层的输出作为 query，使用 Encoder 的输出作为 key 和 value，来计算注意力分数。最后，再经过前馈神经网络：
+类似的，我们也可以先搭建 Decoder Layer，再将 N 个 Decoder Layer 组装为 Decoder。但是和 Encoder Layer 不同的是，Decoder Layer 由两个注意力层和一个前馈神经网络组成。第一个注意力层是一个掩码自注意力层，即使用 Mask 的注意力计算，让每个位置只能看到该位置及之前的输入。第二个注意力层是交叉注意力层，使用 Decoder 的隐状态作为 query，使用 Encoder 的输出作为 key 和 value。假设源序列长度为 $S$，Decoder 输入长度为 $T$，每个头的注意力权重矩阵就有 $T$ 行、$S$ 列。每一行表示一个目标位置对各源位置分配的权重，所以两边的长度可以不同。最后，再经过前馈神经网络：
 
 ```python
 class DecoderLayer(nn.Module):
-  '''解码层'''
+    '''解码层'''
     def __init__(self, args):
         super().__init__()
         # 一个 Layer 中有三个 LayerNorm，分别在 Mask Attention 之前、Self Attention 之前和 MLP 之前
@@ -1135,7 +1187,7 @@ class DecoderLayer(nn.Module):
         self.attention = MultiHeadAttention(args, is_causal=False)
         self.ffn_norm = LayerNorm(args.n_embd)
         # 第三个部分是 MLP
-        self.feed_forward = MLP(args.dim, args.dim, args.dropout)
+        self.feed_forward = MLP(args.n_embd, args.dim, args.dropout)
 
     def forward(self, x, enc_out):
         # Layer Norm
@@ -1193,10 +1245,10 @@ output: 2
 
 当然，在实际情况下，tokenizer 的工作会比这更复杂。例如，分词有多种不同的方式，可以切分成词、切分成子词、切分成字符等，而词表大小则往往高达数万数十万。此处我们不赘述 tokenizer 的详细情况，在后文会详细介绍大模型的 tokenizer 是如何运行和训练的。
 
-因此，Embedding 层的输入往往是一个形状为 （batch_size，seq_len，1）的矩阵，第一个维度是一次批处理的数量，第二个维度是自然语言序列的长度，第三个维度则是 token 经过 tokenizer 转化成的 index 值。例如，对上述输入，Embedding 层的输入会是：
+因此，Embedding 层的输入往往是一个形状为 （batch_size，seq_len）的整型索引张量，第一个维度是一次批处理的数量，第二个维度是自然语言序列的长度，每个位置存放 token 经过 tokenizer 转化成的 index。例如，对上述输入，Embedding 层的输入会是：
 
 ```
-[[[0],[1],[2]]]
+[[0, 1, 2]]
 ```
 
 其 batch_size 为1，seq_len 为3，转化出来的 index 如上。
@@ -1341,24 +1393,34 @@ $$
 
 再取 $\theta_i = 10000^{-2i/d}$（该形式可以使得随着|m−n|的增大，⟨pm,pn⟩有着趋于零的趋势，这一点可以通过对位置编码做积分来证明，而 base 取为 10000 是实验结果），就得到了上文的编码方式。
 
-当 $H$ 不是一个单位矩阵时，因为模型的 Embedding 层所形成的 d 维向量之间任意两个维度的相关性比较小，满足一定的解耦性，我们可以将其视作对角矩阵，那么使用上述编码：
+接下来考虑 $\mathcal{H}$ 为对角矩阵的情形。这里沿用上式中先余弦、后正弦的排列顺序。对于偶数维度 $d$，从 0 开始编号，第 $i$ 对维度为 $(2i, 2i+1)$，对应的对角元素记为 $a_i=\mathcal{H}_{2i,2i}$ 和 $b_i=\mathcal{H}_{2i+1,2i+1}$。例如，$d=4$ 时只有 $(0,1)$ 和 $(2,3)$ 两对，所以 $i$ 只取 0 和 1。
 
 $$
-\begin{equation}\boldsymbol{p}_m^{\top} \boldsymbol{\mathcal{H}} \boldsymbol{p}_n=\sum_{i=1}^{d/2} \boldsymbol{\mathcal{H}}_{2i,2i} \cos m\theta_i \cos n\theta_i + \boldsymbol{\mathcal{H}}_{2i+1,2i+1} \sin m\theta_i \sin n\theta_i\end{equation}
+\begin{equation}
+\boldsymbol{p}_m^{\top} \mathcal{H} \boldsymbol{p}_n =
+\sum_{i=0}^{d/2-1} \left[
+a_i \cos(m\theta_i)\cos(n\theta_i) + b_i \sin(m\theta_i)\sin(n\theta_i)
+\right]
+\end{equation}
 $$
 
-通过积化和差：
+对每一对维度分别使用积化和差公式，得到
 
 $$
-\begin{equation}\sum_{i=1}^{d/2} \frac{1}{2}\left(\boldsymbol{\mathcal{H}}_{2i,2i} + \boldsymbol{\mathcal{H}}_{2i+1,2i+1}\right) \cos (m-n)\theta_i + \frac{1}{2}\left(\boldsymbol{\mathcal{H}}_{2i,2i} - \boldsymbol{\mathcal{H}}_{2i+1,2i+1}\right) \cos (m+n)\theta_i \end{equation}
+\begin{equation}
+\boldsymbol{p}_m^{\top} \mathcal{H} \boldsymbol{p}_n =
+\sum_{i=0}^{d/2-1} \left[
+\frac{a_i+b_i}{2}\cos((m-n)\theta_i) + \frac{a_i-b_i}{2}\cos((m+n)\theta_i)
+\right]
+\end{equation}
 $$
 
-说明该编码仍然可以表示相对位置。
+第一项包含相对位置 $m-n$，第二项还依赖于 $m+n$。当每一对维度的权重都满足 $a_i=b_i$ 时，第二项消失，结果就只与相对位置有关。
 
 上述​编码结果，如图2.6所示：
 
 
-![图2.6 编码结果](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/2-figures/3-0.png)
+![图2.6 编码结果](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/3-0.png)
 图2.6 编码结果
 
 
@@ -1372,8 +1434,6 @@ class PositionalEncoding(nn.Module):
 
     def __init__(self, args):
         super(PositionalEncoding, self).__init__()
-        # Dropout 层
-        # self.dropout = nn.Dropout(p=args.dropout)
 
         # block size 是序列的最大长度
         pe = torch.zeros(args.block_size, args.n_embd)
@@ -1396,22 +1456,36 @@ class PositionalEncoding(nn.Module):
 
 ##### 2.3.3 一个完整的 Transformer
 
-上述所有组件，再按照下图的 Tranfromer 结构拼接起来就是一个完整的 Transformer 模型了，如图2.7所示：
+上述所有组件，按照图2.7所示的 Transformer 结构拼接起来就是一个完整的 Transformer 模型了：
 
 
-![图2.7 Transformer 模型结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/2-figures/3-1.png)
-图2.7 Transformer 模型结构
+![Post-Norm Transformer 模型结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/3-1.png)
+图2.7 Post-Norm Transformer 模型结构
 
 
-但需要注意的是，上图是原论文《Attention is all you need》配图，LayerNorm 层放在了 Attention 层后面，也就是“Post-Norm”结构，但在其发布的源代码中，LayerNorm 层是放在 Attention 层前面的，也就是“Pre Norm”结构。考虑到目前 LLM 一般采用“Pre-Norm”结构（可以使 loss 更稳定），本文在实现时采用“Pre-Norm”结构。
+但需要注意的是，图2.7是原论文《Attention is all you need》的配图，LayerNorm 层放在了 Attention 层后面，也就是“Post-Norm”结构；而在其发布的源代码中，LayerNorm 层是放在 Attention 层前面的，也就是“Pre-Norm”结构。考虑到目前 LLM 一般采用“Pre-Norm”结构（可以使 loss 更稳定），本文在实现时也采用“Pre-Norm”结构。为了更直观地对比两种结构，图2.8给出了对应的 Pre-Norm Transformer 示意图：
 
-如图，经过 tokenizer 映射后的输出先经过 Embedding 层和 Positional Embedding 层编码，然后进入上一节讲过的 N 个 Encoder 和 N 个 Decoder（在 Transformer 原模型中，N 取为6），最后经过一个线性层和一个 Softmax 层就得到了最终输出。
+
+![Pre-Norm Transformer 模型结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/2-figures/3-2.png)
+图2.8 Pre-Norm Transformer 模型结构（⊕ 表示残差相加）
+
+
+用一个英译中任务来理解图2.8，假设要把 “Thank you very much” 翻译成“非常感谢你”。Encoder 读入完整的英文源序列。Decoder 通过交叉注意力读取 Encoder 的输出，同时根据已经读到的中文前缀预测下一个词。
+
+训练时，我们把目标序列右移一位作为 Decoder 的输入，这就是图中的 Outputs (shifted right)。用 `<bos>` 表示起始符，`<eos>` 表示结束符，四个预测位置的对应关系如下。
+
+| 位置 | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| Decoder 输入 | `<bos>` | 非常 | 感谢 | 你 |
+| 预测标签 | 非常 | 感谢 | 你 | `<eos>` |
+
+例如，第 2 个位置应该预测“感谢”。由于因果掩码的限制，这个位置只能看到 `<bos>` 和“非常”。右移和掩码配合使用，就能在一次前向计算中同时训练这四个位置。
 
 基于之前所实现过的组件，我们实现完整的 Transformer 模型：
 
 ```python
 class Transformer(nn.Module):
-   '''整体模型'''
+    '''整体模型'''
     def __init__(self, args):
         super().__init__()
         # 必须输入词表大小和 block size
@@ -1453,53 +1527,78 @@ class Transformer(nn.Module):
         elif isinstance(module, nn.Embedding):
             torch.nn.init.normal_(module.weight, mean=0.0, std=0.02)
 
-    '''前向计算函数'''
-    def forward(self, idx, targets=None):
-        # 输入为 idx，维度为 (batch size, sequence length, 1)；targets 为目标序列，用于计算 loss
-        device = idx.device
-        b, t = idx.size()
-        assert t <= self.args.block_size, f"不能计算该序列，该序列长度为 {t}, 最大序列长度只有 {self.args.block_size}"
+    def _embed(self, ids):
+        # 对词嵌入与位置编码相加后的结果应用 Dropout
+        return self.transformer.drop(self.transformer.wpe(self.transformer.wte(ids)))
 
-        # 通过 self.transformer
-        # 首先将输入 idx 通过 Embedding 层，得到维度为 (batch size, sequence length, n_embd)
-        print("idx",idx.size())
-        # 通过 Embedding 层
-        tok_emb = self.transformer.wte(idx)
-        print("tok_emb",tok_emb.size())
-        # 然后通过位置编码
-        pos_emb = self.transformer.wpe(tok_emb)
-        # 再进行 Dropout
-        x = self.transformer.drop(pos_emb)
-        # 然后通过 Encoder
-        print("x after wpe:",x.size())
-        enc_out = self.transformer.encoder(x)
-        print("enc_out:",enc_out.size())
-        # 再通过 Decoder
-        x = self.transformer.decoder(x, enc_out)
-        print("x after decoder:",x.size())
+    def forward(self, idx, targets=None, *, decoder_input_ids=None):
+        """idx 是源序列，targets 是预测标签，decoder_input_ids 是目标前缀。"""
+        if idx.ndim != 2 or not 0 < idx.size(1) <= self.args.block_size:
+            raise ValueError("源序列形状应为 (B, S)，且 1 <= S <= block_size")
+        if targets is not None and (targets.ndim != 2 or targets.size(0) != idx.size(0)):
+            raise ValueError("targets 应为与源序列批次大小相同的二维张量")
+
+        if decoder_input_ids is None:
+            # 推理从起始符开始。训练时将标签右移一位，避免模型看到要预测的词。
+            bos = idx.new_full((idx.size(0), 1), self.args.bos_token_id)
+            decoder_input_ids = bos
+            if targets is not None:
+                # -1 只用于忽略损失，不能作为词表索引。
+                prefix = targets[:, :-1]
+                prefix = prefix.masked_fill(prefix == -1, self.args.bos_token_id)
+                decoder_input_ids = torch.cat([bos, prefix], dim=1)
+
+        if decoder_input_ids.ndim != 2 or decoder_input_ids.size(0) != idx.size(0):
+            raise ValueError("Decoder 输入应为与源序列批次大小相同的二维张量")
+        if not 0 < decoder_input_ids.size(1) <= min(self.args.block_size, self.args.max_seq_len):
+            raise ValueError("Decoder 输入不能为空，且不能超过位置编码或因果掩码的长度")
+        if targets is not None and targets.shape != decoder_input_ids.shape:
+            raise ValueError("targets 与 Decoder 输入必须逐位置对齐")
+
+        # 两个序列共享嵌入层，各自从位置 0 开始编码。
+        enc_out = self.transformer.encoder(self._embed(idx))
+        x = self.transformer.decoder(self._embed(decoder_input_ids), enc_out)
 
         if targets is not None:
             # 训练阶段，如果我们给了 targets，就计算 loss
-            # 先通过最后的 Linear 层，得到维度为 (batch size, sequence length, vocab size)
+            # 每个 Decoder 位置预测一个词，输出形状为 (B, T, vocab_size)
             logits = self.lm_head(x)
             # 再跟 targets 计算交叉熵
-            loss = F.cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1), ignore_index=-1)
+            loss = F.cross_entropy(logits.reshape(-1, logits.size(-1)), targets.reshape(-1), ignore_index=-1)
         else:
             # 推理阶段，我们只需要 logits，loss 为 None
             # 取 -1 是只取序列中的最后一个作为输出
-            logits = self.lm_head(x[:, [-1], :]) # note: using list [-1] to preserve the time dim
+            logits = self.lm_head(x[:, [-1], :])  # note: using list [-1] to preserve the time dim
             loss = None
 
         return logits, loss
 ```
 
-注意，上述代码除去搭建了整个 Transformer 结构外，我们还额外实现了三个函数：
+这里的 `get_num_params` 用于统计参数量，`_init_weights` 用于初始化权重。Encoder 和 Decoder 共用词表，分别调用 `_embed` 加入各自的位置编码。下面用一个小词表运行前面的翻译示例。配套的 [transformer.py](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter2/code/transformer.py) 只需安装 PyTorch 即可离线运行。
 
-- get_num_params：用于统计模型的参数量
-- _init_weights：用于对模型所有参数进行随机初始化
-- forward：前向计算函数
+```python
+# 用一个小词表演示英译中的输入和输出，无需下载分词器或补齐长度。
+vocab = ["<bos>", "<eos>", "Thank", "you", "very", "much", "非常", "感谢", "你"]
+args = ModelArgs(n_embd=16, n_heads=2, dim=16, dropout=0.1, max_seq_len=8,
+                 vocab_size=len(vocab), block_size=8, n_layer=2, bos_token_id=0)
+model = Transformer(args)
+src = torch.tensor([[2, 3, 4, 5, 1]])   # Thank you very much <eos>
+tgt = torch.tensor([[0, 6, 7, 8, 1]])   # <bos> 非常 感谢 你 <eos>
+decoder_input_ids = tgt[:, :-1]
+targets = tgt[:, 1:]
+logits, loss = model(src, targets, decoder_input_ids=decoder_input_ids)
+print("训练时各位置的 logits 形状", logits.shape, "交叉熵", loss.item())
 
-另外，在前向计算函数中，我们对模型使用 pytorch 的交叉熵函数来计算损失，对于不同的损失函数，读者可以查阅 Pytorch 的官方文档，此处就不再赘述了。
+# 模型尚未训练，这里只演示给定前缀后如何预测下一个词。
+model.eval()
+with torch.no_grad():
+    next_logits, _ = model(src, decoder_input_ids=tgt[:, :2])  # <bos> 非常
+    print("下一词的 logits 形状", next_logits.shape)
+```
+
+源序列有 5 个 token，Decoder 输入有 4 个 token，词表大小为 9。因此训练时的 logits 形状为 `(1, 4, 9)`。每个位置的 logits 都与对应的标签计算交叉熵。也可以直接调用 `model(src, targets)`，模型会在标签前加上 `bos_token_id` 并去掉最后一个标签，得到同样的 Decoder 输入。若标签中的 `-1` 表示忽略损失，自动右移时会用起始符替代它。若要保留这些位置的原词作为上下文，请显式传入 `decoder_input_ids`。
+
+推理时，`model(src)` 从起始符开始预测第一个词。把已经生成的前缀通过 `decoder_input_ids` 传入，就可以继续预测下一个词。此时只返回最后一个位置的 logits，形状为 `(1, 1, 9)`，损失为 `None`。示例使用随机初始化的权重，只演示计算过程。
 
 经过上述步骤，我们就可以从零“手搓”一个完整的、可计算的 Transformer 模型。限于本书主要聚焦在 LLM，在本章，我们就不再详细讲述如何训练 Transformer 模型了；在后文中，我们将类似地从零“手搓”一个 LLaMA 模型，并手把手带大家训练一个属于自己的 Tiny LLaMA。
 
@@ -1537,7 +1636,7 @@ BERT 是一个统一了多种思想的预训练模型。其所沿承的核心思
 BERT 的模型架构是取了 Transformer 的 Encoder 部分堆叠而成，其主要结构如图3.1所示：
 
 
-![图3.1 BERT 模型结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/1-0.png)
+![图3.1 BERT 模型结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/1-0.png)
 图3.1 BERT 模型结构
 
 
@@ -1546,7 +1645,7 @@ BERT 是针对于 NLU 任务打造的预训练模型，其输入一般是文本�
 模型整体既是由 Embedding、Encoder 加上 prediction_heads 组成：
 
 
-![图3.2 BERT 模型简略结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/1-1.png)
+![图3.2 BERT 模型简略结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/1-1.png)
 图3.2 BERT 模型简略结构
 
 
@@ -1558,21 +1657,21 @@ BERT 是针对于 NLU 任务打造的预训练模型，其输入一般是文本�
 prediction_heads 其实就是线性层加上激活函数，一般而言，最后一个线性层的输出维度和任务的类别数相等，如图3.3所示：
 
 
-![图3.3 prediction_heads 结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/1-5.png)
+![图3.3 prediction_heads 结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/1-5.png)
 图3.3 prediction_heads 结构
 
 
 而每一层 Encoder Layer 都是和 Transformer 中的 Encoder Layer 结构类似的层，如图3.4所示：
 
 
-![图3.4 Encoder Layer 结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/1-2.png)
+![图3.4 Encoder Layer 结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/1-2.png)
 图3.4 Encoder Layer 结构
 
 
 如图3.5所示，已经通过 Embedding 层映射的 hidden_states 进入核心的 attention 机制，然后通过残差连接的机制和原输入相加，再经过一层 Intermediate 层得到最终输出。Intermediate 层是 BERT 的特殊称呼，其实就是一个线性层加上激活函数：
 
 
-![图3.5 Intermediate 结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/1-3.png)
+![图3.5 Intermediate 结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/1-3.png)
 图3.5 Intermediate 结构
 
 
@@ -1582,16 +1681,18 @@ $$GELU(x) = 0.5x(1 + tanh(\sqrt{\frac{2}{\pi}})(x + 0.044715x^3))$$
 
 GELU 的核心思路为将随机正则的思想引入激活函数，通过输入自身的概率分布，来决定抛弃还是保留自身的神经元。关于 GELU 的原理与核心思路，此处不再赘述，有兴趣的读者可以自行学习。
 
-BERT 的 注意力机制和 Transformer 中 Encoder 的 自注意力机制几乎完全一致，但是 BERT 将相对位置编码融合在了注意力机制中，将相对位置编码同样视为可训练的权重参数，如图3.6所示：
+原始 BERT 和第二章介绍的 Transformer 都在输入端加入绝对位置信息。第二章的示例用正弦、余弦函数计算位置编码，BERT 则为每个位置学习一个向量。例如，同一个 token 出现在句子的不同位置时，查到的词嵌入相同，位置嵌入却不同。BERT 将词嵌入、句段嵌入和位置嵌入相加，再经过 LayerNorm 和 Dropout，送入 Encoder。
+
+有些 BERT 变体会在自注意力计算中引入两个 token 的相对位置信息，如图3.6所示：
 
 
-![图3.6 BERT 注意力机制结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/1-4.png)
-图3.6 BERT 注意力机制结构
+![在计算 Q 和 K 的点积之后、Softmax 之前加入相对位置信息](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/1-4.png)
+图3.6 引入相对位置信息的自注意力变体
 
 
-如图，BERT 的注意力计算过程和 Transformer 的唯一差异在于，在完成注意力分数的计算之后，先通过 Position Embedding 层来融入相对位置信息。这里的 Position Embedding 层，其实就是一层线性矩阵。通过可训练的参数来拟合相对位置，相对而言比 Transformer 使用的绝对位置编码 Sinusoidal 能够拟合更丰富的相对位置信息，但是，这样也增加了不少模型参数，同时完全无法处理超过模型训练长度的输入（例如，对 BERT 而言能处理的最大上下文长度是 512 个 token）。
+注意图中 Position Embedding 所在的位置。模型先计算 $QK^T$，再根据每对 token 的相对位置调整对应的注意力分数，最后通过 Softmax 得到注意力权重。
 
-注：原始 BERT（即论文提出）使用和 Transformer 一致的绝对位置编码，后续改进（包括 BERT 的各种变体）使用了上述相对位置编码，为帮助读者了解更全面的模型结构设计，此处选择了改进版 BERT。
+第五章会介绍另一种常见的做法，即旋转位置编码（RoPE）。它在计算 $QK^T$ 之前，先根据每个 token 的位置旋转对应的 Query 和 Key 向量，使两者的点积能够反映相对位置。
 
 可以看出，BERT 的模型架构既是建立在 Transformer 的 Encoder 之上的，这也是为什么说 BERT 沿承了 Transformer 的思想。
 
@@ -1675,13 +1776,13 @@ RoBERTa 使用了更大量的无监督语料进行预训练，除去 BERT 所使
 
 当然，更大的预训练数据、更长的序列长度和更多的训练 Epoch，需要预训练阶段更多的算力资源。训练一个 RoBERTa，Meta 使用了 1024 块 V100（32GB 显存）训练了一天。
 
-###### （3）优化三：更大的 bpe 词表
+###### （3）优化三：采用更大的字节级 BPE 词表
 
-与 BERT 使用的 WordPiece 算法不同，RoBERTa 使用了 BPE 作为 Tokenizer 的编码策略。BPE，即 Byte Pair Encoding，字节对编码，是指以子词对作为分词的单位。例如，对“Hello World”这句话，可能会切分为“Hel，lo，Wor，ld”四个子词对。而对于以字为基本单位的中文，一般会按照字节编码进行切分。例如，在 UTF-8 编码中，“我”会被编码为“E68891”，那么在 BPE 中可能就会切分成“E68”，“891”两个字词对。
+原版英文 BERT 使用 WordPiece 分词，词表大小约为 30K。RoBERTa 改用字节级 BPE（Byte Pair Encoding，字节对编码），词表大小约为 50K。
 
-一般来说，BPE 编码的词典越大，编码效果越好。当然，由于 Embedding 层就是把 token 从词典空间映射到隐藏空间（也就是说 Embedding 的形状为 (vocab_size, hidden_size)，越大的词表也会带来模型参数的增加。
+字节级 BPE 从单个字节开始，训练词表时反复将语料中出现频率最高的相邻符号对合并成一个新符号。例如，“我”在 UTF-8 编码中占三个字节，分别是 `E6`、`88` 和 `91`。分词时，这三个字节能否合并为一个 token，取决于训练时学到的合并规则。
 
-BERT 原始的 BPE 词表大小为 30K，RoBERTa 选择了 50K 大小的词表来优化模型的编码能力。
+更大的词表可以容纳更多常见的字节组合，有时能用更少的 token 表示同一段文本。不过，Embedding 层的权重矩阵形状为 `(vocab_size, hidden_size)`，在隐藏层维度相同的情况下，词表越大，这一层的参数量也越大。
 
 通过上述三个部分的优化，RoBERTa 成功地在 BERT 架构的基础上刷新了多个下游任务的 SOTA，也一度成为 BERT 系模型最热门的预训练模型。同时，RoBERTa 的成功也证明了更大的预训练数据、更大的预训练步长的重要意义，这也是 LLM 诞生的基础之一。
 
@@ -1746,30 +1847,30 @@ T5 的大一统思想将不同的 NLP 任务如文本分类、问答、翻译等
 BERT 采用了 Encoder-Only 结构，只包含编码器部分；而 GPT 采用了 Decoder-Only 结构，只包含解码器部分。T5 则采用了 Encoder-Decoder 结构，其中编码器和解码器都是基于 Transformer 架构设计。编码器用于处理输入文本，解码器用于生成输出文本。编码器和解码器之间通过注意力机制进行信息交互，从而实现输入文本到输出文本的转换。其主要结构如图3.7所示：
 
 
-![图3.7 T5 模型详细结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/2-1.png)
+![图3.7 T5 模型详细结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/2-1.png)
 图3.7 T5 模型详细结构
 
 
 如图3.8所示，从整体来看 T5 的模型结构包括 Tokenizer 部分和 Transformer 部分。Tokenizer 部分主要负责将输入文本转换为模型可接受的输入格式，包括分词、编码等操作。Transformer 部分又分为 EncoderLayers 和 DecoderLayers 两部分，他们分别由一个个小的 Block组成，每个 Block 包含了多头注意力机制、前馈神经网络和 Norm 层。Block 的设计可以使模型更加灵活，像乐高一样可以根据任务的复杂程度和数据集的大小来调整 Block 的数量和层数。
 
 
-![图3.8 T5 模型整体结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/2-2.png)
+![图3.8 T5 模型整体结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/2-2.png)
 图3.8 T5 模型整体结构
 
 
 T5 模型的 Encoder 和 Decoder 部分都是基于 Transformer 架构设计的，主要包括 Self-Attention 和前馈神经网络两种结构。Self-Attention 用于捕捉输入序列中的全局依赖关系，前馈神经网络用于处理特征的非线性变换。
 
-和 Encoder 不一样的是，在 Decoder 中还包含了 Encoder-Decoder Attention 结构，用于捕捉输入和输出序列之间的依赖关系。这两种 Attention 结构几乎完全一致，只有在位置编码和 Mask 机制上有所不同。如图3.9所示，Encoder 和 Decoder 的结构如下：
+如图3.9所示，Decoder 中还包含了 Encoder-Decoder Attention 结构，用于捕捉输入和输出序列之间的依赖关系。在这一层中，Query 来自 Decoder，Key 和 Value 则来自 Encoder 的输出。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/2-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/2-3.png)
 图3.9 Encoder 和 Decoder
 
 
-T5 的 Self-Attention 机制和 BERT 的 Attention 机制是一样的，都是基于 Self-Attention 机制设计的。Self-Attention 机制是一种全局依赖关系建模方法，通过计算 Query、Key 和 Value 之间的相似度来捕捉输入序列中的全局依赖关系。Encoder-Decoder Attention 仅仅在位置编码和 Mask 机制上有所不同，主要是为了区分输入和输出序列。如图3.10所示，Self-Attention 结构如下：
+在 Self-Attention 中，Query、Key 和 Value 来自同一个序列。对照图3.6和图3.10可以看到，T5 也在 Softmax 之前引入相对位置信息。具体来说，T5 根据两个 token 的相对位置查到一个可学习的偏置（图中的 position_bias），将它加到对应的注意力分数上，再通过 Softmax 得到权重，对 Value 加权求和。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/2-4.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/2-4.png)
 图3.10 Self-Attention 结构
 
 
@@ -1814,7 +1915,7 @@ T5通过大规模的文本数据进行预训练，然后在具体任务上进行
 我们可以通过图3.11，更加直观地理解 T5 的大一统思想：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/2-0.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/2-0.png)
 图3.11 T5 的大一统思想
 
 
@@ -1839,13 +1940,13 @@ GPT，即 Generative Pre-Training Language Model，是由 OpenAI 团队于 2018�
 ###### （1） 模型架构——Decoder Only
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/3-0.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/3-0.png)
 图3.12 GPT 模型结构
 
 
 如图3.12可以看到，GPT 的整体结构和 BERT 是有一些类似的，只是相较于 BERT 的 Encoder，选择使用了 Decoder 来进行模型结构的堆叠。由于 Decoder-Only 结构也天生适用于文本生成任务，所以相较于更贴合 NLU 任务设计的 BERT，GPT 和 T5 的模型设计更契合于 NLG 任务和 Seq2Seq 任务。同样，对于一个自然语言文本的输入，先通过 tokenizer 进行分词并转化为对应词典序号的 input_ids。
 
-输入的 input_ids 首先通过 Embedding 层，再经过 Positional Embedding 进行位置编码。不同于 BERT 选择了可训练的全连接层作为位置编码，GPT 沿用了 Transformer 的经典 Sinusoidal 位置编码，即通过三角函数进行绝对位置编码，此处就不再赘述，感兴趣的读者可以参考第二章 Transformer 模型细节的解析。
+GPT-1 和 GPT-2 与原始 BERT 一样，使用可学习的绝对位置嵌入。模型根据 input_ids 查到每个 token 的词嵌入，再加上它在序列中对应的位置嵌入，得到解码器的输入。
 
 通过 Embedding 层和 Positional Embedding 层编码成 hidden_states 之后，就可以进入到解码器（Decoder），第一代 GPT 模型和原始 Transformer 模型类似，选择了 12层解码器层，但是在解码器层的内部，相较于 Transformer 原始 Decoder 层的双注意力层设计，GPT 的 Decoder 层反而更像 Encoder 层一点。由于不再有 Encoder 的编码输入，Decoder 层仅保留了一个带掩码的注意力层，并且将 LayerNorm 层从 Transformer 的注意力层之后提到了注意力层之前。hidden_states 输入 Decoder 层之后，会先进行 LayerNorm，再进行掩码注意力计算，然后经过残差连接和再一次 LayerNorm 进入到 MLP 中并得到最后输出。
 
@@ -1910,7 +2011,7 @@ LLaMA模型是由Meta（前Facebook）开发的一系列大型预训练语言模
 与GPT系列模型一样，LLaMA模型也是基于Decoder-Only架构的预训练语言模型。LLaMA模型的整体结构与GPT系列模型类似，只是在模型规模和预训练数据集上有所不同。如图3.13是LLaMA模型的架构示意图：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/3-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/3-1.png)
 图3.13 LLaMA-3 模型结构
 
 
@@ -1976,8 +2077,8 @@ GLM 通过优化一个自回归空白填充任务来实现 MLM 与 CLM 思想的
 通过将 MLM 与 CLM 思想相结合，既适配逐个 token 生成的生成类任务，也迫使模型从前后两个方向学习输入文本的隐含关系从而适配了理解类任务。使用 GLM 预训练任务产出的 GLM 模型，在一定程度上展现了其超出同体量 BERT 系模型的优越性能：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/3-2.png)
-图3.14 alt text
+![SuperGLUE 开发集各任务得分和平均分，其中 GLM Base 和 BERT Base 的平均分分别为 70.7 和 66.1](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/3-2.png)
+图3.14 GLM 与其他预训练模型在 SuperGLUE 开发集上的得分对比
 
 
 不过，GLM 预训练任务更多的优势还是展现在预训练模型时代，迈入 LLM 时代后，针对于超大规模、体量的预训练，CLM 展现出远超 MLM 的优势。通过将模型体量加大、预训练规模扩大，CLM 预训练得到的生成模型在文本理解上也能具有超出 MLM 训练的理解模型的能力，因此，ChatGLM 系列模型也仅在第一代模型使用了 GLM 的预训练思想，从 ChatGLM2 开始，还是回归了传统的 CLM 建模。虽然从 LLM 的整体发展路径来看，GLM 预训练任务似乎是一个失败的尝试，但通过精巧的设计将 CLM 与 MLM 融合，并第一时间产出了中文开源的原生 LLM，其思路仍然存在较大的借鉴意义。
@@ -1995,8 +2096,8 @@ ChatGLM3-6B 发布于 23年 10月，相对于二代在语义、数学、推理�
 图3.15展示了 GLM 系列模型在基准集上的表现演进：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/3-figures/3-3.png)
-图3.15 alt text
+![ChatGLM-6B、ChatGLM2-6B、ChatGLM3-6B-Base 和 GLM-4-9B 在 MMLU、C-Eval 等基准上的得分](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/3-figures/3-3.png)
+图3.15 GLM 系列模型在中英文基准上的得分对比
 
 
 **参考资料**
@@ -2119,7 +2220,7 @@ LLM 的强大能力也为其带来了跨模态的强大表现。随着 LLM 的�
 在上一节，我们分析了 LLM 的定义及其特有的强大能力，通过更大规模的参数和海量的训练语料获得远超传统预训练模型的涌现能力，展现出强大的上下文学习、指令遵循及逐步推理能力，带来 NLP 领域的全新变革。那么，通过什么样的步骤，我们才可以训练出一个具有涌现能力的 LLM 呢？训练一个 LLM，与训练传统的预训练模型，又有什么区别？
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/4-figures/2-0.jpg)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/4-figures/2-0.jpg)
 图4.1 训练 LLM 的三个阶段
 
 
@@ -2144,15 +2245,19 @@ LLaMA-7B|32|4096|32|7B|1T
 GPT-3|96|12288|96|175B|300B
 
 
-更重要的是，LLM 往往需要使用更大规模的预训练语料。根据由 OpenAI 提出的 Scaling Law：C ~ 6ND，其中 C 为计算量，N 为模型参数，D 为训练的 token 数，可以实验得出训练 token 数应该是模型参数的 1.7倍，也就是说 175B 的 GPT-3，需要使用 300B token 进行预训练。而 LLaMA 更是进一步提出，使用 20倍 token 来训练模型能达到效果最优，因此 175B 的 GPT-3，可以使用3.5T token 数据预训练达到最优性能。
+上表中，GPT-3 的参数量为 175B，预训练使用了 300B 个 token。用这次训练的 token 数除以参数量，得到 $300/175 \approx 1.7$，也就是平均每个参数对应约 1.7 个训练 token。这个比值来自 [GPT-3 论文](https://arxiv.org/abs/2005.14165)报告的训练配置。
+
+对于稠密 Transformer，可以用 $C \approx 6ND$ 粗略估算训练所需的浮点运算次数。其中 $N$ 表示非嵌入层参数量，$D$ 表示训练 token 数，系数 6 近似计入了前向和反向传播的开销 [3]。在计算预算 $C$ 固定时，把参数量翻倍，可用的训练 token 数就大约减半。这个公式约束的是乘积 $ND$，仅凭它无法确定哪个比例 $D/N$ 能让模型的损失最低。
+
+要回答这个问题，需要在相近的计算预算下比较不同的模型大小和训练数据量。例如，[Chinchilla 研究](https://arxiv.org/abs/2203.15556) [4] 用约 1.4T 个 token 训练了一个 70B 参数的模型，平均每个参数对应约 20 个 token。这个经验比例与研究所用的数据和训练设置有关。
 
 如此庞大的模型参数和预训练数据，使得预训练一个 LLM 所需要的算力资源极其庞大。事实上，哪怕是预训练一个 1B 的大模型，也至少需要多卡分布式 GPU 集群，通过分布式框架对模型参数、训练的中间参数和训练数据进行切分，才能通过以天为单位的长时间训练来完成。一般来说，百亿级 LLM 需要 1024张 A100 训练一个多月，而十亿级 LLM 一般也需要 256张 A100 训练两、三天，计算资源消耗非常高。
 
 也正因如此，分布式训练框架也成为 LLM 训练必不可少的组成部分。分布式训练框架的核心思路是数据并行和模型并行。所谓数据并行，是指训练模型的尺寸可以被单个 GPU 内存容纳，但是由于增大训练的 batch_size 会增大显存开销，无法使用较大的 batch_size 进行训练；同时，训练数据量非常大，使用单张 GPU 训练时长难以接受。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/4-figures/2-1.jpg)
-图4.2 模型、数据并行
+![两个 GPU 各保存完整的三层模型，分别处理不同的数据](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/4-figures/2-1.jpg)
+图4.2 数据并行
 
 
 因此，如图4.2所示可以让模型实例在不同 GPU 和不同批数据上运行，每一次前向传递完成之后，收集所有实例的梯度并计算梯度更新，更新模型参数之后再传递到所有实例。也就是在数据并行的情况下，每张 GPU 上的模型参数是保持一致的，训练的总批次大小等于每张卡上的批次大小之和。
@@ -2160,7 +2265,7 @@ GPT-3|96|12288|96|175B|300B
 但是，当 LLM 扩大到上百亿参数，单张 GPU 内存往往就无法存放完整的模型参数。如图4.3所示，在这种情况下，可以将模型拆分到多个 GPU 上，每个 GPU 上存放不同的层或不同的部分，从而实现模型并行。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/4-figures/2-2.jpg)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/4-figures/2-2.jpg)
 图4.3 模型并行
 
 
@@ -2320,7 +2425,7 @@ RLHF，全称是 Reinforcement Learning from Human Feedback，即人类反馈强
 如图4.4所示，ChatGPT 在技术报告中将对齐分成三个阶段，后面两个阶段训练 RM 和 PPO 训练，就是 RLHF 的步骤：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/4-figures/2-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/4-figures/2-3.png)
 图4.4 ChatGPT 训练三个的阶段
 
 
@@ -2354,7 +2459,7 @@ RM，Reward Model，即奖励模型。RM 是用于拟合人类偏好，来给 LL
 在具体 PPO 训练过程中，会存在四个模型。如图4.5所示，两个 LLM 和两个 RM。两个 LLM 分别是进行微调、参数更新的 actor model 和不进行参数更新的 ref model，均是从 SFT 之后的 LLM 初始化的。两个 RM 分别是进行参数更新的 critic model 和不进行参数更新的 reward model，均是从上一步训练的 RM 初始化的。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/4-figures/2-4.jpg)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/4-figures/2-4.jpg)
 图4.5 PPO 训练流程
 
 
@@ -2402,7 +2507,7 @@ Meta（原Facebook）于2023年2月发布第一款基于Transformer结构的大�
 LLaMA2 模型结构如下图5.1所示：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/5-images/LLama2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/5-images/LLama2.png)
 图 5.1 LLaMA2结构
 
 
@@ -2446,7 +2551,18 @@ class ModelConfig(PretrainedConfig):
         super().__init__(**kwargs)
 ```
 
-> 在以下代码中出现 `args` 时，即默认为以上 `ModelConfig` 参数配置。
+接下来先把后续各小节都会用到的依赖和 `args` 实例化好。后面的 `RMSNorm`、`apply_rotary_emb`、`Attention`、`MLP` 会用到 `nn`、`F`、`Tuple` 和 `args.dim`；只复制后面某一段、不跑这一步，会直接 `NameError`。
+
+```python
+import math
+from typing import Optional, Tuple
+
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+args = ModelConfig()
+```
 
 我们来看一下其中的一些超参数的含义，比如`dim`是模型维度，`n_layers`是Transformer的层数，`n_heads`是注意力机制的头数，`vocab_size`是词汇表大小，`max_seq_len`是输入的最大序列长度等等。上面的代码中也对每一个参数做了详细的注释，在后面的代码中我们会根据这些超参数来构建我们的模型。
 
@@ -2509,7 +2625,7 @@ torch.Size([1, 50, 768])
 在 LLaMA2 模型中，虽然只有 LLaMA2-70B模型使用了分组查询注意力机制（Grouped-Query Attention，GQA），但我们依然选择使用 GQA 来构建我们的 LLaMA Attention 模块，它可以提高模型的效率，并节省一些显存占用。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/5-images/llama2-attention.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/5-images/llama2-attention.png)
 图 5.2 LLaMA2 Attention 结构
 
 
@@ -2891,7 +3007,7 @@ torch.Size([1, 50, 768])
 
 ##### 5.1.6 构建 LLaMA2 模型
 
-好了，我们已经完了上述所有的模块的实现，接下来就是激动人心的时刻，我们可以构建`LLaMA2`模型了。，`LLaMA2`模型就是将`DecoderLayer`模块堆叠起来，构成一个完整的`Transformer`模型。
+好了，我们已经完了上述所有的模块的实现，接下来就是激动人心的时刻，我们可以构建`LLaMA2`模型了。`LLaMA2`模型就是将`DecoderLayer`模块堆叠起来，构成一个完整的`Transformer`模型。
 
 ```python
 from transformers import PreTrainedModel
@@ -2935,9 +3051,9 @@ class Transformer(PreTrainedModel):
 
         # 初始化所有权重
         self.apply(self._init_weights)
-        # 对残差投影进行特殊的缩放初始化
+        # 对参与残差相加的输出投影（MLP 的 w2 和注意力层的 wo）进行缩放初始化
         for pn, p in self.named_parameters():
-            if pn.endswith('w3.weight') or pn.endswith('wo.weight'):
+            if pn.endswith('w2.weight') or pn.endswith('wo.weight'):
                 torch.nn.init.normal_(p, mean=0.0, std=0.02/math.sqrt(2 * args.n_layers))
 
         # 初始化最后一次前向传播的损失属性
@@ -2987,7 +3103,17 @@ class Transformer(PreTrainedModel):
         if targets is not None:
             # 如果给定了目标，计算损失
             logits = self.output(h)
-            self.last_loss = F.cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1), ignore_index=0, reduction='none')
+            # 预训练标签用填充 ID，SFT 标签用 -100 标记不计算损失的位置。
+            pad_token_id = getattr(self.args, "pad_token_id", None)
+            ignore_index = pad_token_id if pad_token_id is not None else 0
+            if torch.any(targets == -100):
+                ignore_index = -100
+            self.last_loss = F.cross_entropy(
+                logits.view(-1, logits.size(-1)),
+                targets.view(-1),
+                ignore_index=ignore_index,
+                reduction='none'
+            )
         else:
             # 推理时的小优化：只对最后一个位置的输出进行前向传播
             logits = self.output(h[:, [-1], :])
@@ -3737,24 +3863,18 @@ class PretrainDataset(Dataset):
         return torch.from_numpy(X), torch.from_numpy(Y), torch.from_numpy(loss_mask)
 ```
 
-在以上代码和图5.3可以看出，`Pretrain Dataset` 主要是将 `text` 通过 `tokenizer` 转换成 `input_id`，然后将 `input_id` 拆分成 `X` 和 `Y`，其中 `X` 为 `input_id` 的前 n-1 个元素，`Y` 为 `input_id` 的后 n-1 `个元素。loss_mask` 主要是用来标记哪些位置需要计算损失，哪些位置不需要计算损失。
+如图 5.3 所示，`PretrainDataset` 将分词后的序列错开一位，取 `input_id[:-1]` 作为输入 `X`，取 `input_id[1:]` 作为预测目标 `Y`。预训练保留 `Y` 中的原始 token ID，`loss_mask` 与 `Y` 对齐，填充位置为 0。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/5-images/pretrain_dataset.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/5-images/pretrain_dataset.png)
 图5.3 预训练损失函数计算
 
 
-图中示例展示了当`max_length=9`时的处理过程：
-- **输入序列**：`[BOS, T1, T2, T3, T4, T5, T6, T7, EOS]`
-- **样本拆分**：
-  - X：`[BOS, T1, T2, T3, T4, T5, T6, T7]` → 模型输入上下文
-  - Y：`[T1, T2, T3, T4, T5, T6, T7, EOS]` → 模型预测目标
-- **损失掩码**：
-  - 有效位置：`[0, 1, 1, 1, 1, 1, 1, 1, 1]` → 仅对T1-EOS计算损失
+例如，图中 9 个位置依次存放 `BOS` 和 8 个正文 token。模型根据 `[BOS, T1, …, T7]` 预测 `[T1, …, T8]`，对应的 8 个掩码值都是 1。如果正文只有 7 个 token，最后一个预测目标就变成了填充符，对应的掩码值为 0。
 
 ###### SFTDataset
 
-`SFTDataset` 其实是一个多轮对话数据集，我们的目标是让模型学会如何进行多轮对话。在这个阶段我们的输入是上一轮的对话内容，输出是当前轮的对话内容。
+`SFTDataset` 会将一段多轮对话拼成一个序列。模型可以看到前面的对话内容，训练时只需要预测每轮助手的回复和结束符。
 
 ```python
 class SFTDataset(Dataset):
@@ -3818,27 +3938,33 @@ class SFTDataset(Dataset):
         text = self.tokenizer.apply_chat_template(sample, tokenize=False, add_generation_prompt=False)
         input_id = self.tokenizer(text).data['input_ids'][:self.max_length]
         text_len = len(input_id)
+        # 在真实 token 上生成 mask，避免把 padding 的 eos/pad id 当成回复结束符。
+        loss_mask = self.generate_loss_mask(input_id)
         # 没满最大长度的剩余部分
         padding_len = self.max_length - text_len
         input_id = input_id + [self.padding] * padding_len
-        # 0表示不计算损失
-        loss_mask = self.generate_loss_mask(input_id)
+        # padding 位置不参与损失。
+        loss_mask = loss_mask + [0] * padding_len
 
         input_id = np.array(input_id)
         X = np.array(input_id[:-1]).astype(np.int64)
         Y = np.array(input_id[1:]).astype(np.int64)
         loss_mask = np.array(loss_mask[1:]).astype(np.int64)
+        # 填充和 <|im_end|> 共用 ID。按位置忽略非监督标签，保留助手回复的结束符。
+        Y[loss_mask == 0] = -100
         return torch.from_numpy(X), torch.from_numpy(Y), torch.from_numpy(loss_mask)
 ```
 
-在 SFT 阶段，这里使用的是多轮对话数据集，所以就需要区分哪些位置需要计算损失，哪些位置不需要计算损失。在上面的代码中，我使用了一个 `generate_loss_mask` 函数来生成 `loss_mask`。这个函数主要是用来生成 `loss_mask`，其中 `loss_mask` 的生成规则是：当遇到 `|<im_start|>assistant\n` 时，就开始计算损失，直到遇到 `|<im_end|>` 为止。这样就可以保证我们的模型在 SFT 阶段只计算当前轮的对话内容，如图5.4所示。
+多轮对话中，`generate_loss_mask` 会查找每个 `<|im_start|>assistant\n`，将它后面的回复正文和紧随其后的 `<|im_end|>` 标为 1。遇到被截断、缺少结束符的回复时，这一轮的掩码保持为 0。先生成掩码再填充，可以避免把填充符当成回复的结束符。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/5-images/sftdataset.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/5-images/sftdataset.png)
 图5.4 SFT 损失函数计算
 
 
-可以看到，其实 SFT Dataset 和 Pretrain Dataset 的 `X` 和 `Y` 是一样的，只是在 SFT Dataset 中我们需要生成一个 `loss_mask` 来标记哪些位置需要计算损失，哪些位置不需要计算损失。 图中 `Input ids` 中的蓝色小方格就是AI的回答，所以是需要模型学习的地方。所以在 `loss_mask` 中，蓝色小方格对应的位置是黄色，其他位置是灰色。在代码 `loss_mask` 中的 1 对应的位置计算损失，0 对应的位置不计算损失。
+图 5.4 中，蓝色方格表示助手回复，黄色方格表示对应的监督位置。和预训练一样，SFT 也将输入和预测目标错开一位。随后只把灰色位置对应的标签 `Y` 改为 `-100`，输入 `X` 仍然保留完整的上下文。
+
+为什么要改标签？`tokenizer_k` 的填充符和 `<|im_end|>` 都用 ID 4。如果交叉熵忽略所有 ID 4，回复结束符的损失就会被清零，之后再乘 `loss_mask` 也无法恢复。用 `-100` 标记不参与监督的位置后，5.1.6 节的 `forward` 就能保留助手回复末尾的 ID 4，让模型学习何时结束回答。
 
 
 ##### 5.3.4 预训练
@@ -3893,6 +4019,16 @@ class SFTDataset(Dataset):
 > 注：在使用下面代码进行模型训练时，需要指定 `--data_path` 参数为预处理好的数据集路径，例如 `--data_path seq_monkey_datawhale.jsonl`，也需要指定要用哪几张GPU进行训练，例如 `--gpus 0,1`。
 
 ```python
+def masked_loss(loss, loss_mask):
+    """按监督掩码求平均损失，空 batch 返回保留计算图的 0。"""
+    loss = loss.view(-1)
+    loss_mask = loss_mask.view(-1).to(dtype=loss.dtype)
+    valid_tokens = loss_mask.sum()
+    if valid_tokens.item() == 0:
+        # 保留计算图，让梯度累积在空 batch 上也保持同步。
+        return loss.sum() * 0.0
+    return torch.sum(loss * loss_mask) / valid_tokens
+
 def get_lr(it, all):
     """
     计算当前迭代的学习率，使用余弦退火调度策略
@@ -3962,17 +4098,20 @@ def train_epoch(epoch):
             # 前向传播
             out = model(X, Y)
             # 计算损失并除以累积步数（用于梯度累积）
-            loss = out.last_loss / args.accumulation_steps
+            # 最后一个累积组可能不足设定步数，按实际 batch 数归一化。
+            accumulation_start = step // args.accumulation_steps * args.accumulation_steps
+            accumulation_steps = min(args.accumulation_steps, iter_per_epoch - accumulation_start)
+            loss = out.last_loss / accumulation_steps
             # 将loss_mask展平为一维
             loss_mask = loss_mask.view(-1)
             # 应用掩码计算有效损失（忽略padding位置）
-            loss = torch.sum(loss * loss_mask) / loss_mask.sum()
+            loss = masked_loss(loss, loss_mask)
 
         # 使用scaler进行混合精度的反向传播
         scaler.scale(loss).backward()
 
-        # 每accumulation_steps步执行一次优化器更新
-        if (step + 1) % args.accumulation_steps == 0:
+        # 每个累积组结束时更新，也包含 epoch 末尾不足设定步数的组
+        if (step + 1) % args.accumulation_steps == 0 or (step + 1) == iter_per_epoch:
             # 取消梯度缩放，准备梯度裁剪
             scaler.unscale_(optimizer)
             # 梯度裁剪，防止梯度爆炸
@@ -3996,14 +4135,14 @@ def train_epoch(epoch):
                     args.epochs,
                     step,
                     iter_per_epoch,
-                    loss.item() * args.accumulation_steps,  # 恢复真实的loss值
+                    loss.item() * accumulation_steps,  # 恢复真实的loss值
                     optimizer.param_groups[-1]['lr'],
                     spend_time / (step + 1) * iter_per_epoch // 60 - spend_time // 60))
 
             # 如果启用SwanLab，记录训练指标
             if args.use_swanlab:
                 swanlab.log({
-                    "loss": loss.item() * args.accumulation_steps,
+                    "loss": loss.item() * accumulation_steps,
                     "lr": optimizer.param_groups[-1]['lr']
                 })
 
@@ -4058,6 +4197,8 @@ def init_model():
 
     # 从本地路径加载预训练的分词器
     tokenizer = AutoTokenizer.from_pretrained('./tokenizer_k/')
+    if tokenizer.pad_token_id is not None:
+        lm_config.pad_token_id = tokenizer.pad_token_id
 
     # 根据配置创建Transformer模型
     model = Transformer(lm_config)
@@ -4148,8 +4289,11 @@ if __name__ == "__main__":
     device_type = "cuda" if "cuda" in args.device else "cpu"
 
     # 设置混合精度训练的上下文管理器
+    # 先将字符串转为 torch 的 dtype 对象；autocast 不传 dtype 时 CUDA 默认使用 float16，
+    # 会让 --dtype=bfloat16 实际仍以 float16 训练
+    ptdtype = {'float32': torch.float32, 'bfloat16': torch.bfloat16, 'float16': torch.float16}[args.dtype]
     # CPU训练时使用nullcontext，GPU训练时使用autocast
-    ctx = nullcontext() if device_type == "cpu" else torch.cuda.amp.autocast()
+    ctx = nullcontext() if device_type == "cpu" else torch.cuda.amp.autocast(dtype=ptdtype)
 
     # ==================== 模型和数据初始化 ====================
     # 初始化模型和分词器
@@ -4170,8 +4314,8 @@ if __name__ == "__main__":
 
     # ==================== 优化器和训练组件初始化 ====================
     # 初始化混合精度训练的梯度缩放器
-    # 只有在使用float16或bfloat16时才启用
-    scaler = torch.cuda.amp.GradScaler(enabled=(args.dtype in ['float16', 'bfloat16']))
+    # 只有 float16 的梯度容易下溢，需要缩放；bfloat16 与 float32 指数位宽相同，不需要
+    scaler = torch.cuda.amp.GradScaler(enabled=(args.dtype == 'float16'))
 
     # 初始化Adam优化器
     optimizer = optim.Adam(model.parameters(), lr=args.learning_rate)
@@ -4185,9 +4329,11 @@ if __name__ == "__main__":
         train_epoch(epoch)
 ```
 
+> **关于 `bfloat16` 与 `GradScaler`**：梯度缩放（loss scaling）是为了避免 `float16` 梯度因数值太小而下溢为 0（参见 [PyTorch AMP 文档](https://docs.pytorch.org/docs/2.4/amp.html)）。`bfloat16` 的指数位宽与 `float32` 相同，一般不需要缩放，所以脚本只在 `--dtype=float16` 时启用 `GradScaler`。关闭 `GradScaler` 后，`scaler.scale/unscale_/step/update` 只是直通调用，反向传播和优化器更新仍会正常执行。但这个前提是 `autocast` 真的使用 `bfloat16`：`torch.cuda.amp.autocast()` 不传 `dtype` 时，CUDA 默认使用 `float16`，此时关闭 `GradScaler` 就等于在无缩放的 `float16` 下训练，梯度容易下溢、训练可能不收敛。因此上面代码把 `args.dtype` 转成 `ptdtype` 并传给 `autocast`。
+
 ##### 5.3.5 SFT 训练
 
-SFT 训练和预训练的代码基本一样，只是导入的 Dataset 不一样。在这里我们使用的是 SFTDataset，用于多轮对话的训练。
+SFT 训练使用 `SFTDataset` 生成多轮对话的标签。交叉熵会跳过标签为 `-100` 的位置，`masked_loss` 再按实际参与监督的 token 数求平均。如果整批数据都没有完整的助手回复，函数会返回保留计算图的零损失，避免除以零。
 
 ```python
 import os
@@ -4216,6 +4362,16 @@ warnings.filterwarnings('ignore')
 def Logger(content):
     """日志记录器"""
     print(content)
+
+def masked_loss(loss, loss_mask):
+    """按监督掩码求平均损失，空 batch 返回保留计算图的 0。"""
+    loss = loss.view(-1)
+    loss_mask = loss_mask.view(-1).to(dtype=loss.dtype)
+    valid_tokens = loss_mask.sum()
+    if valid_tokens.item() == 0:
+        # 保留计算图，让梯度累积在空 batch 上也保持同步。
+        return loss.sum() * 0.0
+    return torch.sum(loss * loss_mask) / valid_tokens
 
 def get_lr(it, all):
     """获取学习率"""
@@ -4256,15 +4412,18 @@ def train_epoch(epoch):
         # 前向传播
         with ctx:
             out = model(X, Y)
-            loss = out.last_loss / args.accumulation_steps
+            # 最后一个累积组可能不足设定步数，按实际 batch 数归一化。
+            accumulation_start = step // args.accumulation_steps * args.accumulation_steps
+            accumulation_steps = min(args.accumulation_steps, iter_per_epoch - accumulation_start)
+            loss = out.last_loss / accumulation_steps
             loss_mask = loss_mask.view(-1)
-            loss = torch.sum(loss * loss_mask) / loss_mask.sum()
+            loss = masked_loss(loss, loss_mask)
 
         # 反向传播
         scaler.scale(loss).backward()
 
         # 更新权重
-        if (step + 1) % args.accumulation_steps == 0:
+        if (step + 1) % args.accumulation_steps == 0 or (step + 1) == iter_per_epoch:
             scaler.unscale_(optimizer)
             torch.nn.utils.clip_grad_norm_(model.parameters(), args.grad_clip)
 
@@ -4282,12 +4441,12 @@ def train_epoch(epoch):
                     args.epochs,
                     step,
                     iter_per_epoch,
-                    loss.item() * args.accumulation_steps,
+                    loss.item() * accumulation_steps,
                     optimizer.param_groups[-1]['lr'],
                     spend_time / (step + 1) * iter_per_epoch // 60 - spend_time // 60))
             if args.use_swanlab:
                 swanlab.log({
-                    "loss": loss.item() * args.accumulation_steps,
+                    "loss": loss.item() * accumulation_steps,
                     "lr": optimizer.param_groups[-1]['lr']
                 })
 
@@ -4319,6 +4478,8 @@ def init_model():
 
     # 加载分词器
     tokenizer = AutoTokenizer.from_pretrained('./tokenizer_k/')
+    if tokenizer.pad_token_id is not None:
+        lm_config.pad_token_id = tokenizer.pad_token_id
 
     # 初始化模型
     model = Transformer(lm_config)
@@ -4392,8 +4553,11 @@ if __name__ == "__main__":
     torch.manual_seed(42)
     device_type = "cuda" if "cuda" in args.device else "cpu"
 
+    # 在生成 ctx 之前，先将字符串转为 torch 的 dtype 对象
+    ptdtype = {'float32': torch.float32, 'bfloat16': torch.bfloat16, 'float16': torch.float16}[args.dtype]
+
     # 上下文管理器
-    ctx = nullcontext() if device_type == "cpu" else torch.cuda.amp.autocast()
+    ctx = nullcontext() if device_type == "cpu" else torch.cuda.amp.autocast(dtype=ptdtype)
 
     # 初始化模型和分词器
     model, tokenizer = init_model()
@@ -4409,8 +4573,8 @@ if __name__ == "__main__":
         num_workers=args.num_workers
     )
 
-    # 缩放器和优化器
-    scaler = torch.cuda.amp.GradScaler(enabled=(args.dtype in ['float16', 'bfloat16']))
+    # 缩放器和优化器（只有 float16 需要梯度缩放，bfloat16 不需要）
+    scaler = torch.cuda.amp.GradScaler(enabled=(args.dtype == 'float16'))
     optimizer = optim.AdamW(model.parameters(), lr=args.learning_rate)
 
     # 开始训练
@@ -4653,7 +4817,7 @@ Sample 2:
 
 第五章中，我们从零开始动手搭建了 LLaMA2 模型，并完整实现了其预训练和微调的全流程。在本章中，我们将深入探讨大模型的训练流程实践，重点介绍如何利用主流的大模型框架高效地进行模型训练和性能优化。
 
-> 阅读建议：在开始本章实践前，建议先阅读 [第六章实践说明](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/readme.md) 和 [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md)。本章正文聚焦 Pretrain、SFT 与 PEFT 三条主线，偏好对齐作为进阶主题在 6.4 节给出整体学习路线，并提供补充专题材料。
+> 阅读建议：在开始本章实践前，建议先阅读 [第六章实践说明](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/readme.md) 和 [学习与环境准备](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md)。本章正文聚焦 Pretrain、SFT 与 PEFT 三条主线，偏好对齐作为进阶主题在 6.4 节给出整体学习路线，并提供补充专题材料。
 
 #### 6.1 模型预训练
 
@@ -4670,7 +4834,7 @@ Sample 2:
 Transformers 是由 Hugging Face 开发的 NLP 框架，通过模块化设计实现了对 BERT、GPT、LLaMA、T5、ViT 等上百种主流模型架构的统一支持。通过使用 Transformers，开发者无需重复实现基础网络结构，通过 AutoModel 类即可一键加载任意预训练，图6.1 为 Hugging Face Transformers 课程首页：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/1-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/1-1.png)
 图6.1 Hugging Face Transformers
 
 
@@ -4679,7 +4843,7 @@ Transformers 是由 Hugging Face 开发的 NLP 框架，通过模块化设计实
 对 LLM 时代的 NLP 研究者更为重要的是，HuggingFace 基于 Transformers 框架搭建了其庞大的 AI 社区，开放了数亿个预训练模型参数、25万+不同类型数据集，通过 Transformers、Dataset、Evaluate 等多个框架实现对预训练模型、数据集及评估函数的集成，从而帮助开发者可以便捷地使用任一预训练模型，在开源模型及数据集的基础上便捷地实现个人模型的开发与应用。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/1-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/1-2.png)
 图6.2 Hugging Face Transformers 模型社区
 
 
@@ -4690,14 +4854,14 @@ Transformers 是由 Hugging Face 开发的 NLP 框架，通过模块化设计实
 我们可以使用 transformers 的 AutoModel 类来直接初始化已经实现好的模型。对于任意预训练模型，其参数中都包含有模型的配置信息。如果是想要从头训练一个 LLM，可以使用一个已有的模型架构来直接初始化。这里，我们以 [Qwen-2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B/tree/main)的模型架构为例：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/1-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/1-3.png)
 图6.3 Qwen-2.5-1.5B
 
 
 该界面即为 HuggingFace 社区中的 Qwen-2.5-1.5B 模型参数，其中的 `config.json` 文件即是模型的配置信息，包括了模型的架构、隐藏层大小、模型层数等，如图6.4所示：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/1-4.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/1-4.png)
 图6.4 Qwen-2.5-1.5B config.json 文件
 
 
@@ -4714,7 +4878,7 @@ os.system('huggingface-cli download --resume-download Qwen/Qwen2.5-1.5B --local-
 如图6.5，此处的 “Qwen/Qwen2.5-1.5B”即为要下载模型的标识符，对于其他模型，可以直接复制 HuggingFace 上的模型名即可：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/1-5.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/1-5.png)
 图6.5 模型下载标识
 
 
@@ -4742,7 +4906,7 @@ model = AutoModelForCausalLM.from_config(config,trust_remote_code=True)
 由于 LLM 一般都是 CausalLM 架构，此处使用了 AutoModelForCausalLM 类进行加载。如果是用于分类任务训练，可使用 AutoModelForSequenceClassification 类来加载。查看该 model，图6.6可以看到其架构和定义的配置文件相同：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/1-6.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/1-6.png)
 图6.6 模型结构输出结果
 
 
@@ -4785,7 +4949,7 @@ ds["train"][0]
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/1-7.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/1-7.png)
 图6.7 数据集展示
 
 
@@ -5443,7 +5607,7 @@ trainer.save_model()
 具体而言，其在预训练模型每层中插入用于下游任务的参数，即 Adapter 模块，在微调时冻结模型主体，仅训练特定于任务的参数，如图6.8所示。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/3-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/3-1.png)
 图6.8 Adapt Tuning
 
 
@@ -5495,7 +5659,7 @@ $$h = W_0 x + \Delta W x = W_0 x + B A x$$
 训练思路如图6.9所示：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/6-images/3-2.jpg)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/6-images/3-2.jpg)
 图6.9 LoRA
 
 
@@ -5732,7 +5896,7 @@ Pretrain 更关注语言规律和世界知识的学习，SFT 更关注让模型�
 
 ##### 6.4.4 学习与实践建议
 
-如果你是第一次系统学习大模型训练，建议先完整掌握本章的 Pretrain、SFT 与 PEFT 内容，再继续阅读偏好对齐专题补充材料 [`6.4 偏好对齐`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/6.4%5BWIP%5D%20%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90.md)。在实践层面，推荐优先从 DPO 这类更轻量的偏好优化方法入手，再逐步理解奖励模型和 RLHF 的完整链路。这样可以在不显著增加工程复杂度的前提下，建立对后训练流程的整体认识。
+如果你是第一次系统学习大模型训练，建议先完整掌握本章的 Pretrain、SFT 与 PEFT 内容，再继续阅读偏好对齐专题补充材料 [`6.4 偏好对齐`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/6.4%5BWIP%5D%20%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90.md)。在实践层面，推荐优先从 DPO 这类更轻量的偏好优化方法入手，再逐步理解奖励模型和 RLHF 的完整链路。这样可以在不显著增加工程复杂度的前提下，建立对后训练流程的整体认识。
 
 **参考资料**
 
@@ -5750,9 +5914,9 @@ Pretrain 更关注语言规律和世界知识的学习，SFT 更关注让模型�
 
 #### 1. 本章包含什么
 
-- [`第六章 大模型训练流程实践`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%B5%81%E7%A8%8B%E5%AE%9E%E8%B7%B5.md)：第六章正文，介绍训练框架、数据处理、Trainer、DeepSpeed 与 LoRA/QLoRA 等核心内容。
-- [`6.4 偏好对齐专题补充`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/6.4%5BWIP%5D%20%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90.md)：偏好对齐的补充阅读材料，可在完成正文学习后继续深入。
-- [`code/`](https://github.com/datawhalechina/happy-llm/tree/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code)：本章配套代码目录，包含数据下载、预训练、SFT 与 DeepSpeed 配置示例。
+- [`第六章 大模型训练流程实践`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E6%B5%81%E7%A8%8B%E5%AE%9E%E8%B7%B5.md)：第六章正文，介绍训练框架、数据处理、Trainer、DeepSpeed 与 LoRA/QLoRA 等核心内容。
+- [`6.4 偏好对齐专题补充`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/6.4%5BWIP%5D%20%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90.md)：偏好对齐的补充阅读材料，可在完成正文学习后继续深入。
+- [`code/`](https://github.com/datawhalechina/happy-llm/tree/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code)：本章配套代码目录，包含数据下载、预训练、SFT 与 DeepSpeed 配置示例。
 
 #### 2. 推荐学习顺序
 
@@ -5765,21 +5929,21 @@ Pretrain 更关注语言规律和世界知识的学习，SFT 更关注让模型�
 
 本章的主要代码文件如下：
 
-- [`code/download_model.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/download_model.py)：下载基座模型。
-- [`code/download_dataset.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/download_dataset.py)：下载或准备训练数据。
-- [`code/pretrain.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/pretrain.py)：预训练脚本。
-- [`code/finetune.py`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/finetune.py)：有监督微调脚本。
-- [`code/pretrain.sh`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/pretrain.sh)：DeepSpeed 预训练启动示例。
-- [`code/finetune.sh`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/finetune.sh)：DeepSpeed 微调启动示例。
-- [`code/ds_config_zero2.json`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/ds_config_zero2.json)：DeepSpeed 配置文件。
+- [`code/download_model.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/download_model.py)：下载基座模型。
+- [`code/download_dataset.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/download_dataset.py)：下载或准备训练数据。
+- [`code/pretrain.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/pretrain.py)：预训练脚本。
+- [`code/finetune.py`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/finetune.py)：有监督微调脚本。
+- [`code/pretrain.sh`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/pretrain.sh)：DeepSpeed 预训练启动示例。
+- [`code/finetune.sh`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/finetune.sh)：DeepSpeed 微调启动示例。
+- [`code/ds_config_zero2.json`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/ds_config_zero2.json)：DeepSpeed 配置文件。
 
 #### 4. 环境建议
 
-- 依赖文件：[`code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter6/code/requirements.txt)
+- 依赖文件：[`code/requirements.txt`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter6/code/requirements.txt)
 - 推荐 Python 版本：3.10 或 3.11
 - 推荐硬件：多卡 GPU；如果资源有限，建议优先使用小样本或单卡环境调试数据处理与训练流程
 
-可以参考仓库中的 [`学习与环境准备`](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md) 页面统一准备环境。
+可以参考仓库中的 [`学习与环境准备`](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.md) 页面统一准备环境。
 
 #### 5. 实践建议
 
@@ -5845,7 +6009,7 @@ Pretrain 更关注语言规律和世界知识的学习，SFT 更关注让模型�
 Open LLM Leaderboard 为由 Hugging Face 提供的开放式榜单，汇集了多个开源大模型的评测结果，帮助用户了解不同模型在各种任务上的表现。该榜单通过多个标准化测试集来评估模型的性能，并通过持续更新的方式反映最新的技术进展，为研究者和开发者提供了高价值的对比参考，如图7.1所示。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-1-Open%20LLM%20Leaderboard.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-1-Open%20LLM%20Leaderboard.png)
 图 7.1 Open LLM Leaderboard
 
 
@@ -5854,7 +6018,7 @@ Open LLM Leaderboard 为由 Hugging Face 提供的开放式榜单，汇集了多
 由lmsys提供的聊天机器人评测榜单，通过多维度的评估，展示各类大模型在对话任务中的能力。该榜单采用真实用户与模型交互的方式来评测对话质量，重点考察模型的自然语言生成能力、上下文理解能力以及用户满意度，是当前评估聊天机器人性能的重要工具，如图7.2所示。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-1-lmsys%20Chatbot%20Arena%20Leaderboard.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-1-lmsys%20Chatbot%20Arena%20Leaderboard.png)
 图7.2 Lmsys Chatbot Arena Leaderboard
 
 
@@ -5863,7 +6027,7 @@ Open LLM Leaderboard 为由 Hugging Face 提供的开放式榜单，汇集了多
 OpenCompass 是国内的评测榜单，针对大模型在多种语言和任务上的表现进行评估，提供了中国市场特定应用的参考。该榜单结合了中文语言理解和多语言能力的测试，以适应本地化需求，并特别关注大模型在中文语境下的准确性、鲁棒性和适应性，为国内企业和研究者选择合适的模型提供了重要参考。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-1-opencompass.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-1-opencompass.png)
 图7.3 OpenCompass
 
 
@@ -5882,7 +6046,7 @@ OpenCompass 是国内的评测榜单，针对大模型在多种语言和任务�
 - 医疗榜：基于MedBench评测集，评估大语言模型在医学知识问答、安全伦理理解等方面的表现。由上海人工智能实验室提供。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-1-%E5%9E%82%E7%9B%B4%E9%A2%86%E5%9F%9F%E6%A6%9C%E5%8D%95.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-1-%E5%9E%82%E7%9B%B4%E9%A2%86%E5%9F%9F%E6%A6%9C%E5%8D%95.png)
 图7.4 垂直领域榜单
 
 
@@ -5916,7 +6080,7 @@ RAG的基本结构有哪些呢？
 上述也就是 TinyRAG 的所有模块内容，如图7.5所示。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-2-tinyrag.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-2-tinyrag.png)
 图7.5 TinyRAG 项目结构
 
 
@@ -5929,7 +6093,7 @@ RAG的基本结构有哪些呢？
 如下图7.6所示的流程图，图片出处 ***[Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/pdf/2312.10997.pdf)***
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-2-rag.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-2-rag.png)
 图7.6 RAG 流程图
 
 
@@ -5937,7 +6101,7 @@ RAG的基本结构有哪些呢？
 
 接下来我们来实现一个文档加载和切分的类，这个类主要用于加载文档并将其切分成文档片段。
 
-文档可以是文章、书籍、对话、代码等文本内容，例如pdf文件、md文件、txt文件等。完整代码可以在 ***[RAG/utils.py](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/RAG/utils.py)*** 文件中找到。该代码支持加载pdf、md、txt等类型的文件，只需编写相应的函数即可。
+文档可以是文章、书籍、对话、代码等文本内容，例如pdf文件、md文件、txt文件等。完整代码可以在 ***[RAG/utils.py](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/RAG/utils.py)*** 文件中找到。该代码支持加载pdf、md、txt等类型的文件，只需编写相应的函数即可。
 
 ```python
 def read_file_content(cls, file_path: str):
@@ -5952,83 +6116,59 @@ def read_file_content(cls, file_path: str):
         raise ValueError("Unsupported file type")
 ```
 
-文档读取后需要进行切分。我们可以设置一个最大的Token长度，然后根据这个最大长度来切分文档。切分文档时最好以句子为单位（按`\n`粗切分），并保证片段之间有一些重叠内容，以提高检索的准确性。
+文档切分时，`max_token_len` 限制每个片段的总 token 数，`cover_content` 指定相邻片段最多重叠多少个 token。例如，片段上限为 600 个 token，开头已经复用了上一段的 150 个 token，就还能容纳约 450 个新 token。我们把重叠部分与新文本拼起来一起分词，这样换行符也计入长度，重叠部分只计算一次。设置 `cover_content=0` 就可以关闭重叠。
+
+下面的实现优先在换行处切分，单行过长时再按 token 上限截断。一个汉字或表情可能对应多个 token。截断处若只包含一个字符的部分字节，就先跳过这些字节，按实际读到的完整字符数移动原文中的位置，下一段会从这个字符重新开始。重叠部分也只保留完整字符。如果连一个新字符都放不下，就先去掉重叠重试。
 
 ```python
+import tiktoken
+
+enc = tiktoken.get_encoding("cl100k_base")
+
+
 def get_chunk(cls, text: str, max_token_len: int = 600, cover_content: int = 150):
-    chunk_text = []
+    if not 0 <= cover_content < max_token_len:
+        raise ValueError("需要满足 0 <= cover_content < max_token_len")
 
-    curr_len = 0
-    curr_chunk = ''
+    chunks = []
+    pos = 0  # 下一段新内容在原文中的起始字符位置
+    overlap = ""
+    while pos < len(text):
+        # 只编码当前窗口，英文等场景下按需扩大窗口，避免反复编码整篇文档。
+        size = max_token_len
+        while True:
+            chunk = overlap + text[pos:pos + size]
+            tokens = enc.encode_ordinary(chunk)
+            if len(tokens) > max_token_len:
+                # 一个中文字符可能跨多个 token。未解码的字符留在原文中供下一块读取。
+                chunk = enc.decode(tokens[:max_token_len], errors="ignore")
+                newline = chunk.rfind("\n", len(overlap))
+                if newline > len(overlap):
+                    chunk = chunk[:newline + 1]
+                # 截断后分词可能改变，按实际输出复核上限。
+                while len(enc.encode_ordinary(chunk)) > max_token_len:
+                    chunk = chunk[:-1]
+                break
+            if pos + size >= len(text):
+                break
+            size *= 2
 
-    token_len = max_token_len - cover_content
-    lines = text.splitlines()  # 假设以换行符分割文本为行
+        # 重叠内容不能挤掉所有新内容，至少要能放下一个完整字符。
+        if len(chunk) <= len(overlap):
+            if overlap:
+                overlap = ""
+                continue
+            raise ValueError("max_token_len 太小，无法容纳下一个完整字符")
 
-    for line in lines:
-        # 保留空格，只移除行首行尾空格
-        line = line.strip()
-        line_len = len(enc.encode(line))
+        chunks.append(chunk)
+        pos += len(chunk) - len(overlap)
+        if cover_content and pos < len(text):
+            tail = enc.encode_ordinary(chunk)[-cover_content:]
+            overlap = enc.decode(tail, errors="ignore")
+            while len(enc.encode_ordinary(overlap)) > cover_content:
+                overlap = overlap[1:]
 
-        if line_len > max_token_len:
-            # 如果单行长度就超过限制，则将其分割成多个块
-            # 先保存当前块（如果有内容）
-            if curr_chunk:
-                chunk_text.append(curr_chunk)
-                curr_chunk = ''
-                curr_len = 0
-
-            # 将长行按token长度分割
-            line_tokens = enc.encode(line)
-            num_chunks = (len(line_tokens) + token_len - 1) // token_len
-
-            for i in range(num_chunks):
-                start_token = i * token_len
-                end_token = min(start_token + token_len, len(line_tokens))
-
-                # 解码token片段回文本
-                chunk_tokens = line_tokens[start_token:end_token]
-                chunk_part = enc.decode(chunk_tokens)
-
-                # 添加覆盖内容（除了第一个块）
-                if i > 0 and chunk_text:
-                    prev_chunk = chunk_text[-1]
-                    cover_part = prev_chunk[-cover_content:] if len(prev_chunk) > cover_content else prev_chunk
-                    chunk_part = cover_part + chunk_part
-
-                chunk_text.append(chunk_part)
-
-            # 重置当前块状态
-            curr_chunk = ''
-            curr_len = 0
-
-        elif curr_len + line_len + 1 <= token_len:  # +1 for newline
-            # 当前行可以加入当前块
-            if curr_chunk:
-                curr_chunk += '\n'
-                curr_len += 1
-            curr_chunk += line
-            curr_len += line_len
-        else:
-            # 当前行无法加入当前块，开始新块
-            if curr_chunk:
-                chunk_text.append(curr_chunk)
-
-            # 开始新块，添加覆盖内容
-            if chunk_text:
-                prev_chunk = chunk_text[-1]
-                cover_part = prev_chunk[-cover_content:] if len(prev_chunk) > cover_content else prev_chunk
-                curr_chunk = cover_part + '\n' + line
-                curr_len = len(enc.encode(cover_part)) + 1 + line_len
-            else:
-                curr_chunk = line
-                curr_len = line_len
-
-    # 添加最后一个块（如果有内容）
-    if curr_chunk:
-        chunk_text.append(curr_chunk)
-
-    return chunk_text
-
+    return chunks
 ```
 
 ###### Step 3: 向量化
@@ -6142,7 +6282,7 @@ class OpenAIEmbedding(BaseEmbeddings):
 - `get_vector`：获取文档的向量表示。
 - `query`：根据问题检索相关文档片段。
 
-完整代码可以在 ***[/VectorBase.py](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/RAG/VectorBase.py)*** 文件中找到。
+完整代码可以在 ***[/VectorBase.py](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/RAG/VectorBase.py)*** 文件中找到。
 
 ```python
 class VectorStore:
@@ -6170,6 +6310,10 @@ class VectorStore:
 
 ```python
 def query(self, query: str, EmbeddingModel: BaseEmbeddings, k: int = 1) -> List[str]:
+    if k < 0:
+        raise ValueError("k must be non-negative")
+    if k == 0:
+        return []
     query_vector = EmbeddingModel.get_embedding(query)
     result = np.array([self.get_similarity(query_vector, vector) for vector in self.vectors])
     return np.array(self.document)[result.argsort()[-k:][::-1]].tolist()
@@ -6282,7 +6426,7 @@ chat = OpenAIChat(model='Qwen/Qwen2.5-32B-Instruct')
 print(chat.chat(question, [], content))
 ```
 
-> 注：7.2 章节的所有代码均可在 [Happy-LLM Chapter7 RAG](https://github.com/datawhalechina/happy-llm/tree/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/chapter7/RAG) 中找到。
+> 注：7.2 章节的所有代码均可在 [Happy-LLM Chapter7 RAG](https://github.com/datawhalechina/happy-llm/tree/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/chapter7/RAG) 中找到。
 
 #### 7.3 Agent
 
@@ -6299,7 +6443,7 @@ print(chat.chat(question, [], content))
 传统的LLM像一个知识渊博但只能纸上谈兵的图书馆员，而 LLM Agent 则更像一个全能的私人助理，不仅懂得多，还能跑腿办事，甚至能主动思考最优方案。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-3-Agent%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-3-Agent%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86.png)
 图7.7 Agent 工作原理
 
 
@@ -6336,7 +6480,7 @@ LLM Agent 通过将大型语言模型的强大语言理解和生成能力与规�
 最终的实现效果如图7.8所示：
 
 
-![7-3-tinyagent-example](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-3-tinyagent-example.png)
+![7-3-tinyagent-example](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-3-tinyagent-example.png)
 图7.8 效果示意图
 
 
@@ -6528,7 +6672,7 @@ Agent 的工作流程如下：
 如图7.9所示，Agent 调用工具流程：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-3-Tiny_Agent.jpg)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-3-Tiny_Agent.jpg)
 图7.9 Agent 工作流程
 
 
@@ -6587,7 +6731,7 @@ User: exit
 另外，我们也准备了一份可以展示的 Streamlit 应用，可以运行在本地，展示 Agent 的功能。`streamlit run web_demo.py` 来运行，以下为 Agent 运行效果。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/7-images/7-3-streamlit-demo.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/7-images/7-3-streamlit-demo.png)
 图 7.10 Streamlit Demo
 
 
@@ -6627,7 +6771,7 @@ User: exit
 本章围绕四个彼此衔接的主题展开。首先介绍当前大模型强化学习中使用广泛的 Group Relative Policy Optimization（GRPO），建立 rollout、reward、advantage 与策略更新的完整认识；随后介绍 On-Policy Distillation（OPD），观察 Student 如何在自己的状态分布上持续获得 Teacher 的逐 token 指导；最后以 Search-R1 和 ReTool 为例，把同一套训练框架扩展到搜索引擎与代码解释器，完成两条可以运行的 Agentic RL 实践。
 
 
-![第八章内容结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/8-images/8-1-chapter-roadmap.png)
+![第八章内容结构](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/8-images/8-1-chapter-roadmap.png)
 图 8.1 第八章内容结构
 
 
@@ -6707,7 +6851,7 @@ $$A_i = \frac{r_i-\mathrm{mean}(r_1,\ldots,r_G)}{\mathrm{std}(r_1,\ldots,r_G)+\v
 这样一来，同一道题中的高分回答获得正 advantage，低分回答获得负 advantage。问题本身的难度被组内基线抵消，策略可以更专注地学习“在相同条件下，哪些生成方式更好”。
 
 
-![GRPO 的分组采样与策略更新](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/8-images/8-2-grpo.png)
+![GRPO 的分组采样与策略更新](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/8-images/8-2-grpo.png)
 图 8.2 GRPO 的分组采样与策略更新
 
 
@@ -7187,7 +7331,7 @@ $$\log\pi_T(y_t\mid x,y_{\lt t}).$$
 3. **Student update**：根据两者的概率差构造逐 token 信号并更新 Student。
 
 
-![OPD 在 Student 自身轨迹上获得 Teacher 反馈](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/8-images/8-3-opd.png)
+![OPD 在 Student 自身轨迹上获得 Teacher 反馈](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/8-images/8-3-opd.png)
 图 8.3 OPD 在 Student 自身轨迹上获得 Teacher 反馈
 
 
@@ -7775,7 +7919,7 @@ Assistant: Answer: France
 第二次搜索词依赖第一次 observation，因此无法在 rollout 开始前一次性确定。训练代码需要维护环境状态，并在每个 assistant turn 后解析模型动作。
 
 
-![Search-R1 的多轮搜索与 observation mask](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/8-images/8-4-search-r1.png)
+![Search-R1 的多轮搜索与 observation mask](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/8-images/8-4-search-r1.png)
 图 8.4 Search-R1 的多轮搜索与 observation mask
 
 
@@ -8920,7 +9064,7 @@ Assistant: \boxed{128}
 从强化学习角度看，代码、执行错误、数值结果和最终回答共同构成轨迹。代码解释器是环境，Assistant 生成的工具调用与自然语言答案都是动作，stdout 或 stderr 是 observation。
 
 
-![ReTool 的多轮代码执行与结果奖励](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/docs/images/8-images/8-5-retool.png)
+![ReTool 的多轮代码执行与结果奖励](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/docs/images/8-images/8-5-retool.png)
 图 8.5 ReTool 的多轮代码执行与结果奖励
 
 
@@ -10512,6 +10656,7 @@ inputs = tokenizer.apply_chat_template(messages,
                                        enable_thinking=False).to('cuda')
 
 gen_kwargs = {"max_length": 2500, "do_sample": True, "top_k": 1}
+model.eval()  # 切换到评估模式，关闭 LoRA 层的 Dropout
 with torch.no_grad():
     outputs = model.generate(**inputs, **gen_kwargs)
     outputs = outputs[:, inputs['input_ids'].shape[1]:]
@@ -10536,7 +10681,7 @@ with torch.no_grad():
 让我们先从经典架构图理解Transformer的整体设计思路。Transformer分为两个主要部分：左侧的编码器（Encoder）和右侧的解码器（Decoder）。那么这两块结构的输入和输出分别是什么？
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-1.png)
 1.jpg
 
 
@@ -10619,7 +10764,7 @@ transformer_model = nn.Transformer(d_model=512, nhead=8, num_encoder_layers=6)
 ```
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-2.png)
 2.jpg
 
 
@@ -10637,7 +10782,7 @@ transformer_model = nn.Transformer(d_model=512, nhead=8, num_encoder_layers=6)
 5. **dim_feedforward**：前馈神经网络层中间的特征维度，默认是2048。Multihead attention输出时，会**首先**映射到2048这个大的特征空间，然后再把它映射回来到512这样的空间。必须要保证输出的维度仍然是512，这样就可以进行残差连接；
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-3.png)
 3.jpg
 
 
@@ -10647,7 +10792,7 @@ transformer_model = nn.Transformer(d_model=512, nhead=8, num_encoder_layers=6)
 init函数的作用是实例化模块，第一个要实例化的模块就是encoder。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-4.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-4.png)
 4.jpg
 
 
@@ -10656,7 +10801,7 @@ encoder通过TransformerEncoder的class去实现实例，在这个class中需要
 对于decode部分也是一样，传入decodeLayer参数，这个layer包含了自注意力机制、交叉注意力机制以及前馈神经网络。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-5.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-5.png)
 5.jpg
 
 
@@ -10673,7 +10818,7 @@ encoder通过TransformerEncoder的class去实现实例，在这个class中需要
 在`forward`函数中，Transformer的计算流程非常清晰：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-6.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-6.png)
 6.jpg
 
 
@@ -10694,7 +10839,7 @@ decode输入第一个是target，也就是目标句子。第二个是memory，�
 这就是Transformer class总体上的构成框架，init函数去实例化encoder和decoder。在forward函数中基于source、target、source mask、target mask，分别入参到encoder和decoder中，最终得到output，即要预测字符的概率。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-7.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-7.png)
 7.jpg
 
 
@@ -10705,7 +10850,7 @@ Transformer本质上是一个自回归的解码过程，不是并行的预测输
 接下来我们分别来看下init函数中的4个class，首先是**单个编码器**的实现：在`TransformerEncoderLayer`的`__init__`函数中，需要实例化四个关键组件：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-8.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-8.png)
 8.jpg
 
 
@@ -10718,7 +10863,7 @@ Transformer本质上是一个自回归的解码过程，不是并行的预测输
 这样做的话，对embedding的特征向量的维度会降低，比如说原来的特征向量维度是512，如果我们分为8个头，这时向量每一个头它向量的维度就会变成64（这里不是通过压缩，而是线性变换重组）。每个头独立计算注意力后，会得到8个64维的输出向量。然后通过拼接操作（concatenation），将这8个64维向量首尾相接，重新组合成一个512维的向量。最后再通过一个输出线性变换层，得到最终的512维输出。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-9.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-9.png)
 9.jpg
 
 
@@ -10741,7 +10886,7 @@ init函数中需要去实例化一些实例：
 forward函数中，encoder层的调用很简单。Transformer encoder layer的第一部分：通过self attention block得到一个表征(self._sa_block)，然后再加一个这个残差连接(就是和x加起来)，最后再经过一个层归一化。self attention的输入是序列x和pendding-mask，这里的序列x既充当了query，又充当了key和value。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-10.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-10.png)
 10.jpg
 
 
@@ -10754,7 +10899,7 @@ forward函数中，encoder层的调用很简单。Transformer encoder layer的�
 `TransformerEncoder` class的作用是将多个编码器层串联起来：将上一层的输出作为下一层的输入，经过多层处理得到最终的编码器输出。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-11.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-11.png)
 11.jpg
 
 
@@ -10767,14 +10912,14 @@ init主要是传入两个参数，一个是encoder_layer，表示TransformerEnco
 在`TransformerDecoderLayer`中，我们需要实例化三套组件（**自注意力+交叉注意力+前馈神经网络**）：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-12.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-12.png)
 12.jpg
 
 
 在init参数中，第一个是d_model，表示transformer模型特征大小，默认512。第二个参数是nhead，是Transformer decoder的多头自注意力机制的头数。第三个参数是dimension feed forward，表示decoder中FFN前馈神经网络的维度。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-13.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-13.png)
 13.jpg
 
 
@@ -10800,19 +10945,19 @@ init参数中，decoder和encoder不同的地方，就是需要实例化两个Mu
 3. 把第二个模块的输出输送到FFN前馈神经网络，再次进行残差网络和归一化的norm，得到decoder的输出；
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-14.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-14.png)
 14.jpg
 
 
 可以看下_sa_block和_mha_block各自的调用，它们都是调用的是Multihead attention，只不过它们的query、key、value是不一样的。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-15.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-15.png)
 15.jpg
 
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-16.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-16.png)
 16.jpg
 
 
@@ -10825,7 +10970,7 @@ self attention中query、key、value都是目标序列，自身对自身的求�
 最后看下注意力机制的核心计算，PyTorch的实际实现更加复杂和优化，但核心思想可以用论文版本来理解：
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-17.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-17.png)
 17.jpg
 
 
@@ -10850,7 +10995,7 @@ attention函数就是将一个query和一个由key和value形成的一对元素�
 attention代码如下，这里我们用的是论文实现的简单版本。输入由query、key和value构成。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/transformer-architecture/images/trans-img-18.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/transformer-architecture/images/trans-img-18.png)
 18.jpg
 
 
@@ -11000,7 +11145,7 @@ if __name__ == "__main__":
 
 
 
-![png](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/text-data-processing/image/output_1_1.png)
+![png](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/text-data-processing/image/output_1_1.png)
 
 
 
@@ -12622,7 +12767,7 @@ if __name__ == "__main__":
 
 
 
-![PPAP](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/PPAP.png)
+![PPAP](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/PPAP.png)
   I have a Qwen, I have a SmolVLM...
 
 
@@ -12647,7 +12792,7 @@ if __name__ == "__main__":
 
 
 
-![smolvlm2](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/smolvlm2.png)
+![smolvlm2](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/smolvlm2.png)
   SmolVLM2的架构图
 
 
@@ -12678,7 +12823,7 @@ HF团队在原文中还提到了许多影像小模型VLM性能的trick，感兴�
 
 
 
-![concatation](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/concatation.png)
+![concatation](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/concatation.png)
   将Qwen3-0.6B替换SmolVLM2的语言模型部分
 
 
@@ -12741,7 +12886,7 @@ Assistant:
 
 
 
-![image-split](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/image-split.png)
+![image-split](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/image-split.png)
   SmolVLM2的完整推理流程，可以看到在图像输入前使用`image splitting`进行了预切分
 
 
@@ -12776,7 +12921,7 @@ transformers实现模型上下文格式控制的代码并非python语言，而�
 
 
 
-![change_model](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/change_model.png)
+![change_model](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/change_model.png)
   替换smolvlm2的文本模块和语言模型头
 
 
@@ -12834,7 +12979,7 @@ smolvlm2_02B_model.generation_config.eos_token_id = 151645
 
 
 
-![fail_train](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/fail_train.png)
+![fail_train](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/fail_train.png)
   SwanLab记录训练结果展示：蓝色为错误训练的完整微调loss图，可以看到损失下降很快，然而实际推理会发现模型并没有图像理解能力。冻结语言模型头（红色）后发现grad_norm为零且loss不收敛，正确的应该是黄色
 
 
@@ -12876,7 +13021,7 @@ smolvlm2_02B_model.model.connector = new_connector
 
 
 
-![the_cauldron](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/the_cauldron.png)
+![the_cauldron](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/the_cauldron.png)
   the_cauldron数据集logo
 
 
@@ -12885,7 +13030,7 @@ smolvlm2_02B_model.model.connector = new_connector
 
 
 
-![data_show](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/data_show.png)
+![data_show](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/data_show.png)
   数据集样本展示
 
 
@@ -12945,7 +13090,7 @@ trainable params: 12.00M || all params: 662.87M || trainable%: 1.81
 
 
 
-![mask](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/mask.png)
+![mask](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/mask.png)
   两种微调掩码策略的差异，通常建议选择“仅微调模型回答部分”以增强泛化性
 
 
@@ -13049,7 +13194,7 @@ training_args = TrainingArguments(
 
 
 
-![muxi-gpu](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/muxi-gpu.jpg)
+![muxi-gpu](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/muxi-gpu.jpg)
   沐曦国产GPU，笔者用的云端服务器没见过真机，因此找了张网图
 
 
@@ -13217,7 +13362,7 @@ accelerate launch --num_process 8 train.py ./cocoqa_train.yaml
 
 
 
-![run](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/run.png)
+![run](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/run.png)
   成功训练后可以看到SwanLab链接
 
 
@@ -13226,7 +13371,7 @@ accelerate launch --num_process 8 train.py ./cocoqa_train.yaml
 
 
 
-![cocoqa_swanlab](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/cocoqa_swanlab.png)
+![cocoqa_swanlab](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/cocoqa_swanlab.png)
   SwanLab训练可视化分析结果，可以看到最后训练损失和测试损失都收敛在0.65左右
 
 
@@ -13235,7 +13380,7 @@ accelerate launch --num_process 8 train.py ./cocoqa_train.yaml
 
 
 
-![bad_case](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/bad_case.png)
+![bad_case](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/bad_case.png)
   SwanLab记录了模型训练好后的推理结果，可以看到模型能正常理解和回复中文
 
 
@@ -13244,7 +13389,7 @@ accelerate launch --num_process 8 train.py ./cocoqa_train.yaml
 
 
 
-![dog](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/dog.png)
+![dog](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/dog.png)
   附上三只眼神忧伤的狗子，难道长得很像兔子吗？
 
 
@@ -13266,7 +13411,7 @@ accelerate launch --num_processes 8 train.py ./full_train.yaml
 
 
 
-![fulldata_swanlab](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/fulldata_swanlab.png)
+![fulldata_swanlab](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/fulldata_swanlab.png)
   红色为完整训练loss，黄色为小批量训练结果
 
 
@@ -13275,7 +13420,7 @@ accelerate launch --num_processes 8 train.py ./full_train.yaml
 
 
 
-![evalloss](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/evalloss.png)
+![evalloss](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/evalloss.png)
   红色为完整训练loss，黄色为小批量训练结果
 
 
@@ -13286,7 +13431,7 @@ accelerate launch --num_processes 8 train.py ./full_train.yaml
 
 
 
-![1kstep](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/1kstep.png)
+![1kstep](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/1kstep.png)
   1k step之后模型的训练损失变化
 
 
@@ -13295,7 +13440,7 @@ accelerate launch --num_processes 8 train.py ./full_train.yaml
 
 
 
-![mx-gpu-use](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/mx-gpu-use.png)
+![mx-gpu-use](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/mx-gpu-use.png)
   SwanLab对沐曦C500训效率自动记录
 
 
@@ -13304,7 +13449,7 @@ accelerate launch --num_processes 8 train.py ./full_train.yaml
 
 
 
-![good_case](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/vlm-concatenation-finetune/images/good_case.png)
+![good_case](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/vlm-concatenation-finetune/images/good_case.png)
   同样的图片与问题，更大的数据量和更充足的数据使得模型能够正确给出回复
 
 
@@ -13344,7 +13489,7 @@ Qwen3-0.6B模型下载：
 首先，我们来了解一下AI教母李飞飞教授关于 Test-time scaling 的论文：[*《s1: Simple test-time scaling》*](http://arxiv.org/abs/2501.19393)
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/images/image-1.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/images/image-1.png)
 
 
 论文大致讲了个什么事情呢？简单来说，提出了一种新的测试时间缩放方法，旨在提高模型在推理阶段的效率和准确性。通过调整模型的思考预算，可以在不同的任务和数据集上实现更好的性能。
@@ -13352,13 +13497,13 @@ Qwen3-0.6B模型下载：
 就是说对于一些复杂问题，需要用推理链来解决的问题，我们可以通过调整模型的思考预算来提高推理效率和准确性。上图也可以看到当思考预算增加时，模型的性能会有明显提升。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/images/image-2.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/images/image-2.png)
 
 
 插一句题外话，论文中判断问题难易程度的方式是通过让 Qwen2.5-32B-Instruct 模型回答问题，答对的问题就是简单问题，答错的就是复杂问题。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/images/image-3.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/images/image-3.png)
 
 
 
@@ -13371,12 +13516,12 @@ Qwen3-0.6B模型下载：
 > 考虑到部分同学配置环境可能会遇到一些问题，我们在 ucloud 平台准备了环境镜像，点击下方链接并直接创建 ucloud 示例即可。 https://www.compshare.cn/images/8gfTTB5y0ql6?referral_code=ELukJdQS3vvCwYIfgsQf2C
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/images/thinking-budget.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/images/thinking-budget.png)
 
 
 左侧为不使用思考预算的推理过程，右侧为使用思考预算的推理过程。可以看到，使用思考预算后，模型会在推理过程中插入特定词来引导模型进行更深入的思考。
 
-以下为核心代码实现，完整代码请参考 [*s1.py*](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/s1.py)
+以下为核心代码实现，完整代码请参考 [*s1.py*](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/s1.py)
 
 ```python
 def run_thinking_budget_sample(llm_model, tokenizer, user_input, thinking_budget):
@@ -13501,7 +13646,7 @@ sampling_params = SamplingParams(
 )
 ```
 
-以上为核心代码实现，完整代码请参考 [*s1.py*](https://github.com/datawhalechina/happy-llm/blob/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/s1.py)。在实际使用中，可以根据具体的任务和数据集调整思考预算和其他参数，以获得更好的性能。
+以上为核心代码实现，完整代码请参考 [*s1.py*](https://github.com/datawhalechina/happy-llm/blob/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/s1.py)。在实际使用中，可以根据具体的任务和数据集调整思考预算和其他参数，以获得更好的性能。
 
 #### 结果分析
 
@@ -13510,14 +13655,14 @@ sampling_params = SamplingParams(
 例如，在某些情况下，就算插入了`Wait!`，模型并不会按照论文中所示进行多种不同方式尝试解答，或是反思之前的思考过程是否正确。而且还会出现模型在思考过程中重复生成相同的内容，导致思考 token 数量超过思考预算的情况。
 
 
-![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/images/image-4.png)
+![alt text](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/images/image-4.png)
 
 
 当然，也有可能本身测试的模型只有14B参数，导致其在思考过程中的能力受到限制。
 
 经过测试下来，有可能强行使用特定词（如：Wait!）来引导模型进行更深入的思考，可能会促使模型产生 “一条道走到黑” 的想法。
 
-部分实验测试记录在 [*output*](https://github.com/datawhalechina/happy-llm/tree/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/s1-vllm-thinking-budget/output) 中。
+部分实验测试记录在 [*output*](https://github.com/datawhalechina/happy-llm/tree/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/s1-vllm-thinking-budget/output) 中。
 
 ### CDDRS：细粒度语义信息增强 RAG 检索
 
@@ -13841,7 +13986,7 @@ class DynamicSemanticChunker:
 
 整体的审查过程如下图所示。系统获取需要审查的区域后，依据提示生成审查问题推荐，此部分也可供工程师进行相关问题输入或推荐问题选择，生成待审查问题。随后，系统通过生成式知识引导检索框架，依据审查问题在所建文本知识库中检索出相应的知识参考。最终，依据检索的部分与审查原文，进行问题分析与审查修正，完成最终的审查流程。
 
-![picture](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/CDDRS/images/pic1.png)
+![picture](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/CDDRS/images/pic1.png)
 
 ###### 审查问题生成
 
@@ -13887,10 +14032,10 @@ def generate_review_queries(llm, document_chunk: str) -> List[str]:
 ###### 知识引导生成式检索
 
 系统的核心创新在于知识引导的检索框架，整个过程分为三个关键步骤。步骤1为句子级编码，主要负责输入查询句子的初始表示学习，计算查询与知识库chunks间的句子级相似度分数。步骤2为知识引导检索，进一步从查询中提取关键信息，利用这些信息结合文档长度自适应加权等机制，对每个知识库chunk进行更详细的评分。步骤3为重排序与增强，使用大语言模型对步骤2检索的结果进行进一步重排序，并利用精炼的知识来增强原始查询。
-![picture](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/CDDRS/images/pic2.png)
+![picture](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/CDDRS/images/pic2.png)
 
 首先建立专门针对建筑领域文本分析的深度提取模块，集成领域预训练BERT进行上下文编码，结合双向LSTM进行建筑法规依赖建模。建立三级重要性分类层次：max（最高）、mid（中等）、lit（字面）优先级。本项目直接通过大语言模型进行关键信息提取，如果需要更精准的效果，可以自行训练BERT模型进行专门的关键信息提取。
-![picture](https://raw.githubusercontent.com/datawhalechina/happy-llm/1e0b3a1e6f8936b8ba4bbd0673e8e2227d196c96/Extra-Chapter/CDDRS/images/pic3.png)
+![picture](https://raw.githubusercontent.com/datawhalechina/happy-llm/86f74179e7c5e38f5a665497da2c6a3a945a9117/Extra-Chapter/CDDRS/images/pic3.png)
 
 ```python
 import re
