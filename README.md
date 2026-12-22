@@ -5,6 +5,7 @@
 目前覆盖：
 
 - 深入理解 AI Agent：设计原理与工程实践
+- [Awesome Agent Evals](markdown/ai/awesome-evals.md) 的智能体评测资料汇编
 - `ai-infra-book` 的简体中文 AI Infra 教程
 - `easy-rl` 的《蘑菇书EasyRL》强化学习教程
 - `hello-agents` 的中文主教程
